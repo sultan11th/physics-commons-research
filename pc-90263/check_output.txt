@@ -1,0 +1,22 @@
+info: max deviation closed-form vs pinned targets.json = 4.8e-51
+info: 1e-8 H        len 144 eps_upper 8.171068e-09  best public 229 (proposer 306, issue 2715 229)  shorter than every public word
+info: 1e-8 T        len  90 eps_upper 4.812310e-09  best public  91 (proposer 101, issue 2715  91)  shorter than every public word
+info: 1e-8 X        len 111 eps_upper 4.398993e-09  best public 110 (proposer 118, issue 2715 110)  NOT shorter than every public word
+info: 1e-8 Rz_pi_3  len  94 eps_upper 6.951646e-09  best public  93 (proposer  98, issue 2715  93)  NOT shorter than every public word
+info: 1e-8 R_phi    len 139 eps_upper 4.066546e-09  best public 233 (proposer 288, issue 2715 233)  shorter than every public word
+info: 1e-8 Ry_pi_4  len 140 eps_upper 5.496911e-09  best public 241 (proposer 317, issue 2715 241)  shorter than every public word
+info: 1e-8 H_T      len 127 eps_upper 3.497003e-09  best public 239 (proposer 308, issue 2715 239)  shorter than every public word
+info: 1e-8 U_euler  len 129 eps_upper 6.731165e-09  best public 250 (proposer 304, issue 2715 250)  shorter than every public word
+CLAIM 1: PASS  general targets at eps<=1e-8: {'H': 144, 'R_phi': 139, 'Ry_pi_4': 140, 'H_T': 127, 'U_euler': 129}, each strictly below the best public length {'H': 229, 'R_phi': 233, 'Ry_pi_4': 241, 'H_T': 239, 'U_euler': 250}
+CLAIM 2: PASS  all 8 words certified at eps<=1e-8, TOTAL_LEN 974 (best public 1486 by issue 2715, proposer 1849), MAX_LEN 144 (best public 250, proposer 317)
+info: 1e-10 H        len 266 eps_upper 2.288305e-11  best public 301 (proposer 392, issue 2715 301)  shorter than every public word
+info: 1e-10 T        len 113 eps_upper 9.425743e-11  best public 116 (proposer 124, issue 2715 116)  shorter than every public word
+info: 1e-10 X        len 144 eps_upper 7.484072e-11  best public 144 (proposer 154, issue 2715 144)  NOT shorter than every public word
+info: 1e-10 Rz_pi_3  len 112 eps_upper 4.241937e-11  best public 110 (proposer 114, issue 2715 110)  NOT shorter than every public word
+info: 1e-10 R_phi    len 270 eps_upper 4.655907e-11  best public 290 (proposer 388, issue 2715 290)  shorter than every public word
+info: 1e-10 Ry_pi_4  len 278 eps_upper 5.902241e-11  best public 290 (proposer 396, issue 2715 290)  shorter than every public word
+info: 1e-10 H_T      len 269 eps_upper 6.825441e-11  best public 305 (proposer 396, issue 2715 305)  shorter than every public word
+info: 1e-10 U_euler  len 256 eps_upper 4.265652e-11  best public 297 (proposer 390, issue 2715 297)  shorter than every public word
+CLAIM 3: PASS  T, X, Rz_pi_3 at 1e-8 {'T': 90, 'X': 111, 'Rz_pi_3': 94} and at 1e-10 {'T': 113, 'X': 144, 'Rz_pi_3': 112}, all below the proposer's lengths. Strictly below every public word (incl. issue 2715): [('1e-10', 'T'), ('1e-8', 'T')]. Not below issue 2715: ['1e-10 Rz_pi_3 112 vs 110', '1e-10 X 144 vs 144', '1e-8 Rz_pi_3 94 vs 93', '1e-8 X 111 vs 110']
+CLAIM 4: PASS  all 8 words certified at eps<=1e-10, general targets {'H': 266, 'R_phi': 270, 'Ry_pi_4': 278, 'H_T': 269, 'U_euler': 256} strictly below the best public {'H': 301, 'R_phi': 290, 'Ry_pi_4': 290, 'H_T': 305, 'U_euler': 297}, TOTAL_LEN 1708 (best public 1853 by issue 2715, proposer 2354), MAX_LEN 278 (best public 305, proposer 396)
+CLAIM 5: PASS  negative controls rejected: H word with last letter removed=rejected, H word checked against target R_phi=rejected, unreduced word (inserted inverse)=rejected, empty word against H=rejected, T word at the tighter tolerance 4.8e-9=rejected, X at 1e-8 as shorter than issue 2715=rejected

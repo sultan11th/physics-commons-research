@@ -1,0 +1,31 @@
+queries 1
+L=1 new=4 total=5
+L=2 new=12 total=17
+L=3 new=25 total=42
+L=4 new=48 total=90
+L=5 new=94 total=184
+L=6 new=176 total=360
+L=7 new=330 total=690
+L=8 new=624 total=1314
+L=9 new=1174 total=2488
+L=10 new=2210 total=4698
+L=11 new=4164 total=8862
+L=12 new=7842 total=16704
+L=13 new=14764 total=31468
+L=14 new=27806 total=59274
+L=15 new=52368 total=111642
+L=16 new=98616 total=210258
+L=17 new=185710 total=395968
+L=18 new=349736 total=745704
+L=19 new=658626 total=1404330
+L=20 new=1240320 total=2644650
+L=21 new=2335774 total=4980424
+L=22 new=4398746 total=9379170
+L=23 new=8283734 total=17662904
+L=24 new=15599946 total=33262850
+L=25 new=29378008 total=62640858
+L=26 new=55324540 total=117965398
+L=27 new=104188378 total=222153776
+L=28 new=196208062 total=418361838
+sorted 418361838
+1-D done
