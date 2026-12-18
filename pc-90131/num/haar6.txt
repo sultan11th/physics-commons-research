@@ -1,0 +1,9 @@
+haar 6 0 best residual 9.999e-13
+haar 6 1 best residual 9.935e-13
+haar 6 2 best residual 2.278e-12
+haar 6 3 best residual 4.981e-08
+haar 6 4 best residual 8.778e-11
+haar 6 5 best residual 9.963e-13
+haar 6 6 best residual 4.467e-12
+haar 6 7 best residual 9.948e-13
+SUMMARY haar 6 n=8 solved(<1e-9)=7 max=4.981e-08

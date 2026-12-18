@@ -1,0 +1,9 @@
+ctrl 6 0 best residual 9.908e-13
+ctrl 6 1 best residual 9.964e-13
+ctrl 6 2 best residual 9.874e-13
+ctrl 6 3 best residual 9.902e-13
+ctrl 6 4 best residual 9.925e-13
+ctrl 6 5 best residual 9.966e-13
+ctrl 6 6 best residual 9.904e-13
+ctrl 6 7 best residual 9.817e-13
+SUMMARY ctrl 6 n=8 solved(<1e-9)=8 max=9.966e-13
