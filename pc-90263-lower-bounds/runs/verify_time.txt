@@ -1,0 +1,2 @@
+448.88 s elapsed
+exit 0 (GNU time reports no non-zero status. verify.py exits 0 exactly when it prints ALL PASS.)

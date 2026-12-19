@@ -1,0 +1,25 @@
+  [   0.0s] target formulas agree with the pinned targets.json to 5.71e-51
+CLAIM 1: PASS exact generator identities, d(p,gp)=d0 for all 4 generators, and on all 16704 elements of word length <= 12: max |g(a)|/N_L = 0.8201, max sqrt(phi)|g(c)|/sinh = 0.7980, max d(p,Wp)/(L d0) = 1.0000
+  [   1.4s] claim 1 done
+CLAIM 2: PASS lattice enumerator equals brute force on 3 windows (22/22/22, 16/16/16, 1/1/1). Positive controls: exact 30-letter words as targets are found by the join (the emptiness test correctly FAILS on them). word seed 7: found at L=30 True, absent at L=11 True. word seed 11: found at L=30 True, absent at L=13 True. Second independent enumerator (basis 1, omega^3, exact integer fixed point): H a-list eps=1e-08 L=66: primary 14427943, second method 14427941 in 6469 rows, rows short 0: True. H c-list eps=1e-10 L=78: primary 14370422, second method 14370420 in 6455 rows, rows short 0: True. H a-list eps=1e-10 L=70: second-method point set (31041 points) contained in the primary set (31041): True. negative control (radius +0.1 percent, 31093 points): comparison fails as it must: True
+  [  14.2s] claim 2 done
+  [  55.2s] H eps=1e-08 L=66: 57710940 lattice points, genuine pairs 0 
+  [  96.5s] T eps=1e-08 L=66: 57709823 lattice points, genuine pairs 0 
+  [ 136.1s] X eps=1e-08 L=66: 57710834 lattice points, genuine pairs 0 
+  [ 177.1s] Rz_pi_3 eps=1e-08 L=66: 57709874 lattice points, genuine pairs 0 
+  [ 218.1s] R_phi eps=1e-08 L=66: 57710054 lattice points, genuine pairs 0 
+  [ 259.1s] Ry_pi_4 eps=1e-08 L=66: 57710639 lattice points, genuine pairs 0 
+  [ 300.2s] H_T eps=1e-08 L=66: 57710523 lattice points, genuine pairs 1 ['k=0 err=4.803e-9 pbound=69.146']
+  [ 341.6s] U_euler eps=1e-08 L=66: 57710600 lattice points, genuine pairs 1 ['k=1 err=1.052e-8 pbound=66.237']
+CLAIM 3: PASS eps <= 1e-08: no braid word (reduced or not) of length <= 66 reaches error <= eps for any of the 8 targets, so b_i = 67 for all i (H:67 T:67 X:67 Rz_pi_3:67 R_phi:67 Ry_pi_4:67 H_T:67 U_euler:67). All counts match certificate.json, lattice counts match the disk-volume prediction to 2.2e-05 relative
+  [ 354.6s] H eps=1e-10 L=77: 26689025 lattice points, genuine pairs 0 
+  [ 367.8s] T eps=1e-10 L=77: 26689237 lattice points, genuine pairs 0 
+  [ 381.4s] X eps=1e-10 L=77: 26689494 lattice points, genuine pairs 0 
+  [ 395.0s] Rz_pi_3 eps=1e-10 L=77: 26689252 lattice points, genuine pairs 0 
+  [ 408.3s] R_phi eps=1e-10 L=77: 26689462 lattice points, genuine pairs 0 
+  [ 421.8s] Ry_pi_4 eps=1e-10 L=77: 26689390 lattice points, genuine pairs 0 
+  [ 435.1s] H_T eps=1e-10 L=77: 26689348 lattice points, genuine pairs 0 
+  [ 448.7s] U_euler eps=1e-10 L=77: 26689638 lattice points, genuine pairs 0 
+CLAIM 4: PASS eps <= 1e-10: no braid word (reduced or not) of length <= 77 reaches error <= eps for any of the 8 targets, so b_i = 78 for all i (H:78 T:78 X:78 Rz_pi_3:78 R_phi:78 Ry_pi_4:78 H_T:78 U_euler:78). All counts match certificate.json, lattice counts match the disk-volume prediction to 3.1e-05 relative
+CLAIM 5: PASS new reduced braid words at eps <= 1e-8, certified with 60-digit interval arithmetic: H_T length 84 (public best 127) error <= 4.803e-9. U_euler length 83 (public best 129) error <= 3.14e-9. R_phi length 86 (public best 139) error <= 9.264e-9. Ry_pi_4 length 88 (public best 140) error <= 6.098e-9. H length 92 (public best 144) error <= 9.087e-9. Negative control: one changed letter gives error > 1e-8
+ALL PASS in 449 s

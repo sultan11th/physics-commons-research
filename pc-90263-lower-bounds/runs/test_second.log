@@ -1,0 +1,10 @@
+small 22 22 22
+small 16 16 16
+small 1 1 1
+1e-8 L50 75 75 15 15 0 0.0 s
+True
+H a-list eps=1e-08 L=66: primary 14427943, second method 14427941 in 6469 rows, rows short 0: True
+H c-list eps=1e-10 L=78: primary 14370422, second method 14370420 in 6455 rows, rows short 0: True
+H a-list eps=1e-10 L=70: second-method point set (31041 points) contained in the primary set (31041): True
+negative control (radius +0.1 percent, 31093 points): comparison fails as it must: True
+9.1 s

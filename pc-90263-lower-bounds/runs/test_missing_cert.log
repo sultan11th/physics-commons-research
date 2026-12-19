@@ -1,0 +1,26 @@
+  [   0.0s] certificate entry H|1e-08|20|0 is missing
+  [   0.0s] certificate entry H|1e-08|20|1 is missing
+  [   0.0s] H eps=1e-08 L=20: 0 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry T|1e-08|20|0 is missing
+  [   0.0s] certificate entry T|1e-08|20|1 is missing
+  [   0.0s] T eps=1e-08 L=20: 2 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry X|1e-08|20|0 is missing
+  [   0.0s] certificate entry X|1e-08|20|1 is missing
+  [   0.0s] X eps=1e-08 L=20: 2 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry Rz_pi_3|1e-08|20|0 is missing
+  [   0.0s] certificate entry Rz_pi_3|1e-08|20|1 is missing
+  [   0.0s] Rz_pi_3 eps=1e-08 L=20: 2 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry R_phi|1e-08|20|0 is missing
+  [   0.0s] certificate entry R_phi|1e-08|20|1 is missing
+  [   0.0s] R_phi eps=1e-08 L=20: 0 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry Ry_pi_4|1e-08|20|0 is missing
+  [   0.0s] certificate entry Ry_pi_4|1e-08|20|1 is missing
+  [   0.0s] Ry_pi_4 eps=1e-08 L=20: 0 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry H_T|1e-08|20|0 is missing
+  [   0.0s] certificate entry H_T|1e-08|20|1 is missing
+  [   0.0s] H_T eps=1e-08 L=20: 0 lattice points, genuine pairs 0 
+  [   0.0s] certificate entry U_euler|1e-08|20|0 is missing
+  [   0.0s] certificate entry U_euler|1e-08|20|1 is missing
+  [   0.0s] U_euler eps=1e-08 L=20: 0 lattice points, genuine pairs 0 
+CLAIM 9: FAIL eps <= 1e-08: no braid word (reduced or not) of length <= 20 reaches error <= eps for any of the 8 targets, so b_i = 21 for all i (H:21 T:21 X:21 Rz_pi_3:21 R_phi:21 Ry_pi_4:21 H_T:21 U_euler:21). All counts match certificate.json, lattice counts match the disk-volume prediction to 1.5e+08 relative
+empty certificate -> claim result False

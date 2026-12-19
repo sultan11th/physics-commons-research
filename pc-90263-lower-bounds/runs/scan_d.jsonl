@@ -1,0 +1,16 @@
+{"target": "X", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672391, "nC": 6672208, "genuine": [], "sec": 4.7}
+{"target": "X", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672391, "nC": 6672504, "genuine": [], "sec": 5.1}
+{"target": "R_phi", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672424, "nC": 6672422, "genuine": [], "sec": 6.1}
+{"target": "H", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672199, "nC": 6672156, "genuine": [], "sec": 6.1}
+{"target": "H", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672370, "nC": 6672300, "genuine": [], "sec": 6.3}
+{"target": "R_phi", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672318, "nC": 6672298, "genuine": [], "sec": 6.5}
+{"target": "T", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672376, "nC": 6672271, "genuine": [], "sec": 6.7}
+{"target": "Ry_pi_4", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672415, "nC": 6672405, "genuine": [], "sec": 6.8}
+{"target": "Rz_pi_3", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672375, "nC": 6672271, "genuine": [], "sec": 7.1}
+{"target": "Rz_pi_3", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672335, "nC": 6672271, "genuine": [], "sec": 7.2}
+{"target": "T", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672319, "nC": 6672271, "genuine": [], "sec": 7.3}
+{"target": "Ry_pi_4", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672219, "nC": 6672351, "genuine": [], "sec": 7.4}
+{"target": "H_T", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672361, "nC": 6672317, "genuine": [], "sec": 10.8}
+{"target": "H_T", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672270, "nC": 6672400, "genuine": [], "sec": 10.8}
+{"target": "U_euler", "eps": 1e-10, "L": 77, "k": 0, "nA": 6672351, "nC": 6672442, "genuine": [], "sec": 11.3}
+{"target": "U_euler", "eps": 1e-10, "L": 77, "k": 1, "nA": 6672339, "nC": 6672506, "genuine": [], "sec": 11.4}

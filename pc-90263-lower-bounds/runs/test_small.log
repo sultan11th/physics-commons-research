@@ -1,0 +1,4 @@
+brute 22 lattice 22 enum_list count 22 equal True time 0.3
+brute 16 lattice 16 enum_list count 16 equal True time 0.6
+brute 1 lattice 1 enum_list count 1 equal True time 2.1
+SMALL_OK True
