@@ -1,0 +1,7 @@
+CLAIM 1: PASS - moment code reproduces Prop. 7(a) (W=11,337,15837; W_8=948029/958353); sparse=brute; Z(K3+K12+K1)=Z(K3)Z(K12); locality g_2j(Q)=0 for disconnected Q or |V(Q)|>j+1 (all 127 edge subsets of a 7-edge graph, j<=4); negative control rejected=True [0s]
+CLAIM 2: PASS - star moments (content formula = brute force, s<=8, orders<=18); for j<=10 W_2j(K_1s) has degree j with s^j coefficient Cat_j and kappa_2j(K_1s) has degree j with leading coefficient c_2j; (-1)^(j-1) c_2j > 0 for j<=60; Bessel-zero formula matches n=2..6 numerically; negative control (degree <= j-1) rejected=True [2s]
+CLAIM 3: PASS - star matrices invertible for r<=12; pairs D*K3+stars vs stars equal in W_2..W_2r, differ at W_2r+2, T = D vs 0, for r=1..8 with n = [6, 18, 15, 133, 4210, 1563820, 1745712308, 24172835409148]; negative control rejected=True [0s]
+CLAIM 4: PASS - connected pairs built by the tail-and-glue recipe; direct word counts on the whole graphs: r=1: n=8, m=8, T=1 vs 0, W_2..W_2=[8]; r=2: n=51, m=51, T=1 vs 0, W_2..W_4=[51, 7487]; r=3: n=167, m=171, T=5 vs 0, W_2..W_6=[171, 86197, 71255813]; system invertible for r<=5; negative control (no tails) rejected=True [12s]
+CLAIM 5: PASS - disjoint unions of connected graphs on <=7 sites, brute-force component moments: r=4: n=15, T=3 vs 2; r=5: n=23, T=17 vs 15; r=6: n=45, T=15 vs 14; r=7: n=91, T=65 vs 61; r=8: n=143, T=106 vs 113 [0s]
+total time 15s
+exit 0

@@ -1,0 +1,10 @@
+k=2 cographs=2 connected=1 distinct_spectra=2 collisions=0
+k=3 cographs=4 connected=2 distinct_spectra=4 collisions=0
+k=4 cographs=10 connected=5 distinct_spectra=10 collisions=0
+k=5 cographs=24 connected=12 distinct_spectra=24 collisions=0
+k=6 cographs=66 connected=33 distinct_spectra=66 collisions=0
+k=7 cographs=180 connected=90 distinct_spectra=180 collisions=0
+k=8 cographs=522 connected=261 distinct_spectra=522 collisions=0
+k=9 cographs=1532 connected=766 distinct_spectra=1532 collisions=0
+k=10 cographs=4624 connected=2312 distinct_spectra=4624 collisions=0
+k=11 cographs=14136 connected=7068 distinct_spectra=14136 collisions=0
