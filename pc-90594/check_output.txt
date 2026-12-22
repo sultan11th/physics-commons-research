@@ -1,0 +1,13 @@
+CLAIM 1: PASS  ground-state shooting parameter: 1.088637079429044995767 < s* <= 1.088637079429044995773 (first shot crosses zero, second turns up)
+   R1 = 29.3203125, R2 = 29.87109375, M in [3.6187012378236568, 3.6187012378236569], V_inf in [-1.0657312783654511, -1.0657312783654510]
+CLAIM 2: PASS  e_P in [-0.108512805228097327, -0.108512805228097326]
+   trial function: 106 symmetrized Gaussians, <1/|x1-x2|> <= 0.1526328888
+CLAIM 3: PASS  f(2.3354) <= -0.217027940894
+CLAIM 4: PASS  f(2.3354) < 2 e_P with margin >= 0.000002330438, so nu_PT > 2.3354 and C* >= 1.1677
+CLAIM 5: PASS  binding energies 2 e_P - f(nu) >= 0.0054055346 at nu = 2.3 and >= 0.0008265480 at nu = 2.33
+CONTROL PASS: swapped shots rejected
+CONTROL PASS: two crossing shots rejected
+CONTROL PASS: indefinite Gaussian rejected
+CONTROL PASS: nu = 2.34 not certified by this trial function
+CONTROL PASS: one-term closed form reproduced
+ALL PASS
