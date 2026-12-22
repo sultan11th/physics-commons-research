@@ -1,0 +1,16 @@
+# Log
+- 2026-12-22 20:11 UTC. Read the problem entry and review thread. No earlier issue or accepted result.
+- 2026-12-22 20:12 UTC. Read the public board. The Fe4S4 record is 3,298,228,880, below the value in the entry. Downloaded files #14 and #19, hashes match.
+- 2026-12-22 20:13 UTC. Floating-point probe of tail half-range bounds. Gain on the first tails is 1.8 to 1.9 for #14 and 1.0 to 1.3 for #19. No certificate and no value of A computed.
+- 2026-12-22 20:14 UTC. Prior-work search, two queries. No bound for these fragments found. Closest method is arXiv:2107.07238.
+- 2026-12-22 20:17 UTC. Prior-work search finished. Verdict: partly known. The ingredients (second-order formula, half-range step, sector seminorm of factorized terms) are public. No source found with a bound at half of A on an accepted file. The board record for Fe4S4 is unchanged.
+- 2026-12-22 20:20 UTC. Floating-point estimate of the capped Ky Fan commutator bound. First 12 fragments sum to about 1020 (#14) and 1040 (#19), far below half of A. Next: direct double commutator, FeMoco #20, certification.
+- 2026-12-22 20:22 UTC. Direct double-commutator bound tested on #19, fragments 1 to 4. Each leading tail mode costs about 8 times less than the split bound. Start of the certified implementation.
+- 2026-12-22 20:26 UTC. First certified values: 565.5 (#14), 526.3 (#19), 8127 (#20, single commutators only). Next: exact tests on small systems, tuning, other cells.
+- 2026-12-22 20:32 UTC. Tuned values: 416.6 (#14), 381.7 (#19), P450 #21 33781, Ru #22 2931. The exact small-system test stopped on an index error (more tail modes requested than exist), fixed next. FeMoco run with direct bounds hit its time limit.
+- 2026-12-22 20:33 UTC. Exact tests on 9 small sectors, 3 seeds, 8 random sums each, 4 policies: no violation. Smallest bound to error ratio for the final inequality 1.028.
+- 2026-12-22 20:37 UTC. All claims pass when run separately. Ablation on #19 without the direct step: 936.4. Started the full check, P450 #21 and Ru #22 as supplementary runs. Repeated the public issue search.
+- 2026-12-22 20:45 UTC. Fresh web search and issue search found nothing equal or stronger. Wrote the proof, the summary and the result file. Added a missing rounding allowance for one difference of scalars. Final full check started.
+- 2026-12-22 20:50 UTC. Final full check: all six claims pass, exit code 0. Supplementary runs repeated. The last public issue search shows no issue on this problem. Verdict CANDIDATE.
+- 2026-12-22 20:59 UTC. Revision started from an internal review of the folder. No fatal problem listed. Checking the references and the public report pages first.
+- 2026-12-22 21:09 UTC. Revision done. Named both proposition numbers, separated Appendices C and D of arXiv:2107.07238, added the public version history on v2, opened all five report pages again, added a rounding test (factors 16 and 1024), a program check for the two supplementary files, upward rounding in the Claim 5 line, and the v2 disclaimer next to every rotation count. Not removable: A is still taken from the reports. The full check was rerun after the program changes: six claims pass, exit code 0. Verdict CANDIDATE.

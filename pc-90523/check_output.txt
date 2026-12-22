@@ -1,0 +1,12 @@
+  negative control: with the constants v and C divided by 4 the same comparison finds 33 violations (must be > 0)
+CLAIM 1: PASS  inequality tested on exact matrices: 2369 comparisons, 0 violations, smallest A'|t|^3/r^2 over exact error 1.0841
+  file #14: M=316 hash_ok=True A'<=435.7071 A>=9584.9256 A'/A<=0.04546, ||[H_1,B_1]||>=0.1492, C_step=2358265 (R/r matches: True), steps 2538 -> 541, rotations at the same budget with A' (not a v2 score) 1275821365  [59 s]
+CLAIM 2: PASS  Fe4S4 file #14: A' <= 435.71 <= A/2
+  file #19: M=226 hash_ok=True A'<=397.2849 A>=5542.8756 A'/A<=0.07167, ||[H_1,B_1]||>=0.1492, C_step=1716040 (R/r matches: True), steps 1922 -> 515, rotations at the same budget with A' (not a v2 score) 883760600  [67 s]
+CLAIM 3: PASS  Fe4S4 file #19: A' <= 397.29 <= A/2
+  file #20: M=526 hash_ok=True A'<=5336.0008 A>=54836.6229 A'/A<=0.09731, ||[H_1,B_1]||>=0.2314, C_step=9069276 (R/r matches: True), steps 6331 -> 1975, rotations at the same budget with A' (not a v2 score) 17911820100  [181 s]
+CLAIM 4: PASS  FeMoco file #20: A' <= 5336.01 <= A/2
+  file #19: M=226 hash_ok=True A'<=936.4321 A>=5542.8756 A'/A<=0.16894, ||[H_1,B_1]||>=0.1492, C_step=1716040 (R/r matches: True), steps 1922 -> 790, rotations at the same budget with A' (not a v2 score) 1355671600  [24 s]
+CLAIM 5: PASS  on #19 the direct double-commutator step lowers the bound from 936.44 to 397.29 (factor > 1.5)
+CLAIM 6: PASS  file #19 meets the 0.0016 budget at t=1 with 515 steps and 883760600 < 10^9 rotations when A' replaces A (not a v2 score, the primary question stays open)
+ALL PASS

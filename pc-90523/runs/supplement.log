@@ -1,0 +1,4 @@
+  file #21: M=631 hash_ok=True A'<=28815.1624 A>=70116.0016 A'/A<=0.41096, ||[H_1,B_1]||>=0.0000, C_step=12566546 (R/r matches: True), steps 7146 -> 4581, rotations at the same budget with A' (not a v2 score) 57567347226  [303 s]
+SUPPLEMENT 21: PASS  A' <= 28815.17 <= A/2
+  file #22: M=576 hash_ok=True A'<=2538.5894 A>=15441.0725 A'/A<=0.16440, ||[H_1,B_1]||>=0.0413, C_step=10687456 (R/r matches: True), steps 3370 -> 1367, rotations at the same budget with A' (not a v2 score) 14609752352  [245 s]
+SUPPLEMENT 22: PASS  A' <= 2538.59 <= A/2
