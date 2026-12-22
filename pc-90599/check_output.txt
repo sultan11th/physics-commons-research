@@ -1,0 +1,41 @@
+beta_1 = 41/100, eta = 1-beta/2, chirality weight 1/3, exact range m <= 10
+  m=2: 4 word classes, r_I <= 2.9727e-03, r_S <= 0.0000e+00, truncation <= 7.8e-13
+  m=3: 11 word classes, r_I <= 3.1438e-04, r_S <= 2.7045e-03, truncation <= 1.1e-11
+  m=4: 26 word classes, r_I <= 9.8686e-05, r_S <= 5.5053e-04, truncation <= 5.2e-11
+  m=5: 87 word classes, r_I <= 1.6470e-05, r_S <= 1.6186e-04, truncation <= 1.4e-10
+  m=6: 279 word classes, r_I <= 3.9456e-06, r_S <= 3.8087e-05, truncation <= 2.8e-10
+  m=7: 1051 word classes, r_I <= 7.6436e-07, r_S <= 9.3959e-06, truncation <= 4.3e-10
+  m=8: 3931 word classes, r_I <= 1.6775e-07, r_S <= 2.1224e-06, truncation <= 5.4e-10
+  m=9: 15467 word classes, r_I <= 3.4658e-08, r_S <= 4.9248e-07, truncation <= 5.9e-10
+  m=10: 60779 word classes, r_I <= 7.8091e-09, r_S <= 1.0929e-07, truncation <= 5.7e-10
+CLAIM 1: PASS remainder 1-norms bounded exactly for all beta in [0,41/100], m=2..10 [44s]
+  growth rates mu=0.319, nu=0.2012, r_11<=4.07e-06, ring remainder L=4: 1.802e-02, L=6: 1.411e-03
+CLAIM 2: PASS tail bounds for all m>10 and all ring lengths, rate mu<1/3
+  shift sums, computed supremum / declared: R_I 0.018044 / 0.0182, R_S 0.029220 / 0.0294, at n=3 R_I 0.017659 / 0.0178, R_S 0.000000 / 0.0002
+  c<=0.112456 eta>=0.7950 mu=0.319 rho_inf(open)=0.5616 rho_inf(left field)=0.5616 R_I=0.0182 R_S=0.0294
+  start: ok
+  step n=2: slack 0.02275
+  step n=3: slack 0.00708
+  steady step: slack 0.00432
+  ring: slack 0.01262
+CLAIM 3: PASS induction closes: every open chain is fully separable for 0<=beta<=41/100
+CLAIM 4: PASS ring inequality holds for every L>=4: every ring is fully separable for 0<=beta<=41/100
+  negative controls rejected: altered atom True, beta=0.45 True, wrong chirality sign True, four-site ring <S_tot^2> = 2.3935 at beta_1, 1.9909 at 0.70 (entangled below 2)
+  beta=0.205: 1-norms m=3..6 1.606e-04 1.722e-05 2.454e-06 2.798e-07
+     same for E_n - rho_n E_{n-1} x I, n<=5: 0.0118
+     smallest eigenvalue over partial transposes of boundary operators, n<=4: 0.0204
+     ring L=4 remainder 2.848e-05, proved bound 1.802e-02
+     ring L=5 remainder 1.823e-06, proved bound 4.934e-03
+     ring L=6 remainder 3.071e-07, proved bound 1.411e-03
+  beta=0.410: 1-norms m=3..6 3.019e-03 6.492e-04 1.783e-04 4.203e-05
+     same for E_n - rho_n E_{n-1} x I, n<=5: 0.0181
+     smallest eigenvalue over partial transposes of boundary operators, n<=4: 0.0082
+     ring L=4 remainder 7.370e-04, proved bound 1.802e-02
+     ring L=5 remainder 1.245e-04, proved bound 4.934e-03
+     ring L=6 remainder 3.569e-05, proved bound 1.411e-03
+  ring decomposition (Lemma 2) L=4, residuals against brute force: closure C_L 4.4e-16, runs through site L 4.4e-16, full identity 7.1e-16
+  ring decomposition (Lemma 2) L=5, residuals against brute force: closure C_L 5.6e-16, runs through site L 4.4e-16, full identity 6.4e-16
+  ring decomposition (Lemma 2) L=6, residuals against brute force: closure C_L 7.8e-16, runs through site L 4.4e-16, full identity 1.2e-15
+  moment conditions rebuilt from atoms, residuals: chain (5.2) 3.1e-15, ring (6.1) 5.6e-17
+CLAIM 5: PASS consistency check only, not part of the proof: floating-point comparison with exact diagonalisation, and negative controls
+total 44s
