@@ -1,0 +1,11 @@
+# Log
+- 2026-12-22T13:12:17Z start, read inputs, then the four cached papers and one web search.
+- 2026-12-22T13:14:39Z threshold run. Two earlier scan runs came before it: the first crashed on a singular matrix, the second worked.
+- 2026-12-22T13:15:44Z wrote the plan and sources.md. Decision ATTEMPT.
+- 2026-12-22T13:50:16Z prior-work stage: searches, papers, issue #4944 thread and README read. Verdict PARTLY KNOWN, part 3 is the target still worth the work.
+- 2026-12-22T13:58:26Z worker: issues list checked (#4944, #595 only). Searches at (24,12), (96,48) show FCC, BCO, BCT, base-centred monoclinic, SH. New main target: a theorem for all steep pairs covering every V outside small windows, plus an interval certificate at (24,12).
+- 2026-12-22T14:04:48Z certificate built (63 subintervals), verify.py passes all six claims in 40 s. Halfway issue check done, nothing new.
+- 2026-12-22T14:10:19Z proof.md written in full and reread step by step. README, sources, result.json written. Fresh web searches and a third issue check found nothing that gives the claims. Final verify.py run: all six claims pass, exit 0. Verdict CANDIDATE.
+- 2026-12-22T14:21:59Z revision: read the report (7 items, none fatal). Opening the two papers to credit, then fixing all items.
+- 2026-12-22T14:32:21Z revision done. Item 1: README, proof and result now say M is unknown, no explicit pair is covered, with the (96,48), V=0.72 example. Item 2: width of the BCT range stated (below 0.0076/n). Item 3: arXiv:2104.09795 and arXiv:1806.02233 opened and credited. Item 4: wording on the milestone near (12,6) kept. Item 5: the double precision margins are replaced by outward-rounded interval arithmetic, same certificate, passes. Item 6: large V stated to rest on Lemma 10, tested with 60 digits. Item 7: Section 7 constants recomputed with interval arithmetic, g(w) scanned for five pairs, second reader still advised. The first revised run took 208 s, so the high-precision sum and the box budget of the negative controls (60000 to 9000, a true row needs about 3000) were reduced. Final one-core run: all six claims pass. Issue list unchanged. Verdict CANDIDATE.
+- 2026-12-22T14:41:20Z a second session reread proof.md in full, redid the steps of Section 7 and Lemma 10, and found no error. README and result text updated, no claim changed.

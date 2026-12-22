@@ -1,0 +1,52 @@
+== exact contact combinatorics (used by claims 1 to 4) ==
+   ok   N01+N02+N03 = N0+N1+N2+N3  [0 s]
+   ok   all 35 four-contact patterns: {'triangle+1': 24, 'zero-sum quadruple': 7, 'infeasible': 4, 'other': 0}  [0 s]
+   ok   four unit superbase vectors: V^2 = N01 N02 N03 / 4  [0 s]
+   ok   all 21 five-contact patterns: {'BCO': 3, 'V^2<=1/2': 12, 'infeasible': 6}  [0 s]
+   ok   six contacts: only 4 singles + 2 cuts, V^2 = 1/2 (FCC)  [0 s]
+== claim 1: FCC for every V <= 1/sqrt2 ==
+   ok   series of e^x(x-1)+1-x^2/2 has nonnegative coefficients (well bound)  [0 s]
+   ok   search (n,m)=(96,48), V=0.70000: best energy found -5.815377, symmetry order 48 (FCC has 48)  [1 s]
+   ok   search (n,m)=(96,48), V=0.70711: best energy found -6.000000, symmetry order 48 (FCC has 48)  [2 s]
+== claim 2: BCO between 1/sqrt2 and 3/4, BCT just above 3/4 ==
+   ok   at five unit contacts V^2 = (9-w^2)/16, w = N02-N03, so ln(V/(3/4)) = -w^2/18+O(w^4)  [2 s]
+   ok   gradient of ln V at the tetragonal point: [2/3, 2/3, 2/3, 2/3, 1/3, 0]  [2 s]
+   ok   second w-derivative of ln V is -1/9  [2 s]
+   ok   search (n,m)=(96,48), V=0.72000: best energy found -5.621777, symmetry order 48 (FCC, inside the window near 1/sqrt2 at this pair, has 48)  [3 s]
+   ok   constants of proof.md Section 7 recomputed with interval arithmetic  [3 s]
+   ok   g(w) increases on 0<=w<=1.2/sqrt(n), V=(3/4)exp(1/(100n)), pairs (97,96) (192,96) (960,96) (9600,96) (400,200) (float)  [4 s]
+   ok   search (n,m)=(96,48), V=0.74000: best energy found -5.008789, symmetry order 8 (BCO has 8)  [5 s]
+   ok   search (n,m)=(96,48), V=0.75008: best energy found -5.000224, symmetry order 16 (BCT has 16)  [6 s]
+   ok   search (n,m)=(96,48), V=0.76000: best energy found -4.827445, symmetry order 16 (BCT has 16)  [7 s]
+== claim 3: base-centred monoclinic between 3/4 and sqrt3/2 ==
+   ok   D = 2-2|u|, h^2 = 1-|u|^2, V^2 = 3h^2/4 give 16 V^2 = 3 D (4-D)  [7 s]
+   ok   16V^2 - D(4-D)^2 = D(4-D)(D-1) > 0 for 1<D<4, so the zero-sum quadruple has a longer fifth length  [7 s]
+   ok   search (n,m)=(96,48), V=0.80000: best energy found -4.013066, symmetry order 4 (mC has 4)  [8 s]
+   ok   search (n,m)=(96,48), V=0.84000: best energy found -4.000101, symmetry order 4 (mC has 4)  [10 s]
+== claim 4: SH for all V >= sqrt3/2 + eps ==
+   ok   2-2y - (4/3)(1-y^2) = (4/3)(1-y)(1/2-y) > 0 for 0<=y<1/2  [10 s]
+   ok   81-(9-D)^2 = D(18-D), so D(9-D)^2/81 < D for 0<D<18  [10 s]
+   ok   layer lemma spot check (floating point)  [10 s]
+   ok   layer lemma with 60 digits at V=1.3 and V=3: W(u)>W(0) in 12 cases, least relative gap 0.00131  [11 s]
+   ok   search (n,m)=(96,48), V=0.90000: best energy found -3.322650, symmetry order 24 (SH has 24)  [13 s]
+   ok   search (n,m)=(96,48), V=1.10000: best energy found -3.000021, symmetry order 24 (SH has 24)  [17 s]
+== claim 5: certified intervals where no FCC, BCT or SH lattice is a minimizer ==
+   ok   (n,m)=(24,12), V in [109/125,111/125]: 32 subintervals, 96400 boxes  [73 s]
+   ok   (n,m)=(48,24), V in [1607/2000,1729/2000]: 31 subintervals, 92964 boxes  [146 s]
+   ok   negative control: the same test at V in [0.900,0.901] fails, as it must (SH wins there)  [151 s]
+   ok   negative control: the simple cubic lattice is rejected as a competitor  [152 s]
+== claim 6: BCT on [1.069,1.071] for all (n,m) near (12,6) ==
+   ok   2V^2 stays in the window [2.267, 2.316] of Luo and Wei, Lemma 5.5  [152 s]
+   ok   the interval lies strictly between the two (12,6) thresholds  [152 s]
+   ok   (n,m)=(12,6), V=1.070: BCT with X=0.2999, smallest shape Hessian eigenvalue 0.377 (float)  [153 s]
+   ok   (n,m)=(12.2,6), V=1.070: BCT with X=0.2987, smallest shape Hessian eigenvalue 0.466 (float)  [153 s]
+   ok   (n,m)=(12,6.1), V=1.070: BCT with X=0.2988, smallest shape Hessian eigenvalue 0.452 (float)  [153 s]
+   ok   (n,m)=(11.8,5.9), V=1.070: BCT with X=0.3025, smallest shape Hessian eigenvalue 0.215 (float)  [153 s]
+
+CLAIM 1: PASS  steep pairs: FCC unique for all V <= 1/sqrt2 (proof.md, Theorem A(i))
+CLAIM 2: PASS  steep pairs: BCO on compacts of (1/sqrt2,3/4), BCT at V=(3/4)exp(t/n) (Theorem A(ii),(iii))
+CLAIM 3: PASS  steep pairs: base-centred monoclinic on compacts of (3/4,sqrt3/2) (Theorem A(iv))
+CLAIM 4: PASS  steep pairs: SH for all V >= sqrt3/2+eps (Theorem A(v))
+CLAIM 5: PASS  certified: no FCC, BCT, SH minimizer at (24,12) and (48,24) on explicit V intervals (Theorem B)
+CLAIM 6: PASS  BCT unique on one common V interval for all pairs near (12,6) (Theorem C, uses Luo and Wei)
+time 153 s
