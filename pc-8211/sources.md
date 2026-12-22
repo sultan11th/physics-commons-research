@@ -1,0 +1,17 @@
+# Sources opened
+- https://arxiv.org/abs/2401.15016 : sections 2.4.1, 2.4.8, 3.3.3, eq. (14) with the cumulant formulas before it, and the conclusion. Open statement, F_EW, missing coefficients near the EW fixed point.
+- https://arxiv.org/abs/2504.18292 : abstract and section 1.1. The finite-volume distribution is described as not known exactly.
+- https://github.com/QingyunQian/OpenProblemHunter/tree/2bcace82f39309d9a998b2cd26ad4095951dd21c/problems/PC-008211-ring-chaos-distribution : README, searched by keyword. Closest earlier submission (issue #5155), flat data.
+- https://arxiv.org/abs/2208.08413 : section 4.4 and Appendix C. Explicit weak-noise prefactor for the mean KPZ height on a ring with flat data, eqs. (239), (415), (417).
+- https://arxiv.org/abs/2307.03976 : abstract and section III. Finite-time instability condition of the uniform path, eq. (26).
+- https://arxiv.org/abs/0804.2590 : section IV.1. Gaussian fluctuation sum on a ring at large time, eq. (72).
+- https://arxiv.org/abs/math/0603021 : introduction, eq. (1.1) and the lines after it. Statement of Wu's bound on the Feynman-Kac semigroup.
+- https://arxiv.org/abs/2611.21444 : abstract and the lines that discuss Wu's inequality.
+- https://arxiv.org/abs/2605.03182 : abstract only. Exponential moments for a Dirichlet Burgers equation, not the functional needed here.
+- https://arxiv.org/abs/2202.03358 : abstract only. Rigorous precise Laplace asymptotics for gPAM, not KPZ.
+- https://arxiv.org/abs/2310.16793 : abstract and headings only. Fluctuations of weakly asymmetric exclusion on a ring at atypical current.
+- https://arxiv.org/abs/1508.07764 : Gubinelli and Perkowski, Energy solutions of KPZ are unique. Sections 2.1 to 2.3, Proposition 3.15, Section 4.1, Appendix A. Uniqueness of the periodic energy solution, its Cole-Hopf form, the Wick square integral and the constant 1/12.
+- https://arxiv.org/abs/1208.6551 : Gubinelli and Jara, Regularization by noise and stochastic Burgers equations. Sections 1 to 4. Galerkin approximation, tightness (Lemma 7) and limit points (Theorem 1). In Lemmas 2 and 3 the drift cancels in the forward and backward Ito formulas, so the constants do not depend on the coupling.
+- https://arxiv.org/abs/2306.11219 : Gu and Komorowski, Effective diffusivities in periodic KPZ. Abstract and one expansion. Background on the variance as a Brownian bridge functional.
+- https://arxiv.org/abs/2111.03650 : Dunlap, Gu and Komorowski, Fluctuation exponents of the KPZ equation on a large torus. Section 1.1, Theorem 1.1 and the discussion of Theorem 4.1. Order of the variance on a large torus, for comparison with claim 4.
+- https://arxiv.org/abs/0902.0570 : Prolhac and Mallick, Cumulants of the current in the weakly asymmetric exclusion process. Section II.2, eqs. (9) and (10). Primary source of the function behind F_EW.

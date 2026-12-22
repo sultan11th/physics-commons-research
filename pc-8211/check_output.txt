@@ -1,0 +1,41 @@
+   [ok] exact: b.u=0 and div b=0 for the Galerkin drift, N=1..6: integer arithmetic
+   [ok] negative control: one drift coefficient doubled: energy identity is violated, as it must be
+   [ok] Lemma 4a constant tau <= 16/3, N=10, l in {1,2,5}: largest tau 0.0985
+   [ok] symbolic: Gaussian ground state and eigenvalue (a+v-w)/2 per real mode: residual 0
+   [ok] N=2: matrix of L_A antisymmetric: max defect 8.5e-14
+   [ok] N=3: matrix of L_A antisymmetric: max defect 3.0e-14
+   [ok] 0 <= log E exp(-(v/2)V) <= t G_N(v), lambda in {0.5,2,5}: largest excess -1.12e-13, smallest log 2.11e-03
+   [ok] negative control: rate G_N/2 is too small: log=7.3398 > 3.7209
+CLAIM 1: PASS  two-sided bound for the spatial mean, stationary data, all lambda and t, s>=-pi^2/(2 lambda)
+
+   [ok] exact: Var(height minus mean)=2*zeta(2)/(4 pi^2)=1/12: sympy
+   [ok] Galerkin N=2 point height: 0 <= log <= 2 s^2 Var_N + t G_N: largest excess -2.55e-02, smallest log 1.32e-02
+   [ok] exact continuum first moment E Z, stationary data, t in {0.02,0.3,3}: lam=0.1: 0.06<=0.063534<=0.066867; lam=0.5: 1.5<=1.709<=1.7961; lam=1: 6.0<=8.3441<=9.0226; lam=1.5: 13.5<=24.427<=33.873
+CLAIM 2: PASS  two-sided bound for the height at a point, stationary data
+
+   [ok] rho(s)=E exp(-s M), M Rayleigh with P(M>r)=exp(-2 r^2): max error 7.46e-31
+   [ok] E M = sqrt(pi/8): 0.62665707
+   [ok] comparison h_flat+min b <= h_b <= h_flat+<b>_K on random positive kernels: 2000 samples
+   [ok] negative control: reversed Jensen inequality: fails on samples, as it must
+   [ok] exact continuum first moment E Z=1, flat data: exact rate <= bound: lam=0.1: 0.02006667<=0.02006676; lam=0.5: 0.5416667<=0.5431445; lam=1: 2.666667<=2.785298; lam=1.5: 7.875<=10.79115
+   [ok] exact continuum second moment, flat data, t in {0.02,0.3,3}: inside the bounds: lam in {0.1,0.5,1,1.1}
+   [ok] two-body formula against its short-time expansion 1+4 lam^2 sqrt(t/pi): 1.0180942 vs 1.0178412
+   [ok] exact second-moment rate <= bound: lam=0.1: 0.08026702<=0.08026738; lam=0.5: 2.17249<=2.179319; lam=1: 11.09025<=12.25429; lam=1.1: 14.35684<=18.64468
+   [ok] negative control: wrong centring m=lam+lam^3/2: violates the first-moment bound, as it must
+   [ok] negative control: v^2/25 in place of G: violates the first-moment bound, as it must
+CLAIM 3: PASS  two-sided bound for the height at a point, flat data
+
+   [ok] G(v)<=v^2/24, v>=0: enclosures
+   [ok] G(v)<=2 v^{3/2}/(3 pi), v>=0: enclosures
+   [ok] G(v)<=v^2/6, -pi^2<=v<=0: enclosures
+   [ok] G(v)=F_EW(v)-v/2 with the published series: v=-3,1,3 inside the enclosures
+   [ok] published exact diffusivity satisfies 1<=c_2<=1+lambda^2/3: 0.1: 1.00333<=1.00333; 0.5: 1.08074<=1.08333; 1: 1.29814<=1.33333; 3: 2.76434<=4.0; 10: 8.87399<=34.3333
+   [ok] negative control: 1+lambda^2/4 is not an upper bound: c_2(0.5)=1.080736
+CLAIM 4: PASS  explicit variance and tail bounds
+
+   [ok] stationary product factor against its Riccati equation: max relative error 1.32e-11
+   [ok] negative control: flat factor is not the stationary one: relative difference 0.147
+   [ok] Galerkin N=2 tends to the product as lambda->0: 4.5e-04 1.2e-04 2.9e-05 8.0e-15
+   [ok] growth rate of the product equals G: 0.33915939
+CLAIM 5: PASS  sharpness: explicit limit as lambda->0 at fixed v=2 lambda s
+

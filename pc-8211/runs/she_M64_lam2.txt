@@ -1,0 +1,11 @@
+M=64 lam=2.0 t=0.1 samples=40000 m*t=0.4667
+stationary: mean-m*t=+0.0016 (se 0.0030) var=0.3491 (t=0.1, upper for stationary 0.5667)
+  s=-1.0: lower +0.0500  log mgf +0.1776 (se 0.0034)  upper +0.2952
+  s=+0.5: lower +0.0125  log mgf +0.0439 (se 0.0015)  upper +0.0698
+  s=+1.0: lower +0.0500  log mgf +0.1718 (se 0.0031)  upper +0.2761
+  s=+2.0: lower +0.2000  log mgf +0.6687 (se 0.0078)  upper +1.0842
+flat: mean-m*t=+0.1271 (se 0.0025) var=0.2590 (t=0.1, upper for stationary 0.5667)
+  s=-1.0: lower -0.5767  log mgf +0.0060 (se 0.0029)  upper +0.2952
+  s=+0.5: lower +0.0125  log mgf +0.0955 (se 0.0013)  upper +0.3702
+  s=+1.0: lower +0.0500  log mgf +0.2536 (se 0.0026)  upper +0.8527
+  s=+2.0: lower +0.2000  log mgf +0.7496 (se 0.0061)  upper +2.1504
