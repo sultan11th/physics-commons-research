@@ -1,0 +1,2 @@
+n 16 N 16 logI -63.3663 se 0.0570  (logI+2n logN)/N 1.58478
+n 24 N 24 logI -112.0945 se 0.1464  (logI+2n logN)/N 1.68550

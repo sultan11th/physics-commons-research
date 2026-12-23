@@ -1,0 +1,51 @@
+   c in [3.465598725528713, 3.465598725528713], width < 1e-35: True
+   lambda_3 = 3.274821773459498, c - lambda_3 = 0.190776952069215
+   quadrature of int log(u/(x+a)) = 0.190776946
+   [ok] exact: 3.4655987255 < c < 3.4655987256
+   [ok] exact: c - lambda_3 > 0.190776
+   [ok] float: closed form equals the integral up to 1e-7
+   [ok] negative control: closed form with 4 log 2 in place of 3 log 2 is refuted
+CLAIM 1: PASS (0 s)
+   shapes (k,l) compared: 12  deviation of coefficient ratio from u(x) at x=1/2,1,2: ['1.2e-04', '9.4e-10', '4.6e-09']
+   [ok] exact: generic crossings by strips and blocks = coefficients of 1/(m^2-4mJ+2J^2), k+l<=6
+   [ok] float: ratio of diagonal coefficients at order 60 equals u(x) up to 1e-3
+   [ok] negative control: the one-point-block series fails for (2,2),(3,2),(3,3),(4,2)
+CLAIM 2: PASS (0 s)
+   perfect filling sets n=1..7: [1, 2, 6, 22, 90, 394, 1806]
+   minimal filling sets of the 4x4 box by size: {6: 16, 5: 160, 4: 22}  largest weighted sum 0.0494 <= 0.4142
+   [ok] exact: perfect sets counted by sigma = J/(1-J), n<=7
+   [ok] exact: constants t_*, sqrt2-1 rounded in the safe direction
+   [ok] exact: Lemma 4.1 on all boxes up to 4x4, four choices of (y1,y2)
+   [ok] exact: Lemma 4.2 for the true filling probability, boxes up to 4x4
+   [ok] negative control: the bound fails for inflated counts
+CLAIM 3: PASS (0 s)
+   gradient error 4.1e-09, superadditivity excess 0.0e+00, lower bound excess 0.0e+00
+   [ok] float: gradient formula of Lemma 3.2(1)
+   [ok] float: admissibility, Lemma 3.2(2),(3)
+   [ok] float: superadditivity and lower bound, Lemma 3.2(4)
+   [ok] negative control: the local rate x+a is not admissible for the full model
+CLAIM 4: PASS (2 s)
+   N^-1 G(inf) - (a/2)log(1/p) at p=1e-6..1e-12: ['3.275673', '3.274907', '3.274830', '3.274823'] lambda_3 = 3.274822
+   largest ratio in (7.2): 2.549, without the convexity term D: 14215.1
+   elementary step sum, largest value 0.0001
+   log of chain sum / (L^{1/4} theta^{-1/4} N): ['2.65', '2.65', '2.03'] (bound 16)
+   Lemma 9.2a: 28 configurations with a non-local core, 30 disjoint splits checked. Lemma 9.2b: 266 configurations
+   [ok] exact: Lemma 9.2a, minimal cores split strictly and not double-locally
+   [ok] coverage: at least 20 different non-local configurations
+   [ok] exact: Lemma 9.2b, the inclusion on random configurations
+   [ok] negative control: Definition 4.4 alone does not give strict sides (10x5 below 8x7)
+   [ok] float: strange rectangles, lng f(q sh) >= C_1/q when C_2 = 2 C_1 exp(2C_1^2+C_1)
+   [ok] negative control: that bound fails for C_2 = 2 C_1
+   [ok] float: G(infinity) has third coefficient lambda_3, Lemma 7.1(a)
+   [ok] float: inequality (7.2) with constant 10 on 40000 random points
+   [ok] float: elementary steps sum to at most 1, Lemma 9.5
+   [ok] float: chain sums obey (9.2)
+   [ok] negative control: (7.2) without the convexity term fails
+CLAIM 5: PASS (15 s)
+   smallest gradient entry of the local potential: -0.0781 (bound -0.1)
+   [ok] exact: local generic crossings = coefficients of 1/(m^2-4mt+2t^2), k+l<=6
+   [ok] float: u_loc = x+a solves the local equation
+   [ok] float: gradient of the local potential is at least -0.1
+   [ok] negative control: the full series fails for the local model at (2,2)
+CLAIM 6: PASS (15 s)
+ALL PASS

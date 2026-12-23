@@ -1,0 +1,23 @@
+- 2026-12-23 13:57 Read the problem entry, review thread, main paper intro and open problems.
+- 2026-12-23 14:02 Read the locality proof. Its loss above side M/sqrt(p) looks like exp(eps(M)/sqrt(p)), so the question reduces to scale 1/sqrt(p). Not proved yet.
+- 2026-12-23 14:02 Two web searches found no newer result on the third term.
+- 2026-12-23 14:02 Exact enumeration: minimal filling sets of n x n boxes number 1, 2, 6, 22, 90. Growth monotonicity held in 5,790 exact comparisons.
+- 2026-12-23 14:02 Separable permutations below side 0.176/sqrt(p) give a derived gap of at least 0.0234 over lambda_3. Needs a full write-up.
+- 2026-12-23 14:02 Gap insertion (85,964 cases) and chain inclusion (41,897 cases) showed no violation. Decision: attempt a full proof.
+- 2026-12-23 14:16 Prior-work search: no proof of convergence found in the literature or by public issue search. The strict gap alone is already sketched in arXiv:2612.27602, Remark 8.3, and arXiv:2404.07903, Section 8.2.
+- 2026-12-23 14:25 Found the exact structure of crossings at scale 1/sqrt(p): strips and indecomposable separable blocks form a trace monoid. This gives the rate u(x) and the value of the constant.
+- 2026-12-23 14:27 Dead end: a gradient-type potential built from the rate alone failed near side 0. Replaced by the potential Phi, which has a short proof.
+- 2026-12-23 (between 14:38 and 14:48, from the session record) Dead end: the row bound alone does not control thin base rectangles. Fixed with the a priori bound (Proposition 3.8 of arXiv:2612.27602).
+- 2026-12-23 14:44 Sections 0 to 6 of the proof written. Markov chain estimates for boxes up to 64 by 64 started.
+- 2026-12-23 14:48 Sections 7 to 12 written. Public issue search: nothing posted on this problem.
+- 2026-12-23 14:50 Compared every quoted statement with the source. Corrected one side condition in Lemma 9.4 and made the summation over sequences in Section 9 explicit.
+- 2026-12-23 14:53 verify.py passes all six claims. Two web searches found no earlier proof. Longer Markov chain runs started.
+- 2026-12-23 15:05 Public issue search repeated, nothing posted. All deliverables complete. Longer Markov chain runs continue as a detached job and only refresh the numerical table in the README.
+- 2026-12-23 15:25 Longer Markov chain runs finished. For n = N the estimates are 1.743 (N = 32), 1.803 (N = 48), 1.853 (N = 64, standard error 0.016). Predicted limits: 1.941 for the full model, 1.692 for the local one. README table refreshed. verify.py passes again. Public issue search: nothing posted. Verdict: candidate, full solution.
+- 2026-12-23 15:39 A referee report arrived. It found no fatal error and listed seven points. Work on them started.
+- 2026-12-23 15:44 Times of four earlier entries corrected from the session record. The dead end on thin base rectangles can only be placed between two times.
+- 2026-12-23 15:44 Reduction step (Section 9.1) rewritten. The strict inequalities for the sides of the two rectangles do not follow from the definition of a double-local split in arXiv:2612.27602 (counterexample: 10 by 5 below 8 by 7). New Lemma 9.2a proves them for a minimal choice of the hull, and Lemma 9.2b writes out the inclusion and the monotonicity.
+- 2026-12-23 15:44 Formula (11) of arXiv:2612.27602 omits the condition that the two sites are opposite corners of a 4-cycle, which its text states. The convention is now explicit in the proof.
+- 2026-12-23 15:44 Added: the bound for strange rectangles with an explicit condition on C_2, and the derivation of input (I4). The local model is marked as a secondary result, and the Markov chain table as weak evidence.
+- 2026-12-23 15:44 First version of the new brute-force test failed, because it accepted pairs of rectangles that do not touch. Test corrected. verify.py passes all six claims in 15 seconds.
+- 2026-12-23 15:45 Section 9.1 now says for which pairs the borrowed sums are used. Final run of verify.py passes. Public issue search repeated, nothing posted. Verdict unchanged: candidate, full solution.
