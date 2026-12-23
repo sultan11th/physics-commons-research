@@ -1,0 +1,3 @@
+trial charge: Gauss error on each cell, 150 points s, 2856 cells                   largest error/bound 4.89e-05  ok
+trial charge: error of D                                                           largest error/bound 0  ok
+ALL BOUNDS HOLD

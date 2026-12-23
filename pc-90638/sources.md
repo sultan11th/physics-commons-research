@@ -1,0 +1,18 @@
+# Sources opened
+- https://arxiv.org/abs/1609.08342 : Sections 1, 2.1, 4 and Lemmas 2-3. Definition of the form, the bound m >= 0.36, the parity split.
+- https://arxiv.org/abs/1006.4720 : abstract, Eqs. (8)-(14), (16). Integral equation and the numerical threshold 13.384.
+- https://arxiv.org/abs/1201.5740 : abstract and introduction. Earlier N-dependent stability condition.
+- https://arxiv.org/abs/1812.11499 : abstract and the lines on 13.384. Numerical thresholds.
+- https://arxiv.org/abs/1801.07925 : abstract. Stability of the 2+2 system.
+- https://arxiv.org/abs/1201.5740 : Theorem 2.2 and Eqs. (2.16)-(2.18). At N = 3 they give stability for m > 0.18897 (mass ratio 5.291), the best proved range found for three fermions.
+- https://arxiv.org/abs/1502.02597 : Section I. Prints the value 5.291 for N = 3.
+- https://arxiv.org/abs/2410.20866 : Section 3.3. Review of what is known on the stability domain.
+- https://arxiv.org/abs/2612.22150 : abstract and introduction. Stability of N+M systems, equal masses only.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/3286 : issue and Lemma 1 of its proof. Ratio 18/5 for all N, partition of the diagonal.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/3324 : issue and Sections 1-2 of its proof. Ratio 9/2 for all N.
+- https://mathnet.ru/eng/mmj412 : abstract only. Up to four fermions, large mass of the other particle.
+- https://iopscience.iop.org/article/10.1088/1751-8113/49/10/105301/meta : introduction, read through a page summary. A sentence on 3+1 stability whose cited source could not be identified. The full text was not reachable. Mentioned as such, not used in any proof.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/5338 : issue text only. Stability for every m >= 1/10, posted 2026-12-23 08:13 UTC. Used for comparison. Its proof files were not opened.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/5054 : proposal thread, milestones.
+- https://arxiv.org/abs/1201.5740 : introduction again. Stability for N = 2 is fully characterised there. It reports the N = 3 instability up to 0.0747 as an analytical and numerical finding.
+- https://arxiv.org/abs/1201.5740 : Theorems 2.2 and 2.3, Eq. (2.16) and the closing remark of Section 2.1 on the open range for N > 2. Quoted in the write-up.

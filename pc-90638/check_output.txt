@@ -1,0 +1,28 @@
+   [  0.1s] upward rounding against exact rational values: True
+   [  8.1s] majorant F f >= 1 on 1188 cells, 1279556 boxes: True
+   [  8.6s] weights in double and in extended precision: largest difference 3.8e-13 of the size of the terms
+   [132.8s] node ratio for r<25: 0.99464, for r>25: 0.98830
+   [132.8s] sector k=0: node ratio max 0.99464, quadrature error 1.0e-04, interpolation error 5.4e-04, far part 5.1e-04, smallest margin 0.0022 at r=0.24
+   [132.9s] node ratio for r<25: 0.99323, for r>25: 0.98034
+   [132.9s] sector |k|>=1: node ratio max 0.99323, quadrature error 5.5e-05, interpolation error 5.3e-04, far part 2.5e-04, smallest margin 0.0038 at r=0.57
+   [136.8s] inner excess term 1.23e-03
+   [136.8s] sector k=0, |s|>=400: node ratio max 0.98907, error 1.5e-03, smallest margin 0.0052
+   [136.8s] inner excess term 6.83e-04
+   [136.8s] sector |k|>=1, |s|>=400: node ratio max 0.98832, error 9.0e-04, smallest margin 0.0072
+   [137.0s] closed forms of K_0, K_1 against direct azimuthal integration: largest relative difference 4.7e-13
+CLAIM 1: PASS  exact identities, positivity of the comparison kernel, F f >= 1 for the partition (m = 2/25, alpha = 3/50)
+CLAIM 2: PASS  supersolution T g <= 0.998 g in all sectors, so T_off >= -0.998 T_diag at m = 2/25
+   [137.1s] second derivative of L in a: -31.170332, minus the integral: -31.170307
+CLAIM 3: PASS  stability for every m >= 2/25 and every alpha (claim 2 and concavity)
+   [137.1s] trial function: h > 0 on the whole support: True, smallest lower bound on an interval relative to its size 0.060
+   [181.4s] trial: weights agree to 2.7e-13 with extended precision
+   [181.4s] trial: 2856 cells, 102816 nodes, N=29.543901 +- 2.8e-03, D=29.457083 +- 8.5e-09, ratio >= 1.00285
+CLAIM 4: PASS  trial charge: -T_off/T_diag >= 1.00285 > 1.002 at m = 93/1250 = 0.0744, so instability for every m <= 0.0744
+   [181.4s] 2+1 values at m = 0.0744, 0.0735, 0.0734: 0.991345 0.999921 1.000884
+   [181.4s] for comparison: Theorem 2.2 of arXiv:1201.5740 at N = 3 gives stability for m > 0.18897
+CLAIM 5: PASS  2+1 system stable at m = 0.0735 and at 0.0744, so m_c(3+1) >= 0.0744 > m_c(2+1), with m_c(2+1) in (0.0734, 0.0735)
+   [194.5s] control 1, same certificate with the too small constant 0.98: rejected = True margin -0.0166
+   [203.2s] control 2, one cell of the certificate lowered by 3 percent: rejected = True margin -0.0301
+   [236.3s] control 3, trial charge at the stable mass m = 0.08: ratio 0.9493, rejected = True
+CLAIM 6: PASS  negative controls are rejected
+ALL CLAIMS PASS (236 s)

@@ -1,0 +1,12 @@
+verifier accepts the sampled cells: {'majorant': True, 'core': True, 'tail': True, 'margin': 0.002619613729384375, 'tail_margin': 0.005164460272889924}
+complex displacement factor, coordinate r, 2956 cases                              largest error/bound 0.878  ok
+complex displacement factor, coordinate t, 2745 cases                              largest error/bound 0.845  ok
+Gauss error on each cell, sector 0, 31 points s, 1188 cells                        largest error/bound 3.31e-09  ok
+interpolation in s at random points, sector 0                                      largest error/bound 1.79e-08  ok
+Gauss error on each cell, sector 1, 31 points s, 1188 cells                        largest error/bound 1.21e-08  ok
+interpolation in s at random points, sector 1                                      largest error/bound 0  ok
+part beyond R2, sector 0                                                           largest error/bound 0.0467  ok
+part beyond R2, sector 1                                                           largest error/bound 0.0942  ok
+scaling step, sector 0, |s| = 400, 900, 4000                                       largest error/bound 0.986  ok
+scaling step, sector 1, |s| = 400, 900, 4000                                       largest error/bound 0.993  ok
+ALL BOUNDS HOLD
