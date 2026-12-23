@@ -1,0 +1,11 @@
+CLAIM 1: PASS  proved in proof.md. Sampling test only: pointwise inequality of Section 2 at 200000 points, 2 to 7 nuclei, 0 violations. Convolution integral pi^3/|x| confirmed
+NEGATIVE CONTROL: PASS  the same inequality with constant 0.9*pi in place of pi for this trial function: 42168 violations
+CLAIM 2: PASS  two nuclei, any N, alpha=1/4: phi>0 and |p|phi-V phi+G phi>0 on all of space, 52933 boxes [6s]
+NEGATIVE CONTROL: PASS  the same certificate at alpha=0.30 is rejected
+CLAIM 3: PASS  one electron, two critical nuclei: stable at alpha=0.71 (64440 boxes), energy < -0.000049 at alpha=0.718. C >= 0.56451 and C <= 0.57083 [17s]
+NEGATIVE CONTROL: PASS  the stability certificate is rejected at alpha=0.72, where the system is unstable
+NEGATIVE CONTROL: PASS  the Gaussian trial state has positive energy at alpha=0.71, consistent with the stability certificate
+CLAIM 4: PASS  two electrons (singlet), three critical nuclei: energy < -0.003072 at alpha=0.643 and < -0.1354 at alpha=0.718, negative in between by convexity, norm in [0.999999988,0.999999988], repulsion < 0.974054 [52s]
+NEGATIVE CONTROL: PASS  the same state at alpha=0.60 has positive energy (0.0960)
+CLAIM 5: PASS  the constant pi in Claim 1 cannot be replaced by any number below 1.392
+all claims pass [52s], numpy 2.5.5
