@@ -1,0 +1,4 @@
+exp  relative error  1.28e-16 (assumed 2e-15)
+log  error/(1+|log|) 5.51e-17 (assumed 2e-15)
+sin  absolute error  5.58e-17 (assumed 1e-15)
+cos  absolute error  5.57e-17 (assumed 1e-15)

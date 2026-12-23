@@ -1,0 +1,29 @@
+edge 0.5075 0.51 cells 32 evals 54 min slack 1.99e-06
+edge 0.5 0.501 cells 35 evals 63 min slack 8.16e-09
+edge 0.505 0.5075 cells 42 evals 73 min slack 1.65e-06
+edge 0.501 0.5025 cells 45 evals 80 min slack 6.97e-07
+edge 0.5025 0.505 cells 59 evals 104 min slack 5.89e-07
+bulk 0.515 0.52 cells 53 evals 91 min slack 1.35e-06
+bulk 0.51 0.515 cells 73 evals 127 min slack 1.20e-06
+bulk 0.52 0.525 cells 44 evals 74 min slack 1.73e-06
+bulk 0.525 0.53 cells 37 evals 61 min slack 5.79e-06
+bulk 0.53 0.535 cells 34 evals 55 min slack 2.66e-06
+bulk 0.535 0.54 cells 28 evals 44 min slack 8.01e-06
+bulk 0.55 0.56 cells 41 evals 66 min slack 2.11e-06
+bulk 0.54 0.55 cells 51 evals 84 min slack 3.17e-06
+bulk 0.56 0.57 cells 36 evals 56 min slack 1.26e-06
+bulk 0.57 0.58 cells 32 evals 49 min slack 5.58e-05
+bulk 0.58 0.59 cells 30 evals 45 min slack 4.89e-06
+bulk 0.59 0.6 cells 28 evals 41 min slack 8.50e-05
+bulk 0.61 0.62 cells 25 evals 35 min slack 1.32e-04
+bulk 0.6 0.61 cells 26 evals 37 min slack 3.86e-05
+bulk 0.62 0.64 cells 39 evals 59 min slack 6.05e-05
+bulk 0.64 0.66 cells 37 evals 56 min slack 1.63e-04
+bulk 0.7 0.7072 cells 16 evals 17 min slack 1.32e-06
+bulk 0.66 0.68 cells 33 evals 48 min slack 5.99e-05
+bulk 0.68 0.7 cells 31 evals 44 min slack 1.97e-04
+failed []
+
+real	0m30.931s
+user	1m59.451s
+sys	0m29.160s
