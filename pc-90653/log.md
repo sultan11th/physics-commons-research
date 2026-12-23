@@ -1,0 +1,21 @@
+# Log
+- 2026-12-23T07:38Z. Read the problem, the proposal and its review thread. No earlier issue or accepted result.
+- 2026-12-23T07:40Z. Read parts of four sources. Two web searches for a trajectory term in exchange, none found.
+- 2026-12-23T07:42Z. First numerical test of a heuristic trajectory functional. A first value of the local constant (a = -6) was wrong because it ignored refocusing in the harmonic trap.
+- 2026-12-23T07:43Z. Scaling test. The weak-bump value is about -4.8 and the Gaussian value about -8.0 (same units). The local constant is still inconsistent between two determinations.
+- 2026-12-23T07:44Z. Decision: attempt.
+- 2026-12-23T08:08Z. Prior-work search: 15 web queries, public issue search (0 issues). No source found with a trajectory term in exchange or a refutation inside the class. Closest general theorem (arXiv:0708.3934) stops one power of h before the gradient order.
+- 2026-12-23T08:10Z to 08:15Z. Fixed the local constant (a = 3). The earlier conflict came from a missed logarithm of int Lap V in the trap. First inversions of the exact Gaussian density.
+- 2026-12-23T08:15Z. Dead end: a first scan drifted past -9. The cause was grid error of the exchange sum. Fixed by finer grids and h^4 extrapolation.
+- 2026-12-23T08:19Z to 08:25Z. Trajectory integral for the Gaussian. Early values (-8.02, -8.07, -8.25) had time-step and tail errors. Final -8.20 +- 0.03. Window averages up to c = 50.
+- 2026-12-23T08:24Z. Exact linear response, T/L = -5. Public issue search: 0 issues, no new comment on the proposal. Two fresh web searches found no trajectory formula.
+- 2026-12-23T08:26Z. Verifier passes all claims and rejects the four wrong inputs.
+- 2026-12-23T08:29Z. Wrote the proof file, the summary and the result file.
+- 2026-12-23T08:35Z. Read the report. Main point: the refutation is conditional, so the work is a partial result.
+- 2026-12-23T08:36Z. Stored the inverted potentials for eight particle numbers up to 8648. The checker now confirms them without the search.
+- 2026-12-23T08:37Z. Orbit integral for u not 0. A first version gave +2.49 at u = 0 (wrong radial derivative of the force). After the fix it gives -8.21. Proved |u| <= 2.5e-5 for the class.
+- 2026-12-23T08:38Z. Fit of the exact-density data alone gives -7.8 to -8.0. It does not confirm -8.20, and the text now says so.
+- 2026-12-23T08:39Z. Changed the claim type to partial result in all files, moved the neutral-atom tension to claim 4, corrected the sentence on arXiv:2204.01030, added citations for the standard lemmas, reran the checker.
+- 2026-12-23T08:49Z. Second report read. No fatal problem. Stored potentials for all 34 particle numbers, so the checker covers every exact-density value quoted.
+- 2026-12-23T08:50Z. Measured the density error between the grid points (at most 4.1e-5 N in L1). The LDA energy changes by less than 1e-4 in units of the coefficient.
+- 2026-12-23T08:51Z. Updated all files: density error, wording of the numerical evidence, source of the factor 1/2 for the trap, "under the hypotheses" next to every 16.4/81. Kept the status field of the result file because the required format has it.

@@ -1,0 +1,92 @@
+2:-10.82391 3:-10.82391 A 0.0000 N 13 lmax 2 n 81 it 6 resid/N 1.6e-10 gap 0.4443 Ex -10.823908 LDA -10.423250 coef -6.5405  dE/N -0.030820
+   sec 0.0
+2:-20.26742 3:-20.26741 A 0.0000 N 21 lmax 3 n 81 it 6 resid/N 4.6e-10 gap 0.3669 Ex -20.267409 LDA -19.756245 coef -6.0610  dE/N -0.024341
+   sec 0.0
+2:-26.93469 3:-26.93467 A 0.0000 N 26 lmax 3 n 81 it 7 resid/N 2.5e-13 gap 0.8706 Ex -26.934669 LDA -26.264944 coef -6.8873  dE/N -0.025759
+   sec 0.0
+2:-57.18654 3:-57.18646 A 0.0000 N 46 lmax 4 n 81 it 7 resid/N 6.7e-11 gap 0.1770 Ex -57.186441 LDA -56.202520 coef -6.9171  dE/N -0.021390
+   sec 0.1
+2:-84.80279 3:-84.80265 A 0.0000 N 62 lmax 5 n 81 it 6 resid/N 1.4e-10 gap 1.1021 Ex -84.802612 LDA -83.676004 coef -6.4910  dE/N -0.018171
+   sec 0.1
+2:-107.31939 3:-107.31914 A 0.0000 N 74 lmax 5 n 81 it 7 resid/N 5.8e-12 gap 0.6928 Ex -107.319074 LDA -105.938619 coef -7.0686  dE/N -0.018655
+   sec 0.1
+2:-183.75092 3:-183.75025 A 0.0000 N 111 lmax 6 n 81 it 7 resid/N 3.0e-12 gap 1.0459 Ex -183.750086 LDA -181.904169 coef -7.2132  dE/N -0.016630
+   sec 0.1
+2:-245.15145 3:-245.15038 A 0.0000 N 138 lmax 7 n 81 it 6 resid/N 4.5e-10 gap 0.7203 Ex -245.150119 LDA -243.174182 coef -6.6781  dE/N -0.014318
+   sec 0.1
+A 0.0000 N 159 gap -0.0176 skipped, occupation is not the ground state
+   sec 0.1
+2:-453.07632 3:-453.07325 A 0.0000 N 219 lmax 8 n 85 it 7 resid/N 8.9e-11 gap 0.5526 Ex -453.072495 LDA -450.129526 coef -7.3106  dE/N -0.013438
+   sec 0.1
+A 0.0000 N 259 gap -0.1430 skipped, occupation is not the ground state
+   sec 0.1
+A 0.0000 N 316 gap -1.8136 skipped, occupation is not the ground state
+   sec 0.1
+2:-939.59858 3:-939.59270 A 0.0000 N 379 lmax 10 n 102 it 7 resid/N 1.2e-11 gap 1.3706 Ex -939.591250 LDA -935.256987 coef -7.4695  dE/N -0.011436
+   sec 0.2
+2:-1131.82434 3:-1131.81784 A 0.0000 N 436 lmax 11 n 108 it 7 resid/N 1.1e-11 gap 0.9925 Ex -1131.816244 LDA -1127.354927 coef -7.0028  dE/N -0.010232
+   sec 0.2
+A 0.0000 N 523 gap -2.8172 skipped, occupation is not the ground state
+   sec 0.2
+2:-1750.79572 3:-1750.78532 A 0.0000 N 605 lmax 12 n 120 it 7 resid/N 1.6e-10 gap 0.7429 Ex -1750.782765 LDA -1744.827567 coef -7.5138  dE/N -0.009843
+   sec 0.3
+2:-2045.11175 3:-2045.10017 A 0.0000 N 680 lmax 13 n 125 it 7 resid/N 8.4e-11 gap 0.0702 Ex -2045.097324 LDA -2039.031328 coef -7.0799  dE/N -0.008921
+   sec 0.3
+A 0.0000 N 796 gap -2.0256 skipped, occupation is not the ground state
+   sec 0.3
+A 0.0000 N 905 gap -0.1031 skipped, occupation is not the ground state
+   sec 0.4
+A 0.0000 N 1001 gap -0.9547 skipped, occupation is not the ground state
+   sec 0.5
+A 0.0000 N 1158 gap -2.2504 skipped, occupation is not the ground state
+   sec 0.5
+2:-4793.60300 3:-4793.57628 A 0.0000 N 1289 lmax 16 n 155 it 7 resid/N 8.4e-11 gap 0.9753 Ex -4793.569701 LDA -4783.538105 coef -7.6442  dE/N -0.007782
+   sec 0.7
+2:-5401.53422 3:-5401.50569 A 0.0000 N 1410 lmax 17 n 161 it 7 resid/N 2.1e-10 gap 0.1813 Ex -5401.498665 LDA -5391.432409 coef -7.2253  dE/N -0.007139
+   sec 0.7
+A 0.0000 N 1613 gap -3.2091 skipped, occupation is not the ground state
+   sec 0.8
+A 0.0000 N 1771 gap -0.0266 skipped, occupation is not the ground state
+   sec 0.9
+A 0.0000 N 1962 gap -0.7058 skipped, occupation is not the ground state
+   sec 0.9
+A 0.0000 N 2166 gap -2.3191 skipped, occupation is not the ground state
+   sec 1.1
+2:-10705.19356 3:-10705.13599 A 0.0000 N 2356 lmax 20 n 190 it 7 resid/N 9.6e-12 gap 1.0123 Ex -10705.121818 LDA -10690.033418 coef -7.6912  dE/N -0.006404
+   sec 1.3
+A 0.0000 N 2603 gap -0.7836 skipped, occupation is not the ground state
+   sec 1.2
+A 0.0000 N 2840 gap -2.0448 skipped, occupation is not the ground state
+   sec 1.5
+2:-15186.53698 3:-15186.45489 A 0.0000 N 3063 lmax 22 n 207 it 7 resid/N 3.6e-10 gap 0.0575 Ex -15186.434684 LDA -15168.454870 coef -7.6940  dE/N -0.005870
+   sec 1.8
+A 0.0000 N 3368 gap -1.8829 skipped, occupation is not the ground state
+   sec 1.8
+A 0.0000 N 3632 gap -0.5841 skipped, occupation is not the ground state
+   sec 2.1
+A 0.0000 N 3897 gap -1.2517 skipped, occupation is not the ground state
+   sec 2.5
+A 0.0000 N 4265 gap -3.7035 skipped, occupation is not the ground state
+   sec 2.6
+A 0.0000 N 4568 gap -1.9485 skipped, occupation is not the ground state
+   sec 2.8
+A 0.0000 N 4922 gap -0.3800 skipped, occupation is not the ground state
+   sec 3.1
+A 0.0000 N 5293 gap -0.9876 skipped, occupation is not the ground state
+   sec 3.2
+A 0.0000 N 5650 gap -1.2565 skipped, occupation is not the ground state
+   sec 3.7
+A 0.0000 N 6076 gap -1.6635 skipped, occupation is not the ground state
+   sec 4.1
+A 0.0000 N 6490 gap -2.6352 skipped, occupation is not the ground state
+   sec 4.6
+2:-44668.28861 3:-44668.05012 A 0.0000 N 6882 lmax 29 n 272 it 7 resid/N 2.9e-10 gap 0.0764 Ex -44667.991411 LDA -44637.333070 coef -7.6478  dE/N -0.004455
+   sec 5.4
+A 0.0000 N 7391 gap -3.8165 skipped, occupation is not the ground state
+   sec 5.3
+A 0.0000 N 7851 gap -4.4005 skipped, occupation is not the ground state
+   sec 6.6
+A 0.0000 N 8290 gap -1.9800 skipped, occupation is not the ground state
+   sec 7.0
+A 0.0000 N 8875 gap -3.2268 skipped, occupation is not the ground state
+   sec 7.1
