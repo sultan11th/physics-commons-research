@@ -1,0 +1,14 @@
+# Sources opened
+- https://raw.githubusercontent.com/DelicateNorman/interleaved-ramsey-timing/520962882365b14c60f122952e27b2c49eb554cb/proof.md : sections 3 to 9, 13 to 16. Known partial results, tangent lemma, box comparison, examples with d > 1.
+- https://raw.githubusercontent.com/DTitovAI/physics-commons-research/2615bbc0b6ac3d781151a9aaf027af514fd4dd09/pc-90476-uniform-width/proof.md : sections 1 to 5 and part of 6. Uniform result for d <= 1/25.
+- https://arxiv.org/abs/0905.3758 : abstract, start of section 2, sections 3 and 5. Minimization at each exponential rate, reflection argument for two-valued functions, conjecture for small J.
+- https://arxiv.org/abs/1808.06172 : section 2. Interval unions with the one-dimensional Coulomb kernel.
+- https://arxiv.org/abs/1804.05743 : section 2 to Conjecture 2.7. Alternating chains, equidistant optimum.
+- https://arxiv.org/abs/2607.29663 : sections 1.1, 1.2 and Theorem 1.4. Equal spacing for point masses in fractional energies.
+- https://arxiv.org/abs/2510.25442 : section 2.1. Known sufficient conditions for equispaced minimizers.
+- https://arxiv.org/abs/2412.03425 : abstract and Theorem 1. Equidistant minimizers for rapidly decaying Fourier coefficients.
+- https://arxiv.org/abs/0712.2330 : abstract and headings only. Reflection positivity in one-dimensional mean field theory.
+- https://arxiv.org/abs/0909.0909, https://arxiv.org/abs/1707.07559, https://arxiv.org/abs/2509.15100, https://arxiv.org/abs/2305.12315 : abstracts and keyword passages. No schedule comparison seen.
+- https://arxiv.org/abs/2612.16621 : abstract page only. Continuous-beam clock.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/3712 and /4277 : discussion threads. No further mathematical content.
+- Repeated search on 2026-12-23: issue list for the problem, the two threads above, two web searches. No newer result. Search hits were not opened and are not cited.

@@ -1,0 +1,16 @@
+# Log (UTC)
+- 2026-12-23 00:14 Read the problem statement, the public discussion and the earlier partial results.
+- 2026-12-23 00:16 Numerical searches for a better schedule. None found. Ten apparent wins at d = 0.04 disappeared at higher cutoff.
+- 2026-12-23 00:16 Supporting-line test. Fails for general k. For k = n-1 it holds at d <= 0.9 for the n tried and fails at d = 1 for n >= 6.
+- 2026-12-23 00:17 Chose the plan: proof attempt at fixed exponential rate, with k = n-1 as first fallback.
+- 2026-12-23 00:20 Prior-work search. Full question not found beyond d = 1/25. Closest: issue #4277 and the box theorem in the proposers' note. Larger uniform width alone would only improve a known constant.
+- 2026-12-23 00:24 Midpoint-averaging of the schedule tested as an exchange step. It fails (energy can rise for 2 <= k <= n-2).
+- 2026-12-23 00:28 Random adversarial search for the new trial class on small cycles at five widths. Only discretization-size violations were left after a bug in the base point was fixed.
+- 2026-12-23 00:30 New route. Pair the i-th start with the end that keeps the total signed length n, use one trial function (maximum of window profiles). The proof then needs only scalar inequalities that are linear in the grid potential.
+- 2026-12-23 00:31 Bounds by mixtures of arcs and triangles fail for signed lengths near 0.4. The explicit two-parameter form of the potential replaces them.
+- 2026-12-23 00:35 First verifier. The numerical test of the trial function found a gap: low intervals can overlap when a signed length is negative. Repaired by taking the maximum of the low profiles and using the extra negative count.
+- 2026-12-23 00:36 Short-pair inequality missed by 5.5e-4 near lambda = 0 because a positive term had been dropped. Term restored through a tangent line. All checks pass.
+- 2026-12-23 00:37 Public issue search and two web searches repeated. Only issue #4277 names the problem. No result for d > 1/25 found.
+- 2026-12-23 00:40 Proof, verifier output and summary files completed.
+- 2026-12-23 00:52 Revision after an independent review that found no error in the proof. Public issue search repeated, nothing new.
+- 2026-12-23 00:53 Changes: own Taylor enclosures of sin, cos and exp replace the library accuracy assumption. The program output says that claims 1 and 2 are proved in the text and only spot checked by the program. Exact hypothesis for independent edges stated. Uniqueness limited to 0 < p < 2 for the weights m^(-p), title without "uniquely". Duplicate source lines merged. Reuse of the frame of issue #4277 stated next to what is new. All checks pass.
