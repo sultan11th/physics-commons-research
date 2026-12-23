@@ -1,0 +1,5 @@
+min spectral spacing 3.3306690738754696e-16 joint diagonal defect 2.2980736512706305e-15
+min prob 6.249999999999991e-06 sum 0.9999999999999999 mean [3.05311332e-16 1.38777878e-17] bias matrix [[1.0, 0.0], [0.0, 1.0]]
+trace of covariance of the projective measurement 0.41273857008767734  trace of its inverse Fisher matrix 0.4127385700876775  a11+a22 0.41273857008767745
+SLD bound, one and two copies 0.8212966546862039 0.41064832734310197
+NH value from direct maximisation: 2 tr a - f(a) = 0.41273857497706035

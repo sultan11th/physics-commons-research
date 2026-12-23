@@ -1,0 +1,12 @@
+CLAIM 1: PASS  dimension 6, S > 0, Tr S = 1, D1 and D2 traceless, Hermitian and linearly independent (exact)  [0s]
+CLAIM 2: PASS  C_NH(1) <= 0.8754526 (exact feasible point)  [0s]
+CLAIM 3: PASS  C_MI(1) >= 0.8767146, gap >= 0.0012621 (exact, squares used [809, 833])  [1s]
+   unknowns 1021  alpha 7.44e-09  eta 3.89e-12  kappa 2.36e+05
+CLAIM 4: PASS  C_MI(2) = C_NH(2), common value in [0.4127385700, 0.4127385702], root radius 1.6e-11  [1s]
+   unknowns 1021  alpha 7.42e-06  eta 3.89e-09  kappa 2.36e+05
+ROUNDING STRESS TEST: PASS  claim 4 also passes with every rounding constant multiplied by 1000
+NEARBY MODEL: PASS  S, D1, D2 changed by 1e-8 times full matrices, irreducible (exact commutant dimension 1). C_NH(1) <= 0.8754539 < 0.8767146 <= C_MI(1) (squares 1581), C_MI(2) = C_NH(2) in [0.4127392659, 0.4127392660]
+CLAIM 5: PASS  the Jacobian of the 1021-dimensional system is invertible (defect 7.4e-09 < 1) and all inequalities are strict, so an open set of real six-level models behaves the same (argument in proof.md, Section 5)  [6s]
+   unknowns 1021  alpha 2.29e-09  eta 9.43e-12  kappa 4.26e+04
+NEGATIVE CONTROL: PASS  lowered Y refused True, perturbed root refused True, model with D2/4 refused True, lowered L refused True
+ALL PASS [6s]
