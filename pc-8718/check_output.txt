@@ -1,0 +1,10 @@
+CLAIM 1: PASS both hypercontractive inequalities survive 1500 random adaptive wirings of 1 to 4 boxes with unequal local orders (worst relative violation -6.9e-07). The proof is in proof.md
+CLAIM 2: PASS edge lemma on v in [0.5,0.51], events of probability at most 1e-08: smallest margin 1.030 over 217855 cells
+CLAIM 3: PASS near the isotropic point (all biases at most 0.08): 57 blocks of v, largest upper bound of (E-bound - target)/r^2 is -0.0049
+CLAIM 4: PASS middle region: 907 cells of v, S <= 4v with smallest slack 8.16e-09
+CLAIM 5: PASS S <= 4v on [1/2,1/sqrt2] for every number of boxes: the three regions cover all biases and all v. Majorant above all 1500 sampled wirings (tolerance 1e-12). Smallest gap 2.2e-05 when neither output is constant. With a constant output the positivity bound is attained, so the gap is 0 up to rounding (smallest 6.7e-16, 675 such cases)
+CONTROL edge lemma with a region that is too large fails: True
+CONTROL middle region without the reverse tests fails: True
+CONTROL near region with a wrong coefficient fails: True
+CONTROL one v cell that is too wide fails: True
+ALL PASS time 64 s, numpy 2.3.4
