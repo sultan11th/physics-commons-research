@@ -1,0 +1,36 @@
+Python 3.12.9
+    [ok] phases preserve all commutators
+    [ok] multiplicative and *-preserving on random polynomials
+    [ok] neutral bilinears stay neutral
+    [ok] Schwarz defect of the phase probe is exactly 0
+    [ok] the two-copy probe has defect 4aR + const with a > 0 (contrast)
+    [ok] negative control: data scaling by 1/2 breaks the CCR
+    [ok] correction points lie spacelike to H (all h, c in a 9x9 box)
+    [ok] negative control: dropping 'H avoids J^+(L)' gives violations
+    [ok] negative control: a non-pointwise probe gives violations
+CLAIM 1: PASS  finite model: local phases are strongly causal *-automorphisms of the neutral algebra
+    [ok] N disjoint bumps give N independent data, N=1..12
+    [ok] element with data off U is fixed
+    [ok] element with smeared data meeting U is moved
+    [ok] negative control: on one lattice site |phi_x|^2 is fixed though it lives in U
+CLAIM 2: PASS  finite model: fixed under all phases in U forces data supported off U (needs a continuum of points)
+    [ok] a neutral update spreading T to outside is detected by a phase probe
+    [ok] a local neutral kick on T passes the same probe
+    [ok] both updates keep the output neutral
+    [ok] negative control: the constant global phase detects nothing
+    [ok] slice points off the shadow are spacelike to C, paths land in the shadow
+CLAIM 3: PASS  finite model of the test step: weak causality implies PSNI for the charged scalar
+    [ok] phases/rotations act as automorphisms (20 random products)
+    [ok] parity-even part is preserved
+    [ok] trace slice of the doubled map is multiplication by the product of c's, all 64 monomials
+    [ok] an even element with a slot in U is moved
+    [ok] negative control: scaling b by c as a homomorphism breaks the CAR
+CLAIM 4: PASS  finite model of the test maps: same statement for parity-even fermions, any fibre rank
+    [ok] past paths from C enter K_in inside H-perp (1392 configurations)
+    [ok] the check is not vacuous
+    [ok] negative control: H in J^+(K) breaks this (200 violations)
+CLAIM 5: PASS  finite model of the causal step: PSNI implies strong causality, so the three conditions are equivalent
+    [ok] quadratic commutant of A(U) = A(T) plus one extra element, the charge of U
+    [ok] negative control: that extra lattice element has rank 2|U| = [2, 4, 2], unbounded under refinement
+CLAIM 6: PASS  finite model of the quadratic scalar case: Haag property of the polynomial nets (finite rank removes the lattice exception)
+ALL CLAIMS PASS
