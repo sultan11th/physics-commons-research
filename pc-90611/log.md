@@ -1,0 +1,22 @@
+# Log
+- 2026-12-23T10:55Z Read the problem, its proposal and the earlier accepted result. Opened the main sources.
+- 2026-12-23T10:57Z Tested the critical binary tree. Recursion and direct enumeration agree at depths 2 and 3. The ratio D/sqrt(eps) tends to about 0.837.
+- 2026-12-23T10:57Z Dead end: arXiv:2610.30063 could not be converted to text, so it was not read at this time (see 11:01Z).
+- 2026-12-23T10:58Z Hung paths at the leaves. The ratio D/sqrt(eps) rises to 0.99997, which suggests D(eps) >= sqrt(eps).
+- 2026-12-23T10:59Z Triage finished: attempt, with two fallback statements.
+- 2026-12-23T11:01Z Text of arXiv:2610.30063 extracted from the PDF. Pages 1 and 2 read (Section 1, Theorems 1 and 2).
+- 2026-12-23T11:03Z Prior-work search finished. The lower bound sqrt(eps) on trees is already public in a stronger, exact form (Badalov, Figshare 35203975, Theorem 1). The cluster-local bound is a one-line corollary of Jorritsma, Eq. (3). The general conjecture is still stated as open (Shmalo, Zenodo 25481735, 21 December 2026).
+- 2026-12-23T11:03Z Dead end: Marchal's 1998 paper on tree percolation could not be read from the download.
+- 2026-12-23T11:08Z Started on the general conjecture. Reduced it to a sufficient criterion: an exploration from o and a random reached vertex b* whose conditional selection weights never drop when an edge is opened before discovery.
+- 2026-12-23T11:11Z Linear programs for this criterion: feasible for all of about 24,000 random graphs with up to 6 vertices.
+- 2026-12-23T11:21Z Fixed exploration orders fail on some graphs, so the order has to be adapted.
+- 2026-12-23T11:25Z Full linear programs on graphs with pendant boundary vertices (957 tests): all feasible. Simple rules (last discovered vertex, fixed depth-first orders) are not enough. At 11:27Z the leaf-first rule failed too. No general proof found.
+- 2026-12-23T11:32Z Halfway public issue search: only issue #5228. No new comment that changes the target.
+- 2026-12-23T11:33Z Switched to a complete statement: a weighted form of the planar bound, and a bound for graphs in which k vertices separate o from planar exit regions.
+- 2026-12-23T11:33Z Found an exact rational monotone weight for the K4 core at p=1/2 (177 histories, denominators at most 1024).
+- 2026-12-23T11:37Z Proof written. The checker passes all five claims and three negative controls in about 5 seconds.
+- 2026-12-23T11:37Z Final public issue search: only issue #5228. Final web search: nothing on several faces, separating vertices or weighted versions.
+- 2026-12-23T11:38Z Dead ends, in summary: gluing monotonicity of the full weight sets fails on small graphs. A fixed depth-first order fails when the origin is inside a cycle. No proof that a monotone weight always exists.
+- 2026-12-23T11:45Z Revision after an independent report (no error found in the proofs). The texts now say that the case k=1 with Z={o} follows from Badalov's theorem by treating outside edges as extra randomness, that the tools are known ones, and that the bound says nothing about large boxes of Z^d.
+- 2026-12-23T11:45Z Added an exact stress test on Badalov's binary trees to the checker. The ratio rho(delta)/eps reaches 0.799 at depth 9. Before, the largest ratio in the tests was 0.270. The examples with k >= 2 still do not stress the constant. Claims are now printed in order. All five claims and three controls pass.
+- 2026-12-23T11:45Z Completed authors and reading details in the source list. Corrected several times in this log by a few minutes, using file times and recorded clock readings. Public issue search repeated: only issue #5228.

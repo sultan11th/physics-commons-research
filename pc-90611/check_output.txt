@@ -1,0 +1,12 @@
+CLAIM 1: PASS  weighted planar bound, 3x2 grid with diagonal, 4 exits: growth lemma on 4517 edge flips (0 failures), mean estimate and rho(d)<=eps exact in 12 random weighted cases, largest rho(d)/eps = 0.069
+CLAIM 1: PASS  weighted planar bound, 3x3 grid, root mid-side, 3 exits: growth lemma on 55765 edge flips (0 failures), mean estimate and rho(d)<=eps exact in 2 random weighted cases, largest rho(d)/eps = 0.002
+CLAIM 1: PASS  psi(eps) <= sqrt(2 eps) (rho(d) >= d^2/2 on a grid of 100 rational points, proof by power series)
+CLAIM 2: PASS  K4 core, three separating vertices, boundary vertices adjacent: k=3, exit regions planar=True, planar with Z={o} alone=False, H = union of exit events on all 16384 configurations=True, delta<=psi(eps)E[N|H] exact for 9 adversarial mark families, largest rho/eps=0.270
+CLAIM 2: PASS  k=1 stress test on Badalov's binary trees, exact, formula confirmed by enumeration at depth 2, largest rho(delta)/eps over eps<=1/2: depth 3: 0.481 (eps=0.2173, delta=0.4207), depth 6: 0.768 (eps=0.4877, delta=0.7283), depth 9: 0.799 (eps=0.4591, delta=0.7224)
+CLAIM 3: PASS  nested triangles, o on the outer face, B on the inner face, curve through 3 vertices: k=3, exit regions planar=True, planar with Z={o} alone=False, H = union of exit events on all 32768 configurations=True, delta<=psi(eps)E[N|H] exact for 5 adversarial mark families, largest rho/eps=0.182
+CLAIM 4: PASS  sufficient criterion followed on the certificate: E[Y 1_H]<=eps P(H) and rho(delta)<=eps exact in 60 random mark families, largest rho/eps=0.186
+CLAIM 5: PASS  exact monotone weight for the K4 core at p=1/2: 177 histories checked, total start weight 181/256 = P(H) = 181/256, K_o^+ = K5 planar=False
+CONTROL: PASS  a certificate with one changed number is rejected
+CONTROL: PASS  origin inside the K4 core (not on the outer face): the growth lemma fails for 88 of 728 flips
+CONTROL: PASS  Flammant's Proposition 2.5 with n=24 (events that are not connections): eps=1.47e-03, delta=0.9821 violates the bound
+ALL PASS

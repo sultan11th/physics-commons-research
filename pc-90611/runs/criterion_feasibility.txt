@@ -1,0 +1,9 @@
+[r1] done 4 14224 worst 0
+[r2] done 5 7590 worst 0
+[r3] done 5 1960 worst 0
+[r4] done 6 119 worst 0
+[j1] 4 3 tests 93 infeasible 0 0 vars 45664
+[j2] 4 3 tests 208 infeasible 0 0 vars 45664
+[j3] 5 3 tests 2 infeasible 0 0 vars 327912
+[j4] 4 2 tests 646 infeasible 0 0 vars 8198
+[j5] 4 4 tests 8 infeasible 0 0 vars 120159

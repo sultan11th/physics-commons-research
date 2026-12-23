@@ -1,0 +1,14 @@
+# Sources opened
+- Lucas Flammant, A finite-graph conjecture related to theta(p_c)=0 for Bernoulli bond percolation on Z^d, arXiv:2609.03492, https://arxiv.org/abs/2609.03492 : Conjecture 2.2, Theorem 2.3 (planar bound 2 sqrt(eps)), Proposition 2.5, the search of Section 3, remarks in Section 4.
+- Elias Badalov, The sharp conditional error for outer-face planar percolation relays, https://doi.org/10.6084/m9.figshare.35203975.v1 : text lines 1 to 112 of 120. Theorem 1, the integration of thresholds (Section 1) and the tree lower bound (Section 2) are used and credited.
+- Shmalo, Independent and Short-Path Bounds for Flammant's Boundary Connectivity Conjecture, https://zenodo.org/records/25481735 : Theorems 1 and 2, Proposition 5 (end of its proof), Remark 6, Open problems 1 and 2.
+- Joost Jorritsma, Exploration-based proof of the Kozma-Nitzan inequality, arXiv:2612.12949, https://arxiv.org/abs/2612.12949 : Theorem 1 and Eqs. (1), (3) for increasing cluster functions. Background only.
+- Yu Feng, Polynomial decay of the one-arm probability for critical percolation in dimensions three and higher, arXiv:2612.24674, https://arxiv.org/abs/2612.24674 : Theorem 2 (cube-root path inequality), its proof, and the remark on the optimal exponent. Background only.
+- Demin, Polynomial one-arm decay and the correlation length in Bernoulli percolation, https://zenodo.org/records/25143778 : path comparison theorem and the sharpness example (from the source files). Background only.
+- Jean-Baptiste Gouere, On the proof of the Kozma-Nitzan conjecture, arXiv:2610.30063, https://arxiv.org/abs/2610.30063 : Section 1, Theorems 1 and 2, on pages 1 and 2. The conversion to text failed at 10:57Z on 23 December 2026. The text was extracted from the PDF at 11:01Z the same day and read then. Background only.
+- Arthur Blanc-Renaudie, Notes on Kozma and Nitzan's proof of theta(p_c)=0, arXiv:2610.10502, https://arxiv.org/abs/2610.10502 : abstract, theorem list and the statement of Theorem 1. Background only.
+- Jianping Jiang, Sike Lang and Yuxuan Sun, A connection inequality for the random-cluster model, arXiv:2610.26419, https://arxiv.org/abs/2610.26419 : abstract only.
+- Gady Kozma and Nitzan, A reduction of the theta(p_c)=0 problem to a conjectured inequality, arXiv:2401.12397, https://arxiv.org/abs/2401.12397 : abstract and headings only.
+- Raphael Cerf, theta(p_c, Z^d)=0?, arXiv:2608.23661, https://arxiv.org/abs/2608.23661 : abstract and headings only.
+- Denis Titov, public issue #5228, https://github.com/OpenRSI-Foundation/physics-commons/issues/5228 : earlier accepted result, issue text only.
+- Problem proposal, public issue #4692, https://github.com/OpenRSI-Foundation/physics-commons/issues/4692 : statement and comments.
