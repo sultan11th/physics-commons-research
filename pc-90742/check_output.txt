@@ -1,0 +1,57 @@
+python 3.12.9 numpy 2.3.4 sympy 1.14.0 mpmath 1.4.1
+    symbolic identities (factorisations, frequencies): True
+    exact Sturm tests on 150 random rational subextremal triples (796 tried): True
+    negative control (artificial mu with a second barrier is detected): True
+CLAIM 1: PASS  equatorial orbit, factorised potentials, single-barrier condition (C)  [6s]
+    polynomial identities of proof Section 2: True
+    Sturm root counts for A1 and P8 on [0.267, 1]: True
+    1500 random triples, 60 digits: max lambda/kappa_- = 1 - 1.35e-9
+    negative control (lambda < 0.999 kappa_- is violated): True
+CLAIM 2: PASS  lambda < kappa_- on the whole subextremal region (exact identities and Sturm counts)  [30s]
+    metric inverse, determinant and separated potentials (symbolic): True
+    conjugated radial and angular equations, symbols e_r, e_a (60 digits, 20 random cases): True
+    negative control (shifted zeroth order term is detected): True
+CLAIM 3: PASS  separation, conjugated equations, symbols e_r and e_a  [34s]
+    zeta=1j, e=0.0: |M_h - diag(e+j)|/h = ['7.637', '7.664', '7.676', '7.682'] for h = 1/40 .. 1/320
+    zeta=1j, e=(0.13-0.21j): |M_h - diag(e+j)|/h = ['7.647', '7.669', '7.678', '7.683'] for h = 1/40 .. 1/320
+    zeta=1.0, e=0.0: |M_h - diag(e+j)|/h = ['5.872', '5.897', '5.910', '5.916'] for h = 1/40 .. 1/320
+    zeta=1.0, e=(0.13-0.21j): |M_h - diag(e+j)|/h = ['5.875', '5.898', '5.911', '5.917'] for h = 1/40 .. 1/320
+    negative control (shifted diagonal is rejected): True
+    symbolic: (3.1), (3.2) with the energy identity for K, and the recursion of Step 6: True
+    negative control (wrong K is rejected): True
+    zeta=i: n=4, min K = 3.112, ||v^(n)||_rho/h = ['23.587', '24.487', '24.871'] for h = 1/20, 1/40, 1/80
+    zeta=1: n=3, min K = 2.518, ||v^(n)||_rho/h = ['6.2473', '6.6341', '6.8495'] for h = 1/20, 1/40, 1/80
+CLAIM 4: PASS  transport theorem: symbolic check of its identities, numerical illustration on model data  [37s]
+    (rC,re,rc)=(1, 2, 6) (j,j')=(0,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.123', '0.125', '0.126'] for k=20,40,80
+    (rC,re,rc)=(1, 2, 6) (j,j')=(0,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.099', '1.120', '1.131'] for k=20,40,80
+    (rC,re,rc)=(1, 2, 6) (j,j')=(1,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.109', '0.111', '0.112'] for k=20,40,80
+    (rC,re,rc)=(1, 2, 6) (j,j')=(2,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.056', '1.077', '1.088'] for k=20,40,80
+    (rC,re,rc)=(1, 1.2, 3) (j,j')=(0,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.195', '0.198', '0.199'] for k=20,40,80
+    (rC,re,rc)=(1, 1.2, 3) (j,j')=(0,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.861', '1.859', '1.860'] for k=20,40,80
+    (rC,re,rc)=(1, 1.2, 3) (j,j')=(1,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.195', '0.197', '0.198'] for k=20,40,80
+    (rC,re,rc)=(1, 1.2, 3) (j,j')=(2,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.858', '1.856', '1.857'] for k=20,40,80
+    (rC,re,rc)=(1, 1.05, 2) (j,j')=(0,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.175', '0.177', '0.179'] for k=20,40,80
+    (rC,re,rc)=(1, 1.05, 2) (j,j')=(0,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.855', '1.850', '1.849'] for k=20,40,80
+    (rC,re,rc)=(1, 1.05, 2) (j,j')=(1,0): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['0.175', '0.177', '0.179'] for k=20,40,80
+    (rC,re,rc)=(1, 1.05, 2) (j,j')=(2,1): k*|(sigma-k/L)/lambda - (j'+1/2) + i(j+1/2)| = ['1.855', '1.850', '1.849'] for k=20,40,80
+    direct integration of the original equations at k=6: Wronskians 9.5e-10, 2.9e-12, control at a wrong frequency 8.8e-03, 7.6e-03
+CLAIM 5: PASS  lattice sigma = k/L + lambda((j'+1/2) - i(j+1/2)) + O(1/k) (numerical illustration)  [39s]
+    re/rC=2.0025 rc/rC=2.266 Lambda m^2=0.1609 a/m=1.0484 k=40: -Im sigma/kappa_- = 0.0502049 (eikonal 0.0502045)
+    re/rC=3.0009 rc/rC=3.442 Lambda m^2=0.1478 a/m=0.9749 k=40: -Im sigma/kappa_- = 0.0291663 (eikonal 0.0291660)
+    re/rC=4.9993 rc/rC=16.065 Lambda m^2=0.0588 a/m=0.7710 k=40: -Im sigma/kappa_- = 0.0705908 (eikonal 0.0705867)
+    re/rC=1.1573 rc/rC=7.513 Lambda m^2=0.0413 a/m=1.0122 k=40: -Im sigma/kappa_- = 0.4187826 (eikonal 0.4187700)
+    re/rC=1.8955 rc/rC=3.854 Lambda m^2=0.1251 a/m=1.0127 k=40: -Im sigma/kappa_- = 0.1779316 (eikonal 0.1779251)
+    re/rC=1.0594 rc/rC=1.324 Lambda m^2=0.1746 a/m=1.0962 k=40: -Im sigma/kappa_- = 0.3834392 (eikonal 0.3834386)
+    re/rC=4.4882 rc/rC=7.525 Lambda m^2=0.1156 a/m=0.8407 k=40: -Im sigma/kappa_- = 0.0508477 (eikonal 0.0508455)
+    re/rC=1.5152 rc/rC=2.803 Lambda m^2=0.1421 a/m=1.0496 k=40: -Im sigma/kappa_- = 0.2321523 (eikonal 0.2321465)
+    re/rC=1.0403 rc/rC=2.634 Lambda m^2=0.1303 a/m=1.0583 k=40: -Im sigma/kappa_- = 0.4680570 (eikonal 0.4680546)
+    re/rC=2.1836 rc/rC=2.526 Lambda m^2=0.1574 a/m=1.0336 k=40: -Im sigma/kappa_- = 0.0497635 (eikonal 0.0497630)
+    re/rC=1.4077 rc/rC=1.613 Lambda m^2=0.1710 a/m=1.0857 k=40: -Im sigma/kappa_- = 0.1162214 (eikonal 0.1162208)
+    re/rC=1.0556 rc/rC=3.348 Lambda m^2=0.1073 a/m=1.0445 k=40: -Im sigma/kappa_- = 0.4615804 (eikonal 0.4615764)
+    re/rC=1.0200 rc/rC=30.000 Lambda m^2=0.0032 a/m=1.0010 k=40: -Im sigma/kappa_- = 0.4889617 (eikonal 0.4889241)
+    re/rC=1.0100 rc/rC=1.020 Lambda m^2=0.1777 a/m=1.1009 k=40: -Im sigma/kappa_- = 0.2472446 (eikonal 0.2472446)
+    re/rC=1.0500 rc/rC=40.000 Lambda m^2=0.0019 a/m=1.0003 k=40: -Im sigma/kappa_- = 0.4732259 (eikonal 0.4732081)
+    15 geometries, largest ratio found 0.488962 < 1/2 at (re, rc, k) = (1.02, 30, 40)
+    negative control (first overtone at (1,1.05,2) lies outside the strip): True
+CLAIM 6: PASS  a mode with -kappa_-/2 < Im sigma < 0 for every tested geometry (numerical illustration)  [42s]
+ALL CLAIMS PASS
