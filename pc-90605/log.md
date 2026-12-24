@@ -21,3 +21,4 @@
 - 2026-12-23 15:44 Added: the bound for strange rectangles with an explicit condition on C_2, and the derivation of input (I4). The local model is marked as a secondary result, and the Markov chain table as weak evidence.
 - 2026-12-23 15:44 First version of the new brute-force test failed, because it accepted pairs of rectangles that do not touch. Test corrected. verify.py passes all six claims in 15 seconds.
 - 2026-12-23 15:45 Section 9.1 now says for which pairs the borrowed sums are used. Final run of verify.py passes. Public issue search repeated, nothing posted. Verdict unchanged: candidate, full solution.
+- 2026-12-24 08:46 UTC. The formulas in proof.md and README.md are written in a form that GitHub displays correctly. Only the notation of the formulas changed, not the text or the mathematics.

@@ -18,3 +18,4 @@
 - 2026-12-24 00:42 UTC: public issue search repeated, no issue on this problem. Deliverables final.
 - 2026-12-24 00:58 UTC. A separate search for earlier work found no public proof of the claim. Credit was added for the sign-free chain (Yoo and others), the rank one property of Lorentzian phases (Keeling, Klich, Levitov), the method of Lebowitz and Martin-Löf, Langer and Ambegaokar, and the related results on moments. No claim and no step of the proof was changed.
 - 2026-12-24 01:15 UTC. A separate check of the main steps, with own proofs and own numerical tests, found no error in the main chain. Five short clarifications were added (Section 1.3, Proposition 8, the remark after it, Lemma 11, Proposition 17 Step 3). No statement changed.
+- 2026-12-24 08:46 UTC. The formulas in proof.md and README.md are written in a form that GitHub displays correctly. Only the notation of the formulas changed, not the text or the mathematics.

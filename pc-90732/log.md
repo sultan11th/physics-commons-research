@@ -21,3 +21,4 @@
 - 2026-12-23 23:19 UTC. sources.md: arXiv:2206.13264 added. One entry was removed because only its title record had been seen, not the paper.
 - 2026-12-23 23:19 UTC. verify.py: the extra allowances 0.01 and 0.03 in the simulation tests are gone, so the tolerance is four standard errors. Claim 1 has a new run at delta = 0.3 and runs without the start correction. The Lyapunov test also covers the quartic double well. Full run: exit code 0, all six claims pass, 196 s (check_output.txt).
 - 2026-12-23 23:19 UTC. Public issue search again: 0 issues on this problem, one automatic comment. One new web search: no proof in the joint limit found. Result: candidate, full solution.
+- 2026-12-24 08:46 UTC. The formulas in proof.md and README.md are written in a form that GitHub displays correctly. Only the notation of the formulas changed, not the text or the mathematics.

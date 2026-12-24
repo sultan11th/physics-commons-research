@@ -25,3 +25,4 @@
   Notation cleaned (K is only the kernel, m is the largest scale index). Checker renumbered, claim 6 is new. All six claims pass. Public issue search repeated: no other submission.
 - 2026-12-24 01:30 UTC. Text repaired after the second review: Theorem 1 and Corollary 2 are the headline, Corollary 3 is no longer offered as a route to delocalization, the estimate for chains of three sites was added with numbers in the checker, and the constants are marked as not effective.
 - 2026-12-24 01:41 UTC. A third review read the whole proof, found no broken step and confirmed the numbers for chains of three sites with its own computation. Its small wording points were applied.
+- 2026-12-24 08:46 UTC. The formulas in proof.md and README.md are written in a form that GitHub displays correctly. Only the notation of the formulas changed, not the text or the mathematics.
