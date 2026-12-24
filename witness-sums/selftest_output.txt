@@ -1,0 +1,7 @@
+transposition: False minus the trial value 9/25, bound R_k 9/25, difference 0.000e+00
+two copies: False minus the trial value 9/25, bound R_k 9/25, difference 0.000e+00
+false certificate: False the positivity certificate is not valid
+wrong trace: False the map is not trace preserving
+non-positive map: False the positivity certificate is not valid
+its trial value would be 347/750 against 9/25
+SELFTEST PASS
