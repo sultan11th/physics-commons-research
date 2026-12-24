@@ -1,0 +1,6 @@
+CLAIM 1: PASS response identity z=2.6, wall measure z=2.7, wrong sign z=1409 (control)
+CLAIM 2: PASS two-site resampling, 194 non-empty cases, largest length/bound 0.389
+CLAIM 3: PASS Lemma 4 with the kernel g, 425 cases, largest ratio to the bound 0.845
+CLAIM 4: PASS Lemma 5, 8 hop-stable states, c=0.312, excess over the local supremum (after the site self term 4.23) <= 1.04, slab state 12.49 (control). Lemma 6, largest ratio 0.0233, l*mean (g*q)^2 for l=4,8,12: 0.052 0.065 0.051, random states 0.127 0.308 0.371 (control)
+CLAIM 5: PASS Lemma 1 largest ratio 0.184, assembled bound on a 10-site chain largest ratio 0.051, pointwise violations 0, exponent 8/7 at l = eps^-(2/7)
+CLAIM 6: PASS uniform law: identity (5) z=1.9, without cutoff z=32819 (control), inequality (6) in 375 cases, largest ratio 0.845 (without the edge term it fails in 3 of 3 built cases, control), Sigma/r^2 >= 0.165, sum gamma^2/r <= 0.037, weighted occupation at the maximum 0.60 to 0.69, max |u-mu| at W=3, 8: 2.11, 2.83, with a planted cluster at W=8: 9.24
