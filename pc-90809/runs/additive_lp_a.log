@@ -1,0 +1,1 @@
+s [1.  1.  0.6 0.6] t 0.6 n 3 cuts 874 LP bound on slack -0.02954 last found slack -0.02954 G/t {(1, 2): np.float64(0.993), (1, 3): np.float64(0.767), (1, 4): np.float64(0.767), (2, 3): np.float64(0.767), (2, 4): np.float64(0.767), (3, 4): np.float64(0.982)} l [0.2 0.2 0.  0. ]

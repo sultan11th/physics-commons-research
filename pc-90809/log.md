@@ -1,0 +1,37 @@
+# Log (UTC)
+
+- 2026-12-24 02:07 start, public issue search: nothing posted
+- 2026-12-24 02:51 reduction by row derivatives, certificate for k = m(m-1)/2 - 1 found and proved for decomposable maps, counterexample searches negative
+- 2026-12-24 02:51 second public issue search: nothing posted
+- 2026-12-24 about 03:10 (approximate) dead ends for all positive maps, m = 3, k = 2: a two-row reduction fails (least eigenvalue -0.20), diagonal certificates only reach 1 + sqrt 2 instead of 2
+- 2026-12-24 about 03:20 (approximate) Theorem B found and proved for all positive maps, with the small term delta
+- 2026-12-24 about 03:25 (approximate) one search program gave ratios near 1e5. Cause was a wrong index order in the program. Fixed, with a check of block positivity added. No violation remained
+- 2026-12-24 03:27 third public issue search: nothing posted. Prior-work search repeated, closest work found is arXiv:2609.06617
+- 2026-12-24 03:32 proof written, checker passes all six claims
+- 2026-12-24 03:36 independent test of Theorems A and B (new code, two seeds) passes, search logs and linear-programming logs saved
+- 2026-12-24 03:37 comparison with Zenodo 25362643 corrected: it covers the block bound and k = K, its bound on the lowest eigenvalue uses another basis than our k = 1 case
+- 2026-12-24 03:42 a linear inequality that would give the middle range fails for small k (value 1.5 for k = 1, m = 4). Dead end
+- 2026-12-24 03:43 the operator inequality of Lemma 7 with the negative part of the upper block instead of A fails already for co-positive maps. Dead end
+- 2026-12-24 04:00 a two-row splitting for projectors of rank 2 (m = 3) fails by about 0.045 for some projectors. Dead end
+- 2026-12-24 04:05 numerical separable certificates for m = 3, k = 2 and all positive maps found for 785 of 785 projectors (src/frame_certificates.py). One earlier exception was a local minimum of the optimiser
+- 2026-12-24 04:11 no explicit rule for these certificates found (candidate rules fail by 0.0008 to 0.08), so they are reported as an observation only
+- 2026-12-24 04:13 last public issue search (nothing posted) and last web search. One new paper compared (arXiv:2609.34255), no overlap
+- 2026-12-24 04:17 an attempt to lower the extra term of Theorem B for m = 3 (from 0.0934 to about 0.062) failed: one estimate used in it is false for the identity map. Dead end, Theorem B is unchanged
+- 2026-12-24 04:22 work on m = 3, k = 2 for all positive maps: explicit field averages for a separable operator with the exact trace. Several ansatz families fail by 0.004 to 0.07 on adversarial projectors. Dead end
+- 2026-12-24 06:09 new idea: a co-positive trace-preserving piece has a Choi matrix of norm at most 1. This gives a short exact proof for two-level s, for k = 2 (all m) and k = K-1. All steps tested on 6,000 random maps
+- 2026-12-24 06:12 the generalized Choi and Breuer-Hall maps satisfy the same norm bound, so the exact constant holds for them too. Extremal block-positive matrices found earlier by a search do not satisfy it (largest eigenvalue up to 1.68), so the class is not everything
+- 2026-12-24 06:17 the case m = 3 for all positive maps reduced to one inequality for two orthonormal vectors (E1). No violation found, no proof found. A simple certificate family for it fails
+- 2026-12-24 06:25 a flag version of Lemma 8 for more than two levels is false for general contractions (by 0.05 to 0.09). Dead end
+- 2026-12-24 06:34 the inequality (LC), which would settle all k for the class, passes every numerical test. No proof found
+- 2026-12-24 06:38 public issue search (nothing posted) and web searches repeated, no overlap found
+- 2026-12-24 06:44 idea for three levels (1,..,1,a,t): the operator is affine in a except for one block of known sign, so a chord argument reduces it to two levels
+- 2026-12-24 06:49 a split for k = 3 passed random tests but is false: a cycle of four blocks with one negative sign is a counterexample to one of its two parts
+- 2026-12-24 06:55 k = 3: a small semidefinite program finds no split into pieces that the method can treat. Dead end for this method
+- 2026-12-24 06:56 proof for k = K-2 and all m complete (Lemmas 12 and 13), algebra checked symbolically, about 1,700 adversarial descents without violation. Checker extended
+- 2026-12-24 07:00 interpolating in two entries gives k = 3 for all m >= 4 up to an explicit small term (Corollary H), and an explicit bound for every k (Theorem G)
+- 2026-12-24 07:01 last public issue search (nothing posted) and two more web searches (sums of lowest eigenvalues at fixed marginal, personal pages and Zenodo), no overlap found. Deliverables final
+- 2026-12-24 07:14 revision after a report on these files. Public issue search repeated at 07:15 (nothing posted)
+- 2026-12-24 07:19 changes of the revision: (1) comparison with arXiv:2508.11308, Theorem 10 (ix), added after reading the theorem. (2) The earlier extra term in Corollary H made that bound weaker than the known bound -1 for some s (1.0148 at s = (0.6441, 0.5409, 0.5409, 0)). Taking the minimum with Proposition 4 does not repair this. A smaller term E is now used, and R_3 + E <= 1 is proved. (3) The original paper of Tanahashi and Tomiyama was opened. It proves positivity of the cyclic-shift maps only for l = 1, and our text had credited it with more. For l > 1 positivity is now a hypothesis. (4) Proposition I added: an explicit positive trace-preserving map on M_3 that is not of contractive type. (5) Lemma 7 and Theorem A are marked as a second proof that no other claim uses
+- 2026-12-24 07:20 all nine programs in src/ started again with short time limits (about 10 to 12 seconds where a limit can be set). All ended normally and none found a violation. This shows that they run. It does not replace the longer logs in runs/
+- 2026-12-24 07:21 checker rerun with the changes: all claims pass, exit code 0, output identical to the saved file. Public issue search repeated (nothing posted). Deliverables final
+- 2026-12-24 07:37 two small points of a further check fixed: the README and Section 9 now repeat the hypothesis on the generalized Choi maps (a + b + c = 2, 0 <= a <= 1), and the last two negative controls now run the same functions as the random tests of Lemmas 8 and 13. Checker rerun: all claims pass, exit code 0, output identical to the saved file

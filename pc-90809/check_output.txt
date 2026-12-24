@@ -1,0 +1,7 @@
+CLAIM 1: PASS k=1, k=K and the reduction step on 700 positive maps: largest excess 0.0e+00, least product value 2.4e-04
+CLAIM 2: PASS exact identities hold, least eigenvalue of W+b tau x 1+(1-b)A0 is -5.9e-16, trace formula error 1.4e-13. Theorem A: 1600 decomposable maps, largest excess over R_(K-1) -1.3e-07, equality for the transposition exact
+CLAIM 3: PASS algebra of Lemmas 8, 13, Theorem G, Corollary H and the examples (Choi, cyclic-shift, Breuer-Hall) exact, Choi map not decomposable and class proper (exact), 2400 maps of contractive type, k in (1,2,K-2,K-1,K): largest excess -6.8e-08, Lemma 8 excess -1.7e-04, Lemma 13 excess 1.8e-15, Theorem G (all k) excess -3.7e-07, Corollary H (k=3) excess -1.5e-06, R_3+E-|s|^2 at most -1.9e-06|s|^2, largest E/s_1^2 0.0894
+CLAIM 4: PASS algebra exact, 0<=delta<=0.0934, 1500 filtered Choi-type and Breuer-Hall maps, largest excess -7.7e-04 (largest F/R seen 0.9962)
+CLAIM 5: PASS Proposition F algebra exact, (E1) least margin on 600 maps 1.1e-06. m=3, all k: 1500 maps of contractive type, excess -2.0e-07. 1500 states: excess 3.2e-15, qutrit-qubit negativity excess 6.4e-16
+CLAIM 6: PASS smaller constant True, non-positive map True, missing A0 True, damaged block True, norm above 1 True, wrong sign of a diagonal block True (True = detected)
+ALL CLAIMS PASS, 9 s, numpy 2.3.4, sympy 1.14.0
