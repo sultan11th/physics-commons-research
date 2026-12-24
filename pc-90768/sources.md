@@ -1,0 +1,17 @@
+# Sources opened
+- https://arxiv.org/abs/2108.13708 (Mastropietro, Porta). Read Sections 2.1 (start) and 3.2. Took the model (2.6), the edge conductance (3.14) and the order of limits (3.16)-(3.17).
+- https://arxiv.org/abs/0911.4706 (Hastings, Michalakis). Title of the arXiv record: "Quantization of Hall Conductance For Interacting Electrons Without Averaging Assumptions". Title in Commun. Math. Phys. 334, 433 (2015): "Quantization of Hall conductance for interacting electrons on a torus". Read the abstract, the assumptions and the start of Theorem 1. Took the gap hypothesis on the torus.
+- https://arxiv.org/abs/1708.08517 (Antinucci, Mastropietro, Porta). Read the abstract and the sentence on the first proof of the correspondence for an interacting system.
+- https://arxiv.org/abs/2403.17566 (Lampart, Moscolari, Teufel, Wessel). Read one passage, on the zero-temperature derivative of the magnetization.
+- https://arxiv.org/abs/2006.14151 (Kapustin, Sopenko). Read the abstract and section headings only.
+- https://arxiv.org/abs/1512.05687 (Bausch, Cubitt, Lucia, Perez-Garcia, Wolf). Read the stability section and the start of Appendix I.2. Took the closest earlier mechanism: finite-size ground states that differ from the thermodynamic limit followed by zero temperature.
+- https://www.cambridge.org/core/product/2AC093E3F5BA047D15EC1D6A67D6B2B5/core-reader (Cubitt, Perez-Garcia, Wolf, "Undecidability of the spectral gap", arXiv:1502.04573). Read passages near Theorem 6 and Section 6.3, Lemma 55. Took the cost of an aperiodic tile set on every torus.
+- https://arxiv.org/abs/1810.07351 (Bachmann, Bols, De Roeck, Fraas). Read Section 2.3.4. Took the separate convergence assumption for the thermodynamic limit.
+- https://arxiv.org/abs/2403.17566, further passages (introduction and local indistinguishability). Took the expected range of validity of that condition.
+- https://arxiv.org/abs/2611.01873. Read the abstract only. Not related to the statement.
+- https://arxiv.org/abs/2108.13708, second reading (Section 3.2, Eqs. (3.16), (3.17), Remark 3.1). Took the order of limits and the remark that existence of the limits is nontrivial.
+- https://arxiv.org/abs/1512.05687, second reading of the passage on the thermodynamic limit at finite temperature followed by zero temperature.
+- https://arxiv.org/abs/2506.13581 (A note on Hall conductance and Hall conductivity in interacting Fermion systems). Read the abstract only. It assumes a gapped ground state on the infinite lattice and does not treat this question.
+- https://arxiv.org/abs/2612.37172 (A geometric proof of bulk-edge correspondence for lattice models of two-dimensional Chern insulators). Read the abstract only. It treats non-interacting models.
+- https://api.crossref.org/works/10.1007/BF01007649 (bibliographic record of M. Aizenman, E. H. Lieb, "The third law of thermodynamics and the degeneracy of the ground state for lattice systems", J. Stat. Phys. 24, 279-297 (1981)). Only this record was opened. The paper is behind a paywall and the page with the abstract refused access. The content is taken from a web-search summary of the abstract. It is cited for credit only, and no step of the proof uses it.
+- https://arxiv.org/abs/0710.4918 (Wreszinski, Abdalla). Searched for its citation of Aizenman and Lieb, which confirms volume and page.

@@ -1,0 +1,58 @@
+Constants (interval arithmetic)
+   e_A = [-1.624122965619, -1.624122965619]  t = [1.275583194329, 1.275583194329]  C = [5.014688100177, 5.014688100177]  pi t/3 = [1.335787597449, 1.335787597449]
+CLAIM 1: the model is in the stated class, the labels are conserved, sectors are free
+   [ok] exact: couplings equal (n-1/2) w (n-1/2) plus on-site potentials plus a constant, on all 65536 bond states
+   [ok] negative control: a wrong on-site coefficient is detected
+   [ok] float: [H, tau_x] = 0 on a two-site Fock space (max entry 0.0e+00)
+   [ok] float: partition function and <[n(t), j]> from the full Fock space equal the sector formula (error 5.6e-16)
+CLAIM 2: for every L >= 3 the torus ground state is unique and the gap is at least 1
+   [ok] interval: Casimir excess of phase B, pi t/3 = [1.335787597449, 1.335787597449], exceeds 1
+   [ok] interval: L=3: 9(e_A(3)-e_A) = [0.236275170925, 0.236275170925] < pi t/3 - 1
+   [ok] exact: L=4: 16 delta(4) = 0.333333 < pi t/3 - 1
+   [ok] exact: L^2 delta(L) decreases for 4 <= L < 200 (all L in the proof)
+   [ok] interval: mixed sectors lie at least 1 above, J - 1 - t = [5.724416805671, 5.724416805671]
+   [ok] float: L=3, all 512 sectors: lowest is all-A, all-B is 1.1246 higher, mixed at least 32.3774 higher
+   [ok] float: L=4, all 65536 sectors: lowest is all-A, all-B is 1.2362 higher, mixed at least 32.4195 higher
+   [ok] float: E(all-B) - E(all-A) > 1 for 3 <= L < 300, value at 299: 1.33579
+   [ok] negative control: with t larger by 2 percent phase B wins at L = 40 (-50.61)
+CLAIM 3: sigma_12(L) converges to +1/(2 pi)
+   [ok] float: real-space Kubo formula agrees with the momentum formula at L = 8
+   [ok] float: 2 pi sigma_12(L) = 1.28238202 (L=4), 1.01608979 (L=8), 1.00006189 (L=16), 1.00000000 (L=32)
+   [ok] exact: one preimage of the south pole, degree -1, hence 2 pi sigma_12 = -deg = +1
+   [ok] negative control: at mass 2.5 the same formula gives -3.8e-06
+CLAIM 4: on the cylinder P(tau_x = 0) <= 23 exp(-2(J-C) beta) + 7^(-L^2) for beta >= 5, L >= 20 beta
+   [ok] interval: C = [5.014688100177, 5.014688100177] < J = 8
+   [ok] interval: (27/4) exp(-kappa') <= [0.905238058121, 0.905238058121] < 0.91 at beta = 5, L = 20 beta
+   [ok] exact: geometric sum (9/4)(0.91)/(0.09) < 23
+   [ok] interval: exp(-kappa') < 1/7, the weight of the full cluster
+   [ok] exact: connected sets through a site, sizes 1 to 9: [1, 4, 18, 76, 315, 1296, 5320, 21800, 89190], all below (9/4)(27/4)^n
+   [ok] float: cluster flip bound, L=3, all 752 pairs, beta 0.5, 2, 5, 20: largest excess -7.594, smallest P(all B) = 0.999991
+   [ok] float: cluster flip bound, L=4, all 133970 pairs, beta 0.5, 2, 5, 20: largest excess -9.609, smallest P(all B) = 0.999989
+   [ok] negative control: the flip bound with C replaced by -12 is violated (excess 2390.49)
+   [ok] float: L=40, beta=20: ln Z(all A) - ln Z(all B) = -3276.9 <= bound -2956.3 < 0
+   [ok] negative control: with t smaller by 10 percent phase A wins on the cylinder (1879.5)
+CLAIM 5: |G| <= 10 (a_1+1) exp(-beta/5) / eta for beta >= 5, L >= 20 beta, all a > a_1 and all p
+   [ok] interval: e^7 > 8^3, so 1/(1+e^(beta x)) <= (1-x/8)^(2n) on [-3,7] when 2n <= 3 beta
+   [ok] float: this inequality on a grid for five values of beta
+   [ok] interval: (7/8)^3 < exp(-2/5)
+   [ok] interval: remainder at beta = 5 is 4.73e-09, allowed 0.3878
+   [ok] interval: 2(J - C) = [5.970623799646, 5.970623799646] > 5.9
+   [ok] interval: 2 sqrt(24) < 10
+   [ok] float: sector bound |G_s| <= (2/eta) sqrt(4(a_1+1) N_c(X)), 60 random sectors, largest ratio 0.011
+   [ok] float: density bound 2(7/8)^(2n) in B regions, largest ratio 0.031
+CLAIM 6: the displayed inequality of the Task fails for every epsilon < 1/(2 pi)
+      a_1=1 eta=1e-01 beta=60: |G| <= 1.23e-03, |G - sigma| >= 0.157926 > 0.100
+      a_1=10 eta=1e-03 beta=100: |G| <= 2.27e-04, |G - sigma| >= 0.158928 > 0.100
+      a_1=100 eta=1e-06 beta=160: |G| <= 1.28e-05, |G - sigma| >= 0.159142 > 0.150
+      a_1=1000 eta=1e-09 beta=260: |G| <= 2.61e-10, |G - sigma| >= 0.159155 > 0.159
+   [ok] interval: explicit parameters with |G - sigma_12| > epsilon for all beta from the listed value on
+   [ok] negative control: at beta = 5, a_1 = 1, eta = 0.1 the bound alone gives nothing
+   [ok] float: L=3, beta=5, sum over all 512 sectors: |G| = 2.37e-07, in the all-A sector alone 6.70e-02
+   [ok] float: L=24, beta=40: 2 pi G = 0.9783-0.1293i in phase A, 0.0e+00 in phase B
+
+CLAIM 1: PASS (model in the class, labels conserved)
+CLAIM 2: PASS (torus gap >= 1 for all L >= 3)
+CLAIM 3: PASS (sigma_12 -> 1/(2 pi))
+CLAIM 4: PASS (phase B fills the cylinder at low temperature)
+CLAIM 5: PASS (explicit bound on G)
+CLAIM 6: PASS (the Task is false)
