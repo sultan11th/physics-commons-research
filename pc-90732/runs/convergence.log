@@ -1,0 +1,21 @@
+Convergence study, cubic well, src/convergence.py (made with the first version of the integrator, half friction steps, capture depth up to 20, no start correction)
+eps=1e-03 delta=1.00 dt=0.0100 n=60000 flux=0.4414 +- 0.0041  A=0.4430  difference=-0.0015
+eps=1e-03 delta=3.00 dt=0.0100 n=60000 flux=0.7450 +- 0.0049  A=0.7564  difference=-0.0114
+eps=1e-04 delta=3.00 dt=0.0050 n=60000 flux=0.7597 +- 0.0050  A=0.7564  difference=0.0033
+eps=3e-03 delta=1.00 dt=0.0100 n=60000 flux=0.4434 +- 0.0041  A=0.4430  difference=0.0004
+eps=3e-03 delta=3.00 dt=0.0100 n=60000 flux=0.7498 +- 0.0050  A=0.7564  difference=-0.0066
+eps=3e-04 delta=1.00 dt=0.0100 n=60000 flux=0.4408 +- 0.0041  A=0.4430  difference=-0.0022
+eps=3e-04 delta=3.00 dt=0.0100 n=60000 flux=0.7527 +- 0.0050  A=0.7564  difference=-0.0037
+Low friction, delta=0.1, 150000 entries each. Arguments: seed eps dt eta capture-depth. Then flux/delta and A(delta)/delta
+['21', '1e-3', '0.02', '0.4', '8'] 0.7348 +- 0.0097 0.7708691955024777
+['22', '1e-3', '0.02', '0.1', '8'] 0.7588 +- 0.0099 0.7708691955024777
+['23', '1e-3', '0.01', '0.1', '8'] 0.7674 +- 0.0100 0.7708691955024777
+['24', '1e-4', '0.01', '0.1', '8'] 0.7744 +- 0.0100 0.7708691955024777
+['25', '1e-4', '0.02', '0.1', '8'] 0.7655 +- 0.0099 0.7708691955024777
+['31', '1e-3', '0.01', '0.4', '8'] 0.7693 +- 0.0100 0.7708691955024777
+['32', '1e-4', '0.01', '0.4', '8'] 0.7224 +- 0.0097 0.7708691955024777
+Same, start energy corrected for the time step (see flux_cubic in verify.py), 120000 entries each
+['41', '1e-4', '0.01', '0.4', '6'] 0.7631 +- 0.0123 0.7708691955024777
+['42', '1e-4', '0.01', '0.4', '6'] 0.7938 +- 0.0125 0.7708691955024777
+['43', '1e-3', '0.02', '0.4', '6'] 0.7772 +- 0.0124 0.7708691955024777
+['44', '1e-3', '0.02', '0.4', '6'] 0.7879 +- 0.0125 0.7708691955024777

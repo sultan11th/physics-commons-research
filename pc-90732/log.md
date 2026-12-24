@@ -1,0 +1,23 @@
+# Log
+- Entry written 2026-12-23 19:34 UTC.
+
+- 2026-12-23 19:27 UTC. Read the problem entry, the proposal and its thread. No earlier solution, one automatic comment.
+- 2026-12-23 19:29 UTC. Two web searches for a rigorous proof in the joint limit. None found. Derived the route: exact trapping identity, then a killed Gaussian walk.
+- 2026-12-23 19:29 to 19:31 UTC. Checked the walk identity numerically for five values of delta. First simulations of the cubic well. Two of eight runs did not finish. One had a capture level below the well bottom (fixed), the other was too long.
+- 2026-12-23 19:31 UTC. Two more searches, no proof found. Opened arXiv:2503.12610, arXiv:1304.1933 and the abstract of arXiv:2402.00211. arXiv:1204.4681 could not be read (no PDF converter).
+- 2026-12-23 19:32 UTC. Repeated the simulations with better sampling. One value (eps = 1e-5, dt = 0.01) was off by five standard errors.
+- 2026-12-23 19:33 UTC. Smaller time steps removed that gap. The one-loop energy kernel agrees with N(-delta, 2 delta).
+- Decision: attempt the full proof.
+- 2026-12-23 22:27 UTC. Prior-work search: web, Zenodo, GitHub repositories, arXiv listings, OpenAlex and the public issue search. No proof in the joint limit found. The formula is known in physics, and the fixed-friction law is proved in arXiv:2503.12610. Full texts of Freidlin and Weber (1998), Mel'nikov and Meshkov (1986) and Matkowsky, Schuss and Tier (1984) were not available.
+- 2026-12-23 22:27 UTC. Session start. Public issue search: 0 issues on this problem, one automatic comment on the proposal.
+- 2026-12-23 22:39 UTC. Full proof designed. Changes against the plan: the set B is an energy sublevel set of size of order epsilon and not a tiny ball, the identity is proved for almost every level with the area formula, the start point is handled by a Girsanov coupling along the orbit, and the energy is an exact time-changed Brownian motion. This also gives the low-friction law at any rate and the double well.
+- 2026-12-23 22:40 UTC. The walk lemma with weights 0 and -1 agrees with a direct linear solve to about 12 digits.
+- 2026-12-23 22:44 UTC. First full version of proof.md. Read again line by line. Repairs of wording only (even test functions in the identity, one notation clash).
+- 2026-12-23 22:46 UTC. First checker runs. One value was 3.2 standard errors low (delta = 3, start level y = 1.4, large importance weights). Two longer runs with new seeds agreed with the formula, so it was a fluctuation.
+- 2026-12-23 22:51 UTC. Repeated the search for prior work: three web searches, Zenodo, the Hexagon preprint server, public issue search. No proof in the joint limit found.
+- 2026-12-23 22:55 UTC. Low-friction simulations with start at y = 1.4 were low by up to 5 standard errors at epsilon = 1e-4. Cause: the time step changes the energy at the start by about 0.04 epsilon. After correcting the start energy the four new runs agree with the formula. See runs/convergence.log.
+- 2026-12-23 23:01 UTC. Full checker run finished with exit code 0, all six claims pass (check_output.txt, 184 s). After it only notation in proof.md and one comment line in verify.py changed. Public issue search again: 0 issues on this problem, still one automatic comment. Result: candidate, full solution.
+- 2026-12-23 23:19 UTC. Revision after an internal check of the text and the program (the report). It found no error in the results and listed seven smaller points. In proof.md: the Hill relation for Langevin dynamics (arXiv:2206.13264) is now cited as the known type of Proposition 2. Step (f) of its proof constructs the stopping times in full. The Gronwall steps in Lemma 6 (i), Lemma 8 and Section 7.1 (c) are localised to a compact set. Lemma 9 and Proposition 10 use the first return time after time 0 for starts on the exit level. A new Section 8 lists the error terms and says that no rate is given.
+- 2026-12-23 23:19 UTC. sources.md: arXiv:2206.13264 added. One entry was removed because only its title record had been seen, not the paper.
+- 2026-12-23 23:19 UTC. verify.py: the extra allowances 0.01 and 0.03 in the simulation tests are gone, so the tolerance is four standard errors. Claim 1 has a new run at delta = 0.3 and runs without the start correction. The Lyapunov test also covers the quartic double well. Full run: exit code 0, all six claims pass, 196 s (check_output.txt).
+- 2026-12-23 23:19 UTC. Public issue search again: 0 issues on this problem, one automatic comment. One new web search: no proof in the joint limit found. Result: candidate, full solution.
