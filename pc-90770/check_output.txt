@@ -1,0 +1,7 @@
+CLAIM 1: PASS  min covariance 2.7e-09, with spin flips 6.3e-10, min sandwich margin 3.7e-05; control U<0 violates the order in 20/20 cases
+CLAIM 2: PASS  formula vs diagonalization 8.2e-05, limit error 4.0e-05, max|P_ij||i-j| 0.613, variance <= 0.057; control free spin gives 1.000000
+CLAIM 3: PASS  [auxiliary bounds only, the absence of a moment is not tested] |c(k)Om| k/g <= 0.670, |c(k')c(k)Om| kk'/g^2 <= 0.209, commutator formula error 3.8e-15, rho*double commutator <= 0.349
+CLAIM 4: PASS  error/(e^(4 Delta/D)-1) <= 0.188 for finite D, error 3.9e-06 at D=inf; control (conjugate phase) misses by 0.37
+CLAIM 5: PASS  [auxiliary bounds only, the existence of the limits is not tested] tilted correlator/bound <= 0.531, |W(tau)-1|/bound <= 0.268, rate ratio <= 1.0000
+CLAIM 6: PASS  [U=0 and order U^2 only] U=0 error 2.1e-13; order U^2: relative error of the rule 3.7e-05, |Im Sigma_2(i0+)/Sigma_2(0)| 3.0e-06; control (sign of Re Sigma flipped) misses by 2.00
+ALL CLAIMS PASS (numerical tests of the scope stated in each line, not a test of the theorem)

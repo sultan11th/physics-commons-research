@@ -1,0 +1,19 @@
+# Sources opened
+- https://arxiv.org/abs/1710.02948 (Oguri, Hewson). Read: model section up to the phase-shift equation. Took: Hamiltonian, wide-band condition, Green's function and phase-shift conventions, statement of the Friedel sum rule.
+- https://arxiv.org/abs/1703.01807 (Curtin, Nishikawa, Hewson, Crow). Read: abstract and passages found by the word Friedel. Took: role of the Luttinger integral, a case where it is not zero.
+- https://arxiv.org/abs/1111.5939 (Kohmoto, Koma, Nakamura). Read: abstract. Took: the one-body rule is proved for potential scattering.
+- https://arxiv.org/abs/1003.1867 (Kopietz and others). Read: abstract. Took: scope of the Ward-identity derivation.
+- https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2015.12.005.pdf (Georges 2016). Read: Appendix B. Took: the Langreth argument, its use of the Luttinger-Ward functional and the anomaly remark.
+- https://www.math.ucla.edu/~lchayes/lchayes_website_folder/v_old_publications_folder/accn.pdf (Aizenman, Chayes, Chayes, Newman 1988). Read: abstract and pp. 6-7. Took: bound on the magnetization jump, limits of the energy-entropy argument.
+- https://arxiv.org/abs/2011.04642 (Duminil-Copin, Garban, Tassion). Read: Section 1, Theorems 1 and 4, Corollary 5. Took: beta M^2 >= 1 when M > 0.
+- https://arxiv.org/abs/2501.19362 (Betz, Hinrichs, Kraft, Polzer). Read: parts of the introduction and the end of Section 3. Took: summary of the 1989 results of Spohn, remark on boundary conditions.
+- https://arxiv.org/abs/2611.07933 (Africani, Essl, Toschi, Fabrizio). Read: abstract and passages found by word search. Took: the Luttinger integral is a zero-frequency boundary term.
+- https://arxiv.org/abs/1506.04381 (Benfatto, Gallavotti, Jauslin). Read: abstract. Took: Kondo effect proved in a hierarchical model.
+- https://arxiv.org/abs/0807.0073 (Ohkawa). Read: Section II.2.1. Took: the Fermi-liquid ground state is an assumption there.
+- https://arxiv.org/abs/cond-mat/0608473 (Rontani). Read: abstract and introduction. Took: a derived multiorbital form of the rule.
+- https://arxiv.org/abs/math-ph/0508030 (Kohmoto, Koma, Friedel Sum Rule as a Trace Formula). Read: abstract, Section 2 with Theorems 2.1 and 2.2. Took: the one-electron rule is proved, scope only potential scattering.
+- https://arxiv.org/abs/cond-mat/0601274 (Kaul and others, Spectroscopy of the Kondo Problem in a Box). Read: abstract and the passages with the word theorem. Took: a positivity theorem for the ground state spin of a finite system.
+- https://arxiv.org/abs/cond-mat/0412771 (Yoo, Chandrasekharan, Kaul, Ullmo, Baranger, On the Sign Problem in the Hirsch-Fye Algorithm for Impurity Problems). Read: abstract and the proof with Eqs. 10 and 11. Took: credit for the open chain with positive hoppings and no signs.
+- https://arxiv.org/abs/cond-mat/0604017 (Keeling, Klich, Levitov, Minimal Excitation States of Electrons in One-Dimensional Wires). Read: the passage on phase increase 2 pi. Took: credit for the rank one property of Lorentzian phases.
+- Only the abstract, or the summary in another paper: D. C. Langreth, Phys. Rev. 150, 516 (1966). J. S. Langer and V. Ambegaokar, Phys. Rev. 121, 1090 (1961). J. L. Lebowitz and A. Martin-Löf, Commun. Math. Phys. 25, 276 (1972). H. Spohn, Commun. Math. Phys. 123, 277 (1989), after arXiv:2501.19362.
+- Searches repeated on 2026-12-24: one web search on the exact claim, one for personal pages and Zenodo records, one for the general theorem behind it (no local moment, singlet ground state with an infinite bath), and the public issue search. No proof for U > 0 was found.
