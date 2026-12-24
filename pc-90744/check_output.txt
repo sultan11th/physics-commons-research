@@ -1,0 +1,7 @@
+CLAIM 1: PASS  constants of the final argument recomputed exactly (the theorem itself is proved in proof.md, not by this program)
+CLAIM 2: PASS  kernel facts on A_R (exact, R=4..32), Y^6 Av R^6|remainder|^2 at R=4,8,16: 21.1, 22.5, 17.0, lower bound holds for 1.000 of pairs, control r=6 rejected (0.00)
+CLAIM 3: PASS  c_y, w, W_y, b_y, u^(y) do not depend on V_y, Im c_y = eta W_y, W_y monotone (exact), u(y) itself does
+CLAIM 4: PASS  142 resampled resonances have 4/5<=|u(y)|^2<=4 and ||u||<=3M, mean sum 0.83 <= 2560, control outside window rejected
+CLAIM 5: PASS  log|F(i(Y+eta))| <= Poisson mean (gaps 0.153 to 2.325) and square-root bound, control with a pole rejected
+CLAIM 6: PASS  isolated pair: E||nu||/t = 4.19, 8.62, 13.20, 17.81 for t=1e-1..1e-4 (grows), half moment <= 3.999 (bound 4), log mean <= 2.000 (bound 8), control s=1 rejected. Chains of three sites: kernel sums 30.0, 43.0, 56.4, 69.8 for R=4,8,16,32
+ALL CLAIMS PASS
