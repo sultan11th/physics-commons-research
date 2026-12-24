@@ -1,0 +1,16 @@
+enclosure self-test against mpmath (50 digits): ok
+  control ok: the product of density differences alone is not entrywise nonnegative
+CLAIM 1: PASS folding identities and entrywise signs (exact)
+  control ok: the infrared bound with G/4 in place of G/2 is violated
+  control ok: with the opposite sign of the hopping on a triangle the trace comparison fails
+CLAIM 2: PASS thermal infrared bound and its occupation form, tested on 48 small Gibbs states, largest ratios 0.972619 and 0.9182
+  trace comparison on two copies of rings: largest Z(theta)/Z(0) 1.000000000, relative error of the second derivative 2.6e-06
+  3x3x3 torus, 5 dilute Gibbs states, sectors up to 3 particles (weight of 3 particles at most 9.9e-07): largest ratios 0.926873 and 0.0001
+CLAIM 3: PASS sum rules, density correlation bound, trial-state bound, main finite-volume inequality, tested on the same 48 states and on the 3x3x3 torus
+CLAIM 4: PASS small filling rho <= 1/200: F/rho <= 0.91783 <= 49/50 (exact)
+  control ok: the small-filling estimate does not pass at rho = 1/60
+CLAIM 5: PASS certificate: 83 cells cover [1/200,1/2], F/rho <= 0.97633, (1-F/rho)/Theta >= 0.02353 >= 1/50
+  control ok: a certificate with one cell removed is rejected
+  control ok: a wrong multiplier (lambda times 3) is rejected
+CLAIM 6: PASS constants: rho >= 0.041551 m, beta rho^2 >= 10.3589 >= 10, rho/50 >= m/1250 (exact)
+ALL PASS

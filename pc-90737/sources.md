@@ -1,0 +1,25 @@
+# Sources opened
+- Misaki, https://hexagonmath.org/2612.04243v2 : abstract, introduction (part), infrared section (part), conclusion. Two-copy folding, T=0 infrared bound in 2D. Unrefereed, full proofs not checked.
+- Goel, https://hexagonmath.org/2612.04104v1 and https://hexagonmath.org/2612.04104v2 : abstracts. Condensation at small filling and low temperature. Unrefereed.
+- Misaki, https://hexagonmath.org/2612.06659v1 : abstract. 3D soft-core model at weak repulsion. Unrefereed.
+- Mishra and Senthilkumar, https://zenodo.org/records/25267560 : record description. Small density, low temperature. Unrefereed.
+- Fernandez, Froehlich, Ueltschi, https://arxiv.org/abs/math-ph/0509060 : Section 1, statement that mu != 0 is open.
+- Lieb, Seiringer, Solovej, Yngvason, https://arxiv.org/abs/cond-mat/0610117 : Section 11.1, statement that other fillings are open.
+- Goel, https://zenodo.org/records/25550277 (v5, 23 December 2026) : record description and Corollary 8.1. Condensation near saturation at low temperature. Unrefereed.
+- D'Ambrosio, https://hexagonmath.org/2612.05908v2 : introduction, Section "A trace comparison for two copies", scope section. The two-copy fold and trace comparison for Gibbs states in every dimension. Assumes condensation. Unrefereed.
+- OpenAI, https://github.com/openai/math , "Spontaneous magnetization in the quantum Heisenberg ferromagnet" (24 September 2026) : Section 1.4, hard-core boson consequence at the isotropic point and density 1/2. Index entries of families 267 and 271 also read.
+- Goel, https://hexagonmath.org/2612.04547 : abstract and theorem list. Positive-temperature order in the half-filled Hubbard model, no field. Unrefereed.
+- Misaki, https://hexagonmath.org/2612.06186v1 , https://hexagonmath.org/2612.06586v1 , https://hexagonmath.org/2612.06500v1 : abstracts or repository descriptions, and keyword search of the sources. No 3D hard-core condensation result.
+- Benassi, Lees, Ueltschi, https://arxiv.org/abs/1510.03215 : abstract. Two-copy correlation inequalities for the quantum XY model.
+- Misaki, https://hexagonmath.org/2612.04243v2 : read again, the overview of the folded representation and the list of statements in the infrared section. Used for credit and comparison. All borrowed steps are proved again in `proof.md`.
+- D'Ambrosio, https://hexagonmath.org/2612.05908v2 : abstract and the passages on what is taken from Misaki. Used for credit and comparison.
+- Misaki, https://hexagonmath.org/2612.06688 : abstract. Permutation cycles in the Mott regime of the soft-core model. No overlap.
+- Final search for prior work on 23 December 2026: Hexagon works list (hard-core, condensation, XY, Misaki), Zenodo records (three queries), the public repositories of the 2D ground-state author, two web searches, the public issue list. Nothing covers the middle range of the chemical potential at positive temperature in three dimensions.
+- Benassi, Lees, Ueltschi, https://arxiv.org/abs/1510.03215 : Sections 1 and 3 (Theorem 1, Lemmas 6 to 8). The doubled system of Ginibre for the spin-1/2 XY model. Used for credit next to Lemmas 1 and 5.
+- D'Ambrosio, https://hexagonmath.org/2612.05908v2 : LaTeX source, Section "A trace comparison for two copies". It credits the fold, its signs and the phase comparison to Misaki, and extends them to Gibbs states, soft bosons and general graphs.
+- Nachtergaele, https://arxiv.org/abs/math-ph/0603017 : abstract and a search for the words Dyson, half-filling and XY. It describes the 1978 paper for the Heisenberg antiferromagnet only. Not used for the XY model.
+- Not opened: Dyson, Lieb, Simon, J. Stat. Phys. 18, 335 (1978). The publisher copy is closed access and no open copy from the authors or a repository was found on 23 December 2026. Its scope is taken from arXiv math-ph/0509060, Section 1, and from the problem statement.
+- Not opened: Ginibre, Commun. Math. Phys. 16, 310 (1970). Cited as described in arXiv 1510.03215.
+- Sankovich, https://arxiv.org/abs/1806.01241 : abstract. Positive-temperature condensation of weakly interacting lattice bosons by an infrared bound without reflection positivity. Comparison only.
+- Aizenman, Lieb, Seiringer, Solovej, Yngvason, https://arxiv.org/abs/cond-mat/0403240 : abstract. Hard core at half filling in a staggered potential. Comparison only.
+- Misaki, https://hexagonmath.org/2612.04243v2 : LaTeX source, Lemma "Cubic infrared bound and commutator moments". Zero-temperature forms of Lemmas 2 and 3 in two dimensions. Used for credit.
