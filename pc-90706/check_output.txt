@@ -1,0 +1,63 @@
+Lattice transfer matrices (claim 1)
+  [ok] beta 1 N 2: T = U(1 + lam X), X^2 = 0 (residual 1.7e-50), averaged covariance matches (36 resonant index quadruples)
+  [ok] beta 1 N 3: T = U(1 + lam X), X^2 = 0 (residual 2.7e-50), averaged covariance matches (90 resonant index quadruples)
+  [ok] beta 1 N 4: T = U(1 + lam X), X^2 = 0 (residual 5.7e-50), averaged covariance matches (168 resonant index quadruples)
+  [ok] beta 1 N 5: T = U(1 + lam X), X^2 = 0 (residual 6.3e-50), averaged covariance matches (270 resonant index quadruples)
+  [ok] beta 2 N 2: T = U(1 + lam X), X^2 = 0 (residual 1.6e-50), averaged covariance matches (28 resonant index quadruples)
+  [ok] beta 2 N 3: T = U(1 + lam X), X^2 = 0 (residual 2.6e-50), averaged covariance matches (66 resonant index quadruples)
+  [ok] beta 2 N 4: T = U(1 + lam X), X^2 = 0 (residual 5.1e-50), averaged covariance matches (120 resonant index quadruples)
+  [ok] beta 2 N 5: T = U(1 + lam X), X^2 = 0 (residual 8.5e-50), averaged covariance matches (190 resonant index quadruples)
+Exact one-step expansion on random rational flags (claims 2 and 3)
+  [ok] beta 1 N 2: exponent formula exact on 6 flags, random phase value rejected
+  [ok] beta 1 N 2: reflection equation exact, vector equations and all error bounds hold
+  [ok] beta 1 N 3: exponent formula exact on 4 flags, random phase value rejected
+  [ok] beta 1 N 3: reflection equation exact, vector equations and all error bounds hold
+  [ok] beta 1 N 4: exponent formula exact on 1 flags, random phase value rejected
+  [ok] beta 1 N 4: reflection equation exact, vector equations and all error bounds hold
+  [ok] beta 2 N 2: exponent formula exact on 6 flags, random phase value rejected
+  [ok] beta 2 N 2: reflection equation exact, vector equations and all error bounds hold
+  [ok] beta 2 N 3: exponent formula exact on 4 flags, random phase value rejected
+  [ok] beta 2 N 3: reflection equation exact, vector equations and all error bounds hold
+  [ok] beta 2 N 4: exponent formula exact on 1 flags, random phase value rejected
+  [ok] beta 2 N 4: reflection equation exact, vector equations and all error bounds hold
+The same expansion in floating point for larger N (claims 2 and 3)
+  [ok] beta 1 N 8: exponent formula, deviation 1.0e-15
+  [ok] beta 1 N 8: reflection equation, deviation 1.1e-15, all error bounds hold
+  [ok] beta 1 N 12: exponent formula, deviation 3.1e-15
+  [ok] beta 1 N 12: reflection equation, deviation 1.0e-15, all error bounds hold
+  [ok] beta 1 N 16: exponent formula, deviation 3.7e-15
+  [ok] beta 1 N 16: reflection equation, deviation 1.5e-15, all error bounds hold
+  [ok] beta 2 N 8: exponent formula, deviation 5.8e-16
+  [ok] beta 2 N 8: reflection equation, deviation 6.1e-16, all error bounds hold
+  [ok] beta 2 N 12: exponent formula, deviation 2.6e-15
+  [ok] beta 2 N 12: reflection equation, deviation 5.0e-16, all error bounds hold
+  [ok] beta 2 N 16: exponent formula, deviation 2.6e-15
+  [ok] beta 2 N 16: reflection equation, deviation 6.7e-16, all error bounds hold
+Contraction of the large-N flow and the constant (claim 4)
+  [ok] N 2: contraction rate holds, fixed point gives q q' = 0.2579264912, 1/C = 0.2579264912, random phase value 0.263865 rejected
+  [ok] N 5: contraction rate holds, fixed point gives q q' = 1.2544212189, 1/C = 1.2544212189, random phase value 2.566784 rejected
+  [ok] N 12: contraction rate holds, fixed point gives q q' = 0.9966085673, 1/C = 0.9966085673, random phase value 1.931961 rejected
+  [ok] N 30: contraction rate holds, fixed point gives q q' = 0.9787452934, 1/C = 0.9787452934, random phase value 1.131672 rejected
+  [ok] variation formulas: first -2.057767e-04 against -2.057844e-04, second 9.002741e-07 against 9.002683e-07
+The bound of the theorem and the lattice product (claim 5)
+  [ok] beta 1 N 4 lam 0.12: growth rate 0.2620 +- 0.0063, with the mean-zero term removed 0.2592 +- 0.0009, flag formula 0.2592 +- 0.0007, difference 0.0000 +- 0.0006, Drude 0.3163, proved bound on the gap 9.135
+  [ok] beta 1 N 8 lam 0.12: growth rate 0.2646 +- 0.0104, with the mean-zero term removed 0.2739 +- 0.0014, flag formula 0.2756 +- 0.0006, difference -0.0017 +- 0.0011, Drude 0.3058, proved bound on the gap 4.764
+  [ok] beta 2 N 4 lam 0.12: growth rate 0.1535 +- 0.0047, with the mean-zero term removed 0.1517 +- 0.0006, flag formula 0.1519 +- 0.0003, difference -0.0002 +- 0.0005, Drude 0.1525, proved bound on the gap 0.642
+  [ok] beta 2 N 8 lam 0.12: growth rate 0.1590 +- 0.0078, with the mean-zero term removed 0.1520 +- 0.0008, flag formula 0.1521 +- 0.0003, difference -0.0001 +- 0.0007, Drude 0.1527, proved bound on the gap 0.583
+  [ok] (E,h1,h2) = (0.3137, 0.4111, 0.2345): 1/C_D = 0.305442, gap to the limit at N = 10^7 at most 3.8e-06 (beta 1), 5.9e-07 (beta 2)
+  [ok] (E,h1,h2) = (0.05, 0.02, 0.01): 1/C_D = 0.250209, gap to the limit at N = 10^7 at most 1.8e-07 (beta 1), 5.6e-10 (beta 2)
+  [ok] (E,h1,h2) = (0.5, 0.5, 0.2): 1/C_D = 0.398825, gap to the limit at N = 10^7 at most 1.6e-04 (beta 1), 3.7e-05 (beta 2)
+  [ok] interval arithmetic, all N >= 2 at (0.3137, 0.4111, 0.2345): K_1 <= 38.183345 < 38.2, K_2 <= 5.8920778 < 5.9
+  [ok] K_1/N is below the limit value from N = 126 on, K_2/N from N = 39 on
+Non-degeneracy (claim 6)
+  [ok] beta 1: no forbidden relation at (0.3137, 0.4111, 0.2345) for N = 2..8, smallest gap 1.48e-04
+  [ok] beta 2: no forbidden relation at (0.3137, 0.4111, 0.2345) for N = 2..8, smallest gap 1.48e-05
+  [ok] beta 2: no two angles are opposite, N = 2..79 (integers)
+  [ok] negative control: (1/2,1/2,1/5) has a forbidden relation at beta 1, N 6
+CLAIM 1: PASS  weak-disorder reduction: T = U exp(lam X), X^2 = 0, averaged covariance
+CLAIM 2: PASS  exponent formula on isotropic flags, both classes (exact)
+CLAIM 3: PASS  closed equations with O(1/N) errors, both classes (exact)
+CLAIM 4: PASS  contraction on couplings, unique fixed point, q q' = 1/C_{D,N}
+CLAIM 5: PASS  explicit bound K/N, lattice products consistent with it
+CLAIM 6: PASS  non-degeneracy off a null set, checked at one triple, control fails as it must
+time 35 s

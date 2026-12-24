@@ -1,0 +1,23 @@
+# Sources opened
+- https://arxiv.org/abs/1204.0823 (Sections 1.2, 3.1, 3.3, 3.4, start of 4): model, non-degeneracy lemma, limiting diffusion, quoted open question.
+- https://arxiv.org/abs/0910.5808 (abstract, Theorem 1): equidistant spectrum under the random phase property.
+- https://arxiv.org/abs/math-ph/0405018 (abstract, opening of Section 1): perturbative bound for the strip.
+- https://arxiv.org/abs/cond-mat/9612179 (abstract, localization-length passages located by search): the formula in question.
+- https://arxiv.org/abs/cond-mat/0303171 (abstract): exact few-chain localization lengths.
+- https://arxiv.org/abs/cond-mat/0703340 (abstract): channel-averaged mean free path.
+- https://export.arxiv.org/abs/2611.34455 (abstract page, read through a summary): exact spectrum in the unitary class.
+- https://github.com/JD-AI-Research-Labs/physics-commons-pc90680/blob/1c2ce874f8d399d8e099ea831a5a34cffc33715c/proof.md (Sections 1 to 4 and 7, in part): large-N reflection equation for unequal channels, its long-length limit, the resetting jump law, the Drude constant at fixed length before large N. Posted as issue #5951.
+- https://github.com/Schuture/physics-commons-solutions/blob/e08bf5ae1f54ff55231afc13064c11cae700a7df/PC-90680-conductance/PROOF.md (Sections 2 to 6): the same reflection closure with error bounds for both classes, at fixed length. Posted as issue #6324.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/5963 (issue text): beta = 2 conductance variance at fixed hopping.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/4104 (passages found by search): correction of the perturbative strip formula, with an unknown stationary average.
+- https://github.com/tttinc-create/lyapunov_dmpk (bottom_exponent.md, Sections 0, 1 and 8): smallest exponent for isotropic noise with a coherent drift, flag formula.
+- https://arxiv.org/abs/2611.34455 (PDF text, passages found by search): equivalent channels, anisotropic channels named as an application.
+- https://arxiv.org/abs/0910.5808 (Section 6): exponent formula on isotropic frames under the random phase property.
+- https://arxiv.org/abs/cond-mat/9603097 (abstract and passages): insulating regime with channel-dependent mean free paths.
+- https://arxiv.org/abs/cond-mat/0405125 (abstract and passages): perturbative formula for the smallest exponent.
+- https://arxiv.org/abs/cond-mat/0303171 (abstract): weak-disorder lengths for up to three chains.
+- https://zenodo.org/records/25156700 (abstract page, read through a summary): lower bound c/W for Gaussian potentials.
+- https://arxiv.org/abs/1204.0823 (Lemma 7 with equations 31 to 35, reread): (ND) is a statement about the indices.
+- https://github.com/JD-AI-Research-Labs/physics-commons-pc90680/blob/1c2ce874f8d399d8e099ea831a5a34cffc33715c/proof.md (Sections 1 to 4 and 7, reread): exact scope of the closest earlier result.
+- Fresh web searches on 2026-12-24: the exact claim, personal pages and Zenodo, and the general theorem on exponents of Brownian motion on U(N,N) with a variance profile. No earlier proof was found in the result lists.
+- https://arxiv.org/abs/0802.2909 (Section 1 with Theorem 2, Corollary 1 and Remarks 5 to 10, Section 5.1 with Proposition 8): perturbative invariant measures for random Lie group actions, the phase-averaged second order operator, equidistant spectrum for a wire with identical channels. Cited as the method precedent for the weak-disorder limit.
