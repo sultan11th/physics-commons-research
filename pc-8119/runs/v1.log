@@ -1,0 +1,53 @@
+python 3.12.9 numpy 2.3.4 sympy 1.14.0
+   [ok] Einstein tensor is diagonal
+   [ok] G^r_r = -g[(1-chi^2)+chi'^2/beta]/r^4
+   [ok] G^t_t = -g[(1-chi^2)-chi'^2/beta]/r^4
+   [ok] G^theta_theta = G^phi_phi = +g[(1-chi^2)-chi'^2/beta]/r^4
+   [ok] expanded chi equation
+   [ok] density of G^mu_nu nabla_mu X^nu is a divergence, for arbitrary alpha, beta, X
+   [ok] negative control: wrong sign of chi'^2 in G^r_r is rejected
+CLAIM 1: PASS  Einstein tensor of the reduced system and the divergence identity (exact)
+
+   [ok] g=0.0001 h=0.3: u<=1+C0 r, F/(r F_pred)=0.999977, sup|F'|/g=2.78, |integral|/integral|.| for E_r, E_rho, C_r: 3e-06 3e-06 6e-07
+   [ok] g=0.1 h=0.05: u<=1+C0 r, F/(r F_pred)=0.999890, sup|F'|/g=18.09, |integral|/integral|.| for E_r, E_rho, C_r: 2e-06 3e-06 5e-07
+   [ok] g=0.1 h=1: u<=1+C0 r, F/(r F_pred)=0.999989, sup|F'|/g=0.84, |integral|/integral|.| for E_r, E_rho, C_r: 3e-06 3e-06 8e-07
+   [ok] g=0.5 h=0.5: u<=1+C0 r, F/(r F_pred)=0.999982, sup|F'|/g=1.78, |integral|/integral|.| for E_r, E_rho, C_r: 3e-06 3e-06 7e-07
+   [ok] g=2 h=1: u<=1+C0 r, F/(r F_pred)=0.999987, sup|F'|/g=0.94, |integral|/integral|.| for E_r, E_rho, C_r: 3e-06 3e-06 9e-07
+CLAIM 2: PASS  negative bare mass: integrable, flux tends to 0, integral 0 (proof in proof.md, tests on solutions)
+
+   [ok] g=0.0001: sup beta=1.0000, lower bound on u holds, F(1e-2,1e-4,1e-6) = -0.000197393 -0.000200102 -0.000200221
+   [ok] g=0.02: sup beta=1.0055, lower bound on u holds, F(1e-2,1e-4,1e-6) = -0.0410938 -0.0453684 -0.0495811
+   [BAD] g=0.1: sup beta=1.0284, lower bound on u holds, F(1e-2,1e-4,1e-6) = -0.241531 -0.360548 -0.535839
+   [BAD] g=0.3: sup beta=1.0955, lower bound on u holds, F(1e-2,1e-4,1e-6) = -1.09641 -3.04087 -8.42278
+   [BAD] g=0.6: sup beta=1.2406, lower bound on u holds, F(1e-2,1e-4,1e-6) = -4.4996 -29.9708 -198.876
+CLAIM 3: FAIL  zero bare mass, beta bounded, any g>0: V>=c>0, exp(alpha) and |flux| unbounded (proof in proof.md, tests here)
+
+   [ok] exact: 1/k > 1/2 and (1/k)(1-1/k) >= 1/7 for k = 1.209
+   [ok] exact: contraction factors 0.9358, 0.9225 < 1
+   [ok] negative control: the same bound does not close at g = 0.15
+   [ok] exact: b=1+d^2, x=(1+d^2)/(1+d), g=d(1+d)^2/(1+d^2)^2 solves the limit equations
+   [ok] exact: g is increasing in d on (0,1), so d is unique there
+   [ok] negative control: b=1+d is rejected
+   [ok] Amorim's h=0 constants give |1/beta-1| <= 0.00486 and g < 1/7
+   [ok] g=0.0001: delta=0.00009998 b=1.00000001, errors at r=1e-6 below 9.7e-07
+   [ok] g=0.00019: delta=0.00018993 b=1.00000004, errors at r=1e-6 below 1.0e-06
+   [ok] g=0.02: delta=0.01926539 b=1.00037116, errors at r=1e-6 below 9.0e-06
+   [BAD] g=0.07: delta=0.06249301 b=1.00390538, errors at r=1e-6 below 3.7e-05
+   [BAD] g=0.14286: delta=0.11756532 b=1.01382160, errors at r=1e-6 below 1.0e-04
+CLAIM 4: FAIL  zero bare mass, g<=1/7, beta<=2 near 0: convergence with closed-form limits
+
+   [ok] exact: limit of r exp(-alpha) H_r is delta^3/b > 0
+   [ok] exact: limit of rho exp(-alpha) H_rho is delta[delta^2+(sqrt b-1)(2-delta)]/b^(3/2) > 0
+   [ok] E_r, mean of X^s at center not 0: integral = -flux to 1e-05, flux exponent 0.08602, predicted 0.08604
+   [ok] E_r, zero mean but nonzero: integral over r>1e-6 is 1e-06 of scale, integral of |.| grows per decade by factor 1.2188
+   [ok] E_r, X^s=0 at center: integral 2e-06 of scale, |.| increments shrink by 0.1219 per decade
+   [ok] C_r, nonzero at center: flux 3e-06, integral 2e-06 of scale, |.| increments grow by 1.2170 per decade
+   [ok] C_r, zero at center: integral 2e-06 of scale, |.| increments shrink by 0.1219 per decade
+   [ok] E_rho, mean of X^s at center not 0: integral = -flux to 1e-05, flux exponent 0.08972, predicted 0.08974
+   [ok] E_rho, zero mean but nonzero: integral over r>1e-6 is 1e-06 of scale, integral of |.| grows per decade by factor 1.2292
+   [ok] E_rho, X^s=0 at center: integral 2e-06 of scale, |.| increments shrink by 0.1219 per decade
+   [ok] C_rho, nonzero at center: flux 3e-06, integral 2e-06 of scale, |.| increments grow by 1.2284 per decade
+   [ok] C_rho, zero at center: integral 2e-06 of scale, |.| increments shrink by 0.1219 per decade
+CLAIM 5: PASS  zero bare mass: exact class of test fields for excision and Cartesian smoothness
+
+FAILED: [3, 4]
