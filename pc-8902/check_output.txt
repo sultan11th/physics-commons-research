@@ -1,0 +1,7 @@
+CLAIM 1: PASS  formulas, determinant identity and interval enclosures. 1827 enclosure tests, 0 misses. entropy formula error 8.4e-16. determinant identity error 1.7e-47
+CLAIM 2: PASS  off-axis inequality on R>=R*, K(S)>=Delta0/eta (interval cover). 3139780 boxes, 0 left, region empty for x<1e-4: True, 88 s
+CLAIM 3: PASS  boundary inequality at R=R* (interval cover). 486434 boxes, 0 left, region empty for x<1e-4: True, 20 s
+CLAIM 4: PASS  on-axis tangent certificate (interval cover). 12942 boxes, 0 left, 38 s
+CLAIM 5: PASS  the ends eta<=0.002 and eta>=4. 14 inequalities, all in interval arithmetic
+CLAIM 6: PASS  theorem against direct optimisation, slice constants, negative controls. p_j=0.10819225 p_g=0.12145073. optimised ensembles exceed the formula by at most -1.3e-12. value attained within 5.8e-16. controls: value*0.99 beaten at 17 of 20 points, cover with a wrong region leaves 11651 boxes (right region 0). linear programming over grid ensembles with any number of states, 96 averages at 8 p in the strip: largest ratio to the formula 1.000000000, smallest at the centre 1.000000000. 17 s
+total 163 s, all requested claims pass
