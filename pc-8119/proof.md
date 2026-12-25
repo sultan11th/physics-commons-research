@@ -264,24 +264,30 @@ The flux is F_s(eps) int int (v.omega + O(s)) dt domega. The mean of v.omega ove
 **Negative bare mass.** Theorem 1.1 of arXiv:1901.00813 gives sufficient conditions for the weak identity in isotropic coordinates with rho_0 > 0. The estimates of arXiv:2508.06270 bring the case M_bare < 0 within its scope.
 So this half is a corollary of published results. Theorem A adds a direct proof without smallness of g, several test classes, and the exact leading flux.
 
-**Zero bare mass.** The closest earlier statements are in arXiv:2508.06270 and in Example 4.1 of arXiv:1901.00813.
+**Zero bare mass.** The closest earlier results are in Amorim's thesis, in arXiv:2508.06270 and in Example 4.1 of arXiv:1901.00813.
 
-- The blow-up of e^alpha at zero bare mass is known. Estimate (4.19) of arXiv:2508.06270 reads, at h = 0 and in our units,
-  |e^alpha - 1| <= g C_1 (e + e/(2r))^d ln(e + e/(2r)) e^(-2r), where its proof (near (4.156)) gives d = g W_4^2/4. The comments after Theorem 4.1 there say that this error term
-  "blows up at r=0 at the slow rate of r^{-delta} ln(e+e/r), reflecting the fact that e^alpha diverges at r=0 in the zero-bare-mass case", and that beta(0) is approximately 1 while e^(alpha(0)) is infinite
-  (formulas transcribed to plain text).
-- These are an upper bound for the rate and an approximate value of beta(0). No lower bound for the rate is written out there. One follows quickly from the same paper. With its constants for h = 0 and g < 2*10^-4,
-  (4.104) gives V >= e^(-r)(1 - 0.1115 (1+2r)^(1/2)), so alpha(r) >= 0.78 g ln(1/r) - const, and (4.103) gives liminf (1-chi)/r^2 > 0.25, so r^2 G^r_r <= -0.5 g near r = 0.
-- Example 4.1 of arXiv:1901.00813 tests a conical center (rho_0 = 0) by the limit of eps^2 G^r_r e^(alpha+beta) in its notation, for a perfect fluid, where the limit is 0 and the identity holds. With the two bounds just stated the same
-  quantity tends to minus infinity for Amorim's solutions. So for his explicit range of g, the bare failure at zero bare mass is a short consequence of published estimates and a published criterion. We did not find this consequence stated in any public source.
+- É. Amorim, Two Problems in Mathematical Physics, PhD thesis, Rutgers University, 2021, https://doi.org/10.7282/t3-czsg-4t42, Section 1.5. It uses the units Q = kappa = c = 1 and the variables psi = e^alpha, zeta = beta, w = chi, epsilon = g
+  (its (1.1.8), and the system (1.1.13) is (1) to (3) here). For 0 <= epsilon < 1/60 its Theorem 1.5.1 gives a one-parameter family of solutions near r = 0, on the unstable manifold of a critical point (X, Y, Z, 0). There zeta -> X, w'/r -> Y and (w-1)/r^2 -> Z = Y/2
+  (zeta has a finite positive limit, so m(r) -> 0 and the bare mass is zero), with
 
-**What is new here for zero bare mass.**
+      X = (1 - epsilon Y^2)/(1 + epsilon Y),   epsilon^2 Y^4 + epsilon Y^3 + Y + 1 = 0      (its (1.5.22)),
 
-- The answer to the question, stated and proved.
-- The exact exponent delta(g) in e^alpha = r^(-delta+o(1)), from both sides. Compare delta < g with the published upper exponent g W_4^2/4, which is 1.5625 g for W_4 = 2.50. (W_4 >= 2 in that proof, so the published exponent is never below g.)
-- The exact limits, in particular beta -> 1 + delta^2, and those of chi'/r, (1-chi)/r^2 and r^2 G^mu_nu.
-- Proofs that do not treat the solution as a small perturbation of the g = 0 solution. Theorem B holds for every g > 0 if beta is bounded near the center, for both radial coordinates, and Theorem C for g <= 1/7 if beta <= 2 there.
+  and r^(epsilon Y^2) psi has a finite positive limit C (its (1.5.2) and (1.5.172)). Put Y = -(1+delta^2)/(1+delta) = -x and epsilon = g(delta) = delta/x^2. Then epsilon Y^2 = delta, epsilon Y = -delta/x = -delta(1+delta)/(1+delta^2),
+  the quartic becomes delta^2 + delta Y + Y + 1 = 1 + delta^2 + (1+delta) Y = 0, and X = 1 + delta^2 = b (checked exactly by `verify.py`, claim 4). So the exponent and the limits of beta, chi'/r and (1-chi)/r^2 in Theorem C are the ones of the thesis.
+- For the solutions of the thesis the divergence of the flux follows directly from this and from (4) and (6): F(r) = -g e^alpha [(1-chi^2) + chi'^2/beta]/r^2, so r^delta F(r) -> -C delta(2+delta)/(1+delta^2) < 0, because g x = delta(1+delta)/b and g x^2/b = delta/b.
+  This is sharper than the form r^(-delta+o(1)) of Theorem C. The thesis does not discuss the weak identity for this spacetime. Its introduction names this as a next step.
+- arXiv:2508.06270. The comments after Theorem 4.1 say that e^alpha "diverges at r=0 in the zero-bare-mass case", that beta(0) is approximately 1 and that e^(alpha(0)) is infinite (formulas transcribed to plain text).
+- Example 4.1 of arXiv:1901.00813 tests a conical center (rho_0 = 0) by the limit of eps^2 G^r_r e^(alpha+beta) in its notation, for a perfect fluid, where the limit is 0 and the identity holds. For the solutions of the thesis the same quantity tends to minus infinity.
+  So for them the bare failure at zero bare mass is a short consequence of published asymptotics and a published criterion. We did not find this consequence stated in any public source.
+
+**What Theorems B and C add for zero bare mass.**
+
+- The explicit answer to the question on the weak identity.
 - The exact classes of test fields for which the pairing is integrable and for which the flux tends to 0.
+- Convergence to the limits above for every solution with g <= 1/7 and beta <= 2 near the center. The thesis proves them for the solutions that it builds by power series on the unstable manifold, for g < 1/60.
+- Theorem B: failure for every g > 0 if beta is bounded near the center, for both radial coordinates.
+
+The exponent delta(g) and the limits themselves are not new.
 
 **Other related work.**
 

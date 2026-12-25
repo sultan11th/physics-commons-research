@@ -15,7 +15,7 @@ and the integral over {r > eps} do tend to 0, but in general only as a condition
 1. Exact Einstein tensor of the reduced system, and the pairing density is a divergence (symbolic check).
 2. Negative bare mass, every g > 0: integrable pairing, vanishing flux, zero integral (Theorem A).
 3. Zero bare mass, every g > 0, beta bounded near the center: exp(alpha) and the flux are unbounded, so the identity fails, in the area radius and in the isotropic radius (Theorem B).
-4. Zero bare mass, g <= 1/7, beta <= 2 near the center (this contains Amorim's family): all fields converge to closed-form limits, with beta -> 1 + delta^2 (Theorem C, first part).
+4. Zero bare mass, g <= 1/7, beta <= 2 near the center (this contains Amorim's family): every solution converges to the closed-form limits, with beta -> 1 + delta^2 (Theorem C, first part). For the solutions built in Amorim's thesis these limits were known.
 5. Zero bare mass: the exact classes of test fields listed above, in the area radius r and in the isotropic radius rho (Theorem C, second part).
 
 Claims 2 to 5 are proved in `proof.md`. The algebra and the constants of the proof are checked exactly in `verify.py`. The same program solves the field equations numerically by a method that does not use the predicted limits,
@@ -34,20 +34,23 @@ Negative bare mass is a corollary of Theorem 1.1 of arXiv:1901.00813 with the es
 
 Zero bare mass. The closest earlier results are:
 
-- Amorim, arXiv:2508.06270. The divergence of exp(alpha) at zero bare mass is already stated there. Estimate (4.19) bounds |exp(alpha) - 1| by a multiple of r^(-d) times a logarithm near the center, with d = g W_4^2/4 (1.5625 g for his W_4 = 2.50).
-  Two comments after Theorem 4.1 say that exp(alpha) diverges at r = 0 in this case and that beta(0) is approximately 1.
+- É. Amorim, Two Problems in Mathematical Physics, PhD thesis, Rutgers University, 2021, https://doi.org/10.7282/t3-czsg-4t42, Section 1.5. For the zero bare mass solutions built there (0 < g < 1/60) it already gives the exact exponent of exp(alpha) and the limits of beta, chi'/r and (1-chi)/r^2 at the center:
+  equation (1.5.22) together with (1.5.2) and (1.5.172). In its notation g is epsilon, and Y = -(1+delta^2)/(1+delta) gives epsilon Y^2 = delta and X = 1 + delta^2, the formulas used here.
+  It even shows that r^delta exp(alpha) has a finite positive limit. For these solutions the divergence of the tube flux follows directly from these asymptotics and the flux formula (6) of `proof.md`.
+  The thesis does not discuss the weak identity for this spacetime. It names this as a next step.
+- Amorim, arXiv:2508.06270. The comments after Theorem 4.1 say that exp(alpha) diverges at r = 0 at zero bare mass and that beta(0) is approximately 1.
 - Example 4.1 of arXiv:1901.00813, a boundary criterion for a conical center, used there for a perfect fluid, where the identity holds.
 
-For Amorim's explicit range of g, a lower bound for the divergence follows quickly from his (4.103) and (4.104), and the criterion then gives the failure of the identity. This consequence was not found stated in any public source.
 Section 8 of `proof.md` gives the comparison in detail.
 
-New here for zero bare mass:
+What the results here add for zero bare mass:
 
-- the answer to the question, stated and proved,
-- the exact exponent delta(g), with bounds from both sides. It satisfies delta < g, while the published upper exponent is g W_4^2/4 = 1.5625 g,
-- the exact limits at the center, for example beta -> 1 + delta^2,
-- proofs without a perturbation argument (claim 3 for every g > 0, claim 4 for g <= 1/7, under the stated bounds on beta),
-- the exact classes of test fields.
+- the explicit answer to the question on the weak identity,
+- the exact classes of test fields (claim 5),
+- convergence to the known limits for every solution with g <= 1/7 and beta <= 2 near the center, not only for the solutions built in the thesis (claim 4),
+- failure of the identity for every g > 0 if beta is bounded near the center (claim 3).
+
+The exponent delta(g) and the limits themselves are not new.
 
 ## What stays open
 

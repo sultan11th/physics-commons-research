@@ -47,3 +47,8 @@
 - Weak Bianchi identity with Bopp-Podolsky in 2026 preprints, Zenodo records and github.io pages.
 - Divergence-free tensor at a conical singularity with a flux through a shrinking tube.
 None of them showed a public statement of the zero bare mass result.
+
+# Opened after the review of the posted issue (2026-12-25)
+
+- É. Amorim, Two Problems in Mathematical Physics, PhD thesis, Rutgers University, 2021, https://doi.org/10.7282/t3-czsg-4t42. Section 1.1 (variables (1.1.8), units, system (1.1.13), Theorem 1.1.4), Section 1.5 (Theorem 1.5.1 with (1.5.2), critical point (1.5.22), exponent and limit (1.5.168) to (1.5.172)).
+  Pointed out by the reviewer. The searches listed above had not found it. It already gives the exponent and the limits at the center for the zero bare mass solutions built there.

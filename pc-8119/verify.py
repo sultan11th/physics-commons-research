@@ -224,10 +224,10 @@ def claim4():
     ok.append(sub(sp.simplify(1/(1+d)-(1-G*x+G*u*x)) != 0, "negative control: b=1+d is rejected"))
     # Amorim's h=0 constants: g0=2e-4, w1=24.3, so |1/beta-1| <= g w1 <= 1/2
     ok.append(sub(Fr(2, 10000)*Fr(243, 10) < Fr(1, 2) and Fr(2, 10000) < g1, "Amorim's h=0 constants give |1/beta-1| <= 0.00486 and g < 1/7"))
-    # comparison with published estimates at h=0: w2=4950, w3=2230 in (4.103), (4.104), W4=2.50 in (4.101)
-    g0 = Fr(2, 10000); lowV = 1-g0*2230/4; lowD = Fr(1, 2)-g0*4950/4
-    ok.append(sub(lowV == Fr(8885, 10000) and lowV**2 > Fr(78, 100) and lowD > Fr(1, 4) and Fr(5, 2)**2/4 == Fr(25, 16),
-                  "Amorim's constants: liminf V >= 0.8885, V^2 > 0.78, liminf D > 0.25, his upper exponent is 1.5625 g"))
+    # Amorim's thesis (2021), (1.5.22): X = (1-eps Y^2)/(1+eps Y), eps^2 Y^4 + eps Y^3 + Y + 1 = 0, exponent eps Y^2. Same values with eps = g, Y = -x
+    thesis = lambda Y: (sp.simplify(G**2*Y**4+G*Y**3+Y+1) == 0, sp.simplify((1-G*Y**2)/(1+G*Y)-b) == 0, sp.simplify(G*Y**2-d) == 0)
+    ok.append(sub(all(thesis(-x)) and sp.simplify(G*(x+x**2/b)-d*(2+d)/b) == 0, "exact: these are the critical point and the exponent in (1.5.22), (1.5.172) of Amorim's thesis"))
+    ok.append(sub(not any(thesis(-x/(1+d))), "negative control: another Y is rejected"))
     for g in (1e-4, 1.9e-4, 0.02, 0.07, 1/7):
         S = solve(g, 0.0); dl = delta_of(g); b0 = 1+dl**2; x0 = b0/(1+dl); r0 = 1e-6
         e = [abs(at(S, S.V, r0)-x0), abs(2*at(S, S.D, r0)-x0), abs(at(S, S.be, r0)-b0), abs(g*at(S, S.V, r0)**2/dl-1),

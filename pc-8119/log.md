@@ -33,3 +33,6 @@
   - The statement that nothing stays open is now tied to the wording of the problem entry. The posing article again returned HTTP 503.
   - The sixth point (one half is a corollary of a published theorem) was already stated and needed no change.
   - Public issue search: no issue on this problem.
+- 2026-12-25T12:52:43Z Revision after the review of the posted issue. The reviewer pointed to Amorim's PhD thesis (Rutgers, 2021), Section 1.5. It was opened and checked. It already gives the exponent delta(g) and the limits of beta, chi'/r and (1-chi)/r^2 at the center for the
+  zero bare mass solutions built there. README.md and proof.md (Section 8) no longer list them as new, say what the theorems add, and say that for these solutions the divergence of the tube flux follows directly. The comparison with the exponent 1.5625 g was removed.
+  verify.py checks exactly that the formulas of the thesis and of Theorem C agree (claim 4). No theorem and no proof was changed.
