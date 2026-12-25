@@ -1,0 +1,9 @@
+solutions C5 97 all conditions hold: True
+solutions C5+(0, 1) 129 all conditions hold: True
+solutions C5+(0, 1)+(0, 1, 2) 65 all conditions hold: True
+certificate W5 97 cases, sum identity equals 1: True  support sizes {19: 50, 20: 30, 12: 10, 11: 6, 31: 1}
+certificate BW3 129 cases, sum identity equals 1: True  support sizes {18: 12, 15: 10, 41: 2, 17: 4, 40: 2, 14: 4, 19: 6, 13: 48, 29: 2, 7: 9, 33: 2, 39: 2, 43: 2, 12: 12, 16: 4, 11: 4, 22: 2, 20: 2}
+certificate W7 65 cases, sum identity equals 1: True  support sizes {7: 7, 4: 32, 36: 2, 3: 16, 13: 8}
+fan Gram matrices from the 97 solutions: 57  numerical enumeration: 57  equal sets: True  rounding error 6.9e-15
+number of solutions per Gram matrix (value: how often): {2: 40, 1: 17}
+ALL PASS

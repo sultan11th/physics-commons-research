@@ -1,0 +1,2 @@
+six sites : 97 parents, 5820 runs, 3635 converged, 129 different W found, stored list has 129 , equal sets for every parent: True
+seven sites : 129 parents, 7740 runs, 1980 converged, 65 different W found, stored list has 65 , equal sets for every parent: True

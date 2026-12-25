@@ -1,0 +1,5 @@
+n=5 all circle: True
+circle graphs closed under local complementation: True
+n=6: non-circle graphs are the class of W5: True 132
+n=7: BW3 class minimal (no W5 minor): True  non-circle = W5-minor or BW3: True 15960 143052
+n=8: labelled local class of W7 has 3156 graphs, all one-vertex deletions are circle graphs: True

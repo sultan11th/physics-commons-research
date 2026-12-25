@@ -1,0 +1,7 @@
+CLAIM 1: PASS  Fock space dictionary True, one-qubit operators True, local equivalence to W5, BW3, W7 True
+CLAIM 2: PASS  C5: trace identities True, 64 cases solved completely, 97 solutions, all over Q(i), all verified, pairwise gauge-inequivalent True
+CLAIM 3: PASS  W5 excluded. last site: linear system inconsistent in 97 of 97 cases
+CLAIM 4: PASS  BW3 excluded. 129 pairwise gauge-inequivalent solutions on 6 sites, last site: linear system inconsistent in 129 of 129 cases
+CLAIM 5: PASS  W7 excluded. 129 pairwise gauge-inequivalent solutions on 6 sites, 65 pairwise gauge-inequivalent solutions on 7 sites, last site: linear system inconsistent in 65 of 65 cases
+CONTROL negative (changed entry, changed edge must fail): PASS
+CONTROL positive (C5 plus a site joined to 0,1,2 is a circle graph, linear system must be consistent): PASS
