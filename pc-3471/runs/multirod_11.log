@@ -1,0 +1,6 @@
+rods 4 horizon 2 axis vectors {2: (2, 1)} static starts 17 admissible rotating points 972 sign violations 0 smallest (1+|k|)*signed w 0.0859
+rods 5 horizon 2 axis vectors {2: (1, 1), 3: (2, 1)} static starts 9 admissible rotating points 501 sign violations 0 smallest (1+|k|)*signed w 0.0808
+rods 5 horizon 3 axis vectors {1: (1, 1), 3: (2, 1)} static starts 11 admissible rotating points 602 sign violations 0 smallest (1+|k|)*signed w 0.0996
+rods 6 horizon 4 axis vectors {1: (1, 2), 2: (1, 1), 4: (3, 1)} static starts 2 admissible rotating points 107 sign violations 0 smallest (1+|k|)*signed w 0.493
+rods 5 horizon 2 axis vectors {2: (0, 1), 3: (1, -1)} static starts 10 admissible rotating points 491 sign violations 0 smallest (1+|k|)*signed w 0.145
+rods 5 horizon 4 axis vectors {1: (1, 2), 2: (1, 1)} static starts 9 admissible rotating points 505 sign violations 0 smallest (1+|k|)*signed w 0.145

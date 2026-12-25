@@ -1,0 +1,63 @@
+   [1] rescaled basis agrees with the basis of the problem entry (exact, sqrt2 kept as an algebraic number)         ok
+   [1] defect Y has exactly the seven coefficients (12)k^2,k,1  (13)k,1  (23)k,1                                    ok
+   [1] coefficient (12)k^2 = -16 E1 and (13)k = 8 E2                                                                ok
+   [1] Delta*E34 = B0 d E3 + (A-B0 T) E4                                                                            ok
+   [1] coefficient (12)k = -16 E34 modulo E1                                                                        ok
+   [1] certificate: 8E3-beta+T*gam = c*E2 + c'*E34 (after eliminating a)                                            ok
+   [1] certificate: 8E4-gam+sig*beta = c*E2 + c'*E34 (after eliminating a)                                          ok
+   [1] certificate: S010-2chat*beta = c*E2 + c'*E34 (after eliminating a)                                           ok
+   [1] certificate: S120+h*gam+sig*beta = c*E2 + c'*E34 (after eliminating a)                                       ok
+   [1] certificate: 8bE4+(d+nq)B0 beta = c*E2 + c'*E34 (after eliminating a)                                        ok
+   [1] certificate: 8bdE3-(d+nq)(A-B0T)beta = c*E2 + c'*E34 (after eliminating a)                                   ok
+   [1] negative control: the first certificate fails when beta is dropped                                           ok
+   [1] residue of w_3 at z_2 equals Delta/(2 h d) for all parameters                                                ok
+   [1] numerator of w_4 at z_3 minus 4bqu is divisible by d+nq (used on the exceptional branch, any b)              ok
+   [1] k^2 coefficients of w_i*prod: -1/2, (u^2-v^2)/4, (n^2-1)/2, 1/2                                              ok
+   [1] (F_1)_11 = 1 + 1/k + O(1/k^2) (mass coefficient m=1)                                                         ok
+   [1] Delta at n=0, b=0 equals (1-ua)^2 (Delta=0 is impossible, proof of Theorem 1(b))                             ok
+   [1] comparison: the two lower-gauge equations of rod D are -8E3=0 and -8E4=0, those of rod H are not multiples of any E_i ok
+   [2] 36 exact static points (n=0..5): equations, symmetry, residue signs and whole-rod signs                      ok
+   [2] lens, all parameters: the residues of F_1 and F_4 at the three endpoints have rank one (54 minors vanish)    ok
+   [2] negative control: at k=1, which is not an endpoint, none of the 9 minors of F_1 vanishes                     ok
+   [2] lens: (F_1)_11 and (F_1)_13 have no pole at z_3, and (F_1)_13, (F_1)_31, (F_4)_12, (F_4)_21 are O(1/k^2) (rule (6) and its mirror) ok
+   [2] lens: (F_4)_11 = 1 - 1/k + O(1/k^2), so with claim 1 the mass terms in rule (7) and its mirror are exact     ok
+   [2] lens: res w_2 * res (F_1)_11 at z_2 equals 1/4 plus a term linear in F_1-F_1^T (tau_c = -1/H)                ok
+   [2] lens: res w_2 * res (F_4)_11 at z_1 equals 1/4 plus a term linear in F_4-F_4^T (mirror)                      ok
+   [2] exact static points: H = 2res w_2 at z_2 and H_- = -2res w_2 at z_1 lie in (0,1/2], as rule (7) requires (max 1/2, 1/2) ok
+   [2] 340 rotating symmetric points, (rods,horizon) in [(4, 2), (5, 2), (5, 3), (5, 4), (6, 4)], no sign violation (float test, smallest scaled w 0.26) ok
+   [2] identities of the proof hold at these points (largest error 3.3e-09)                                         ok
+   [2] negative control: without the residue conditions the sign test does fail (18 cases)                          ok
+   [3] chart: E1=E2=E3=E4=0, d+nq=0, u(u-np)=1, h+pA=0, h=1-ua-vb, Delta=n^2 nu d identically                       ok
+   [3] 2res w_1: z1 -(1-Q)(Bw+WL)/(Q w L), z3 -B(Wd+w)/(WdL), L=h+d                                                 ok
+   [3] 2res w_4: z1 -(Bw+WL)/(wL), z2 1/w, z3 B/L (sum 1)                                                           ok
+   [3] 2res w_3 at z2 = n^2/w; sums of 2res are -1, (u^2-v^2)/2, n^2-1, 1                                           ok
+   [3] L rod: derivative at 0 of 2 w_1 prod(k-z_j) equals h+(1-Q-B)+d                                               ok
+   [3] 2res w_2 at z3 = -(Wd+w) J/(2 B n^2 W d L) with J as in the proof                                            ok
+   [3] slack at e=0 is w+nu w^2 and at e=1/2 is w(1+2 nu w)/2                                                       ok
+   [3] exact random branch points with six correct residues {3: 12, -3: 12, 4: 12, 5: 12, -7: 12, 12: 12}: equations hold, whole rods have the right sign, F_1 not symmetric ok
+   [4] 2res w_2 at z2 = -Phi/(2 e^3 n^2 W nu d)                                                                     ok
+   [4] d e = w(1-2e) - D y                                                                                          ok
+   [4] Phi/w = se - y(1-2e-U) + D^2 y - U e(1-e) + w[s(2-2e-D) - U(2-2e+e^2)], U=Dy/w                               ok
+   [4] lower bound: with y=y_max, Phi/w^2 = (2-e-D)(s-U)+U^2 e/(D(1-e)) + U e^2(1-e)/(1-2e) * (nonnegative slack)   ok
+   [4] 4(1-e)^3 - 27 e^2 (1-2e) = (2-5e)^2 (1+2e)                                                                   ok
+   [4] beta = -8 D^2 W^3 w th/(B^2 n u^3), th = w t(t-De) + De(1-e)[t(1-w)+we], t=1-e-U                             ok
+   [4] u=39/40, e=2/5, D=1/(100 n^2) is admissible for every n^2=9+m, m>=0 (all coefficients of one sign): True     ok
+   [4] negative control: the same family at n^2=4 violates the sign of w_2 at z2                                    ok
+   [4] float scan of 6 million points at n^2=1, 4, 6.7: Phi>0 everywhere (hits 0)                                   ok
+   [5] n=3: lengths, four equations, six residues, whole-rod signs exact, and F_1 != F_1^T                          ok
+       (a,b,u,v,d,p,q) = (19487/20000, -13/10000, 39/40, -2479/4680, 34937/1600000, -79/4680, -34937/4800000)
+       h = 71021/1440000, residues ['-0.5114', '-0.007012', '0.02418', '91.14', '-1.032', '0.002969']
+   [5] comparison: at this point E1=...=E4=0, but the two lower-gauge equations of the horizon rod fail             ok
+   [5] n=-3: lengths, four equations, six residues, whole-rod signs exact, and F_1 != F_1^T                         ok
+   [5] n=4: lengths, four equations, six residues, whole-rod signs exact, and F_1 != F_1^T                          ok
+   [5] n=5: lengths, four equations, six residues, whole-rod signs exact, and F_1 != F_1^T                          ok
+   [5] n=50: lengths, four equations, six residues, whole-rod signs exact, and F_1 != F_1^T                         ok
+   [5] the public n=3 point of J. Brofos: equations, six residues, F_1 != F_1^T, and it also has the full signature ok
+   [5] |n|<=2: 300 admissible solutions of the four equations found by a float search, asymmetric ones: 0           ok
+   [5] the same solutions: largest |2res w_2| at z_1 and z_2 is 0.499999916, at most 1/2 as rule (7) requires (float test) ok
+CLAIM 1: PASS  four equations versus symmetry: exact identities
+CLAIM 2: PASS  whole-rod signs when F_1 is symmetric (one horizon, any rod list)
+CLAIM 3: PASS  whole-rod signs on the exceptional branch
+CLAIM 4: PASS  exceptional branch: admissible points iff |n| >= 3, never symmetric
+CLAIM 5: PASS  part (i) true for |n|<=2, false for every |n|>=3 even with the full signature conditions
+time 16 s
