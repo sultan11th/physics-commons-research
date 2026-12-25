@@ -1,0 +1,27 @@
+b, V threshold in eta (None if V<=0 up to the pair boundary), pair boundary, eta tested relative to threshold (offset 2e-5), grid slack, refined slack and state
+sign changes of max_rho V on the pair boundary (states along n_2, this inequality only): b = 0.427604 and 0.469772
+0.05 None 0.729554 below 6.11e-06 -0.00e+00 r=0.136 ang=210.0
+0.15 None 0.709798 below 1.48e-05 -0.00e+00 r=0.389 ang=210.0
+0.25 None 0.671391 below 5.03e-05 -0.00e+00 r=0.597 ang=210.0
+0.35 None 0.616255 below 2.48e-06 -0.00e+00 r=0.751 ang=210.0
+0.4 None 0.583138 below 2.02e-08 -0.00e+00 r=0.808 ang=210.0
+0.42 None 0.568951 below 7.31e-05 -0.00e+00 r=0.828 ang=210.0
+0.4275 None 0.563499 below 2.26e-06 -0.00e+00 r=0.835 ang=210.0
+0.475 None 0.525 below -0.00e+00 -0.00e+00 r=0.560 ang=217.5
+0.5 None 0.5 below -0.00e+00 -0.00e+00 r=0.560 ang=217.5
+0.6 None 0.4 below -0.00e+00 -0.00e+00 r=0.560 ang=217.5
+0.8 None 0.2 below -0.00e+00 -0.00e+00 r=0.560 ang=217.5
+0.43 0.561563 0.561666 below 8.91e-06 6.28e-06 r=0.627 ang=240.0
+0.43 0.561563 0.561666 above -4.57e-06 -7.85e-06 r=0.627 ang=240.0
+0.44 0.553765 0.554256 below 2.66e-05 6.28e-06 r=0.637 ang=240.0
+0.44 0.553765 0.554256 above 1.40e-05 -7.85e-06 r=0.637 ang=240.0
+0.45 0.545914 0.546724 below 6.12e-05 6.27e-06 r=0.647 ang=240.0
+0.45 0.545914 0.546724 above 4.86e-05 -7.84e-06 r=0.647 ang=240.0
+0.46 0.538008 0.539071 below 7.56e-05 6.26e-06 r=0.657 ang=240.0
+0.46 0.538008 0.539071 above 6.31e-05 -7.83e-06 r=0.657 ang=240.0
+0.4641 0.53475 0.5359 below 5.67e-05 6.26e-06 r=0.661 ang=240.0
+0.4641 0.53475 0.5359 above 4.42e-05 -7.83e-06 r=0.661 ang=240.0
+0.466 0.533237 0.534 below 4.90e-05 6.26e-06 r=0.663 ang=240.0
+0.466 0.533237 0.534 above 3.65e-05 -7.83e-06 r=0.663 ang=240.0
+0.468 0.531643 0.532 below 4.15e-05 6.26e-06 r=0.665 ang=240.0
+0.468 0.531643 0.532 above 2.90e-05 -7.82e-06 r=0.665 ang=240.0
