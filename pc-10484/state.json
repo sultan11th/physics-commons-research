@@ -1,0 +1,2 @@
+{"description": "psi = (1/sqrt(12)) * sum of sign * |a,b,c,d>, basis labels 0,1,2", "norm_squared_of_integer_tensor": 12,
+ "entries": {"0101": 1, "0202": 1, "1010": 1, "1212": 1, "2020": 1, "2121": 1, "0110": -1, "0220": -1, "1001": -1, "1221": -1, "2002": -1, "2112": -1}}

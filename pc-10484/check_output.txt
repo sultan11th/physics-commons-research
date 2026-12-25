@@ -1,0 +1,39 @@
+CLAIM 1: PASS  G(psi) = 11/12 > 8/9, and every unit state within Euclidean distance 0.044 of psi also has G > 8/9
+    [ok] state.json is d_ac d_bd - d_ad d_bc, 12 entries of size 1, squared norm 12
+    [ok] epsilon contraction: sum_k e_kab e_kcd equals the tensor (gives Binet-Cauchy and Lagrange)
+    [ok] form = (a x b).(c x d), Lagrange identity and bound by the norms (200 exact random instances)
+    [ok] |0,1,0,1> attains 1/12, so G = 11/12 > 8/9
+    [ok] 1/3 - 1/sqrt(12) > 0.044 (exact: (1/3 - 0.044)^2 > 1/12)
+    [ok] reference state: all three two-party marginals are I/9, so each squared overlap is at most <ab|I/9|ab> = 1/9, and |0000> attains 1/9. So its G is 8/9
+    [ok] negative control: the counterexample state itself is not absolutely maximally entangled
+    [ok] floating maximiser: state 0.083333333 (1/12), reference 0.111111111 (1/9)
+CLAIM 2: PASS  exact G for e^{it} d_ac d_bd - e^{-it} d_ad d_bc, all d >= 2. For d = 3 it exceeds 8/9 exactly when |t| < 45 degrees
+    [ok] |W|^2 and (s1 s2)^2 formulas for W = x a b^T - y b a^T (150 exact instances, d = 2..5)
+    [ok] perfect square: m^2 - 2m(1-pC) + (1-p)^2 = (p-(m-1))^2 at m = 2/(1+C)
+    [ok] C < 0: at M = 2(1-C) the same quadratic factors as (1-p)(1-p-4C(1-C)) >= 0
+    [ok] norms: |X|^2 = |Y|^2 = d^2 and <X,Y> = d for d = 2..7
+    [ok] floating maximiser agrees with the formula, d = 2,3,4 and 8 angles (largest error 3.9e-16)
+    [ok] d = 3: overlap is 1/(12c(2-c)), c = cos^2 t, equal to 1/9 exactly at c = 1/2
+    [ok] negative control: t = 50 degrees, d = 3 does not beat 1/9
+    [ok] d = 2, t = 30 degrees is locally equivalent to the Higuchi-Sudbery state or its conjugate, overlap 2/9
+CLAIM 3: PASS  among all states x d_ac d_bd - y d_ad d_bc the largest G is 1-1/(2d(d-1)) for d >= 3 and 7/9 for d = 2
+    [ok] C >= 0: derivative of (1+C)(d-C) is d-1-2C (>= 0 on [0,1] for d >= 3), value 2(d-1) at C = 1
+    [ok] d = 2: (1+C)(2-C) = 9/4 - (C-1/2)^2, so the least overlap is 1/(2*9/4) = 2/9
+    [ok] C < 0: (1-C)/(d(d-C)) - 1/d^2 = -C(d-1)/(d^2(d-C)) >= 0
+    [ok] 60 random invariant states: least overlap d=2 0.22504 (>= 2/9), d=3 0.08443 (>= 1/12)
+    [ok] negative control: for d = 2 the t = 0 state is not optimal (1/4 > 2/9)
+CLAIM 4: PASS  psi has the largest G among states antisymmetric in parties (1,2) and in (3,4), unique up to local unitaries
+    [ok] epsilon_k have squared norm 2 and are orthogonal (exact integers)
+    [ok] overlap = s_max(M)^2/4 for 12 random M (error 3.1e-16), least 0.14385 >= 1/12
+CLAIM 5: PASS  psi is a strict local maximum of G modulo local unitaries (uses exact computer ranks, no radius is computed)
+    [ok] maximiser family: unit vectors, T = 1, S = cos 2B (200 exact instances)
+    [ok] sheared test vectors: T = 1, S = x - 2i tau t^2 + 2 tau^2 mu delta (a.c)^2, squared norms 1+tau^2 t^2 (200 exact instances)
+    [ok] rank of maximisers at B = 45 degrees with their B-derivatives is at least 136 (found 136)
+    [ok] negative control: without the derivatives the rank is only 127
+    [ok] local-unitary tangent space has rank 25 (25), with iS 26 (26 = 162 - 136)
+    [ok] iS is orthogonal to the tangent space (exact integers)
+    [ok] tangent space and iS vanish on the maximisers (exact, 40 instances)
+    [ok] |S|^2 = 24, <T,S> = 0
+    [ok] 60 random nearby states, half of them along the flat direction: overlap - 1/12 >= 2.63e-07 > 0
+time 21 s
+ALL CLAIMS PASS
