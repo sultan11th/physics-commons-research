@@ -1,0 +1,12 @@
+n=2 w=1 firstentry+integrable=2 flip-invariant=1 softdims: 2 | soft only=0 soft+flip=0
+n=2 w=2 firstentry+integrable=5 flip-invariant=3 softdims: 4 | soft only=1 soft+flip=1
+  path word t01.t23... outside soft span: yes
+n=3 w=1 firstentry+integrable=5 flip-invariant=3 softdims: 5 5 | soft only=0 soft+flip=0
+n=3 w=2 firstentry+integrable=23 flip-invariant=13 softdims: 21 21 | soft only=0 soft+flip=0
+n=3 w=3 firstentry+integrable=102 flip-invariant=54 softdims: 83 83 | soft only=1 soft+flip=1
+  path word t01.t23... outside soft span: yes
+n=4 w=1 firstentry+integrable=9 flip-invariant=5 softdims: 9 9 9 | soft only=0 soft+flip=0
+n=4 w=2 firstentry+integrable=65 flip-invariant=35 softdims: 62 61 62 | soft only=0 soft+flip=0
+n=4 w=3 firstentry+integrable=430 flip-invariant=220 softdims: 385 370 385 | soft only=0 soft+flip=0
+n=4 w=4 firstentry+integrable=2736 flip-invariant=1385 softdims: 2278 2131 2278 | soft only=1 soft+flip=1
+  path word t01.t23... outside soft span: yes

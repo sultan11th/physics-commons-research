@@ -1,0 +1,22 @@
+# Log
+- 2026-12-25 07:39 UTC. Started. Read the problem entry. No earlier solution in the public issue search.
+- 2026-12-25 07:43 UTC. Linear algebra for n = 2, 3, 4 finished. It reproduces the published dimensions. Soft limits without the flip already give dimension 1.
+- 2026-12-25 07:44 UTC. Reduction to the path word coded. All relations hold for n = 2, 3 (exhaustive). Uniform random samples for n = 4 to 6 were nearly all zero, so they carry little weight.
+- 2026-12-25 07:45 UTC. Samples near the support for n = 4 to 7 finished. No violations.
+- 2026-12-25 07:46 UTC. Dead end. A closed recursion with only one type of term failed integrability at n = 3 and 4.
+- 2026-12-25 07:49 UTC. Corrected recursion (delete two neighbouring points, tensor a cross-ratio) passes all conditions exactly for n = 2 to 5. The n = 6 run hit the time limit.
+- 2026-12-25 07:49 UTC. First analysis finished. Upper bound argued for all n. Integrability of the explicit element for all n still has to be written.
+- 2026-12-25 07:59 UTC. Prior-work search finished. No public all-n proof of the upper bound was found. Existence of the physical element is already public. Public issue search: 0 issues.
+- 2026-12-25 08:07 UTC. The upper-bound proof was derived again line by line, with the constant letter treated by a substitution. No gap found.
+- 2026-12-25 08:07 UTC. Integrability of the explicit element proved for all n (two local identities, reduced to eight Arnold relations).
+- 2026-12-25 08:07 UTC. Checker finished. All five claims pass, negative controls fail as they must. Longer runs: certificates for all 614656 words at n = 4, dimensions for n = 4.
+- 2026-12-25 08:07 UTC. Fresh searches (six web searches, including personal pages, Zenodo and the general theorem): no all-n proof found. arXiv:2605.06542 was read in version 2 of 6 December 2026, its uniqueness step still assumes its recursion. Public issue search: 0 issues.
+- 2026-12-25 08:07 UTC. Proof, README and result file written.
+- 2026-12-25 08:24 UTC. Revision after a referee report (no fatal problem, six minor points).
+- 2026-12-25 08:24 UTC. Point 1: README, proof and result file now say plainly that existence was already public and is not claimed as new.
+- 2026-12-25 08:24 UTC. Point 2: checks extended. F_6 (1025536 words) passes all conditions exactly. The files state that the claim for all n rests on the written proof.
+- 2026-12-25 08:24 UTC. Point 3: a sentence on the empty word and weight 0 was added to Section 2 of the proof.
+- 2026-12-25 08:24 UTC. Point 4: sign-by-sign match with the recursion (4.2) of arXiv:2605.06542 done for all n (Proposition 5) and checked by program for n = 2 to 5. The physical symbol is (-1)^(n-1) F_n.
+- 2026-12-25 08:24 UTC. Point 5: a new program for the linear algebra on words covers n = 4 inside the checker (2736, 1385, 1, and 1 without reversal). Its first version used too few sample points and missed some integrability conditions (60 of 71 at n = 3). This was found from the count of integrable pairs, corrected, and the number of conditions is now asserted. The new program also gives n = 5: 94229, 47246, 1, and 1 without reversal.
+- 2026-12-25 08:24 UTC. Point 6: title of arXiv:2609.05606 added.
+- 2026-12-25 08:24 UTC. Checker rerun, all five claims pass. One more web search found no all-n proof. Public issue search: 0 issues.

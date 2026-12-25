@@ -1,0 +1,12 @@
+   n=2: 5 letters, 6 independent conditions on pairs, 19 integrable pairs
+   n=2 weight 1: (i)+(ii) 2, (i)-(iii) 1, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 2   [0 s]
+   n=2 weight 2: (i)+(ii) 5, (i)-(iii) 3, (i)+(ii)+(iv) 1, (i)-(iv) 1, without the limit Y_1 -> 0: 5   [0 s]
+   n=3: 14 letters, 71 independent conditions on pairs, 125 integrable pairs
+   n=3 weight 1: (i)+(ii) 5, (i)-(iii) 3, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [0 s]
+   n=3 weight 2: (i)+(ii) 23, (i)-(iii) 13, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 2   [0 s]
+   n=3 weight 3: (i)+(ii) 102, (i)-(iii) 54, (i)+(ii)+(iv) 1, (i)-(iv) 1, without the limit Y_1 -> 0: 19   [0 s]
+   n=4: 27 letters, 295 independent conditions on pairs, 434 integrable pairs
+   n=4 weight 1: (i)+(ii) 9, (i)-(iii) 5, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [1 s]
+   n=4 weight 2: (i)+(ii) 65, (i)-(iii) 35, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [1 s]
+   n=4 weight 3: (i)+(ii) 430, (i)-(iii) 220, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 2   [1 s]
+   n=4 weight 4: (i)+(ii) 2736, (i)-(iii) 1385, (i)+(ii)+(iv) 1, (i)-(iv) 1, without the limit Y_1 -> 0: 53   [1 s]

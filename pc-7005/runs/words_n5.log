@@ -1,0 +1,6 @@
+   n=5: 44 letters, 826 independent conditions on pairs, 1110 integrable pairs
+   n=5 weight 1: (i)+(ii) 14, (i)-(iii) 8, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [11 s]
+   n=5 weight 2: (i)+(ii) 145, (i)-(iii) 77, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [11 s]
+   n=5 weight 3: (i)+(ii) 1325, (i)-(iii) 675, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 0   [11 s]
+   n=5 weight 4: (i)+(ii) 11366, (i)-(iii) 5727, (i)+(ii)+(iv) 0, (i)-(iv) 0, without the limit Y_1 -> 0: 2   [12 s]
+   n=5 weight 5: (i)+(ii) 94229, (i)-(iii) 47246, (i)+(ii)+(iv) 1, (i)-(iv) 1, without the limit Y_1 -> 0: 127   [40 s]
