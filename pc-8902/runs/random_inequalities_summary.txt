@@ -1,0 +1,6 @@
+seed 1 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1432 (1067736 points), boundary 0.0432 (1772598 points)
+seed 2 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1402 (1066409 points), boundary 0.0440 (1735370 points)
+seed 3 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1387 (1261181 points), boundary 0.0422 (1897577 points)
+seed 4 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1546 (1030003 points), boundary 0.0435 (1806241 points)
+seed 5 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1234 (868337 points), boundary 0.0442 (1615064 points)
+seed 6 minimum of (relative slack)/(alpha(1-w)): off-axis 0.1319 (1072737 points), boundary 0.0414 (1926346 points)
