@@ -1,0 +1,49 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 1 tests: unscaled ellipse sqrt(1+eps cos 2 psi), rotation numbers near 1/2
+   [ok] p/q in ['7/16', '11/26', '17/40', '27/64']: lower bound of the theorem with constant 1 ratios 1.698e+7 6.301e+10 5.214e+17 3.492e+28
+   [ok] p/q in ['9/20', '13/28', '19/42', '29/64']: lower bound of the theorem with constant 1 ratios 1.909e+11 3.086e+20 1.273e+27 5.436e+42
+   [ok] ratio at 29/64 is above 1e20 with M=1 5.436e+42
+   [ok] 11/26: recursion from the definition agrees with the closed form 3.401e-105
+   [ok] threshold 8 cos^2(pi rho) = 1 lies in (0.3849, 0.3850) 
+CLAIM 2 tests: corrected bound C1 omega^2 (|eps|/r)^chi
+   (D_k is the exact l1 norm of h_k + h_k'', which is at most the D_k of the proof. r is the first admissible
+    value in a search with steps of factor 0.9, not the largest admissible value.)
+   [ok] cos 3 psi, p=1: explicit r=0.0002697, C1=0.7462, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0003928 (allowed 0.025)
+   [ok] cos 3 psi, p=2: explicit r=0.0001161, C1=0.745, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0002432 (allowed 0.025)
+   [ok] random, n=2, p=1: explicit r=0.003381, C1=0.7467, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0005183 (allowed 0.025)
+   [ok] random, n=2, p=2: explicit r=0.001797, C1=0.7455, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0003172 (allowed 0.025)
+   [ok] omega/|exp(i l omega)-1| <= pi p/2 for q < 80, all p, all l 
+CLAIM 3 tests: ellipse family sqrt(1+16 eps cos 2 psi), p=1
+   [ok] eps=0.005: ratio sup|E|/|eps|^(q/2) grows q=16:5.184e+6 q=24:7.787e+10 q=32:1.752e+15 q=40:4.945e+19 q=48:1.619e+24 q=56:5.887e+28 q=64:2.311e+33 q=72:9.627e+37
+   [ok] eps=0.005: q^4 sup|E| / (2|eps|/cos^2(pi/q))^(q/2) stays above 1 min 9.729e+8
+   [ok] eps=-0.001: ratio sup|E|/|eps|^(q/2) grows q=16:5.161e+6 q=24:7.794e+10 q=32:1.745e+15 q=40:4.919e+19 q=48:1.609e+24 q=56:5.844e+28 q=64:2.293e+33 q=72:9.547e+37
+   [ok] eps=-0.001: q^4 sup|E| / (2|eps|/cos^2(pi/q))^(q/2) stays above 1 min 9.686e+8
+   [ok] q=16: recursion from the definition agrees with the closed form sup 1.986e-12, relative difference 5.675e-120
+   [ok] q=24: recursion from the definition agrees with the closed form sup 1.898e-17, relative difference 0.0
+   [ok] q=32: recursion from the definition agrees with the closed form sup 2.666e-22, relative difference 4.228e-110
+   [ok] mode inequality of the proof, q up to 1000 
+   [ok] same family with n=3, eps=0.005, q=24,48,72: ratio grows 1.662e+6 5.327e+14 4.861e+23
+   [ok] negative control: M=1, p=1 shows no violation 0.001187 9.458e-5 2.03e-5
+   [ok] q=15 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 4.329e+5
+   [ok] q=17 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 4.811e+6
+   [ok] q=20 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 5.941e+8
+CLAIM 4 tests: typical families, every degree n
+   [ok] W(t*) >= 4 at the corners and centre of the box |w| <= 1/40 min 5.59
+   [ok] n=1 q=6: E affine in c_chi with slope eps^chi W errors 1.376e-116 3.488e-117
+   [ok] n=2 q=12: E affine in c_chi with slope eps^chi W errors 2.752e-116 5.688e-117
+   [ok] n=3 q=12: E affine in c_chi with slope eps^chi W errors 3.522e-121 7.006e-122
+   [ok] n=2 random sample, M=3, q=(12, 20, 28): sup|E|/eps^(q/n) exceeds 4 M^(q/n)/q^2 9.289e+4 8.011e+8 1.479e+14
+   [ok] n=3 random sample, M=3, q=(12, 24, 36): sup|E|/eps^(q/n) exceeds 4 M^(q/n)/q^2 5265.0 5.791e+6 1.884e+13
+CLAIM 5 tests: exact identities
+   [ok] E = int R sin and delta Y identity, random data 2.254e-131 9.017e-131
+   [ok] exact ellipse lift has zero residual 6.819e-130
+   [ok] negative control: nome changed by 0.1 percent gives a residual 1.61e-5
+   [ok] Q/(Q1 a) = 1 + beta a^2 + ..., beta = (1+3c+c^2)/(4(1+c)^2) 
+   [ok] linear part in divergence form 5.635e-132
+   [ok] S_12 = R(psi) sin(theta)/2 2.818e-132
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 1: PASS  the unscaled ellipse violates the bound for p/q near 1/2, no constant is uniform in p (Theorem 2 ii, iii) [5 checks]
+CLAIM 2: PASS  the corrected bound C1 omega^2 (|eps|/r)^chi holds for every family at fixed p (Theorem 3) [5 checks]
+CLAIM 3: PASS  ellipses sqrt(1+M eps cos 2 psi), M > 8, p = 1, violate the bound at every small eps (Theorem 2 i) [13 checks]
+CLAIM 4: PASS  typical families of every degree n violate the bound (Theorem 1) [6 checks]
+CLAIM 5: PASS  the exact identities behind the three theorems [6 checks]

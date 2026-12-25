@@ -1,0 +1,14 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 5 tests: exact identities
+   [ok] E = int R sin and delta Y identity, random data 2.254e-131 9.017e-131
+   [ok] exact ellipse lift has zero residual 6.819e-130
+   [ok] negative control: nome changed by 0.1 percent gives a residual 1.61e-5
+   [ok] Q/(Q1 a) = 1 + beta a^2 + ..., beta = (1+3c+c^2)/(4(1+c)^2) 
+   [ok] linear part in divergence form 5.635e-132
+   [ok] S_12 = R(psi) sin(theta)/2 2.818e-132
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 5: PASS  the exact identities behind the three theorems [6 checks]
+
+real	0m5.635s
+user	0m5.589s
+sys	0m0.043s

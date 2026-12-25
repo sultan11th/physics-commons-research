@@ -1,0 +1,14 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 4 tests: typical families, every degree n
+   [ok] W(t*) >= 4 at the corners and centre of the box |w| <= 1/40 min 5.59
+   [ok] n=1 q=6: E affine in c_chi with slope eps^chi W errors 1.376e-116 3.488e-117
+   [ok] n=2 q=12: E affine in c_chi with slope eps^chi W errors 2.752e-116 5.688e-117
+   [ok] n=3 q=12: E affine in c_chi with slope eps^chi W errors 3.522e-121 7.006e-122
+   [ok] n=2 random sample, M=3, q=(12, 20, 28): sup|E|/eps^(q/n) exceeds 4 M^(q/n)/q^2 9.289e+4 8.011e+8 1.479e+14
+   [ok] n=3 random sample, M=3, q=(12, 24, 36): sup|E|/eps^(q/n) exceeds 4 M^(q/n)/q^2 5265.0 5.791e+6 1.884e+13
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 4: PASS  typical families of every degree n violate the bound (Theorem 1) [6 checks]
+
+real	0m14.739s
+user	0m14.692s
+sys	0m0.035s
