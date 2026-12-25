@@ -1,0 +1,7 @@
+CLAIM 2: PASS  Lemmas 2, 3 and Props 1, 2: 60 operator families (3 with m=n=3), min slack of the lemmas -3e-12, min normalised (variance sum - bound) on adversarial states 0.184  [3s]
+CLAIM 3: PASS  Prop 2 exact inequalities hold, proved lower bound 0.0002 for the margin (rounded down), smallest value on a coarse grid 0.0032 (not the true minimum), control threshold 0.215 gives -0.0512 < 0  [3s]
+CLAIM 4: PASS  Prop 3: thresholds N0 confirmed, base case m=16 exact, sampled m=n up to 199, control (3,40) not covered  [3s]
+CLAIM 5: PASS  152 pairs, 798249 extreme spectra, largest ratio 0.9980 at (3,4) (must be < 1). 124 pairs use floats with margin 1e-6, their top 20 rays agree with fractions within 3e-16, closest 6399/6416 at (8,10)  [29s]
+CLAIM 6: PASS  Lemma 5 and ray lists (200 linear programs), Lemma 4 on random families (min 0.878), controls: isotropic states (m=3,4,5) violate at p=1/(m+1)+0.01 and not at p=1/(m+1)-0.01, spectrum (5,1^8) and the polytope G2+G4 for (4,4) are rejected  [30s]
+CLAIM 1: PASS  (conjunction of the other claims, not a separate test) Theorem: every absolutely PPT state on C^m x C^n, m,n>=3, satisfies the CMC. Follows from proof.md with the inputs of claims 3, 4 and 5  [30s]
+ALL PASS
