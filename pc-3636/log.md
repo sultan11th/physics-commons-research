@@ -1,0 +1,21 @@
+- Fri Dec 25 07:46:57 UTC 2026: read entry and source paper 2405.15848 sec 7.2 and 9. Lax operator known only as a series. Start series probe.
+- Fri Dec 25 07:47:49 UTC 2026: 260-order series at z=3 mod p. Every Lax entry is algebraic over Q(u), degree 4. Next: genus.
+- Fri Dec 25 07:49:11 UTC 2026: plane quartic in (u, entry PPNP->PPPP) at z=2,3 exact by CRT. Squarefree disc deg 11 plus infinity gives genus 3. Now gauge checks.
+- Fri Dec 25 07:49:27 UTC 2026: the 9-operator ansatz (154) solved uniquely. k=2 coefficients at z=3 equal eq (155) exactly. L=5 transfer matrix ratios look rational in u. Testing L=6,7,8 and paper gauge.
+- Fri Dec 25 07:50:08 UTC 2026: in the paper normalization all entries are quadratic over Q(u) (330-order series, z=3). Discriminant degree 4 suggests elliptic. Now general z.
+- Fri Dec 25 07:50:29 UTC 2026: D(u,z) reconstructed from 80 z values. Quartic, squarefree for generic z, so genus 1. Degenerates exactly at the two known critical points. Now all nine entries.
+- Fri Dec 25 07:51:01 UTC 2026: closed forms A+B*sqrt(D) reconstructed for all nine entries (fit only, no proof yet). Now independent tests.
+- Fri Dec 25 07:52:16 UTC 2026: closed form passes all tests. Fresh series through order 40 at four unused z, k=2 equals (155) symbolically, transfer matrices commute to 1e-15 at L=5,6,8,9, invertible intertwiner at one numerical point. Commutation for all L is not proved yet. Three web searches found no earlier closed form. Decision: attempt.
+- Fri Dec 25 13:01:04 UTC 2026: prior-work search. No public closed form found. Closest earlier model is the composite ABF model of arXiv:1110.0719. Numerical test: the r=5 ABF chain with alternating half-period shift has the full double golden spectrum at L=6 and 8 (mismatch below 2e-7, z fitted). No proof of the operator map yet. Verdict: partly known.
+- Fri Dec 25 13:02:13 UTC 2026: the GLL relation for the five-site G has a one-dimensional solution space at random exact points. This gives the route to all lengths.
+- Fri Dec 25 13:07:49 UTC 2026: dead end. The product X_2(s)X_3(x)X_2(x-s) of ABF operators has the right Hamiltonian, but its transfer matrices do not commute. The order of the factors was wrong for this staircase.
+- Fri Dec 25 13:09:49 UTC 2026: X_2(x-s)X_3(x)X_2(s) with s=pi/2 commutes for odd and even lengths. An explicit gauge turns it into the closed form (residual 1e-30). Explicit G found and proved from Yang-Baxter.
+- Fri Dec 25 13:14:55 UTC 2026: exact dictionary on a curve with a point of order 10. z^2=2d-1. Symbolic identity over Q(d).
+- Fri Dec 25 13:19:25 UTC 2026: public issue search, 0 issues on this problem. First full version of the checker.
+- Fri Dec 25 13:22:40 UTC 2026: three fresh web searches (exact claim, general theorem, personal pages and Zenodo). No closed form found.
+- Fri Dec 25 13:27:31 UTC 2026: independent dense test at 8 couplings, including both critical ones, worst commutator 1.5e-15. Proof written.
+- Fri Dec 25 13:30:04 UTC 2026: checker passes all six claims (45 s). One more web search and two more preprints checked. Public issue search again: 0 issues. Deliverables final.
+- Fri Dec 25 13:44:19 UTC 2026: revision started after a report with six text points. No error was reported in the proof or the checker.
+- Fri Dec 25 13:45:57 UTC 2026: looked for the auxiliary notebook of arXiv:2405.15848 on the arXiv abstract page and on two journal pages. It is not listed there. The paper mentions it only for the operators of two other sections. So for orders 3 to 10 the agreement still rests on uniqueness, and no numbers were compared.
+- Fri Dec 25 13:49:09 UTC 2026: checker extended and rerun, exit 0, all six claims pass in 44 s. New in claim 5: explicit trigonometric parametrizations at the two critical couplings. New in claim 6: ranges of z^2 for real and imaginary nome and for the three half-period shifts. One more web search found no closed form.
+- Fri Dec 25 13:49:33 UTC 2026: text revised. The operator G is now credited to eq. (21) of arXiv:1110.0719. The range of the real-nome picture is stated. The degeneration at the critical couplings is worded precisely. An unused remark on a modular curve was removed. The four log entries of this day that had approximate times (now 13:02:13, 13:07:49, 13:09:49 and 13:14:55) carry the clock times of the session record.

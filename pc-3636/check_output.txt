@@ -1,0 +1,27 @@
+  regular, linear term h, trivial entries linear, k=2 equals the published coefficients: True
+  gcd of 9x9 minors (6 sites) has only the factors ['z', 'z + 1', 'z - 1'] -> unique for every z except 0, 1, -1: True
+  [Q2,t] vanishes exactly through u^10 at z=3, 5/7, -11/4: True | control with one coefficient of u^7 changed fails first at order [7]
+CLAIM 1: PASS  closed form is regular, has linear term h, matches the published k=2 data and is the unique solution of the ansatz (orders through u^10 checked)  (2s)
+  [t(u),t(v)]=0 exactly mod 2^61-1 at random (u,v,z), 4 to 9 sites: True | control with one wrong entry does not commute: True
+CLAIM 2: PASS  transfer matrices commute (exact tests, the proof for all lengths rests on claims 3 and 4)  (2s)
+  constant in the Yang-Baxter proof vanishes for free k: True | Yang-Baxter, inversion, antiperiodicity, GLL: largest residual 3.36e-39 | controls (wrong G, shift not a half period) fail
+  closed form: dimension of the solution space for the five-site G at random exact points: [1, 1, 1, 1, 1] | perturbed control: 0
+CLAIM 3: PASS  Yang-Baxter, inversion and the five-site intertwiner G  (3s)
+  P has exact order 10 and the net values W_1..W_9 vanish only at bad d: True | bad values of d: ['2*d - 1', '4*d**2 - 2*d - 1', 'd', 'd - 1', 'd**2 - 3*d + 1'] | z^2 = 2d-1: True | S^2 = D(U): True (17s)
+  g Lc B_2 - B_3 X_2(x-s) X_3(x) X_2(s) = 0 as an identity over Q(d)(X)[Y], failing entries: [] | control (one entry shifted by 1) fails at ['PNPN<PNPN'] (43s)
+CLAIM 4: PASS  closed form equals the gauge-transformed product of elliptic ABF operators, identity over Q(z^2)  (43s)
+  D(0)=1 and disc_u D = 256(z^2+1)^5(z^4-4z^2-1)(z^4+z^2-1)^2/(z^4(z^2-1)^7): True
+  degree and finite double roots: 2 0
+  degree and finite double roots: 4 1
+  z^2=phi^3 (double root at u=infinity) and z^2=1/phi (finite double root), other two roots simple: True
+  trigonometric parametrizations at z^2=phi^3 and z^2=1/phi: True | control (wrong offset fails): True
+  leading coefficient 4*(z**4 - 4*z**2 - 1)*(z**6 - 3*z**4 - z**2 + 1)/((z - 1)**3*(z + 1)**3)
+CLAIM 5: PASS  the spectral curve has genus 1 except at the listed couplings  (43s)
+  z^2 theta quotient (exact): True | u-u0 has the zeros 2(2P)+2(7P): True | u-u1 has two double zeros: True
+  theta formulas for z, u(x), s(x)=u'(x)/u'(0) and gauge invariants of t: largest residual 2.02e-23 | control (wrong sign of the root): 0.935
+  z^2 for real q, shift pi/2: 0.97057678 0.72519351 0.6270782 0.61814551
+  z^2 for imaginary q, shift pi/2: 0.13598971 0.50400371 0.60894433 0.61792246
+  z^2 for real q, shift pi(1+tau)/2: 1.0312632 1.6266156 3.0322882 4.0707194
+  z^2 for real q, shift pi tau/2: 4349.4751 24.229068 6.2778484 4.411316
+  each sample lies in its interval between 0, 1/phi, 1, phi^3, infinity, and the two quoted tau values: True
+CLAIM 6: PASS  explicit theta-function parametrization  (44s)
