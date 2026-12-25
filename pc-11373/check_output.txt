@@ -1,0 +1,22 @@
+enclosure self-test against 50 digits: True
+  N=32 finite volumes R=0.035922, limit formula 0.005956
+  N=128 finite volumes R=0.006099, limit formula 0.005956
+  N=512 finite volumes R=0.005958, limit formula 0.005956
+  limit formula at m0=1e-4, m1=30, beta=1e-5: 0.000400
+CLAIM 1: PASS  inf R = 0 over smooth Jordan domains of area 1/2  [proved in proof.md, floating-point test here]
+  explicit cell by its own separatrix: area/(2 pi) = 1.0000000, R = 0.033015, end angle q = 1.000000
+  area law along the flow, polynomial without symmetry: max error 2.7e-10
+CLAIM 2: PASS  gradient basins of polynomials: area 1/2 and inf R = 0  [proved in proof.md, floating-point test here]
+  polygon: 2595 vertices, simple True, singular points outside True
+  first and last edge perpendicular to the axes q=0 and q=1: True
+  strict inflow dU/dn<0 on all edges: True (7862 pieces)
+  certified R <= 0.036894, rho_* in [0.052211758453, 0.052211812589]
+  control 1 (disk): inflow True, bound 0.052709, certified below rho_*: False
+  control 2 (one vertex moved): inflow False
+CLAIM 3: PASS  explicit gradient cell of area 1/2 with R < 0.037 < rho_* = 0.05221...  [proved here by interval arithmetic, with Lemma 5]
+  g'(0) in [-0.8860446742, -0.8860446337]
+  difference quotient at mu=1e-6: -0.88459 (the error is O(sqrt mu)), g(0)=0.0522117855
+  near-disk wheel (m0,m1,beta)=(0.0005, 0.02, 0.01), N=256, finite volumes: R-rho_*=-0.00982, area distance to the disk <= 0.0588 of the cell area
+CLAIM 4: PASS  the disk is no local minimiser in area distance  [g'(0) < 0 proved here by interval arithmetic, the rest proved in proof.md]
+  300 random parameters, max of L(m0,m1,beta) - bound = -1.36e-05
+CLAIM 5: PASS  L(m0,m1,beta) <= 16/m1^4 + m0 + beta m1  [proved in proof.md, floating-point test here]
