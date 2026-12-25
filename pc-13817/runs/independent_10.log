@@ -1,0 +1,7 @@
+class 10 starts 262 real forms found 20 types {'ZZZZ': 6, 'XXXX': 9, 'IIII': 5} outside theorem 0
+   residual 9.14e-12  moved 4.55e-03  misfit to O(6)^4 orbit 9.911e-07
+   residual 2.27e-15  moved 4.98e-03  misfit to O(6)^4 orbit 7.943e-15
+   residual 2.33e-15  moved 5.13e-03  misfit to O(6)^4 orbit 6.949e-15
+   residual 9.91e-12  moved 5.02e-03  misfit to O(6)^4 orbit 1.043e-06
+   residual 9.59e-12  moved 3.93e-03  misfit to O(6)^4 orbit 1.011e-06
+   residual 2.12e-15  moved 4.12e-03  misfit to O(6)^4 orbit 6.196e-15

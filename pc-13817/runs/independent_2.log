@@ -1,0 +1,4 @@
+class 2 starts 150 real forms found 4 types {'IIII': 4} outside theorem 0
+   residual 9.31e-12  moved 4.30e-03  misfit to O(6)^4 orbit 1.011e-06
+   residual 9.48e-12  moved 4.16e-03  misfit to O(6)^4 orbit 1.019e-06
+   residual 9.21e-12  moved 4.40e-03  misfit to O(6)^4 orbit 1.004e-06

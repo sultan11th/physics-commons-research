@@ -1,0 +1,7 @@
+CLAIM 1: PASS  AME for all word phases, Pauli blocks, [118, 118] label supports of the stated kinds, exact-support real tensors reduce to E signs (F2 dim 20). Control: flipped sign rejected  [0s]
+CLAIM 2: PASS  solutions per face [{'id': 4, 'order>2': 32, 'involution': 12}, {'id': 4, 'order>2': 32, 'involution': 12}], involutions always have exactly one antisymmetric factor, word characters are signs times a uniform phase  [0s]
+CLAIM 3: PASS  certified maps give [8, 12] orbits of 2048 sign patterns per face, one representative in each, and carry both half patterns to signs. Control: altered phase rejected  [0s]
+CLAIM 4: PASS  ker L = orbit (60+81) + word phases (11) + 3 extra lines in classes 1,2,9,10,11,12. (real,imag) kernel dimensions [(60, 92), (60, 95), (62, 93)]  [3s]
+CLAIM 5: PASS  obstructions pairwise independent, and every symmetric stabilizer element reverses at least one of the three lines. Control: three lines together are not independent  [4s]
+CLAIM 6: PASS  16 or 48 symmetric stabilizer elements per class, all 704 real forms are real, direct kernel dimension as predicted ({1: {60: 16}, 2: {62: 16}, 3: {60: 16}, 4: {60: 16}, 5: {60: 16}, 6: {60: 16}, 7: {60: 16}, 8: {60: 16}, 9: {60: 16, 62: 32}, 10: {62: 32, 60: 16}, 11: {62: 48}, 12: {62: 48}, 13: {60: 48}, 14: {60: 48}, 15: {60: 48}, 16: {60: 48}, 17: {60: 48}, 18: {60: 48}, 19: {60: 48}, 20: {60: 48}}), 192 forms leave the support E  [38s]
+time 38 s
