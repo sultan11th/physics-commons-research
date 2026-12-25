@@ -1,0 +1,17 @@
+n=3: opposite transitions: max |mean D - eps_i| = 0.005, equal transitions: max |mean D| = 0.000, violating fraction 0.122..0.128, largest difference 2
+n=4: opposite transitions: max |mean D - eps_i| = 0.006, equal transitions: max |mean D| = 0.004, violating fraction 0.245..0.314, largest difference 3
+n=5: opposite transitions: max |mean D - eps_i| = 0.005, equal transitions: max |mean D| = 0.005, violating fraction 0.288..0.390, largest difference 3
+n=6: opposite transitions: max |mean D - eps_i| = 0.005, equal transitions: max |mean D| = 0.006, violating fraction 0.332..0.440, largest difference 3
+n=7: opposite transitions: max |mean D - eps_i| = 0.007, equal transitions: max |mean D| = 0.007, violating fraction 0.338..0.488, largest difference 3
+n=8: opposite transitions: max |mean D - eps_i| = 0.006, equal transitions: max |mean D| = 0.007, violating fraction 0.368..0.528, largest difference 3
+n=9: opposite transitions: max |mean D - eps_i| = 0.006, equal transitions: max |mean D| = 0.006, violating fraction 0.356..0.605, largest difference 3
+n=10: opposite transitions: max |mean D - eps_i| = 0.007, equal transitions: max |mean D| = 0.007, violating fraction 0.402..0.599, largest difference 3
+n=11: opposite transitions: max |mean D - eps_i| = 0.007, equal transitions: max |mean D| = 0.008, violating fraction 0.397..0.647, largest difference 3
+n=12: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.007, violating fraction 0.506..0.680, largest difference 3
+n=13: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.008, violating fraction 0.513..0.670, largest difference 3
+n=14: opposite transitions: max |mean D - eps_i| = 0.010, equal transitions: max |mean D| = 0.008, violating fraction 0.534..0.715, largest difference 3
+n=15: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.008, violating fraction 0.559..0.727, largest difference 3
+n=16: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.007, violating fraction 0.651..0.759, largest difference 3
+n=17: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.009, violating fraction 0.635..0.747, largest difference 3
+n=24: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.011, violating fraction 0.739..0.846, largest difference 3
+n=25: opposite transitions: max |mean D - eps_i| = 0.008, equal transitions: max |mean D| = 0.007, violating fraction 0.635..0.839, largest difference 3
