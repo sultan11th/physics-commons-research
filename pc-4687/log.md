@@ -1,0 +1,20 @@
+# Log
+- 2026-12-25 02:57 UTC: Opened the lecture notes that pose the question. Section 3.5 leaves the bound open. No earlier solution in the public issue search.
+- 2026-12-25 02:58 UTC: Simulated random polygons. Differences of 2 appear for triangles and 3 for n >= 4.
+- 2026-12-25 02:59 UTC: Regular polygons up to 101 sides reach 2 in samples. Random polygons up to 20 sides reach 2 or 3.
+- 2026-12-25 02:59 UTC: Exact rational check of a triangle counterexample, after fixing a crash for v parallel to a third strip. Far starts agree with true outer billiards counts.
+- 2026-12-25 02:59 UTC: Hill climbing reached 4 for n=9 in floating point.
+- 2026-12-25 03:00 UTC: The value 4 was not confirmed in exact arithmetic. Rational kites on the lines y odd reach 2 exactly.
+- 2026-12-25 03:00 UTC: Wrote the plan. The triangle case has a short complete proof.
+- 2026-12-25 07:59 UTC: Prior-work search done. No public answer to the unit bound found. A finite bound depending on the polygon is known (arXiv 1006.2782, Section 2.3, remark iii). No public issue names the problem.
+- 2026-12-25 07:59 UTC: Started the main session. Checked the definitions again in Sections 2.6, 3.3 and 3.5 of the notes. No public issue on the problem.
+- 2026-12-25 08:03 UTC: Derived the difference identity and the bound by the area of the difference body. It predicts the maxima 2, 3, 4, 4, ... and shows which shapes are extremal. A search near these shapes (15 processes) reached 3 for n = 4 and 4 for n = 5, 6, never more.
+- 2026-12-25 08:08 UTC: Built exact certificates for n = 3 to 12 (corner cuts from n = 6 on) and the checker.
+- 2026-12-25 08:09 UTC: Dead end: no far pentagon start with difference 4 and a comparison with outer billiards was found by random sampling. The translated start has counts near one million. Used a hexagon for the comparison.
+- 2026-12-25 08:10 UTC: The proof that every polygon violates the bound first missed the case of a cut parallel to the tile boundary. The jump of the identity covers this case too. The averages over far starts agree with the mean value lemma.
+- 2026-12-25 08:12 UTC: Wrote the proof. Repeated the public issue search and the web searches. Nothing new.
+- 2026-12-25 12:21 UTC: Started the revision after an independent report with six minor points and no fatal one. No public issue on the problem.
+- 2026-12-25 12:22 UTC: Point 1, the reading of the indices. Reproduced a quadrilateral example in which the bound 1 also fails two rounds apart, exactly and against outer billiards. Added the bound 7 and the value 0 for triangles for this reading. Regular polygons gave at most 1 for it in samples, a possible but unchecked reason for the reported experiments.
+- 2026-12-25 12:22 UTC: Points 2 to 4. Corrected the wording on the corner cuts (the stored ones are not small). Added the computation of the crossing order to Lemma 1. Explained the reference line in Lemma 6.
+- 2026-12-25 12:22 UTC: Points 5 and 6. Searched for the classical papers on quasi-rational polygons, found no accessible full text, and said so. Replaced the weak control by five wrong versions of the identity, all rejected.
+- 2026-12-25 12:22 UTC: Rebuilt the certificates (the 16 old entries are unchanged, one was added) and reran the checker. All claims pass.

@@ -1,0 +1,8 @@
+CLAIM 1: PASS  difference identity and the bounds exact on 1512 random (polygon, transition, start) triples, wrong versions rejected: constant term dropped 1074/1074, all k_i halved 1512/1512, one middle sign flipped 1512/1512, x_1 and x_(n+1) exchanged 1346/1346, k_0 replaced by 1 1365/1365
+CLAIM 2: PASS  triangle with difference 2 (upper bound 2: proof.md, tested in claim 1)
+CLAIM 3: PASS  quadrilateral with difference 3 (upper bound 3: proof.md, tested in claim 1)
+CLAIM 4: PASS  difference 4 for n = [5, 6, 7, 8, 9, 10, 11, 12] (all n >= 5 and the upper bound 4: proof.md)
+CLAIM 5: PASS  a start with difference at least 2 found exactly for 111 of 111 polygons (random n = 3..12, kites, near-regular, near-parallelograms) (404 starts used, proof in proof.md)
+CLAIM 6: PASS  far starts, counts equal those of the squared outer billiards map, first transition n=3: 30 and 32, n=3: 30 and 28, n=4: 81 and 84, n=4: 81 and 78, n=6: 29 and 33, n=6: 22 and 18
+SECOND READING: PASS  transition k against k+2n: exact quadrilateral example changes from 20 to 22, equal to outer billiards counts. Random tests: 0 for triangles, never above 7
+NEGATIVE CONTROLS: PASS  inner point gives difference 0, square rejected, altered certificate rejected
