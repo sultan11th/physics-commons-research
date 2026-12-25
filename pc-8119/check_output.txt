@@ -29,7 +29,8 @@ CLAIM 3: PASS  zero bare mass, beta bounded, any g>0: V>=c>0, exp(alpha) and |fl
    [ok] exact: g is increasing in d on (0,1), so d is unique there
    [ok] negative control: b=1+d is rejected
    [ok] Amorim's h=0 constants give |1/beta-1| <= 0.00486 and g < 1/7
-   [ok] Amorim's constants: liminf V >= 0.8885, V^2 > 0.78, liminf D > 0.25, his upper exponent is 1.5625 g
+   [ok] exact: these are the critical point and the exponent in (1.5.22), (1.5.172) of Amorim's thesis
+   [ok] negative control: another Y is rejected
    [ok] g=0.0001: delta=0.00009998 b=1.00000001, errors at r=1e-6 below 1.1e-06
    [ok] g=0.00019: delta=0.00018993 b=1.00000004, errors at r=1e-6 below 1.1e-06
    [ok] g=0.02: delta=0.01926539 b=1.00037116, errors at r=1e-6 below 7.9e-07
