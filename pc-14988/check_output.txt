@@ -1,0 +1,28 @@
+   20+exp z: 120 steps in {|f|>5} with | |f^n(z)| - 30 - 6 log(1+n) | <= 8: True, start 27.399, end 58.775
+   z exp z: 120 steps in {|f|>5} with | |f^n(z)| - 30 - 6 log(1+n) | <= 8: True, start 31.410, end 58.775
+   exp(2z)+20exp(z)+exp(-z), two tracts, critical point in the right one: 60 slow steps: True (largest deviation 3.06), all in the right tract: True
+   control: an orbit that visits the left tract once is as slow: True, and is recognised as leaving the right tract: True
+   control: the orbit of 30 under 20+exp z breaks the same bound after 1 step(s)
+CLAIM 1: PASS  illustration only: finite slow orbits in three explicit tracts. Theorem 1 is a statement on all tracts and rests on proof.md alone
+   300 random tracts omitting 1 and lam, 299 with winding at least 1/2, 27 with level curves crossing the circle, 1 empty
+   max A/(L+l*m) = 0.749, max m/(bound of Lemma 3) = 2.47e-02, max A/(C2 L) = 1.11e-03
+   max |f|/|lam| on the disc of radius 1/4: 2.137
+   control: spherical metric, z -> 50 z^5: A = 62.79, L + l*m = 1.69, inequality fails: True
+   control: 1-exp(kz) omits only 1, max|f|/2 on the small disc for k=10,40,160: 5.6e+00 1.1e+04 1.2e+17
+CLAIM 2: PASS  illustration: inequalities behind Theorem 2 hold on 300 random examples. The theorem is proved in proof.md
+   1000 values w with M(a)<|w|<m(s): each has exactly n preimages in the annulus, n = zeros inside
+   control: for |w| above M(s) or below m(a) the count n = 3 fails in 200 of 200 cases
+CLAIM 3: PASS  illustration: preimages counted as Lemma 5 predicts. The lemma is proved in proof.md
+   Phi = 200 t         smallest ratio 7.945 (the proof needs 4)
+   Phi = t^2           smallest ratio 8.000 (the proof needs 4)
+   Phi = 40 t^1.3      smallest ratio 8.000 (the proof needs 4)
+   Phi = 30 t log t    smallest ratio 8.000 (the proof needs 4)
+   Phi = max of lines  smallest ratio 8.000 (the proof needs 4)
+   control: a fixed Harnack loss 0.3 per step destroys the ordering: True
+CLAIM 4: PASS  illustration: recursion of Lemma 8 run for five growth functions. The lemma is proved in proof.md
+   density formula against 50 digit values, largest relative error 1.6e-15
+   inf of |w| rho(w) (1+|log|w||) on the sample 0.229867, 1/K = 0.228473, K rho(-1) - 1 = 6.7e-16
+   ratios to the four bounds of Lemma 1 (all must be <= 1): 0.218 0.189 0.112 0.156
+   control: the bound with K = 4.0 fails at w = -1: True
+CLAIM 5: PASS  illustration: density bounds of Lemma 1 sampled. The bound for rho is classical (Hempel, Jenkins), the rest is proved in proof.md
+ALL CHECKS PASS
