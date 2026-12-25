@@ -1,0 +1,7 @@
+verify.py main() with parallel evaluation returned 0
+T=7.105806: 6 elements, longest word 11, largest difference 4.5e-12, largest certified error bound 2.6e-09, outside bound + 1e-9: 0
+T=7.105806: 2 elements, longest word 14, largest difference 2.5e-11, largest certified error bound 1.5e-06, outside bound + 1e-9: 0
+T=3.552903: 87 elements, longest word 18, largest difference 3.2e-11, largest certified error bound 4.0e-09, outside bound + 1e-9: 0
+T=7.105806: 1532 elements, longest word 30, largest difference 6.7e-09, largest certified error bound 9.5e-06, outside bound + 1e-9: 0
+T=7.105806: 43 elements, longest word 18, largest difference 1.4e-09, largest certified error bound 2.6e-06, outside bound + 1e-9: 0
+T=1.776452: 87 elements, longest word 18, largest difference 6.5e-12, largest certified error bound 1.4e-10, outside bound + 1e-9: 0

@@ -1,0 +1,31 @@
+# Log (UTC)
+- 2026-12-25 03:25 Read the problem entry. No earlier issue names the problem.
+- 2026-12-25 03:26 Opened the posing paper. The bound is stated there as a conjecture. Searches found no proof.
+- 2026-12-25 03:28 Orbit integrated. The state returns at 3.553, the angles return modulo 2 pi at 7.106. Exact rings up to 27 sites give fidelity densities 0.00325 and 0.0056, far below the bounds 0.0393 and 0.157.
+- 2026-12-25 03:30 Tested a compact transfer operator on site trajectories. Folded rings with m = 1 and 2 cells are not enough.
+- 2026-12-25 03:31 With m = 3 (36 sites) the criterion passes at the physical period, in floating point.
+- 2026-12-25 03:35 At the doubled period m = 3 is not enough. A first orbit refinement was wrong (wrong sign and variant of the flow equations) and was discarded.
+- 2026-12-25 03:36 Orbit refined: period 3.5532216, squared leakage integral 0.0392551. The criterion passes again at these values.
+- 2026-12-25 03:40 Doubled period: subtracting a rank-one operator reduces the squared error norm from 7092 (m = 2) to 31.8 (m = 6). Not yet enough.
+- 2026-12-25 03:41 Notes written. Nothing is certified with error bounds yet.
+- 2026-12-25 17:51 Prior-work search. Physics, mathematics, cited papers and unpublished pages: no proof or refutation of the bound found. Closest: the finite-size bound in arXiv:1905.08564, App. C.2, and the short-time theorem of arXiv:2210.11490. Public issue search: 0 issues.
+- 2026-12-25 17:51 Session start. No public issue on the problem.
+- 2026-12-25 17:55 Restricting the cut site to histories that are down at both ends lowers the operator norm by a factor of 5. The amplitudes can be made real.
+- 2026-12-25 18:02 Trial vectors from truncated chains with a rescaled flip rate at the end site reduce the rank-one error at the doubled period from about 130 to below 0.3 (squared norm).
+- 2026-12-25 18:09 Closed forms for the projected flow and for the leakage derived. They agree with a tangent-space code to 1e-15.
+- 2026-12-25 18:12 Correction: the earlier orbit data (period 3.5532216) do not close. The symmetric shooting problem gives P = 3.5529031165 and the point (0.8355593941 pi, 0, 0.1923070610 pi).
+- 2026-12-25 18:14 Criterion passes in floating point at both periods with the corrected data.
+- 2026-12-25 18:16 Mirror symmetry of the transfer operator found and proved. It halves the work.
+- 2026-12-25 18:22 Certified checker passes at P. The first version was too slow at 2P (estimate 12 minutes). Matrix elements are now grouped by end rates.
+- 2026-12-25 18:33 Full certified run passes at P and 2P in 290 s on one core. A sample of matrix elements agrees with an independent C++ program to about 1e-10. (The full comparison at 19:17 found four wrong elements, see below.)
+- 2026-12-25 18:33 Search for prior work repeated (three web searches, one new paper opened, public issue search). Nothing gives the claim.
+- 2026-12-25 18:33 Extra tests: 40722 interval checks, 47812 random instances of the eigenvalue lemma, no failure.
+- 2026-12-25 18:43 Final recorded run: all six claims pass, exit code 0, 293 s on one core. Public issue search at 18:37: still no issue.
+- 2026-12-25 19:03 The report on the first version arrived (eight minor points, no fatal problem). All points are handled below.
+- 2026-12-25 19:04 Checker: printed bounds of |S|, r2, r3 are rounded up. The checks theta_2 < pi and S_1 S_2 S_3 < 1/4 now also cover the last interval of length 2e-22 around tau. The scipy version is stated as a requirement. Claim 3 is labelled as a numerical test.
+- 2026-12-25 19:06 Text: scope of the starting point moved next to the result, the numerical evidence of Fig. 6(a) of arXiv:1905.08564 stated, rigor model stated plainly.
+- 2026-12-25 19:13 The report noted that the matrix elements at 2P had not been recomputed independently. A comparison of all of them with the C++ program found a bug in the checker. For words with one site the two end rates were added instead of multiplied, so 4 of the 1532 elements at 2P were wrong (the overlaps of phi_(-1) with phi_(1,0.6) and phi_(1,0.8), in two versions each). The elements at P were not affected. The earlier certificate for 2P (f_2P <= 0.015055) was therefore not valid as recorded.
+- 2026-12-25 19:18 Bug fixed. With the correct elements the criterion still holds, with margin 0.086 instead of 0.081, and gives f_2P <= 0.014772. New regression test in the checker: 60 elements of short words with end rates against dense exponentials. It passes with the fixed code and fails with the old code.
+- 2026-12-25 19:20 Public issue search and one web search repeated. No issue on the problem, no proof or refutation found.
+- 2026-12-25 19:22 Full comparison repeated: all 1757 elements used by the checker agree with the C++ program within their error bounds plus 1e-9. Extra random tests repeated, no failure.
+- 2026-12-25 19:23 Final recorded run of the fixed checker: all six claims pass, exit code 0, 297 s on one core. All deliverables updated.

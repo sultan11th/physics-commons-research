@@ -1,0 +1,4 @@
+interval tests 40722 failures 0
+Lemma 5 instances 47812 failures 0
+ratio equation, largest relative error 9.5e-10
+floating point (int_0^P gamma)^2 = 0.039241, (int_0^2P gamma)^2 = 0.156963
