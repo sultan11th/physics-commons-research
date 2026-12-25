@@ -1,0 +1,19 @@
+# Sources opened
+- https://arxiv.org/abs/1812.08285 (Alaee, Khuri, Kunduri). Sections 1 to 3. Statement of the question after Theorem 2.1, potentials, charges, regularity condition (3.7).
+- https://arxiv.org/abs/1712.01764 (Alaee, Khuri, Kunduri). Theorems 2.1 to 2.3, part of section 3, Appendix D. Area formulas for special families, black lens potentials.
+- https://arxiv.org/abs/1104.2260 (Kunduri, Lucietti). Sections 3.3 and 5. Two-chart charges, speculated ring area formula (127).
+- https://arxiv.org/abs/1110.5814 (Hollands). Abstract only. Vacuum area bound with J_+ and J_-.
+- https://arxiv.org/abs/1110.5814 (Hollands). Now also Theorem 1 and eqs. (3.38), (3.39). Vacuum axis limits in terms of J_+ J_-.
+- https://arxiv.org/abs/2606.26263 (Charged and rotating near-horizon geometries in five dimensions). Sections 3.4, 4.3 and 4.4.1. Entropy relation (4.23), (4.27) for S^3 in minimal supergravity.
+- https://arxiv.org/abs/1404.2602 (Black holes in N=8 supergravity from SO(4,4) hidden symmetries). Eqs. (6.12), (8.8), (8.21). Extremal entropy in terms of J^2 and the quartic invariant.
+- https://arxiv.org/abs/hep-th/0505152 (Entropy of Thermally Excited Black Rings). Section 3.3. Microscopic entropy of extremal rings with charges, dipoles and both spins.
+- https://arxiv.org/abs/0803.1801 (Exact Microscopic Entropy of Non-Supersymmetric Extremal Black Rings). Eqs. (17), (19). Entropy of an explicit charged dipole ring family.
+- https://arxiv.org/abs/hep-th/0606244 (Rotating Attractors). Abstract and introduction. Entropy depends only on charges and spin.
+- https://arxiv.org/abs/1006.5464 (A General Black String and its Microscopics). Eqs. (4.14), (4.22). Quartic invariant of extremal strings.
+- https://arxiv.org/abs/2606.26263 (Colling, Liu). Now also Sections 3.4 and 6, eqs. (4.21), (4.22). Upper bound of five parameters, the statement that attainment is still to be verified, and the explicit family used as an external test.
+- https://arxiv.org/abs/1104.2260 (Kunduri, Lucietti). Now also Section 4 and all of Section 5. Functional form with unsolved algebraic constraints, statement on the missing classification for rings, charge formula (64).
+- https://arxiv.org/abs/1812.08285 (Alaee, Khuri, Kunduri). Now also Section 4.1 and the start of 4.2. Asymptotics (4.1) to (4.4) and the existence argument.
+- https://arxiv.org/abs/1701.09096 (Cross ratios on boundaries of symmetric spaces and Euclidean buildings). Preliminaries on opposite simplices. General fact that boundary points joined by a geodesic are the opposite ones. Cited for credit, not used in the proof.
+- https://arxiv.org/abs/1712.01764 (Alaee, Khuri, Kunduri). Read again for the comparison of the lens and ring formulas. Theorem 2.2 with (2.11), (2.12) and its labels of the spins, Theorem 2.3 with (2.13), and Appendix D, (D.1) to (D.20). The family (D.3) to (D.7) is used as an exact test in the checker.
+- https://arxiv.org/abs/2202.02213 (A report on an ergodic dichotomy). Section 4.7. Definition of the Gromov product of two transverse flags. Cited for the general principle behind Proposition 5, not used in the proof.
+- https://arxiv.org/abs/1104.2260 (Kunduri, Lucietti). Read again: introduction, the paragraph on the five-parameter black string in Section 4, Section 5 and the start of Appendix A. Explicit five-parameter family with ring topology.
