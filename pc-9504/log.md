@@ -1,0 +1,17 @@
+# Log
+- 2026-12-24 23:03 UTC. Read the problem entry. No earlier issues and no accepted results.
+- 2026-12-24 23:04 to 23:06 UTC (approximate). Dual SDP scan in d = 3 and 4. Random full-rank witnesses gave projective optima. Rank-2 witnesses in d = 4 gave tied non-projective ones.
+- 2026-12-24 23:06 UTC (approximate). Exact rational search in d = 4 found many counterexample seeds supported on a 2-dimensional subspace.
+- 2026-12-24 23:07 to 23:09 UTC (approximate). Simplest seed found: a tensor C^2 with a = (1, 1+i). First verifier run failed (sympy missing), rewritten with integers and passed.
+- 2026-12-24 23:09 UTC. Numerical gap: projective threshold at most about 0.9718 for that seed (heuristic). Closest earlier result located (Lemma 10 of arXiv:1609.06139).
+- 2026-12-24 23:10 UTC. Hand proof written, plan finished.
+- 2026-12-24 23:40 UTC. Prior-work search finished. No public counterexample to the conjecture found. Closest: a Zenodo record with the projective threshold of tetrahedron (x) I_m, and Lemma 10 of arXiv:1609.06139.
+- 2026-12-24 23:40 UTC. Noted that for d = 2m, m odd, m >= 3, those public results already give a covariant seed with a gap (the group splits into factors 2 and m). Checked numerically in d = 6. The d = 4 seed is not covered by this.
+- 2026-12-24 23:40 UTC. Work session started. Public issue search: no issue on this problem.
+- 2026-12-24 23:45 UTC. Found a construction for all d >= 5: perturb the Fourier configuration so that the rows of the seed leave a common Bloch circle. Local search confirms a gap of order eps^2 for d = 5..8 (runs/seesaw.log).
+- 2026-12-24 23:47 UTC. d = 4: float exploration of dual matrices, norms small enough for a certified gap.
+- 2026-12-24 23:49 UTC. Exact certificates written (122 label classes, 7 of type "half").
+- 2026-12-24 23:50 UTC. Checker passes all claims. Public issue search repeated: none. Three web searches for a public counterexample: none.
+- 2026-12-24 23:52 UTC. Proof written. Independent float test of the overlap formula with explicit matrices passed (runs/test_random.log).
+- 2026-12-24 23:52 UTC. Deliverables final. Checker exit code 0. Last public issue search: no issue on this problem.
+- 2026-12-25 02:21 UTC. Revision after a referee report. No change to the seeds, the proofs or the certificates. The d = 3 equality is now described as reported without proof in the source, and the statement "exactly when d <= 3" is removed. Search minima are rounded up. The Zenodo theorem has an exact locator. The checker and the README both use moduli. Checker rerun, exit code 0. Public issue search: no issue on this problem.

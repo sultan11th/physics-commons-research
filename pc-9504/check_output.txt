@@ -1,0 +1,7 @@
+CLAIM 1: PASS  d=4 seed P_V/8 has trace 1/4 and equals a mixture of 16 four-outcome measurements, so t_4 = 1 (control: another label set fails)
+CLAIM 2: PASS  d=4: 122 exact dual certificates cover all 1820 label sets, error sum 0.9929 < 1, so t_proj <= 249/250 (controls: altered certificate fails, non-unique classes 0 for the seed and 4 for the control vector)
+CLAIM 3: PASS  d=5..12: the seed is a mixture of d measurements with d outcomes each, so t_d = 1 (float error 1.4e-15, control with a longer row 0.21)
+CLAIM 4: PASS  d=5..40, all a, a': overlap matrix has moduli [[1,c],[4,1]] with c = 1 (d=5), 1/sqrt 2 (d=6), 1/2 (d>=7) (squares compared exactly), d=5 phases as stated
+CLAIM 5: PASS  all inequalities of the d>=5 proof hold for eps = 1/(1000 sqrt d), eta = 1/(10^10 d), so t_proj <= 1 - 1/(10^10 d(d-2)) (control: eps = 1/(10 sqrt d) does not close)
+CLAIM 6: PASS  local searches over orthonormal bases never get below the proved deficits (smallest found, rounded up: d=5: 2.54 eps^2, d=6: 3.79 eps^2, d=7: 4.42 eps^2, d=8: 5.05 eps^2, and 0.0564 for d=4, proved 0.008), control seed without perturbation reaches 0
+ALL CLAIMS PASS
