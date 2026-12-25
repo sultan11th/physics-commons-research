@@ -1,0 +1,6 @@
+CLAIM 1: PASS  block: flow formula, symplectic, inverse, fixes T0, conserves w.I (120 exact cases, d=3,4,5), control (k.w != 0) rejected: True
+CLAIM 2: PASS  escape alternative: 3132 exact tori, min (|I|/M)^2 = 1.204 > 1, control (one resonance only) does not escape: True
+CLAIM 3: PASS  two stages, n=2: 600 tori, 399 reach |I|>2, 201 reach |I|<1/2, none fails, w2.I defect 7.2e-81, H-omega.I = O(|I|^2), control stuck: True, sizes: M = 50.1, e = 0.25, C_2 = 102.0, largest |I| met 2.26e+24
+CLAIM 4: PASS  smooth block, d=2: 60 tori, min of max|I| over |I*|>=e is 8.39 > 5, phases 0 and 1/2 move in opposite directions, commutation defect 4.7e-11, control (entire block) stuck: True
+CLAIM 5: PASS  real orbits at a finite stage: ODE vs conjugacy 1.2e-14, 400 orbits all reach |I|>2 or |I|<1/2 (399 leave, 95 of high energy all leave), perturbed 12/12, control (H=omega.I) never does: True
+ALL PASS

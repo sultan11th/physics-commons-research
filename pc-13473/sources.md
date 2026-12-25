@@ -1,0 +1,23 @@
+# Sources opened
+
+- https://arxiv.org/abs/1912.01575 (Farré, Fayad). Read Section 4.4: Theorem G, Remark 5 with the open statement. Closest earlier result.
+- https://ems.press/content/serial-article-files/32782?nt=1 (JEMS excerpt of the same paper). Confirms the open statement in the published text.
+- https://www.diva-portal.org/smash/get/diva2:1600169/SUMMARY01.pdf (Farré, thesis summary). Read the pages around page 17. States the open question.
+- https://arxiv.org/abs/1412.0509 (Bounemoura). Read the introduction: Theorem 1, Questions 1 to 3.
+- https://arxiv.org/abs/2005.04616 (Sevryuk). Read the review part of Section 1.2: definition of strongly isolated tori, status of the Lagrangian case.
+- https://arxiv.org/abs/1602.02659 (Fayad, Saprykina). Read the abstract, Theorems A and B, and Remarks 1 to 3.
+- https://arxiv.org/abs/2104.05640 (topological weak mixing and diffusion at all times). Read the abstract and the start of the introduction.
+- https://arxiv.org/abs/1809.10375 (Some questions around quasi-periodic dynamics). Searched for the word "isolated" only.
+- https://arxiv.org/abs/2612.20770 (Zero KAM measure near a Diophantine torus, December 2026). Read the abstract, Section 1.2, Theorem A and Remark 5.1. Analytic, d = 12, Diophantine. A hyperplane of tori remains.
+- https://arxiv.org/abs/2612.22089 (Isochronous KAM tori, December 2026). Read the abstract and part of the introduction. Diophantine tori are never isolated.
+- https://arxiv.org/abs/1311.7334 (Eliasson, Fayad, Krikorian). Read the abstract and the remark that asks for smooth examples with an isolated KAM torus.
+- https://arxiv.org/abs/1602.02659 (second reading). Read Theorem 1, Remarks 4 and 5, and Proposition 2, the smooth Liouville case with d = 2 at an equilibrium.
+- https://arxiv.org/abs/2104.05640 (second reading). Read Theorems A and B and Section 2.1. Two resonance sequences, analytic, T0 not kept.
+- https://arxiv.org/abs/2402.15303 (Berger, Analytic pseudo-rotations II). Read the abstract and searched the text for "isolated" and "Hamiltonian". Surfaces only.
+- https://arxiv.org/abs/2603.06053 (minimal ergodicity on the sphere, cylinder and disk). Read the abstract only.
+- https://arxiv.org/abs/1501.00759 (instability of resonant tori). Searched for "isolated" only. Asks for an isolated torus with resonant frequency.
+- https://arxiv.org/abs/1808.03596 (Sevryuk). Searched for "isolated" only. Unique tori of dimension below d.
+- https://arxiv.org/abs/1906.04131 (Andrist, Algebraic overshear density property). Read Section 4, lines on the open problem for (C*)^n. Used in the remark on the analytic case d = 2.
+- https://arxiv.org/abs/2210.03438 (Berger, Analytic pseudo-rotations). Read the abstract only. Surface maps.
+- Second reading of arXiv:1912.01575 (Section 4.4), arXiv:2005.04616 (Section 1.2), arXiv:1412.0509 (Questions 1 to 3), arXiv:2104.05640 (Theorems A and B, Section 2.1), arXiv:1311.7334 (remark after Theorem E). Quotes checked.
+- Third reading of arXiv:1912.01575 (condition (4.6)) and arXiv:1412.0509 (introduction, definition of KAM stable, Theorem 1). Used in the remarks on the frequency set and on Questions 1 and 3.
