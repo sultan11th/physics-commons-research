@@ -1,0 +1,57 @@
+CLAIM 1: transparent F-symbols = matrices with (E1),(C). S_4 invariance = symmetric matrix
+   [ok] 1 24 tetrahedral relabellings: 12 rotations act by (E1), 12 reflections by (E1) and transposition (exact) 
+   [ok] 1 all-noninvertible pentagon is the cubic (C) after a change of indices (exact linear forms) 
+   [ok] 1 F-symbols read off from the Leavitt formulas (exact, all labels) 783+6625+3705 trees at N=3,5,15
+   [ok] 1 negative control: transposed coefficients are rejected 
+   [ok] 1 printed H_2 and H_3 tables satisfy every pentagon 46494 pentagons each, residual 9e-17
+   [ok] 1 negative control: a perturbed H_2 table fails 
+   [ok] 1 H_3 is symmetric, H_2 is not 
+CLAIM 2: J (A(g,h)=A(-h,-g)) is the Izumi (Q-system) class, and gauging exchanges it with the S_4 class
+   [ok] 2 double-sine solutions, N=3..45: satisfy (E1),(C) 7e-14
+   [ok] 2 double-sine solutions, N=3..45: lie in J and have the Q-system boundary 2e-14
+   [ok] 2 double-sine solutions, N=3..45: A(g,h)A(h,g) = d/(d-1)^2 for g, h, g-h nonzero 6e-14
+   [ok] 2 double-sine solutions, N=3..45: full transform is symmetric (S_4) 2e-15
+   [ok] 2 double-sine solutions, N=3..45: full transform is an involution 9e-16
+   [ok] 2 unitary table rows (7 digits), N=15..39: satisfy (E1),(C) 8e-08
+   [ok] 2 unitary table rows (7 digits), N=15..39: lie in J and have the Q-system boundary 5e-16
+   [ok] 2 unitary table rows (7 digits), N=15..39: A(g,h)A(h,g) = d/(d-1)^2 for g, h, g-h nonzero 4e-16
+   [ok] 2 unitary table rows (7 digits), N=15..39: full transform is symmetric (S_4) 2e-15
+   [ok] 2 unitary table rows (7 digits), N=15..39: full transform is an involution 4e-16
+   [ok] 2 relation (R), 2-cocycle identity and symmetry of f(x,y) = A(x,x+y) 3e-14, table rows 2e-15
+   [ok] 2 negative control: the partial dual P_3 A at N=15 is not of Q-system type and fails (R) 
+   [ok] 2 published counts at N=3,5,7,9: strict A_4 = S_4, so there the injection S_4 -> strict A_4 is a bijection 
+   [ok] 2 the transform of the printed H_2 table is the printed H_3 table up to relabelling 
+   [ok] 2 Hall transforms carry (E1), (E2), (E3), (C) over (Lemma 2.0), exact modulo a prime for random matrices, (C) sampled for |H| <= 5 
+   [ok] 2 symmetry rule for all Hall transforms, exact modulo primes, with random matrices as negative control 
+CLAIM 3: no solution in J is invariant under a further sign vector. The classes J_e are pairwise disjoint
+   [ok] 3 m^2 d = (d+1)^2 has no odd solution m < N, and N^2+4 is not a square (all odd N from 3 to 401) 
+   [ok] 3 smallest relative failure of the extra invariance on H, over all explicit solutions and Hall subgroups 0.221
+   [ok] 3 P_H A has the Q-system boundary only if it lies in J (all explicit cases) 
+CLAIM 4: for N with w >= 2 prime divisors, the Hall transforms give 2^w - 2 strict-A_4 solutions with strict-A_4 gauging
+   [ok] 4 N=15 2 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.91, residual 2e-14
+   [ok] 4 N=21 2 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.90, residual 1e-13
+   [ok] 4 N=33 2 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.94, residual 3e-12
+   [ok] 4 N=35 2 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.85, residual 8e-12
+   [ok] 4 N=45 2 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.96, residual 1e-10
+   [ok] 4 N=105 6 strict-A_4 solutions stay strict under gauging, other symmetries fail by 0.98, residual not computed
+   [ok] 4 N=15, |H|=3: sampled pentagons for B, for its gauging, and for the transpose of B residual 8e-15
+   [ok] 4 N=15, |H|=3: B and its gauging are not symmetric max|B-B^T| = 16.363 and 15.267
+   [ok] 4 N=15, |H|=5: sampled pentagons for B, for its gauging, and for the transpose of B residual 8e-15
+   [ok] 4 N=15, |H|=5: B and its gauging are not symmetric max|B-B^T| = 15.267 and 16.363
+   [ok] 4 negative control: a perturbed B fails the equations 
+   [ok] 4 negative control: at the prime power N=9 the same construction gives only S_4 and J 
+CLAIM 5: the same failure among unitary categories, N = 15, 21, 33, 35, 39 (phase vectors of the published table)
+   [ok] 5 N=15, 3 unitary rows, all equations (C) Hermitian, residual 9e-08, smallest max|B-B^T| over m<N 0.551
+   [ok] 5 N=21, 4 unitary rows, all equations (C) Hermitian, residual 8e-08, smallest max|B-B^T| over m<N 0.456
+   [ok] 5 N=33, 5 unitary rows, all equations (C) Hermitian, residual 5e-09, smallest max|B-B^T| over m<N 0.359
+   [ok] 5 N=35, 3 unitary rows, all equations (C) Hermitian, residual 3e-09, smallest max|B-B^T| over m<N 0.348
+   [ok] 5 N=39, 5 unitary rows, all equations (C) Hermitian, residual 3e-09, smallest max|B-B^T| over m<N 0.328
+   [ok] 5 N=15: 96 distinct unitary solutions, 24 of them S_4 and 72 strict A_4 smallest distance 0.527, S_4 count 24
+   [ok] 5 N=15: A(0,0) of the S_4 members are roots of the published S_4 polynomial, those of the strict ones are not 2e-07 and 3e-02
+
+CLAIM 1: PASS  dictionary between F-symbols and matrices
+CLAIM 2: PASS  gauging exchanges the S_4 class and the Izumi (Q-system) class J bijectively
+CLAIM 3: PASS  the classes J_e are pairwise disjoint (one for each sign vector e)
+CLAIM 4: PASS  the correspondence fails at every odd N that is not a prime power (tested at 15, 21, 33, 35, 45, 105)
+CLAIM 5: PASS  it also fails among unitary categories
+time 18 s, python 3.12.9, numpy 2.3.4
