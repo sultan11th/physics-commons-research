@@ -1,0 +1,12 @@
+t 1 reduced set (traceless) dim 2 gap 0  full set dim 2 gap 0
+  J 1.0 0.7 before 2 invariant 2 phases [0. 0.]
+  J 3.141592653589793 3.141592653589793 before 2 invariant 2 phases [0. 0.]
+  J 3.141592653589793 0.3 before 2 invariant 2 phases [0. 0.]
+t 2 reduced set (traceless) dim 4 gap 43.33595804593312  full set dim 4 gap 96.00000000000001
+  J 1.0 0.7 before 7 invariant 4 phases [ 0. -0. -0. -0.]
+  J 3.141592653589793 3.141592653589793 before 7 invariant 4 phases [ 0. -0.  0. -0.]
+  J 3.141592653589793 0.3 before 7 invariant 4 phases [ 0. -0. -0.  0.]
+t 3 reduced set (traceless) dim 7 gap 23.99999999999997  full set dim 6 gap 47.99999999999995
+  J 1.0 0.7 before 36 invariant 6 phases [-0.  0. -0.  0. -0.  0.]
+  J 3.141592653589793 3.141592653589793 before 36 invariant 7 phases [ 0.  0. -0.  0.  0. -0.  0.]
+  J 3.141592653589793 0.3 before 36 invariant 6 phases [ 0. -0.  0.  0.  0.  0.]

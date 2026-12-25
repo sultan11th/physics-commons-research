@@ -1,0 +1,19 @@
+# Log
+- 2026-12-24 22:29 UTC: Read the problem entry. The public issue search shows no earlier result.
+- 2026-12-24 22:29 UTC: Read the posing paper, the lecture notes, the review passage and the kicked Ising papers. The time-reversal commutant is stated as open.
+- 2026-12-24 22:29 UTC: Computed the commutant dimension directly (2 at t = 1, 4 at t = 2) and the cyclic span of the one-magnon space (full for t = 1 to 5).
+- 2026-12-24 22:29 UTC: Found a proof sketch for all t by induction on arc length. A replay of each deduction passes for t = 2 to 6.
+- 2026-12-24 22:29 UTC: Solved the transfer-matrix conditions directly at t = 1, 2. There are 2t solutions, all with phase 0.
+- 2026-12-24 22:29 UTC: Dead end: the kicked Ising theorem does not imply the claim, since it covers odd rings only.
+- 2026-12-24 23:43 UTC: Prior-work search. No public proof of the time-reversal commutant was found in papers, web pages or Zenodo. The authors' 2025 and 2026 texts still call it open.
+- 2026-12-24 23:43 UTC: Checked the global-control literature. The open chain is proved in arXiv:2508.19075. The graph version is a conjecture with counterexamples in arXiv:2604.18699. No ring theorem was found.
+- 2026-12-24 23:43 UTC: Dead end: the 2021 dissertation of Pavel Kos is listed in the Ljubljana repository, which returned error 403. It was not read.
+- 2026-12-25 02:21 UTC: Public issue search: 0 issues on this problem. Checked the proof sketch for all t by hand. One slip corrected (which cyclic pattern the hopping step reaches).
+- 2026-12-25 02:24 UTC: Solved the circuit conditions directly at t = 3. Found 7 solutions, not 6, at J = J' = pi. The reduction in Lemma 3 of arXiv:2012.12254v3 fails there. The cause is Eq. (145) for odd t.
+- 2026-12-25 02:25 UTC: Computed the space of exceptional singlets for t = 1 to 9. Apart from t = 1, where the singlet is already covered by the dihedral span, it is nonzero only at t = 3.
+- 2026-12-25 02:25 UTC: Dead end: the arc induction in the half-filled sector with the traceless sums only becomes circular. Replaced by the fermion argument, which excludes all odd t >= 5.
+- 2026-12-25 02:39 UTC: Monte Carlo of the circuit agrees with the transfer matrix for t = 1 to 3 and L = 1 to 4 at three parameter points.
+- 2026-12-25 02:47 UTC: Checker passes all six claims. Proof written in full and reread step by step. Repeated the web search (papers, personal pages, Zenodo). No proof of the conjecture and no correction of the paper was found. The thesis repository still returns error 403.
+- 2026-12-25 03:04 UTC: Revision after a report. The errors are now attributed to version 3 on arXiv only, since the journal page (error 503) could not be opened. The thesis repository again returned error 403.
+- 2026-12-25 03:04 UTC: Added a proof of the space-transfer formula (Lemma 10), so Theorem C no longer takes it from the source. Added an exact test of it for L, t = 1, 2, 3 with a negative control.
+- 2026-12-25 03:04 UTC: Checker extended: raw Pauli sums in claim 1, singlet weight argument in claim 4, t = 5 in claim 6. The README now lists what the checker covers and what rests on the proof.

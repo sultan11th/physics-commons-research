@@ -1,0 +1,21 @@
+J=3.142 Jp=3.142 t=1: eigenvalues of modulus 1: 2, next modulus 0.0000, tr T^30 = 2.0000
+J=3.142 Jp=3.142 t=2: eigenvalues of modulus 1: 4, next modulus 0.3333, tr T^30 = 4.0000
+J=3.142 Jp=3.142 t=3: eigenvalues of modulus 1: 7, next modulus 0.4061, tr T^30 = 7.0000
+  L=1 samples 40000:  t=1: circuit 2.012+-0.010, tr T^L 2.000  t=2: circuit 2.687+-0.014, tr T^L 2.693  t=3: circuit 3.808+-0.017, tr T^L 3.813
+  L=2 samples 40000:  t=1: circuit 2.005+-0.009, tr T^L 2.000  t=2: circuit 4.562+-0.029, tr T^L 4.533  t=3: circuit 6.108+-0.044, tr T^L 6.092
+  L=3 samples 40000:  t=1: circuit 1.998+-0.009, tr T^L 2.000  t=2: circuit 3.861+-0.023, tr T^L 3.848  t=3: circuit 7.822+-0.059, tr T^L 7.769
+  L=4 samples 40000:  t=1: circuit 2.013+-0.009, tr T^L 2.000  t=2: circuit 4.047+-0.023, tr T^L 4.051  t=3: circuit 6.832+-0.039, tr T^L 6.922
+J=1.900 Jp=1.100 t=1: eigenvalues of modulus 1: 2, next modulus 0.0000, tr T^30 = 2.0000
+J=1.900 Jp=1.100 t=2: eigenvalues of modulus 1: 4, next modulus 0.8701, tr T^30 = 3.9845
+J=1.900 Jp=1.100 t=3: eigenvalues of modulus 1: 6, next modulus 0.8270, tr T^30 = 6.0032
+  L=1 samples 40000:  t=1: circuit 1.982+-0.010, tr T^L 2.000  t=2: circuit 3.829+-0.015, tr T^L 3.824  t=3: circuit 3.028+-0.014, tr T^L 3.030
+  L=2 samples 40000:  t=1: circuit 2.001+-0.008, tr T^L 2.000  t=2: circuit 6.398+-0.047, tr T^L 6.419  t=3: circuit 4.230+-0.019, tr T^L 4.237
+  L=3 samples 40000:  t=1: circuit 2.002+-0.008, tr T^L 2.000  t=2: circuit 3.772+-0.020, tr T^L 3.794  t=3: circuit 17.464+-0.165, tr T^L 17.268
+  L=4 samples 40000:  t=1: circuit 1.994+-0.008, tr T^L 2.000  t=2: circuit 4.543+-0.031, tr T^L 4.553  t=3: circuit 7.034+-0.034, tr T^L 7.017
+J=3.142 Jp=1.100 t=1: eigenvalues of modulus 1: 2, next modulus 0.0000, tr T^30 = 2.0000
+J=3.142 Jp=1.100 t=2: eigenvalues of modulus 1: 4, next modulus 0.8701, tr T^30 = 3.9842
+J=3.142 Jp=1.100 t=3: eigenvalues of modulus 1: 6, next modulus 0.7194, tr T^30 = 6.0001
+  L=1 samples 40000:  t=1: circuit 1.987+-0.010, tr T^L 2.000  t=2: circuit 2.361+-0.011, tr T^L 2.383  t=3: circuit 2.490+-0.011, tr T^L 2.495
+  L=2 samples 40000:  t=1: circuit 2.004+-0.009, tr T^L 2.000  t=2: circuit 6.257+-0.065, tr T^L 6.178  t=3: circuit 4.966+-0.023, tr T^L 5.023
+  L=3 samples 40000:  t=1: circuit 2.011+-0.009, tr T^L 2.000  t=2: circuit 3.655+-0.017, tr T^L 3.664  t=3: circuit 8.567+-0.080, tr T^L 8.678
+  L=4 samples 40000:  t=1: circuit 2.020+-0.009, tr T^L 2.000  t=2: circuit 4.550+-0.033, tr T^L 4.524  t=3: circuit 5.953+-0.032, tr T^L 5.954
