@@ -1,0 +1,6 @@
+{
+ "description": "Amplitude family M1(s,u)=B*a(s,u)+C*b(s,u), M2(s,u)=A*a(s,u)+D*b(s,u), a=1/((mu-s)(mu-u)), b=(1/(mu-t))(1/(mu-s)+1/(mu-u)), s+t+u=0. No massless pole, so G=0.",
+ "obstruction": {"A": 0, "B": 0, "C": 0, "D": 1},
+ "window_rays_ABCD": [[0, 1, 0, 0], [1, 4, -4, 1], [0, 0, 0, 1]],
+ "window_multipliers": {"channel_2": "2/5", "channel_3": "28/5", "channel_6": "2"}
+}
