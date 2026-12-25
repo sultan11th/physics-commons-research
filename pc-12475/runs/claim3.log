@@ -1,0 +1,21 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 3 tests: ellipse family sqrt(1+16 eps cos 2 psi), p=1
+   [ok] eps=0.005: ratio sup|E|/|eps|^(q/2) grows q=16:5.184e+6 q=24:7.787e+10 q=32:1.752e+15 q=40:4.945e+19 q=48:1.619e+24 q=56:5.887e+28 q=64:2.311e+33 q=72:9.627e+37
+   [ok] eps=0.005: q^4 sup|E| / (2|eps|/cos^2(pi/q))^(q/2) stays above 1 min 9.729e+8
+   [ok] eps=-0.001: ratio sup|E|/|eps|^(q/2) grows q=16:5.161e+6 q=24:7.794e+10 q=32:1.745e+15 q=40:4.919e+19 q=48:1.609e+24 q=56:5.844e+28 q=64:2.293e+33 q=72:9.547e+37
+   [ok] eps=-0.001: q^4 sup|E| / (2|eps|/cos^2(pi/q))^(q/2) stays above 1 min 9.686e+8
+   [ok] q=16: recursion from the definition agrees with the closed form sup 1.986e-12, relative difference 5.675e-120
+   [ok] q=24: recursion from the definition agrees with the closed form sup 1.898e-17, relative difference 0.0
+   [ok] q=32: recursion from the definition agrees with the closed form sup 2.666e-22, relative difference 4.228e-110
+   [ok] mode inequality of the proof, q up to 1000 
+   [ok] same family with n=3, eps=0.005, q=24,48,72: ratio grows 1.662e+6 5.327e+14 4.861e+23
+   [ok] negative control: M=1, p=1 shows no violation 0.001187 9.458e-5 2.03e-5
+   [ok] q=15 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 4.329e+5
+   [ok] q=17 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 4.811e+6
+   [ok] q=20 translated ellipse (no central symmetry): same residual ratio to eps^(q/2): 5.941e+8
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 3: PASS  ellipses sqrt(1+M eps cos 2 psi), M > 8, p = 1, violate the bound at every small eps (Theorem 2 i) [13 checks]
+
+real	0m14.756s
+user	0m14.705s
+sys	0m0.039s

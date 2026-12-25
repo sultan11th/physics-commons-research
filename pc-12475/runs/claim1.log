@@ -1,0 +1,13 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 1 tests: unscaled ellipse sqrt(1+eps cos 2 psi), rotation numbers near 1/2
+   [ok] p/q in ['7/16', '11/26', '17/40', '27/64']: lower bound of the theorem with constant 1 ratios 1.698e+7 6.301e+10 5.214e+17 3.492e+28
+   [ok] p/q in ['9/20', '13/28', '19/42', '29/64']: lower bound of the theorem with constant 1 ratios 1.909e+11 3.086e+20 1.273e+27 5.436e+42
+   [ok] ratio at 29/64 is above 1e20 with M=1 5.436e+42
+   [ok] 11/26: recursion from the definition agrees with the closed form 3.401e-105
+   [ok] threshold 8 cos^2(pi rho) = 1 lies in (0.3849, 0.3850) 
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 1: PASS  the unscaled ellipse violates the bound for p/q near 1/2, no constant is uniform in p (Theorem 2 ii, iii) [5 checks]
+
+real	0m1.671s
+user	0m1.638s
+sys	0m0.032s

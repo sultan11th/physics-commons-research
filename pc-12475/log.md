@@ -1,0 +1,14 @@
+# Log
+- 2026-12-25 07:21 UTC. Read the problem entry. No earlier issue names it. Opened the source paper, Section 6.3.
+- 2026-12-25 07:23 UTC. First probe run failed (mpmath missing in one interpreter). Rerun with the system python3.
+- 2026-12-25 07:23 UTC. Taylor recursion for ellipses and for 1 + eps cos 3 psi. The residual coefficients change geometrically with q, so the bound is not stable under rescaling eps.
+- 2026-12-25 07:24 UTC. Closed form for ellipses checked. With h = sqrt(1 + 16 eps cos 2 psi), p = 1, eps = 0.005, the ratio to the proposed bound is 9.6e37 at q = 72.
+- 2026-12-25 07:25 UTC. Mode comparison for the proof sketch holds at q = 40, 200, 1000. Three web searches found no later work.
+- 2026-12-25 07:26 UTC. Wrote the plan: attempt a disproof with the ellipse family.
+- 2026-12-25 13:53 UTC. Prior-work search done. No public proof or statement of the negative answer found. Published numerics for the exponent, after rescaling eps, already suggest it. Zenodo, GitHub, an author page and the public issue search gave no match.
+- 2026-12-25 17:21 UTC. Session start. Public issue search: 0 issues.
+- 2026-12-25 between 17:21 and 17:30 UTC. First run of the checker with 60 digits. Two residuals (eps = -0.001, q = 64 and 72) were below the rounding level and wrong. Raised to 130 digits and added a guard that stops the program in this case.
+- 2026-12-25 17:31 UTC. All checks pass. Repeated the prior-work searches and the public issue search. Nothing found.
+- 2026-12-25 before 17:34 UTC. Wrote the proof of three theorems: typical failure, ellipses at every small eps, corrected upper bound for every family at fixed p.
+- 2026-12-25 17:35 UTC. Reread the proof line by line, opened the DLMF section, wrote the deliverables, ran the full checker. All claims pass.
+- 2026-12-25 17:52 UTC. Revision after an independent report. It found no gap in the proofs and asked for smaller changes. Checker: the upper bound test now uses Fourier l1 norms from an equispaced grid, the printed r is explained, more sample orbits for the p = 1 table, claims renumbered so that the failure without rescaling and the corrected bound come first. Proof: solvability of the recursion attributed to the source, q >= 4 in Lemma 4, change of variable in the Fourier step explained, freedom in D_k stated, numerical growth rate for M = 16 recorded as evidence only. README and summary: the answer concerns the bound without a constant in the exponent, and the checker cannot test the theorems themselves. Public issue search at 17:49 UTC: 0 issues. Full checker rerun, all claims pass.

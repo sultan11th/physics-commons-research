@@ -1,0 +1,15 @@
+python 3.12.9, numpy 2.3.4, mpmath 1.4.1, 130 digits
+CLAIM 2 tests: corrected bound C1 omega^2 (|eps|/r)^chi
+   (D_k is the exact l1 norm of h_k + h_k'', which is at most the D_k of the proof. r is the first admissible
+    value in a search with steps of factor 0.9, not the largest admissible value.)
+   [ok] cos 3 psi, p=1: explicit r=0.0002697, C1=0.7462, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0003928 (allowed 0.025)
+   [ok] cos 3 psi, p=2: explicit r=0.0001161, C1=0.745, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0002432 (allowed 0.025)
+   [ok] random, n=2, p=1: explicit r=0.003381, C1=0.7467, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0005183 (allowed 0.025)
+   [ok] random, n=2, p=2: explicit r=0.001797, C1=0.7455, bound holds for q=9..27 sum r^k ||w_k|| (Fourier l1) <= 0.0003172 (allowed 0.025)
+   [ok] omega/|exp(i l omega)-1| <= pi p/2 for q < 80, all p, all l 
+The theorems are proved in proof.md. The CLAIM lines test their ingredients and finite q only.
+CLAIM 2: PASS  the corrected bound C1 omega^2 (|eps|/r)^chi holds for every family at fixed p (Theorem 3) [5 checks]
+
+real	0m17.262s
+user	0m17.219s
+sys	0m0.031s
