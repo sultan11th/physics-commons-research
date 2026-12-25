@@ -1,0 +1,46 @@
+Claim 1 (limit law)
+  [1] ok   K(e)=x puts a level of H_x at e with eigenvector (H-e)^-1 w: exact
+  [1] ok   K'(e)=2x^2/(w.psi)^2: exact
+  [1] ok   trace identity for the density of w given A_x: exact
+  [1] ok   phase factor equals u(theta): symbolic
+  [1] ok   variance factor 1/(1+kappa^2/x^2) at x=0.15, tolerance 4 percent: 0.2633 vs 0.2647, kurtosis 3.00, 23784 samples
+  [1] ok   variance factor 1/(1+kappa^2/x^2) at x=0.5, tolerance 4 percent: 0.7950 vs 0.8000, kurtosis 3.01, 23903 samples
+  [1] ok   simulated delays follow the mixture law with the measured local density factor f, Jmax=1 n=40 Omega=0.3: KS=0.0066 (f=0.986)
+  [1] ok   phase arctan(K/(f kappa)) is uniform: KS=0.0042
+  [1] ok   negative control: the best rescaled uncoupled law is rejected: KS=0.0440 at c=1.93
+  [1] ok   simulated delays follow the mixture law with the measured local density factor f, Jmax=1 n=40 Omega=1.0: KS=0.0083 (f=0.967)
+  [1] ok   phase arctan(K/(f kappa)) is uniform: KS=0.0050
+  [1] ok   simulated delays follow the mixture law with the measured local density factor f, Jmax=2 n=20 Omega=0.5: KS=0.0071 (f=0.969)
+  [1] ok   phase arctan(K/(f kappa)) is uniform: KS=0.0059
+  [1] ok   negative control: the best rescaled uncoupled law is rejected: KS=0.0643 at c=4.10
+  [1] ok   phase independent of the other factor in the limit: correlation falls like 1/n: n=10, 20, 40: 0.1269, 0.0663, 0.0439, linear extrapolation to 1/n=0: +0.0136
+  [1] ok   distance to the pure limit form (f=1) falls with the block size, Jmax=1 Omega=1: n=10, 20, 40: 0.0717, 0.0369, 0.0210
+  [1] ok   distance to the pure limit form (f=1), Jmax=1 n=40 Omega=0.3: KS=0.0121
+Claim 2 (weight law)
+  [2] ok   exact intensity formula, blocks of size 1 and 1: ratio constant to 1.1e-15
+  [2] ok   negative control: a wrong power of p is detected: 
+  [2] ok   exact intensity formula, blocks of size 2 and 3: distance of distribution functions 0.0010, 131806 levels
+  [2] ok   exponent minus its minimum is a square, minimum at p1/p0=d1/d0: symbolic
+  [2] ok   weights are spread out at Omega=0.3 (bounded density, not constant): relative variance 1.322
+  [2] ok   concentration at p=1/4 for large coupling: P(|p-1/4|>0.1) at Omega=1,2,4: 0.4804, 0.1718, 0.0367
+Claim 3 (the rescaled form fails)
+  [3] ok   distance to the best rescaled law from the weights at n=40, Jmax=1 Omega=0.3: 0.0418 at c=2.03, sweep at n=40 0.0415, extrapolated to infinite size 0.0414
+  [3] ok   distance to the best rescaled law from the weights at n=40, Jmax=1 Omega=1.0: 0.0197 at c=3.42, sweep at n=40 0.019, extrapolated to infinite size 0.0179
+  [3] ok   negative control: with constant weight 1/4 a rescaling is found: 0.0019
+Claim 4 (mean and tail)
+  [4] ok   P0 is a density with mean 1 and tail C0 t^(-5/2): C0=0.544675
+  [4] ok   tail factor exceeds G^(3/2), Jmax=1 Omega=0.3: T=15.95, G^(3/2)=8, G*mean(p)=0.993
+  [4] ok   tail factor exceeds G^(3/2), Jmax=1 Omega=1.0: T=9.00, G^(3/2)=8, G*mean(p)=0.984
+  [4] ok   tail factor exceeds G^(3/2), Jmax=2 Omega=0.5: T=50.54, G^(3/2)=27, G*mean(p)=0.988
+  [4] ok   counted long delays (tau>60 t_H, Omega=0.3) match the law, the best rescaled fit misses them: simulated 7.82e-03, law 8.19e-03, rescaled fit 2.05e-03
+Claim 5 (weak and strong coupling, block size)
+  [5] ok   weak coupling: bulk close to P0 while the tail factor is large: KS to P0 0.042, T=81.9, T*Omega=4.10 (expansion: 3.88 plus O(Omega))
+  [5] ok   strong coupling: T close to G^(3/2)=8 at Omega=4: T=8.110
+  [5] ok   block size: the misfit of the rescaled form does not vanish: n=10: 0.0376, n=20: 0.0277, n=40: 0.0276
+  [5] ok   block size: local density deficit falls like 1/n: n(1-f) = 1.35, 1.31, 1.31
+time 33 s
+CLAIM 1: PASS (17/17 checks)
+CLAIM 2: PASS (6/6 checks)
+CLAIM 3: PASS (3/3 checks)
+CLAIM 4: PASS (5/5 checks)
+CLAIM 5: PASS (4/4 checks)

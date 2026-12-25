@@ -1,0 +1,1 @@
+n=10 Omega=0.3 f=0.9299 raw corr=+0.0860 se=0.0018 KS=0.0143 | f-corrected corr=+0.0451 se=0.0018 KS=0.0049
