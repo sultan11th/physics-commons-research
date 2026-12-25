@@ -1,0 +1,198 @@
+Part A: exact algebra
+  [ok] (3) 14 generators span a Lie algebra of dimension 14 that preserves eta and phi
+  [ok] (3) orbit of D0 has dimension 8 (stabiliser 6)
+  [ok] (3) -D0 eta preserves phi and D0 eta D0 = eta^-1
+  [ok] (3) commutators [T1,T2]=-2X, [Ti,X]=3Zi, Z central
+  [ok] (1) N^-1 dN = dnu.T + Upsilon' X + Theta.Z
+  [ok] (1) tr (M^-1 dM)^2 = 16 G with G the target metric (3.28)
+  [ok] (1) 4 tr Y^4 = (tr Y^2)^2 on the whole Lie algebra
+  [ok] (3) graded lemma: null planes opposite to a given one are moved to standard form
+  [ok] (3) the grade zero part acts on span(e3,e4) as the full gl(2), and exp(pi g(e12-e21)) flips one axis
+  [ok] (3) e3 x e4 = 0
+  [ok] (3) standard pair: products p_i x q_j span the zero space and sum z_ij z_ji^T is its inverse form
+  [ok] (1) S^3:  B = j1 j2 + X^3, free of the pole moduli
+  [ok] (1) lens: B = j1 (q j1 + p j2) + p X^3, free of the pole moduli
+  [ok] (1) ring: B = j1^2 - 3 d X j1 + 3 d^2 X^2 - d^3 j2, free of the pole modulus
+  [ok] (1) ring, mirror gauge: sign of the term d X j1 flips
+  [ok] (1) arbitrary rods, canonical gauge: B = (a+.j)(a-.j) + det(a+,a-) X^3
+  [ok] (1) conversion to F(Q,J1,J2,D)
+  [ok] (5) centred gauge: master formula for all rod vectors at once
+  [ok] (5) master formula in the variables Q, J, psi
+  [ok] (5) constant shift of the potentials is left multiplication by N(c,0,0)
+  [ok] (5) B is invariant under constant shifts
+  [ok] (4) trace identities behind b^i = 2 dlog|F|/dzeta^i(1), a = 2 dlog|F|/dchi(1)
+Part B: exact rational solutions
+  [ok] (3) S^3: explicit solution is positive, lies in the orbit and has the prescribed poles (B=-509/216)
+  [ok] (1) S^3, B=-509/216: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) S^3: explicit solution is positive, lies in the orbit and has the prescribed poles (B=541/72)
+  [ok] (1) S^3, B=541/72: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(2,1): explicit solution is positive, lies in the orbit and has the prescribed poles (B=31075/36)
+  [ok] (1) L(2,1), B=31075/36: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(2,1): explicit solution is positive, lies in the orbit and has the prescribed poles (B=21929/162)
+  [ok] (1) L(2,1), B=21929/162: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(5,2): explicit solution is positive, lies in the orbit and has the prescribed poles (B=4279/27)
+  [ok] (1) L(5,2), B=4279/27: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(5,2): explicit solution is positive, lies in the orbit and has the prescribed poles (B=764/81)
+  [ok] (1) L(5,2), B=764/81: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(7,-3): explicit solution is positive, lies in the orbit and has the prescribed poles (B=2195/72)
+  [ok] (1) L(7,-3), B=2195/72: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) L(7,-3): explicit solution is positive, lies in the orbit and has the prescribed poles (B=-548611/108)
+  [ok] (1) L(7,-3), B=-548611/108: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) ring: explicit solution is positive, lies in the orbit and has the prescribed poles (B=721/27)
+  [ok] (1) ring, B=721/27: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) ring: explicit solution is positive, lies in the orbit and has the prescribed poles (B=3491/9)
+  [ok] (1) ring, B=3491/9: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) S^3, other basis: explicit solution is positive, lies in the orbit and has the prescribed poles (B=126815/72)
+  [ok] (1) S^3, other basis, B=126815/72: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) S^3, other basis: explicit solution is positive, lies in the orbit and has the prescribed poles (B=-415/72)
+  [ok] (1) S^3, other basis, B=-415/72: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) ring, other basis: explicit solution is positive, lies in the orbit and has the prescribed poles (B=-14836/9)
+  [ok] (1) ring, other basis, B=-14836/9: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) ring, other basis: explicit solution is positive, lies in the orbit and has the prescribed poles (B=1525637/108)
+  [ok] (1) ring, other basis, B=1525637/108: L+ = 16 det sigma, L- = 16/(B^2 det sigma), L+ L- = 256/B^2
+  [ok] (3) F = 0 examples (vacuum S^3 with J1=0, charged S^3, rings): planes are not opposite
+  [ok] (3) negative control: a wrong S- leaves the orbit
+  balanced examples
+  [ok] (2) S {'X': 0, 'j1': 4, 'j2': 4}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 0, 'j1': 4, 'j2': 4}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) S {'X': 0, 'j1': 4, 'j2': 4}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 0, 'j1': 4, 'j2': 4}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) S {'X': 2, 'j1': 2, 'j2': 4, 'k': 1/2}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 2, 'j1': 2, 'j2': 4, 'k': 1/2}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) S {'X': 2, 'j1': 2, 'j2': 4, 'k': 1/2}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 2, 'j1': 2, 'j2': 4, 'k': 1/2}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) S {'X': -2, 'j1': 2, 'j2': -4, 'k': -1}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': -2, 'j1': 2, 'j2': -4, 'k': -1}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) S {'X': -2, 'j1': 2, 'j2': -4, 'k': -1}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': -2, 'j1': 2, 'j2': -4, 'k': -1}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) S {'X': 1, 'j1': 3, 'j2': 5, 'k': 1}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 1, 'j1': 3, 'j2': 5, 'k': 1}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) S {'X': 1, 'j1': 3, 'j2': 5, 'k': 1}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) S {'X': 1, 'j1': 3, 'j2': 5, 'k': 1}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) negative control L {'X': 1, 'j1': 1, 'j2': 6, 'p': 2, 'q': 1, 'k': 1/3}, lambda_22(1)=1, B=15: product of limits is 256/225, no translation helps
+  [ok] (2) negative control L {'X': 1, 'j1': 1, 'j2': 6, 'p': 2, 'q': 1, 'k': 1/3}, lambda_22(1)=9/4, B=15: product of limits is 256/225, no translation helps
+  [ok] (2) L {'X': 1, 'j1': 1, 'j2': 9/5, 'p': 5, 'q': 2}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': 1, 'j1': 1, 'j2': 9/5, 'p': 5, 'q': 2}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) L {'X': 1, 'j1': 1, 'j2': 9/5, 'p': 5, 'q': 2}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': 1, 'j1': 1, 'j2': 9/5, 'p': 5, 'q': 2}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) L {'X': 1, 'j1': 1, 'j2': 13/2, 'p': 2, 'q': 1, 'k': -1}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': 1, 'j1': 1, 'j2': 13/2, 'p': 2, 'q': 1, 'k': -1}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) L {'X': 1, 'j1': 1, 'j2': 13/2, 'p': 2, 'q': 1, 'k': -1}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': 1, 'j1': 1, 'j2': 13/2, 'p': 2, 'q': 1, 'k': -1}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) L {'X': -1, 'j1': 2, 'j2': 3/14, 'p': 7, 'q': -3}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': -1, 'j1': 2, 'j2': 3/14, 'p': 7, 'q': -3}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) L {'X': -1, 'j1': 2, 'j2': 3/14, 'p': 7, 'q': -3}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) L {'X': -1, 'j1': 2, 'j2': 3/14, 'p': 7, 'q': -3}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) ring {'X': 0, 'j1': 4, 'j2': 7, 'd': 0}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 0, 'j1': 4, 'j2': 7, 'd': 0}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) ring {'X': 0, 'j1': 4, 'j2': 7, 'd': 0}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 0, 'j1': 4, 'j2': 7, 'd': 0}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) ring {'X': 1, 'j1': 2, 'j2': -15, 'd': 1}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 1, 'j1': 2, 'j2': -15, 'd': 1}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) ring {'X': 1, 'j1': 2, 'j2': -15, 'd': 1}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 1, 'j1': 2, 'j2': -15, 'd': 1}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) ring {'X': 1, 'j1': 2, 'j2': 17, 'd': 1}, lambda_22(1)=1: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 1, 'j1': 2, 'j2': 17, 'd': 1}, lambda_22(1)=1: moduli are read back from the geometry
+  [ok] (2) ring {'X': 1, 'j1': 2, 'j2': 17, 'd': 1}, lambda_22(1)=9/4: |B|=16 and both limits are exactly 1 with the stated charges
+  [ok] (6) ring {'X': 1, 'j1': 2, 'j2': 17, 'd': 1}, lambda_22(1)=9/4: moduli are read back from the geometry
+  [ok] (2) negative control ring {'X': 1/2, 'j1': 1, 'j2': 0, 'd': 2}, lambda_22(1)=1, B=1: product of limits is 256, no translation helps
+  [ok] (2) negative control ring {'X': 1/2, 'j1': 1, 'j2': 0, 'd': 2}, lambda_22(1)=9/4, B=1: product of limits is 256, no translation helps
+  [ok] (2) balanced examples cover all topologies and both signs of B
+  [ok] (2) scaling sigma by k is the translation of artanh(x) by log(k)/2, limits scale by k^2 and k^-2, charges fixed
+  [ok] (2) F has weight 6 under length scaling, so A_H = 8 pi^2 L^3 = 8 pi sqrt|F|
+  [ok] (5) master formula with shift invariant charges equals B on all 34 exact solutions
+Published area laws: black lens family L(n,1) with symbolic n, alpha, beta, and the ring at Q = 0
+  [ok] (1) rods (n/2,1), (n/2,-1), and the printed potentials are in the canonical gauge
+  [ok] (1) potentials give Q = 2 sqrt3 pi alpha/n, J_1 = -8 pi beta/n^2, J_2 = 0
+  [ok] (1) B = (a+.j)(a-.j) + det(a+,a-) X^3 = -256 (2 alpha^3 - beta^2)/n^2, so F = -16 pi^2 (2 alpha^3 - beta^2)/n^2
+  [ok] (1) limits of the metric (D.3): L+ = L- and L+ L- = 256/B^2 for every n
+  [ok] (2) area of the metric (D.3): A = 32 pi^2 sqrt(2 alpha^3 - beta^2)/n = 8 pi sqrt|F|
+  [ok] (2) printed formula (D.7) with the printed J_1 = -4 pi beta/n^2 gives the same area, and |a+.J| = |a-.J| = n |printed J_1|
+  [ok] (2) negative control: (D.7) with the value -8 pi beta/n^2 of the potentials misses the area
+  [ok] (1) ring at Q = 0: F = J_S2^2 - pi J_S1 D^3/(12 sqrt3), as in arXiv:1712.01764, (2.11), (2.12), with the labels swapped
+  [ok] (3) the family, with all its potentials, is the general solution for its end data and sigma = diag(alpha n^2/(32 j^2), 1/(8 alpha)) > 0
+Part C: 5D field equations R_ab = F_ac F_b^c/2 - g_ab F^2/12, d*F + F^F/sqrt3 = 0
+  [ok] (4) solution 1 (S^3, B=-509/216): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 2 (S^3, B=541/72): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 3 (L(2,1), B=31075/36): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 4 (L(2,1), B=21929/162): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 5 (L(5,2), B=4279/27): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 6 (L(5,2), B=764/81): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 7 (L(7,-3), B=2195/72): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 8 (L(7,-3), B=-548611/108): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 9 (ring, B=721/27): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 10 (ring, B=3491/9): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 11 (S^3, other basis, B=126815/72): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 12 (S^3, other basis, B=-415/72): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 13 (ring, other basis, B=-14836/9): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 14 (ring, other basis, B=1525637/108): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 15 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 16 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 17 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 18 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 19 (S, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 20 (S, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 21 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 22 (S, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 23 (L, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 24 (L, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 25 (L, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 26 (L, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 27 (L, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 28 (L, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 29 (ring, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 30 (ring, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 31 (ring, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 32 (ring, B=16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 33 (ring, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) solution 34 (ring, B=-16): b, a constant with the closed form, all 5D equations and the charge densities hold exactly at two points
+  [ok] (4) negative control: a changed b^1 violates both equations
+Part C, continued: the same equations over the field Q(x)
+  [ok] (4) solution 1 (S^3, B=-509/216): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 2 (S^3, B=541/72): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 3 (L(2,1), B=31075/36): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 4 (L(2,1), B=21929/162): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 5 (L(5,2), B=4279/27): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 6 (L(5,2), B=764/81): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 7 (L(7,-3), B=2195/72): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 8 (L(7,-3), B=-548611/108): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 9 (ring, B=721/27): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 10 (ring, B=3491/9): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 11 (S^3, other basis, B=126815/72): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 12 (S^3, other basis, B=-415/72): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 13 (ring, other basis, B=-14836/9): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 14 (ring, other basis, B=1525637/108): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 15 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 16 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 17 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 18 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 19 (S, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 20 (S, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 21 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 22 (S, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 23 (L, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 24 (L, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 25 (L, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 26 (L, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 27 (L, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 28 (L, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 29 (ring, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 30 (ring, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 31 (ring, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 32 (ring, B=16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 33 (ring, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) solution 34 (ring, B=-16): all 5D equations and the charge densities are identities in x
+  [ok] (4) negative control, solution 3 (L(2,1)) with b^1 changed: both 5D equations fail as identities
+  [ok] (4) negative control, solution 9 (ring) with b^1 changed: both 5D equations fail as identities
+  [ok] (6) published S^3 family: area law holds (error 1.3e-51), and its metric is rebuilt from charges and moduli (error 4.3e-50)
+  [ok] (6) negative control: the wrong sign of the modulus psi^2(1) misses the metric by 0.69
+  [ok] (6) S^3: five parameters act independently on the metric at x=0 and x=1/2 (Jacobian -0.0021526)
+  [ok] (6) ring: five parameters act independently on the metric at x=0 and x=1/2 (Jacobian 0.000034357)
+
+CLAIM 1: PASS  (28 checks) L+ L- = (pi^2/F)^2 for every solution, with the stated F for S^3, L(p,q) and the ring
+CLAIM 2: PASS  (30 checks) both limits are 1 iff |F| = pi^2 (after the translation that makes L+ = 1), A_H = 8 pi sqrt|F|
+CLAIM 3: PASS  (25 checks) solutions exist iff F != 0, and all of them are given by the explicit formula
+CLAIM 4: PASS  (72 checks) the explicit solutions satisfy the full 5D field equations, with b^i and a in closed form
+CLAIM 5: PASS  (5 checks) one gauge invariant formula for F covers all rod vectors
+CLAIM 6: PASS  (24 checks) smooth horizons form exactly five parameter families, labelled by charges and moduli
+time 133 s
