@@ -1,0 +1,86 @@
+   [ok] claim 1: block 1/2: a1-a2 = -2x^3/(t^2-2)^2  (0s)
+   [ok] claim 1: block 7/2: a2-a3 = -2y^3/(t^2(t^2-3)^2)  (0s)
+   [ok] claim 1: block 5/2: all 9 entries are divisible by l = t^2(t^2-3)(x-y) - 2y  (0s)
+   [ok] claim 1: block 5/2: some entry equals c(t) * l * qA  (0s)
+   [ok] claim 1: block 5/2: some entry equals c(t) * l * qB  (0s)
+   [ok] claim 1: resultant(qA,qB) = -t^4 (t^2-4)(t^2-3)^4 (t^2-2)^6 (t^4-3t^2+1)^4  (0s)
+   [ok] claim 2: x = y = 0 (Temperley-Lieb) solves all blocks  (1s)
+   [ok] claim 2: FZ = [t^2(t^2-1) : 2(t^2-1)^2 : (t^2-2)(3t^2-1)] solves all blocks  (1s)
+   [ok] claim 2: FZ = [cot g : cot g+cot 2g : cot g+cot 2g+cot 3g]  (1s)
+   [ok] claim 1: block 3/2 on the line l = 0: some entry equals c(t) * (al + t^4 - t^2) * U1  (1s)
+   [ok] claim 1: block 3/2 on the line l = 0: some entry equals c(t) * (al + t^4 - t^2) * U2  (1s)
+   [ok] claim 1: det(U1,U2) = 2t^2(t^2-1)(t^2-3)^2(t^2-2)(t^4-3t^2+1)  (1s)
+   14 irreducible factors must not vanish, largest root below 2 is about 1.8794, 2cos(pi/10) = 1.9021
+   [ok] claim 1: Sturm counts: no factor vanishes for 19/10 <= t < 2, and 2cos(pi/10)^2 = (5+sqrt 5)/2 > (19/10)^2  (1s)
+   [ok] claim 2: negative control: FZ with a shifted al fails  (1s)
+   [ok] claim 1: negative control: at t = 2 (SU(2)) the exclusion fails, qA = 4(x+y)^2  (1s)
+   [ok] claim 3: k = 7: t^3 = 3t+1 gives [9] = 0 and [m] != 0 for m < 9  (1s)
+   [ok] claim 3: k = 7: block 7/2 is 1x1 and gives no condition  (1s)
+   [ok] claim 3: k = 7, block 5/2: one cubic, a multiple of x * l_FZ * l_G2  (1s)
+   [ok] claim 3: k = 7: four independent cubics, exactly one of them has degree 1 in al  (1s)
+   [ok] claim 3: k = 7: the cubic of degree 1 in al is the one displayed in the proof  (1s)
+   [ok] claim 3: k = 7: FZ solves all cubics  (1s)
+   [ok] claim 3: k = 7: al is unique on the line of FZ  (1s)
+   [ok] claim 3: k = 7: G2 solves all cubics  (1s)
+   [ok] claim 3: k = 7: al is unique on the line of G2  (1s)
+   [ok] claim 3: k = 7: TL solves all cubics  (1s)
+   [ok] claim 3: k = 7: al is unique on the line x = 0  (1s)
+   [ok] claim 3: k = 7: the line x = 0 carries no solution  (1s)
+   [ok] claim 3: k = 7: the three points are distinct  (1s)
+   [ok] claim 3: k = 7: third point = [cot a+cot 6a : cot a+cot 6a-cot 4a : cot 6a], a = pi/18 (control: a wrong value fails)  (1s)
+   [ok] claim 2: k = 9: the G2 point at a = 2pi/11 with spins 1, 2, 3 <-> 14, 27, 7 equals FZ (control: the matching 27, 7, 14 differs)  (1s)
+   [ok] claim 4: claims 1 to 3 give 2 points for every k >= 8 and 3 points for k = 7  (1s)
+   [ok] claim 5: projection lemma k=7: algebra dim 30, error 1e-15 (without projection 0.98)  (1s)
+   [ok] claim 5: projection lemma k=8: algebra dim 33, error 7e-16 (without projection 1.00)  (2s)
+   [ok] claim 5: projection lemma k=9: algebra dim 34, error 4e-16 (without projection 0.99)  (3s)
+   chain k=7 L=4 dim=140: cubic conditions 4, quartic rank 12 of 15 (smallest kept 3.6e-03, next 0.0e+00), residuals TL 5e-16 FZ 3e-16 G2 6e-16
+   [ok] claim 6: k=7 L=4: at most 3 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=7 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=7 L=4: the third k = 7 point is a zero  (3s)
+   chain k=8 L=4 dim=184: cubic conditions 5, quartic rank 13 of 15 (smallest kept 2.0e-01, next 1.5e-16), residuals TL 6e-16 FZ 3e-16 G2 4e-02
+   [ok] claim 6: k=8 L=4: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=8 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=8 L=4: the third k = 7 point fails (negative control)  (3s)
+   chain k=9 L=4 dim=228: cubic conditions 5, quartic rank 13 of 15 (smallest kept 2.0e-01, next 2.8e-16), residuals TL 6e-16 FZ 4e-16 G2 6e-02
+   [ok] claim 6: k=9 L=4: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=9 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=9 L=4: the third k = 7 point fails (negative control)  (3s)
+   chain k=10 L=4 dim=272: cubic conditions 5, quartic rank 13 of 15 (smallest kept 1.8e-01, next 1.1e-16), residuals TL 7e-16 FZ 4e-16 G2 7e-02
+   [ok] claim 6: k=10 L=4: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=10 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=10 L=4: the third k = 7 point fails (negative control)  (3s)
+   chain k=12 L=4 dim=360: cubic conditions 5, quartic rank 13 of 15 (smallest kept 1.6e-01, next 1.5e-16), residuals TL 8e-16 FZ 4e-16 G2 9e-02
+   [ok] claim 6: k=12 L=4: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=12 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=12 L=4: the third k = 7 point fails (negative control)  (3s)
+   chain k=20 L=4 dim=712: cubic conditions 5, quartic rank 13 of 15 (smallest kept 1.3e-01, next 3.1e-16), residuals TL 9e-16 FZ 5e-16 G2 1e-01
+   [ok] claim 6: k=20 L=4: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=20 L=4: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=20 L=4: the third k = 7 point fails (negative control)  (3s)
+   chain k=7 L=6 dim=1142: cubic conditions 4, quartic rank 12 of 15 (smallest kept 3.6e-03, next 0.0e+00), residuals TL 8e-16 FZ 4e-16 G2 6e-16
+   [ok] claim 6: k=7 L=6: at most 3 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=7 L=6: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: labels in arXiv:2605.28946: (107), (108) hold after al <-> ga, not as printed  (3s)
+   [ok] claim 6: k=7 L=6: the third k = 7 point is a zero  (3s)
+   chain k=8 L=6 dim=1704: cubic conditions 5, quartic rank 13 of 15 (smallest kept 2.0e-01, next 9.7e-17), residuals TL 8e-16 FZ 5e-16 G2 4e-02
+   [ok] claim 6: k=8 L=6: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=8 L=6: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=8 L=6: the third k = 7 point fails (negative control)  (3s)
+   chain k=9 L=6 dim=2284: cubic conditions 5, quartic rank 13 of 15 (smallest kept 2.0e-01, next 6.1e-17), residuals TL 9e-16 FZ 5e-16 G2 6e-02
+   [ok] claim 6: k=9 L=6: at most 2 common zeros, TL and FZ are zeros  (3s)
+   [ok] claim 6: k=9 L=6: Q2 is symmetric and Q3 is antisymmetric  (3s)
+   [ok] claim 6: k=9 L=6: the third k = 7 point fails (negative control)  (3s)
+   chain k=10 L=6 dim=2864: cubic conditions 5, quartic rank 13 of 15 (smallest kept 1.8e-01, next 1.8e-16), residuals TL 1e-15 FZ 6e-16 G2 7e-02
+   [ok] claim 6: k=10 L=6: at most 2 common zeros, TL and FZ are zeros  (4s)
+   [ok] claim 6: k=10 L=6: Q2 is symmetric and Q3 is antisymmetric  (4s)
+   [ok] claim 6: k=10 L=6: the third k = 7 point fails (negative control)  (4s)
+   chain k=6 L=6 dim=640: cubic conditions 2, quartic rank 6 of 15 (smallest kept 2.1e-01, next 0.0e+00), residuals TL 9e-16 FZ 5e-16 G2 2e-02
+   [ok] claim 6: labels in arXiv:2605.28946, k = 6: (102) holds after al <-> be, not as printed, (103) holds as printed  (4s)
+   [ok] claim 6: labels, k = 6: the line is al = be + ga, the printed (104) fails  (4s)
+CLAIM 1: PASS  for every k >= 8 there are at most two solutions: TL, and one point on the line l = 0
+CLAIM 2: PASS  TL and FZ solve the local condition for every k >= 8
+CLAIM 3: PASS  for k = 7 the solutions are exactly TL, FZ and the G2 point
+CLAIM 4: PASS  the count "three for each k >= 7" is false, it holds only at k = 7
+CLAIM 5: PASS  projection lemma of the reduction, numerical test
+CLAIM 6: PASS  periodic chains at k = 7, 8, 9, 10, 12, 20 give the same counts, numerical test
+time 4s
