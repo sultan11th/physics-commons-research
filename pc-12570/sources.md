@@ -1,0 +1,14 @@
+# Sources opened
+- https://arxiv.org/abs/2103.15563 (Appendices C and D, parts of the main text and Appendix A). Linear operator for normal perturbations, analytic result only for ζ = 2λ, numerical spectrum otherwise.
+- https://arxiv.org/abs/2412.02854 (Sec. II.1 in part, Sec. II.4). Statement that an analytic proof of normal stability for AMB+ is open.
+- https://pinkus.net.technion.ac.il/files/2021/02/ev-ODE.pdf (Elias and Pinkus, Proc. R. Soc. Edinburgh A 132, 2002, Section 1, eqs. 1.2 to 1.6). Classical description of the real eigenvalues of disconjugate operators with positive coefficients and clamped-type conditions, credited there to Krein, Karlin, Karon and Elias.
+- https://mdpi.com/2227-7390/9/21/2663 (read through a page summary only). Oscillatory Green functions and real simple eigenvalues for two-point problems. Used only as background, not quoted in the proof.
+- https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1985-02.pdf (Howard and Kwon, eq. 5 and Condition 1). Evans function framework for Cahn-Hilliard systems with a symmetric inner operator.
+- https://arxiv.org/abs/2608.07450 (Sec. 2.1 in part). Existence of static kinks of Active Model B. No spectral analysis found by word search.
+- https://arxiv.org/abs/2605.16503 (abstract and word search). Interface dynamics in and out of equilibrium. No proof for normal modes of AMB+ found.
+- https://arxiv.org/abs/2606.15658 (abstract and word search). Stability of Cahn-Hilliard fronts, self-adjoint case.
+- https://arxiv.org/abs/2103.15563 (opened again: eqs. 5 to 10 and Appendix D). Formula for the ripple tension used in the program, the densities -0.9 and 1.08 at lambda=1.75, zeta=2, and the threshold lambda near 1.29 at zeta=1, all reproduced.
+- https://arxiv.org/abs/2605.16503 and https://arxiv.org/abs/2605.15903 (word searches for the spectrum of the planar profile). No proof of normal stability for general lambda, zeta found.
+- https://people.tamu.edu/~phoward/admin/cmp1.pdf (P. Howard, Asymptotic behavior near transition fronts for equations of generalized Cahn-Hilliard form, Commun. Math. Phys. 269, 2007, 765-808. Eq. 1.1, hypotheses H0 and H1, condition D, Theorem 1.1, Lemma 2.6). The class u_t = (b(u)u_x)_x - (c(u)u_xxx)_x has no squared-gradient term. Spectral stability is assumed as condition (D) and verified for the explicit tanh case, where the integrated operator is self-adjoint.
+- https://people.tamu.edu/~phoward/papers/chspecstat.pdf (P. Howard, Spectral analysis for stationary solutions of the Cahn-Hilliard equation in R^d, 2009, Section 1 and Section 3 in part). Ordinary Cahn-Hilliard equation with a gradient-flow structure and self-adjoint inner operator. Used for comparison only.
+- Not opened: the original works of Krein, Karlin, Karon, and Gantmacher and Krein. They are named only as credited by Elias and Pinkus, or as the general background of Lemma 5.
