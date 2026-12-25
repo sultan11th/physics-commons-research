@@ -1,0 +1,8 @@
+CLAIM 1: PASS  printed kernels = structural form, all J->infinity limits traceless, moment relations n<=12 (n<=8 also from the printed entries), controls rejected
+CLAIM 2: PASS  G=g_YM=g0(1)=0, g0(2)=2/mu^2, densities (497,1,1,1 | 1,1) times positive series, control rejected
+CLAIM 3: PASS  64 null constraints (n<=6) vanish on the whole four-parameter family, Eq. (72) reproduced, control rejected
+CLAIM 4: PASS  rays give (g0(1),g0(2)) = (1,0),(-4,3),(0,2)/mu^2, so 0 <= gamma <= (3/4) delta, dual certificate exact, control rejected
+   Eq. (74) smeared with p^(3/2): m^2=1.21: J=2, entry <= -1.856e-03, m^2=4.00: J=2, entry <= -2.571e-04, m^2=25.00: J=6, entry <= -2.380e-05
+CLAIM 5: PASS  singlet limit exact and negative for every m>M, witnesses found, 200/200 random weight sets have a negative entry, positive control accepted (min >= 1.084e-06)
+CLAIM 6: PASS  traces, rank and amplitude identities hold for symbolic N, positive expansions for D=4..11
+ALL PASS
