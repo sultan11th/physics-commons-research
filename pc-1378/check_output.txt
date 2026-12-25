@@ -1,0 +1,45 @@
+numpy 2.3.4 scipy 1.16.3 mpmath 1.4.1 python 3.12.9
+
+[1] flow and leakage formulas against the definitions
+  part ok   : TDVP on an 18-site ring from the tensors: velocity error 2.1e-08, phi velocity 4.2e-16, gamma^2 error 3.5e-09
+
+[2] periodic orbit and leakage integral (interval arithmetic)
+  part ok   : interval Newton: unique zero within 1e-22 of theta_3=0.6041504500963657, tau=0.8882257791342471 (7 s)
+  theta_1/pi=0.835559394053 theta_3/pi=0.192307061008  theta_2(tau)/pi=0.1403195601  P=4 tau=3.5529031165370
+  part ok   : 0 < theta_2 < pi on (0, tau], checked up to tau + 1e-22, so the least period of the state is 4 tau, and S_1 S_2 S_3 < 1/4
+  part ok   : the crossing agrees with the stated point (0.8356 pi, 0.1923 pi)
+  part ok   : floating-point check: angles at P are (theta_1-pi, -pi, -theta_3), at 2P they return modulo 2 pi, errors 1e-12, 8e-13
+  certified lower bounds: (int_0^P gamma)^2 >= 0.037072, (int_0^2P gamma)^2 >= 0.148289
+  part ok   : stored doubles agree with the certified orbit data
+
+[3] mirror symmetry and trace formula, tested on small instances
+  part ok   : ring amplitudes from the tensors and complex exp(-iHT) equal Tr K^n, largest difference 2.7e-12
+  part ok   : 60 matrix elements of short words with end rates agree with dense exponentials within their error bounds + 1e-9 (excess 0.0e+00)
+  part ok   : K^T = U K U on four pairs of matrix elements, largest difference 4.4e-13
+
+[4] physical period P
+  T=P: m=3, 6 trial vectors, 87 matrix elements, longest chain 18 sites, largest error bound 4.0e-09, 0 s
+  T=P: N2=17.512646410 c|u|^2=4.184659 eps^2<=0.001277 mu=0.98704400 |Eu|/|u|<=0.03573
+  T=P: one eigenvalue outside radius 0.1000 (margin 0.6318 at radius 0.2400), 0.979688 <= lambda <= 0.994400, f in [0.001247, 0.004561]
+  part ok   : f_P <= 0.004561 < 0.037072 <= (int gamma)^2
+
+[5] angle period 2P
+  T=2P: m=5, 16 trial vectors, 1532 matrix elements, longest chain 30 sites, largest error bound 9.5e-06, 285 s
+  T=2P: N2=1611.093643054 c|u|^2=40.134934 eps^2<=0.280953 mu=0.96211950 |Eu|/|u|<=0.02269 |S|<=1.4562 r2<=0.00763 r3<=0.00764
+  T=2P: one eigenvalue outside radius 0.6325 (margin 0.0864 at radius 0.7200), 0.895127 <= lambda <= 1.029112, f in [-0.003827, 0.014772]
+  part ok   : f_2P <= 0.014772 < 0.148289 <= (int gamma)^2
+
+[6] controls and consistency
+  part ok   : exact ring of 18 sites at T=P: -log F_L / L = 0.003245, inside the certified range for f_T
+  part ok   : exact ring of 18 sites at T=2P: -log F_L / L = 0.005646, inside the certified range for f_T
+  part ok   : negative control: a poor trial space at T=2P is rejected
+  part ok   : negative control: at T=P/2, where the state does not return, the inequality is not certified
+  part ok   : negative control: the nearby point 0.1923294 pi with period 3.5532216 does not close, miss 1.2e-04
+
+CLAIM 1: PASS  closed forms of the TDVP flow and of gamma
+CLAIM 2: PASS  periodic orbit exists near the stated point, leakage integral bounded below
+CLAIM 3: PASS  trace formula and mirror symmetry of the transfer operator (numerical test on small instances, proof in proof.md, Section 4)
+CLAIM 4: PASS  limit f_P exists and f_P <= (int_0^P gamma)^2
+CLAIM 5: PASS  limit f_2P exists and f_2P <= (int_0^2P gamma)^2
+CLAIM 6: PASS  consistency with exact rings and negative controls
+total time 297 s
