@@ -1,0 +1,9 @@
+CLAIM 1: PASS  turning data (signs, order of heights, poles per lap) of sin(mx)/sin(nx) for all 331 pairs m<=40, smallest gap 7.7e-04
+CLAIM 2: PASS  cancellation, end-lap and shortening lemmas on [3674, 3000, 3000] random zigzags, failures [0, 0, 0]
+   negative control: end-lap rule that counts all turning points fails 391 times (must be > 0)
+CLAIM 3: PASS  steps S1, S2, S3 on the model: losses, order types and direct counts, cases [372, 211, 211], base cases 67, failures 0
+CLAIM 4: PASS  F(n,k,l) = F(n,k,0) + l(n-1)k and the case 3 algebra on 4361 pairs (n,k), failures 0
+CLAIM 5: PASS  I(m,n) = F(n,(m-n-1)/2,0): exact count on the model zigzag Z(m-n,n) for 1002 pairs m<=70, contour tracing of phi for 63 pairs m<=33 (up to 81 loops)
+   negative control: recursion with l in place of l+1 in the last case is wrong for 273 pairs (must be > 0)
+time 16 s
+ALL PASS
