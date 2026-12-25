@@ -1,0 +1,12 @@
+# Sources opened
+- https://arxiv.org/abs/1606.06507 (Coherent vs. measurement-based feedback for controlling a single qubit). Read sections II, III, IV, V, VI, VII. Taken: circuits, coupling constraint, equations of motion, numerical values, and the statement that the extra contact is a question for future work.
+- https://arxiv.org/abs/1206.5734 (Witnessing trustworthy single-photon entanglement with local homodyne measurements). Read the main-text passage on sign binning. Taken: the sign of a quadrature acts as sqrt(2/pi) sigma_x on the span of zero and one photon.
+- https://arxiv.org/abs/1811.11784 (Mathematical Models of Markovian Dephasing). Read Theorem 27 and the text around it. Taken: the form of semigroups with essentially classical noise.
+- https://arxiv.org/abs/1407.8536 (Quantum feedback: theory, experiments, and applications). Read the passage comparing kinds of feedback. Taken: the comparison under a bounded rate into a field is described as not known.
+- https://arxiv.org/abs/1206.0829 (Advantages of Coherent Feedback for Cooling Quantum Oscillators). Read the abstract and parts of the discussion. Taken: coherent controllers of oscillators gain by keeping both quadratures.
+- https://arxiv.org/abs/2204.00479 (Unified Collision Model of Coherent and Measurement-based Quantum Feedback). Read the abstract, the caption of figure 1 and parts of the supplement. Taken: the model has two partial swaps and no in-loop ancilla.
+- Read at abstract level for novelty only: https://arxiv.org/abs/1910.07235, https://arxiv.org/abs/1807.02936, https://arxiv.org/abs/1211.1724, https://arxiv.org/abs/2503.19151, https://arxiv.org/abs/2409.05431, https://arxiv.org/abs/2009.07297, https://arxiv.org/abs/1707.04241, https://arxiv.org/abs/1902.08328, https://arxiv.org/abs/2612.06639.
+- https://api.semanticscholar.org/graph/v1/paper/arXiv:1606.06507/citations (citation list, 16 entries, titles read).
+- https://arxiv.org/abs/2607.04320 (Abraamian, Lokutsievskiy, Pechen, Fundamental limits on state preparation for an open qubit). Read the abstract and the opening lines of the introduction. Taken: it treats a single driven qubit without a feedback loop, so it does not overlap.
+- https://arxiv.org/abs/2611.11393 (Information-control limits for record-indistinguishable reset of a monitored qubit). Read the abstract only. No overlap.
+- https://arxiv.org/abs/1406.6466 (Coherent versus measurement feedback: Linear systems theory for quantum information). Read the abstract only. Linear systems, no overlap.

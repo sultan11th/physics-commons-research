@@ -1,0 +1,45 @@
+   ok  12 random rational instances (auxiliary dimension 2 and 3, large C'), equality is exact, trace parts included
+   ok  negative control: the opposite sign of the feedback term fails in all instances
+CLAIM 1: PASS  exact reduced equation of S, free of C', and trace parts only add local Hamiltonians
+   ok  drift identity exact on 12 random rational instances (up to an imaginary constant)
+   ok  negative control: the opposite sign of the induced auxiliary Hamiltonian fails
+CLAIM 2: PASS  the unconstrained C' is removed by a record-dependent unitary on the auxiliary
+   ok  identity |c_perp|^2 = (1-zeta)^2+2 zeta Q-(1-zeta^2)(1-|a_perp|^2 sin^2 Theta)
+   ok  Lagrange identity used for Q >= 0
+   ok  400000 random settings: min Q = 1.71e-03, max(|c|^2-bound) = -3.41e-07
+   ok  first-order response g(r) of the record, exact on 20 random instances
+   ok  negative control: the bound with zeta Q instead of 2 zeta Q fails
+CLAIM 3: PASS  Q >= 0 and |c|^2 <= (1-zeta)^2 + 2 zeta Q for all contacts and phases
+   ok  |F| <= 14 eps
+   ok  |phi2| <= 14 x^2
+   ok  second-order remainder of q <= 38 x^2
+   ok  distance to a product state <= 12.5 x + 6 e^{-tau/2} + |delta|
+   ok  2 eps ln(1/eps) <= 1e-4 at eps = 4e-6
+   ok  rational enclosures of sqrt(2/pi), ln 10, sqrt and exp agree with 50-digit values
+   ok  2 sqrt(2/pi) <= 8/5
+   ok  averaged errors: 1.26 D + 129 x^2 + 2.4 e^{-tau/2}
+   ok  final constants: 49/zeta + 141.14 and 516 ln(1/eps)
+   ok  first-order lemma against the full master equation, 12 random auxiliaries: deviation 2.2e-04 at eps = 1e-8, signal up to 0.08
+   ok  sanity: scaled gain at most 0.040 (600 random auxiliaries), 0.561 (record filter), ceiling 0.798
+   ok  negative control: with the extra contact M the ceiling is passed (0.890)
+CLAIM 4: PASS  constants of the lower bound on P_a (proof in proof.md)
+   ok  closed form equals the exact 15-variable steady state (unique) at 5 rational points
+   ok  the five expectation equations are closed and equal the matrix in the proof (exact, polynomial identity)
+   ok  closed form derived symbolically for all w and zeta
+   ok  determinant of the five equations is -2 d(w,zeta)
+   ok  the first four orders in w cancel
+   ok  12 w^4 minus remainder is positive: 8 > 3.708
+   ok  denominator positive
+   ok  bound holds at w = 1/100, zeta = 1/3
+   ok  negative control: the opposite phase of M violates the bound
+CLAIM 5: PASS  one-qubit circuit with M: P_b <= p - 4p eps - 8p eps^(3/2) + 12 eps^2 for eps <= 10^-4
+   ok  n_T=1, gamma=1, k=3e-10: every circuit without M has P >= bound > P_b, certified gap 4.172e-16
+   ok  n_T=1/10: strict for all k/R <= 1e-11
+   ok  n_T=1/2: strict for all k/R <= 1e-10
+   ok  n_T=1: strict for all k/R <= 1e-9
+   ok  n_T=5: strict for all k/R <= 1e-9
+   ok  n_T=100: strict for all k/R <= 1e-11
+   ok  negative control: the same qubit with M turned into a private loss channel has scaled gain -0.095
+   ok  negative control: the certificate does not fire at k/R = 1e-6
+CLAIM 6: PASS  strict inequality P_b < P_a, certified at explicit parameters
+ALL PASS
