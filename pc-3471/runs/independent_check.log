@@ -1,0 +1,8 @@
+exceptional branch n=3             eqs 2.1e-62  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 3.108e-03
+random rotating solution n=1       eqs 6.2e-61  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 8.557e-61
+random rotating solution n=2       eqs 2.7e-62  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 6.417e-61
+random rotating solution n=0       eqs 7.1e-63  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 2.917e-61
+random rotating solution n=0       eqs 2.4e-62  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 8.751e-62
+random rotating solution n=0       eqs 1.9e-62  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 7.779e-62
+random rotating solution n=-1      eqs 1.1e-63  six residues ok True  whole rods ok True  max|F1-F1^T| at k=-1: 7.779e-62
+ALL OK
