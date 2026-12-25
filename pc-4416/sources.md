@@ -1,0 +1,20 @@
+# Sources opened
+- https://arxiv.org/abs/2605.28946 : Secs. 5.2, 6.5, 6.6 and 8. Poses the question, k = 7 couplings, expectation of three points for general k.
+- https://arxiv.org/abs/math/0412482 : Sec. 2.5 in part and Prop. 6. Exactly two regular R-matrices at spin 3/2 for generic q.
+- https://arxiv.org/abs/cond-mat/9406072 : abstract. Search for su(2)-invariant integrable chains with S < 14.
+- https://arxiv.org/abs/2607.29660 : abstract. Sufficiency of the Reshetikhin condition.
+- https://arxiv.org/abs/2605.28946v2 : Sec. 6.6. The expectation of three points and the footnote on k = 8, 9 are unchanged in v2.
+- https://arxiv.org/abs/2607.29660 : Theorem 1. Setting is an ordinary tensor-product chain with diagonalizable H.
+- https://arxiv.org/abs/2504.14315 : abstract and end matter. List of isotropic integrable models (q = 1).
+- https://arxiv.org/abs/hep-th/9502039 : eq. (1). Spectral decomposition of the U_q(G2) R-matrix.
+- https://arxiv.org/abs/1501.06869 : abstract and table in the introduction. Dimension sequence 1,0,1,1,4,10 belongs to (G2)_q.
+- https://arxiv.org/abs/2612.02611 : abstract and headings. Fused Temperley-Lieb models on fusion categories.
+- https://arxiv.org/abs/2612.07029, https://arxiv.org/abs/2611.07012, https://arxiv.org/abs/2612.20911 : abstracts and word search. They cite 2605.28946 and give no spin-3/2 count.
+- https://verlindedb.github.io/categories/g2-level002 : dimensions of G2 at level 2.
+- https://inspirehep.net : list of 4 papers citing 2605.28946.
+- https://arxiv.org/abs/2605.28946 : Secs. 5.2, 6.5 and 6.6 read again for the definition of Q_3, eqs. (107), (108) and the footnote.
+- https://arxiv.org/abs/math/0412482 : Prop. 6 with its proof read again. q is not a root of unity there.
+- https://arxiv.org/abs/hep-th/9502039 : eq. (1) read again for the G2 comparison.
+- https://arxiv.org/abs/2607.29660 : Theorem 1 read again. Ordinary spin chains only.
+- Three fresh web searches (spin-3/2 anyonic chain counts, personal pages and Zenodo, general classification theorems). No earlier count at roots of unity found.
+- https://arxiv.org/abs/2605.28946 : Sec. 1 (statement on k >= 7 and k = 8, 9), the opening of Sec. 6 (integer sectors psu(2)_k) and eqs. (102) to (104), read for the comparison of labels.
