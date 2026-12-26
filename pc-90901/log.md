@@ -1,0 +1,27 @@
+- Fri Dec 25 19:09:20 UTC 2026 Read problem entry, thread, index. No earlier solution. Candidate route found: folded strip with one domain wall.
+- Fri Dec 25 19:12:36 UTC 2026 Opened the four sources. Three quick searches found no local construction with 1/n^2.
+- Fri Dec 25 19:12:36 UTC 2026 Strip probe: n^2 Sigma levels off near 600 for four strips of width 4, once the lattice floor delta^2/12 is subtracted. One strip gives n^(-3/2). A 1D chain gives 1/n.
+- Fri Dec 25 19:12:36 UTC 2026 Dead end: a fixed lattice step for the energies leaves a floor delta^2/12, so the step must shrink like 1/n.
+- Fri Dec 25 19:12:36 UTC 2026 Gap, rank formula and embedding checks passed. Decision: attempt a full proof of the affirmative answer.
+- Fri Dec 25 23:30:38 UTC 2026 The statement was tightened to translation-invariant baths. The folded-strip bath no longer qualifies. Second look started.
+- Fri Dec 25 23:49:11 UTC 2026 New candidate: two Ising layers, antiferromagnetic along x, on a torus with odd L. Each layer holds a forced wall. An ancilla makes the energy count the area between the walls.
+- Fri Dec 25 23:49:11 UTC 2026 Wall-model numerics: n^2 Sigma is flat for four or more copies (873 and 876 at L = 41 and 61, lattice floor subtracted). One copy grows. Full enumeration at L = 3 and 5 agrees with the wall model.
+- Fri Dec 25 23:49:11 UTC 2026 Dead ends: noisy cellular automata as a source of equal free energies (too heavy), and the full model at L = 5 with all frequencies (stopped at the time limit).
+- Fri Dec 25 23:49:11 UTC 2026 Remaining hard step: power decay of the characteristic function of one copy, for theta between 1/L^2 and log(L)/L. Decision: attempt a full proof.
+- Fri Dec 25 23:54:58 UTC 2026 Prior-work search. No public local or translation-invariant bath with 1/n^2 found. Zenodo 25345168 (17 December 2026) has the sharp law for unrestricted baths and the Fisher information mechanism, to be cited. Dead end: the Dobrushin and Hryniv paper could not be opened.
+- Sat Dec 26 06:27:20 UTC 2026 Work session started. Public issue search: one partial result (#8553), the question is still open after it.
+- Sat Dec 26 06:42:49 UTC 2026 Complete route found. The decay of the characteristic function needs only shifts of one wall, two ancilla types against resonances, and a width bound for the wall. Wall roughness is not needed.
+- Sat Dec 26 06:42:49 UTC 2026 Transfer matrix spectrum and momentum labels agree with exact diagonalization for L = 3, 5, 7. Constant near 3487.
+- Sat Dec 26 06:48:00 UTC 2026 Proof written. Read through line by line against edge cases. Two justifications in Sections 6 and 7 were made more precise.
+- Sat Dec 26 06:52:23 UTC 2026 Two negative controls in the program were wrong and were corrected (the resonance of one type sits at L theta = 2 pi/Delta_A, and there the decay in L stops at a constant level). The proof was not affected.
+- Sat Dec 26 06:52:23 UTC 2026 Fresh web searches: no public local or translation-invariant bath with 1/n^2 found. The Zenodo interface did not answer, so Zenodo was searched only through a web index this time.
+- Sat Dec 26 06:56:37 UTC 2026 Final run of the checks and deliverables written.
+- Sat Dec 26 06:57:43 UTC 2026 Last look at the public issues and the review thread: nothing new. Verdict: candidate, full solution.
+- Sat Dec 26 07:11:48 UTC 2026 Revision after a referee report. No fatal problem was reported. Changes:
+  - Claim type changed from "full solution" to "partial result", worded as full answer to the main task with the special case k = 1 open. This replaces the verdict wording of the earlier entry.
+  - Section 7: the visit times are now those of the lifted walk at the exact heights y_k. The earlier wording allowed a height error by a multiple of L.
+  - Section 8: the arcs around the walls are enlarged by 2R instead of R, and the count of excluded shifts is adjusted. The bound (8.1) does not change.
+  - Section 6: the fermion modes and the momentum labels are written out block by block. No sign choice is left.
+  - Notation: J is the bond cost 10, the norm bound of the problem is 856.
+  - Scope: 3500 is a bound for large m only, small-size numerics test the straight-wall regime, and the limit theorem is proved on paper only. These points are now stated in the proof, the README and the result file.
+- Sat Dec 26 07:11:48 UTC 2026 Checker rerun after the revision: all five claims pass. Public issue search: only the partial result #8553, nothing new.

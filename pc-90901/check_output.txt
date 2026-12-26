@@ -1,0 +1,44 @@
+   [ok] ancilla partition sums equal 1 for both signs (exact)
+   [ok] mean energy gaps are Delta_A = 0.34431.., Delta_B = 0.46942..
+   [ok] ||h|| <= 855.5896 < 856, k = 64
+   [ok] Hoeffding bound gives q_n <= (1/2) n^-3 at L = 17, monotone beyond
+   [ok] negative control: the same bound fails at L = 15
+   [ok] negative control: levels ln 9, ln(9/7) break the equality of partition sums
+CLAIM 1: PASS  bath data: exact coexistence, norm bound, q_n <= (1/2) n^-3 for odd L >= 17
+   [ok] relative entropy = heat form = rank form, 40 random spectra (max error 1.1e-15)
+   [ok] q_n is the smallest reachable residual weight
+   [ok] for an odd number of qubits half of all strings have |z| < M/2 (exact)
+   [ok] negative control: fails for an even number
+CLAIM 2: PASS  protocol: rank formula for Sigma_n and value of q_n (Lemmas 2.1, 2.2)
+   [ok] L = 3, all 512 configurations: even contours, odd rows, 2-to-1
+   [ok] negative control: for even L a row can have no wall
+   [ok] L = 3: full spectrum, band and momentum labels of Lemma 6.1 (max rel. error 6.4e-15)
+   [ok] negative control: the even-parity spectrum does not fit
+   [ok] L = 3: S connects only band labels that differ by pi/L
+   [ok] L = 5: full spectrum, band and momentum labels of Lemma 6.1 (max rel. error 2.5e-13)
+   [ok] negative control: the even-parity spectrum does not fit
+   [ok] L = 5: S connects only band labels that differ by pi/L
+   [ok] L = 7: full spectrum, band and momentum labels of Lemma 6.1 (max rel. error 1.1e-10)
+   [ok] negative control: the even-parity spectrum does not fit
+   [ok] L = 7: S connects only band labels that differ by pi/L
+   [ok] gap constant g = 2J - 8K* - 1 > 18 at J = 10
+CLAIM 3: PASS  one layer: forced wall on odd tori, exact band of the transfer matrix (Lemmas 4.1, 6.1)
+   [ok] expansion constants eta_1 < 5e-9, eta_2 < 3e-8
+   [ok] hypothesis (H) for both uses
+   [ok] exponents in the exclusion of long loops and long walls
+   [ok] bubble density b_L < 1.5e-15 at J = 10
+   [ok] row position formula of Section 7 on random rows (max error 7.9e-16)
+   [ok] n_A Delta_B - n_B Delta_A != 0 for 1 <= n_A, n_B <= 40 (exact), smallest value 1.0e-03
+   [ok] L = 5 exact trace: error of the straight-wall shift average 1.3e-07 (J=10), 1.4e-02 (J=4)
+   [ok] |psi| <= 6/(L^2 theta) below the first resonance, L = 101 (max 5.80)
+   [ok] negative control, L theta = 2 pi/Delta_A: type A alone stops decaying in L (0.0141, 0.0141 at L = 2001, 20001), type B decays (1.1e-04, 1.1e-05)
+   [ok] with both types min(|psi_A|,|psi_B|) <= 6.1e-05 for 1 <= L theta <= 45 on a grid
+   [ok] J = 2.5: phase speed / Delta = 0.9998134, squared Onsager-Yang magnetization 0.9998134
+   [ok] J = 3.0: phase speed / Delta = 0.9999752, squared Onsager-Yang magnetization 0.9999752
+CLAIM 4: PASS  one copy: constants of the expansion, wall position, two speeds, finite instances of the shift average (Sections 4-8, the bound itself is proved on paper)
+   [ok] Fisher information of 10 uniforms: exact upper bound I_10 <= 1.204694 < 1.205
+   [ok] C* <= 3498.46 < 3500
+   [ok] numerical n^2 Sigma, straight walls: L=17: 3250.4, L=25: 3372.8, L=41: 3443.3, L=61: 3467.0
+   [ok] negative control: without the layers n^2 Sigma grows (250703, 1453897)
+CLAIM 5: PASS  constant: limsup n^2 Sigma_n <= C* < 3500 (Lemma 9.2, given Propositions 3.4 and 9.1)
+ALL CLAIMS PASS
