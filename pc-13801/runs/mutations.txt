@@ -1,0 +1,6 @@
+M8 rc=1 10 bad: CLAIM 2: FAIL CLAIM 3: FAIL CLAIM 4: FAIL 
+amp rc=1 2 bad: CLAIM 4: FAIL 
+ampnf rc=1 1 bad: CLAIM 4: FAIL 
+kernel rc=1 2 bad: CLAIM 1: FAIL 
+limit rc=1 5 bad: CLAIM 1: FAIL CLAIM 3: FAIL CLAIM 5: FAIL 
+nfE rc=1 3 bad: CLAIM 3: FAIL 
