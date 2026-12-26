@@ -1,0 +1,4 @@
+3 hess 0.0 k chi 0.0 k u 0.0 loss/m^(n-1) [np.float64(0.37879), np.float64(0.43619), np.float64(0.46735), np.float64(0.4835)]
+4 hess 0.0 k chi 0.0 k u 0.0 loss/m^(n-1) [np.float64(0.11709), np.float64(0.13965), np.float64(0.15255), np.float64(0.15945)]
+5 hess 0.0 k chi 0.0 k u 0.0 loss/m^(n-1) [np.float64(0.02899), np.float64(0.03475), np.float64(0.03805), np.float64(0.03982)]
+6 hess 0.0 k chi 0.0 k u 0.0 loss/m^(n-1) [np.float64(0.00574), np.float64(0.00691), np.float64(0.00759), np.float64(0.00795)]

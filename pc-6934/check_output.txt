@@ -1,0 +1,64 @@
+  [1] ok   rank one inequalities of Step 3 on 3000 random instances {'id': 0.0, 'b': 0.9006, 'f2': 0.4919, 'g1': 0.4938, 'nA': 0.9968}
+  [1] ok   QFI <= 8(9+8 sqrt2) n on 60 random drives, 40 of them with projection largest QFI/n = 14.294
+  [1] ok   identity Q2 = 8 int (f1 x f2)(z) and energy balance of Step 4 along 12 trajectories, 6 with projection errors/n 4.2e-09 5.1e-08
+  [1] ok   integrals of Steps 4 and 5 below their bounds 8n, sqrt2 n, n, and the pointwise bounds D:0.027 first:0.064 second:0.026 point:0.617
+  [1] ok   negative control, rank two L=diag(1,i): the integral of the first part of Step 5 exceeds its bound ratio 1.770
+  [1] ok   negative control, rank two L=diag(1,i): D=0 but the imaginary part is not, QFI/n exceeds 163 QFI/n = 1608.0 at T=200
+CLAIM 1: PASS  rank one: QFI <= 8(9+8 sqrt2) n for every drive [tests on instances, proof in proof.md]   (9 s)
+  [2] ok   Lemma 2.1 state at eps=0.08: stationary with non-real amplitude Im/eps=0.3852, p=[0.00119 0.35008 0.64873]
+  [2] ok   Lemma 2.1 state at eps=0.04: stationary with non-real amplitude Im/eps=0.3873, p=[2.9000e-04 3.5030e-01 6.4941e-01]
+  [2] ok   Lemma 2.1 state at eps=0.02: stationary with non-real amplitude Im/eps=0.3878, p=[7.0000e-05 3.5035e-01 6.4958e-01]
+  [2] ok   Lemma 2.1 state at eps=0.01: stationary with non-real amplitude Im/eps=0.3879, p=[2.0000e-05 3.5036e-01 6.4962e-01]
+  [2] ok   Im(amplitude)/eps converges to a positive limit 
+  [2] ok   (N) example: QFI/(8 J^2 T^2) >= 1 at T=20,40,80 J=0.3328 ratios=[1.531 1.269 1.135]
+  [2] ok   lossless limit: kappa=0 for aligned blocks and for one bright block, control with (N) not zero max=8.9e-16, control median=0.131
+  [2] ok   Lemma 2.3: loss identity on 40 random Kraus maps largest error 1.5e-14
+  [2] ok   Lemma 2.4: without (N), S=0 for commuting Y and then kappa=0. Generic Y gives S>0 S=4.5e-15 kappa=2.3e-17, generic S=60.08
+  [2] ok   negative control: with (N) there are points with S=0 and kappa not 0 S=8.8e-16 kappa=0.817
+CLAIM 2: PASS  T^2 growth if and only if (N), otherwise at most T^(2-eta) [tests of the lemmas, proof in proof.md]   (9 s)
+  [3] ok   k=2: orthogonality, amplitudes, Hermitian H and exact no-jump eigenvectors (Gaussian rationals) 
+  [3] ok   k=3: orthogonality, amplitudes, Hermitian H and exact no-jump eigenvectors (Gaussian rationals) 
+  [3] ok   k=4: orthogonality, amplitudes, Hermitian H and exact no-jump eigenvectors (Gaussian rationals) 
+  [3] ok   k=5: orthogonality, amplitudes, Hermitian H and exact no-jump eigenvectors (Gaussian rationals) 
+  [3] ok   k=2: one Jordan chain per eigenvalue, only orthogonal invariant pair is (w0),(x0), so (N) fails 
+  [3] ok   k=3: one Jordan chain per eigenvalue, only orthogonal invariant pair is (w0),(x0), so (N) fails 
+  [3] ok   k=4: one Jordan chain per eigenvalue, only orthogonal invariant pair is (w0),(x0), so (N) fails 
+  [3] ok   k=5: one Jordan chain per eigenvalue, only orthogonal invariant pair is (w0),(x0), so (N) fails 
+  [3] ok   k=2 numerics: QFI above the proved bound, photon number above 0.2 T T=29:QFI/T^1.5=1.0945 T=128:QFI/T^1.5=0.7035 T=648:QFI/T^1.5=0.5091 T=2048:QFI/T^1.5=0.4410
+  [3] ok   k=2, eps^4 T=1/10: QFI/T with and without projection grows by a factor above 1.9 when T grows fourfold, pair success above 0.16 T=250:41.40,41.38 (8n/T 4.30, success 0.2499) T=1000:80.32,80.32 (8n/T 4.15, success 0.2500) T=4000:158.19,158.19 (8n/T 4.08, success 0.2500)
+  [3] ok   k=2: cross term <Lu|Lv> of the photon number step equals eps^2/(2 nu) 
+  [3] ok   negative control: lambda=i eps, mu=2i eps breaks orthogonality 
+CLAIM 3: PASS  T^(2-1/k) growth without (N) [exact algebra for k=2..5, numerics for k=2]   (16 s)
+  [4] ok   phase times Hermitian: Q2=0 for random drives max |QFI-8n|/n = 1.9e-15
+  [4] ok   transfer lemma: QFI_projected * p <= QFI on 60 random cases (p = pair probability) largest ratio 0.653
+  [4] ok   one-chain L contracts in unit time under random drives, control |g><e| + dark level does not largest factor found 0.7072, control 1.0000
+CLAIM 4: PASS  linear classes and transfer to projected states [tests on instances, proof in proof.md]   (23 s)
+  [5] ok   family II, 300 exact cases: every eigenvalue has one eigenline, the third one meets v1 and v2 
+  [5] ok   family II static estimate, mu=(0.4+0.3j): ratio stays bounded as e->0 [0.9   0.895 0.869 0.922 0.862]
+  [5] ok   family II static estimate, mu=1.0: ratio stays bounded as e->0 [1.002 0.911 0.944 0.945 0.992]
+  [5] ok   family II static estimate, mu=-0.5: ratio stays bounded as e->0 [1.009 1.163 1.463 1.333 1.299]
+  [5] ok   negative control: a Jordan block without the second orthogonal branch has ratio of order 1/e 
+  [5] ok   family I (n=2): one-jump overlaps bounded below, control normal M gives 0 smallest value found 0.366
+  [5] ok   family II: largest QFI/T over random switched drives (not optimised) [ 8.3  10.16  9.22]
+  [5] ok   family I: largest QFI/T over random switched drives (not optimised) [5.51 6.48 6.58]
+  [5] ok   family II: optimised two-segment drive, QFI/T levels off, consistent with a linear law T=40:50.53 T=640:57.69 T=10240:58.14
+  [5] ok   family I: optimised two-segment drive, QFI/T levels off, consistent with a linear law T=40:9.46 T=640:9.55 T=10240:9.56
+  [5] ok   negative control with (N): the same search finds growing QFI/T T=40:327.86 T=640:5104.13 T=10240:76332.78
+CLAIM 5: PASS  at most three levels: superlinear only with (N) [exact eigenlines, searches consistent with it, proof in proof.md]   (71 s)
+  [6] ok   exact, n=4: M invertible, simple spectrum, no two orthogonal eigenvectors, (6.1) with J0=1, H_b Hermitian, (6.6) 
+  [6] ok   control for Lemma 6.1, n=4: with powers only up to n-2 all overlaps of (chi,u) vanish exactly 
+  [6] ok   exact, n=5: M invertible, simple spectrum, no two orthogonal eigenvectors, (6.1) with J0=1, H_b Hermitian, (6.6) 
+  [6] ok   control for Lemma 6.1, n=5: with powers only up to n-2 all overlaps of (chi,u) vanish exactly 
+  [6] ok   Lemma 6.1 for n=3: minimum of the overlap sum found by search is positive min found 0.1382
+  [6] ok   Lemma 6.1 for n=4: minimum of the overlap sum found by search is positive min found 0.0582
+  [6] ok   loss per burst for n=3 is m^2/2! to leading order ratios 0.9350 0.9671 0.9834 0.9917
+  [6] ok   loss per burst for n=4 is m^3/3! to leading order ratios 0.9191 0.9587 0.9791 0.9895
+  [6] ok   loss per burst for n=5 is m^4/4! to leading order ratios 0.8881 0.9427 0.9710 0.9854
+  [6] ok   pulsed drive n=4: lower bound of Corollary 0.3 over T grows (superlinear). Second number: ratio to (T/log T)^(2-2/3), still falling slowly, reported only T=8.5e+04:5.40,3.13 T=8.9e+05:8.19,2.79 T=8.7e+06:13.19,2.58 T=8.3e+07:22.11,2.43
+  [6] ok   pulsed drive n=5: lower bound of Corollary 0.3 over T grows (superlinear). Second number: ratio to (T/log T)^(2-2/4), still falling slowly, reported only T=7.5e+05:16.25,0.93 T=1.7e+07:43.66,0.72 T=3.6e+08:131.15,0.61 T=7.0e+09:420.74,0.54
+  [6] ok   projected QFI from the overlap of the rotated pair state agrees with formula (0.1) on 6 random instances largest relative error 3.1e-07
+  [6] ok   projected light, n=4: pair success near 1/4, same QFI as without projection, QFI/T grows T=8.5e+04:QFI/T=10.22,prob=0.250,QFI*m^4=87.3,proj/joint=1.0000 T=8.9e+05:QFI/T=13.93,prob=0.250,QFI*m^4=77.3,proj/joint=1.0000 T=8.7e+06:QFI/T=20.59,prob=0.250,QFI*m^4=70.3,proj/joint=1.0000 T=8.3e+07:QFI/T=32.47,prob=0.250,QFI*m^4=65.8,proj/joint=1.0000
+  [6] ok   control, projected light, n=3: the same drive gives no growth of QFI/T T=1.4e+03:QFI/T=4.14,prob=0.250,QFI*m^2=57.0,proj/joint=0.9998 T=3.5e+04:QFI/T=3.72,prob=0.250,QFI*m^2=82.4,proj/joint=1.0000 T=7.8e+05:QFI/T=3.55,prob=0.250,QFI*m^2=108.0,proj/joint=1.0000
+  [6] ok   Lemma 6.3 on 12 random instances: |Xi|_1/sqrt(QFI) is below 1/4 largest 0.0611
+  [6] ok   Corollary 0.3 on 25 random instances smallest QFI/(8 J^2) = 24.05
+CLAIM 6: PASS  one dark level, generic radiating block on n>=3 levels: exponent 2-2/(n-1) up to a logarithm, also with projection [exact algebra for n=4,5, numerics, proof in proof.md]   (96 s)
