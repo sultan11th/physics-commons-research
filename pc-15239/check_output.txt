@@ -1,0 +1,43 @@
+    cumulant norms of order 3, squared, N=16: {'dd': 4.0, 'dc': 3.75, 'cd': 3.75, 'cc': 3.75}  control (part cd in the norm dd), N=2,4,8,16: [2.0, 9.0, 24.5, 56.25]
+CLAIM 3: PASS  exact equation z d_z h = N(1 - eta t - t^2 - Q), covariance operator S[G] (Lemmas 1.1, 1.2, 2.1), rational arithmetic, and orbit counts of the cumulant norms (Lemma 2.2a), integer arithmetic  [0s]
+    N=100: sup over |s|<=4 of |rho/r - Theta| = 3.50e-02, times sqrt(N) = 0.350
+    N=10000: sup over |s|<=4 of |rho/r - Theta| = 3.54e-03, times sqrt(N) = 0.354
+    N=1000000: sup over |s|<=4 of |rho/r - Theta| = 3.54e-04, times sqrt(N) = 0.354
+    N=2 P(0<r<0.7) formula 0.1549 simulation 0.1555
+    N=2 P(0.7<r<1.3) formula 0.3037 simulation 0.3037
+    N=2 P(1.3<r<3) formula 0.5182 simulation 0.5177
+    N=3 P(0<r<0.7) formula 0.1755 simulation 0.1753
+    N=3 P(0.7<r<1.3) formula 0.3457 simulation 0.3464
+    N=3 P(1.3<r<3) formula 0.4727 simulation 0.4722
+CLAIM 2: PASS  numerical check of the limit profile (1/pi)Theta(2 Re w) (Theorem 2): exact Gaussian density converges to it, Ginibre profile rejected  [1s]
+    Lemma 3.1: max t*/eta^(1/3) = 2.27, min t*/eta = 0.0006, max eta/(t*((r^2-1)_+ + t*^2)) for eta<1 = 9.84
+    formula (4.1) on one matrix: left 0.01671692 right 0.01671692
+    law bern   N=100: max N eta|t-t*| = 1.14, rms spread of h - 2N log|z| = 6.61 (with 1.9 N: 21.7), control (r^2 shifted by 1/2) = 7.0
+    law bern   N=400: max N eta|t-t*| = 1.12, rms spread of h - 2N log|z| = 7.49 (with 1.9 N: 89.4), control (r^2 shifted by 1/2) = 20.8
+    law skew   N=100: max N eta|t-t*| = 1.46, rms spread of h - 2N log|z| = 7.32 (with 1.9 N: 21.5), control (r^2 shifted by 1/2) = 7.6
+    law skew   N=400: max N eta|t-t*| = 1.27, rms spread of h - 2N log|z| = 7.58 (with 1.9 N: 90.3), control (r^2 shifted by 1/2) = 21.7
+    law skew2  N=100: max N eta|t-t*| = 0.98, rms spread of h - 2N log|z| = 6.05 (with 1.9 N: 21.8), control (r^2 shifted by 1/2) = 7.1
+    law skew2  N=400: max N eta|t-t*| = 1.28, rms spread of h - 2N log|z| = 7.41 (with 1.9 N: 89.5), control (r^2 shifted by 1/2) = 20.8
+CLAIM 4: PASS  consistency test of the edge local law |t - t*| < N^xi/(N eta) (Proposition 4.1): characteristics symbolic, formula (4.1), discrete laws  [16s]
+    law bern   P(s_min<eta)/(N^(3/4) eta)^2 for eta N^(3/4) = 1, 1/2, 1/4: [0.322 0.405 0.436]  sqrt(N) E t^2 = 0.519  bulk control: [0.99 2.76 4.05]
+    law skew   P(s_min<eta)/(N^(3/4) eta)^2 for eta N^(3/4) = 1, 1/2, 1/4: [0.362 0.482 0.616]  sqrt(N) E t^2 = 0.660  bulk control: [0.99 2.62 3.71]
+    law skew2  P(s_min<eta)/(N^(3/4) eta)^2 for eta N^(3/4) = 1, 1/2, 1/4: [0.326 0.412 0.492]  sqrt(N) E t^2 = 0.538  bulk control: [0.99 2.66 4.24]
+    Lemma 5.1, p = 4: largest L^p norm over A in 300 random cases = 1.68
+CLAIM 5: PASS  consistency test of the small singular value bound at the edge, int N phi P(s_min<eta) < N^xi (N^(3/4) eta)^2 (Proposition 6.2), discrete laws  [32s]
+    index patterns (order, number of mixed entries) -> count: {(3, 3): 16, (3, 1): 48, (4, 4): 32, (4, 2): 192, (4, 0): 32}
+    exponent third order, constants: -1/2
+    exponent third order, one fluctuation: -3/8
+    exponent third order, rest: -1/16
+    exponent fourth order: -3/16
+    exponent fifth order: -1/2
+    exponent eta_0 removal, sigma>eta_2: -1/16
+    exponent eta_0 removal, middle: -1/16
+    exponent tiny singular values: -1/10
+    bins of sqrt(N)(|lambda|-1), Gaussian exact N=100: [0.776 0.75  0.65  0.461 0.244 0.09 ]
+    law gauss   max deviation N=25: 0.0039 = 1.0 s.e., N=100: 0.0096 = 1.5 s.e., distance to the Ginibre profile 0.170
+    law bern    max deviation N=25: 0.0655 = 15.3 s.e., N=100: 0.0388 = 6.1 s.e., ratio c = 0.46 +- 0.06, distance to the Ginibre profile 0.125
+    law skew    max deviation N=25: 0.0305 = 7.3 s.e., N=100: 0.0145 = 2.3 s.e., ratio c = 0.23 +- 0.13, distance to the Ginibre profile 0.156
+    law skew2   max deviation N=25: 0.0726 = 17.5 s.e., N=100: 0.0404 = 6.3 s.e., ratio c = 0.52 +- 0.06, distance to the Ginibre profile 0.124
+    law control max deviation N=25: 0.1637 = 37.7 s.e., N=100: 0.1662 = 26.2 s.e., ratio c = 1.00 +- 0.02, distance to the Ginibre profile 0.015
+CLAIM 1: PASS  consistency test of Theorem 1 (universality, proved in proof.md): index patterns by enumeration, exponent arithmetic of the proof recomputed, decay of the finite N deviation for three discrete laws. Not a verification of the theorem  [86s]
+ALL CLAIMS PASS
