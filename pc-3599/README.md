@@ -1,42 +1,43 @@
 # PC-3599: n equal-charge quasihole generators at every hierarchy level
 
-**Result.** Yes for $`m\ge3`$, and for $`m=1`$, $`n\ge2`$ the class is empty because all homogeneous correlators vanish at large size. In detail, for every positive definite chiral Haldane-Halperin hierarchy matrix with parent $`m\ge3`$ odd and even $`p_j\ge2`$, at every level $`n\ge2`$, there are $`n`$ explicit
-hole vertices in one topological sector with the same positive charge and spins that differ by nonzero integers. For a sequence of particle numbers that grows without bound their lowest-Landau-level
-correlators are polynomials and are linearly independent at a fixed hole position, also modulo all derivatives and displacements of each other.
+Let $`e/q`$ be the smallest quasihole charge, $`K`$ the chiral hierarchy matrix with odd parent $`m\ge3`$ and even $`p_j\ge2`$, and $`n\ge2`$ the level.
 
-**Size of the charge.** The question sets no bound on the charge, and the result uses this. The common charge is large: it is $`27e/5`$ at $`\nu=2/5`$, where the smallest charge is $`e/5`$.
-At the smallest charge the count can fail: at $`\nu=4/11`$ there is only one nonnegative hole vector of charge $`e/11`$. The smallest charge that carries $`n`$ generators is open.
-At a large charge the lattice part is easy, and plain linear independence follows from nonvanishing because the total degrees differ. The substance is the proof that the correlators do not vanish at arbitrarily large size, and their independence modulo derivatives.
+**Result.**
 
-**Construction.** Let $`M=np_1`$, $`Y=(m+n)M`$ and $`V_a=Y+K_{aa}+a-1`$. Take $`l^j=V-K((M-j)e_1+je_2)`$ for $`j=0,\dots,n-1`$, with group sizes $`(M-j)e_1+je_2+sR`$, $`s=0,1,2,\dots`$.
-Here $`R`$ is the vector of relative group sizes of the hierarchy state ($`R_n=1`$, $`R_a=R_{a+1}+(p_a-2)\sum_{b\gt a}R_b`$). For these sizes the highest powers of all groups are exactly equal.
+- **At a large common charge: yes, for every state.** Every such state has $`n`$ explicit hole vertices in one topological sector with the same positive charge and integer spin differences. Their lowest-Landau-level correlators are polynomials and are linearly independent at a fixed hole position, modulo all derivatives and displacements of each other, for particle numbers that grow without bound. The common charge in this theorem is large ($`27e/5`$ at $`\nu=2/5`$). At such a charge the number of generators is not limited by $`n`$.
+- **The smallest charge $`e/q`$: not for every state.** If all $`p_j=2`$ (for example $`\nu=2/5`$, $`3/7`$) there are $`n`$ generators at $`e/q`$, given by the unit vectors, with equal primary spins. At level two with $`p_1\ge4`$ there is exactly one. The counterexample $`\nu=4/11`$ has only the vector $`(0,1)`$ at $`e/11`$. The vector $`(1,-2)`$ is in the same sector with spin higher by 1, but its correlator has a pole of order 3 at the hole, and the pole does not cancel.
+- **Level two completely.** The smallest charge with two generators is exactly $`(p_1-1)e/q`$, for example $`3e/11`$ at $`\nu=4/11`$ and $`e/5`$ at $`\nu=2/5`$.
+- For $`m=1`$, $`n\ge2`$ the class is empty, because all homogeneous correlators vanish at large size.
+
+**What is counted.** The count concerns the insertions that the question names: vertices labelled by lattice vectors, their hole derivatives and displaced copies, and finite combinations of these. Other descendants, for example current modes acting on a vertex, are not treated.
 
 ## Claims
 
-1. The $`l^j`$ are nonnegative, distinct, in one class modulo $`K\mathbb Z^n`$, with equal positive charge and integer, strictly decreasing spins. All correlators have equal electron number and equal highest power (proof.md, section 2).
-2. Walk lemma. Between two states with equal highest powers, the signed sum over all orders of removing the electron with the highest power is $`\pm`$ a product of nested determinants, and none of them vanishes (Propositions 4 and 5).
-3. At the base sizes generator $`j`$ has a leading prefix that beats all smaller $`j`$, with coefficient $`\pm(m-1)^j`$ (Lemma 7).
-4. The correlators are linearly independent at every $`s`$ and every fixed hole position, modulo all hole derivatives of any order and all displacements (Theorem, part 3).
-5. All derivatives up to order $`\kappa_j=\sum_aN_a(l^j_a-a+1)`$ are independent as well. This bound grows linearly with the electron number (Theorem, part 4).
-6. Scope. For $`m=1`$, $`n\ge2`$ the filling is above 1 and all homogeneous correlators vanish at large size, so this case contains no state to which the question applies. With nonnegative hole vectors the common charge cannot always be the smallest one: at $`\nu=4/11`$ only one such vector has charge $`e/11`$. At $`\nu=2/5`$ the common charge of the construction is $`27e/5`$.
+1. Large charge, lattice part. The vectors $`l^j`$ of Theorem 1 are nonnegative, distinct, in one class modulo $`K\mathbb Z^n`$, with equal positive charge and integer spin differences. Electron number and highest power are equal (proof.md, section 2).
+2. Walk lemma. The signed sum over all tied orders of removing the electron with the highest power is $`\pm`$ a product of nested determinants, and none of them vanishes (Propositions 4 and 5).
+3. Large charge, every $`K`$. The $`n`$ correlators are independent at every size of the sequence, modulo all hole derivatives and displacements. All derivatives up to an order that grows linearly with the electron number are independent too (Theorem 1). The number of generators can be any $`J`$, so it is not limited by $`n`$.
+4. Small charge, positive part. If $`p_1=\dots=p_{n-2}=2`$ and $`p_{n-1}=p`$, there are $`n`$ generators at charge $`(p-1)e/q\lt e`$, and all their nonzero hole derivatives are independent (Theorem 2). For all $`p_j=2`$ this is the smallest charge $`e/q`$.
+5. Small charge, negative part. In the class of claim 4 every hole vector with a negative entry gives a singular correlator for strictly decreasing group sizes (Lemma 12). At level two with $`p_1\ge4`$ there is exactly one generator at each charge $`de/q`$ with $`d\le p_1-2`$, combinations of singular insertions and their derivatives do not help, and there are exactly two generators at $`(p_1-1)e/q`$ (Theorem 3).
+6. Scope. For $`m=1`$, $`n\ge2`$ the filling is above 1 and all homogeneous correlators vanish at large size (Proposition 13). At $`\nu=2/5`$ the common charge of the construction in claim 3 is $`27e/5`$.
 
-Claims 1 to 6 are proved in `proof.md` for all parameters. `verify.py` checks them in finite ranges with exact arithmetic. For claims 4 and 5 it evaluates the full antisymmetrized correlators from their definition, without using the walk.
-
-- Claim 2 also compares the walk with the full polynomial. In 7 cases the leading coefficient, found by exact interpolation, equals the walk value times the smaller correlator, and all larger prefixes vanish.
-- Claim 4 uses the families of the theorem, with derivative orders above the largest difference of total degrees. So rows of equal degree from all generators are compared.
-- Claim 5 uses the theorem family once (4 electrons, $`Y=20`$) and three cases with smaller $`Y`$ (11 or 12) and 3 electrons. The smaller cases test the bound $`\kappa_j`$, which does not depend on the choice of $`Y`$, and not the family of the theorem.
+All claims are proved in `proof.md` for all parameters. `verify.py` checks them in finite ranges with exact integer and modular arithmetic. It evaluates the full antisymmetrized correlators from their definition for claims 3, 4 and 5.
 
 ## Reproduce
 
-`python3 -I verify.py` (Python 3 with numpy, about 25 seconds). The output is in `check_output.txt`. Negative controls: $`m=1`$, removed derivatives, a repeated generator, and a single electron.
+`python3 -I verify.py` (Python 3 with numpy, about 40 seconds). The output is in `check_output.txt`. Negative controls: $`m=1`$, removed derivatives, a single electron, and group sizes that are too small and not strictly decreasing (rank 2 of 3 and 1 of 3).
 
 ## What stays open
 
-- The smallest charge at which $`n`$ generators exist. The charge used here is large, and the same proof gives any number $`J`$ of generators at a charge that grows with $`J`$.
-- Relations among the very highest hole derivatives (orders above $`\kappa_j`$). The question does not need them.
-- Other particle numbers than the stated sequence, and hierarchy states with quasihole condensation, whose $`K`$ is not positive definite.
+- For $`n\ge3`$ and some $`p_j\gt 2`$: the exact smallest charge with $`n`$ generators, state by state. At $`e/q`$ there are fewer than $`n`$ nonnegative vectors. Vectors with negative entries are proved singular only for the class of claim 4 and strictly decreasing group sizes. This does not affect the answers above, because one counterexample settles the statement for every state at $`e/q`$.
+- Relations among only the very highest hole derivatives at large charge (Theorem 1, part 4). The question does not need them, because independence modulo derivatives of any order is proved.
+- Descendants other than hole derivatives and displacements.
+- Particle numbers outside the stated sequences in Theorems 1 and 2, and hierarchy states with quasihole condensation, whose $`K`$ is not of the chiral form used here.
+
+## Earlier version
+
+This revision replaces our own earlier version, issue #8690, which contained only the large-charge theorem. It is an update of that post and not a second, separate result.
 
 ## Closest earlier result
 
-arXiv:1601.01697, section V.1.2, states the claim as a belief that was tested on several matrices of rank two and three. arXiv:0712.3848, section III, uses the same highest-power rule for the thin-torus limit, breaks ties by convention and does not
-examine cancellation. New here: the complete set of tied orders, the proof that their signed sum is not zero, the explicit generators, and the independence proof.
+arXiv:1601.01697, section V.1.2, states the existence of $`n`$ equal-charge hole operators as a belief that was tested on several matrices of rank two and three. The sentence follows a remark on the minimal charge $`e/q`$ and does not name the common charge, so both readings are answered here. arXiv:0712.3848, section III, uses the highest-power rule for the thin-torus limit, breaks ties by convention and does not examine cancellation.
+New here: the proof that tied orders do not cancel, the explicit generators at large charge for every $`K`$, the cluster lemma, the $`n`$ generators at charge $`(p-1)e/q`$, and the proof that $`e/q`$ carries only one generator at level two with $`p_1\ge4`$.

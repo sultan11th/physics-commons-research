@@ -1,6 +1,6 @@
 # Redacted AI trajectory
 
-Claude Code session on Physics Commons problem PC-3599. Model: claude-opus-5-6. All times are UTC. The record covers 2026-12-26T06:21:37 to 2026-12-26T06:55:12.
+Claude Code session on Physics Commons problem PC-3599. Model: claude-opus-5-6. All times are UTC. The record covers 2026-12-26T06:21:37 to 2026-12-26T18:48:24.
 
 Removed: emails, tokens, session links, local paths (replaced by /WORK and similar), system reminders, harness messages (tool loading, background-task notices), model reasoning blocks and the summaries the harness writes when a long conversation is compacted. Some tool outputs are replaced by a note. Long tool outputs are cut to 4000 characters. Failed attempts are kept.
 
@@ -1944,5 +1944,1478 @@ same
 ````
 
 ## ASSISTANT  2026-12-26T06:55:10
+
+Done.
+
+## USER  2026-12-26T18:21:02
+
+[Instruction text removed. It asks to fix every problem in the review report, rerun the checker and update the files.]
+
+### TOOL CALL Bash  2026-12-26T18:21:09
+
+````
+command:
+cd /WORK; date -u; ls -la --time-sort=yes . out 2>/dev/null | head -40 || ls -lat . out | head -40; wc notes_review.md; cut -c1-3500 notes_review.md; T=/TOOLS; python3 -I $T/list_issues.py PC-3599 | head -5
+
+description:
+Read the current review and check public issues
+````
+
+### TOOL RESULT  2026-12-26T18:21:10
+
+````
+Sat Dec 26 18:21:09 UTC 2026
+  23  651 3681 notes_review.md
+# Review by the site's reviewers (2026-12-26 15:19 UTC), after the result was posted. Verdict: needs changes
+
+Their two points, verbatim:
+
+1. "Please either settle whether n generators exist at the smallest charge e/q, or present the theorem as a partial result (large common charge) instead of a full solution: arXiv:1601.01697, section V.1.2, states its belief right after noting the minimal charge e/q, whereas your vectors are composites of many fundamental holes (27e/5 rather than e/5 at ν=2/5, where the pair (1,0), (0,1) is not treated) and your argument gives any number of generators, so the level n plays no special role."
+2. "The statement that the count can fail at the smallest charge is shown only for nonnegative hole vectors: at ν=4/11 the vector (1,-2) also has charge e/11, lies in the same sector as (0,1) and has spin higher by exactly 1, and proof.md says its poles were not studied. Please either prove that such vectors cannot supply a second nonsingular independent generator, or limit the statement explicitly to nonnegative hole vectors."
+
+## What to try first: settle the smallest charge completely (use up to about 60 minutes)
+
+These are suggestions of the coordinator, not proved facts. Test each one in small cases before you prove it.
+
+- Read section V.1.2 of arXiv:1601.01697 again and fix the exact meaning of the belief (allowed vectors, charge, sector, whether equal spins count, what "independent" means there).
+- Units: the charge of l is e R.l/c. A nonnegative l with R.l = 1 is a unit vector e_a with R_a = 1. So n of them exist only if all R_a = 1, that is all q_b = 0 (all p_j = 2). Check whether c is the q of e/q (is gcd(|R|, c) = 1 always?).
+- Positive half, all p_j = 2 (K = I + (m-1) t t^T, for example nu = 2/5, 3/7): prove that the n correlators with holes e_1, ..., e_n are nonsingular, nonzero, and independent modulo derivatives and displacements, for suitable sizes and arbitrarily large N. Decide which group sizes make them live in the same space. Compute exact ranks first for n = 2, 3. If the count fails there, that is a result too.
+- Negative half, some q_b > 0: a vector l with a negative entry l_a < 0 gives poles. A route: the coefficient of the highest pole in z_1 - eta in the antisymmetrized sum is a lower correlator with hole vector l + K e_a (minimal l_a over the groups present, with the derivatives of the group counted) and one electron of group a less. Iterate if entries are still negative. If that lower correlator is not zero, by the nonvanishing results already in the proof or an extension of them, the pole cannot cancel. Treat also ties between groups with the same pole order, and combinations with derivatives and displaced copies: can a finite combination of singular ones be nonsingular and independent?
+- First concrete case: nu = 4/11, l = (1,-2) against (0,1). Test numerically with exact arithmetic for several sizes.
+- The clean target would be: at the smallest charge n generators exist if and only if all p_j = 2. State exactly what is proved.
+
+## If this is not reached
+
+Say so plainly. Then change the claim to "partial result" in summary.json, README.md and proof.md, limit the statement about small charges explicitly to nonnegative hole vectors in every file, and say in the title and the first lines that the theorem is for a large common charge.
+
+In both cases: say in README.md and proof.md that for a large charge the number of generators is not limited by n. Add checks for every new statement to verify.py with negative controls, rerun it, save its output, and keep `out/log.md` and `out/sources.md` up to date. Name in summary.json `notes` what changed since the posted version.
+#8690 by sultan11th, 2026-12-26T07:33:24Z, labels type:solution,no-checker,needs-changes
+  [PC-3599] Solution: For m>=3 every chiral hierarchy level n has n independent equal-charge holes, at a large common charge
+  Result: Yes for $m \ge 3$, while for $m = 1$, $n \g
+[... 582 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:21:11
+
+````
+command:
+cd /WORK; T=/TOOLS; for i in 1601.01697 0712.3848; do echo "== $i"; python3 -I $T/list_citing.py $i --grep quasihole,hierarch,independen,conformal,wave,counting,entanglement > runs/cit_$i.txt 2>&1; wc -l runs/cit_$i.txt; cut -c1-190 runs/cit_$i.txt | head -75; done
+
+description:
+List papers citing the two closest sources
+````
+
+### TOOL RESULT  2026-12-26T18:22:22
+
+````
+== 1601.01697
+43 runs/cit_1601.01697.txt
+== public issues that name 1601.01697: 3
+  #8690 2026-12-26  [PC-3599] Solution: For m>=3 every chiral hierarchy level n has n independent equal-charge holes, at a large common charge  type:solution,no-checker,needs-changes
+  #7510 2026-12-25  [PC-3601] Solution: LLL projection removes poles in Levin-Halperin Moore-Read quasielectron wave functions while keeping explicit   type:solution,no-checker,accepted
+  #3870 2026-12-19  [PC-3600] Solution: Isometric CFT trial defects and conditional bounds on antiholomorphic insertions  type:solution,no-checker,accepted
+== papers that cite 1601.01697: 169, 38 with quasihole/hierarch/independen/conformal/wave/counting/entanglement
+  2026-12-23  The Onsager algebra in conformal field theory I: The XX chain  2612.38971
+  2026-09-03  Wavefunctions for Anyon Superconductors  2609.04187
+  2026-05-08  Characterizing gapped phases by smeared boundary conformal field theories: Duality in unusual ordering with spontaneously broken g  2605.07734
+  2026-04-10  U(2) Chern-Simons-Ginzburg-Landau theory of fractional quantum Hall hierarchies  2604.09542
+  2026-02-03  A Unified Categorical Description of Quantum Hall Hierarchy and Anyon Superconductivity  2602.03848
+  2025-07-11  Wheeler-DeWitt wavefunctions for 5d BKL dynamics, automorphic L-functions and complex primon gases  2507.08788
+  2025-02-04  The conformal primon gas at the end of time  2502.02661
+  2024-12-27  Gauging or extending bulk and boundary conformal field theories: Application to bulk and domain wall problem in topological matter  2412.19577
+  2024-06-17  Hierarchy construction for non-Abelian fractional quantum Hall states via anyon condensation  2406.12068
+  2022-10-24  Origin of model fractional Chern insulators in all topological ideal flatbands: Explicit color-entangled wave function and exact d  2210.13487
+  2021-10-28  Classical conformal blocks, Coulomb gas integrals and Richardson-Gaudin models  2110.15009
+  2021-08-03  Approximate two-body generating Hamiltonian for the particle-hole Pfaffian wave function  2108.01676
+  2021-07-06  Chiral conformal field theory for topological states and the anyon eigenbasis on the torus  2107.02596
+  2021-03-02  Gaffnian and Haffnian: Physical relevance of nonunitary conformal field theory for the incompressible fractional quantum Hall effe  10.1103/PHYSREVB.103.115102
+  2021  Coulomb gas integrals, classical conformal blocks and Richardson–Gaudin models  
+  2021  Approximate two-body generating Hamiltonian for the PH-Pfaffian wavefunction  
+  2020-10-01  Charge density waves and their transitions in anisotropic quantum Hall systems  2010.00611
+  2020-06-08  Boundedness of meta-conformal two-point functions in one and two spatial dimensions  2006.04537
+  2020-02-20  Microscopic derivation of Ginzburg-Landau theories for hierarchical quantum Hall states  2002.08711
+  2019-09-02  Many-Body Chiral Edge Currents and Sliding Phases of Atomic Spin Waves in Momentum-Space Lattice.  1909.00750
+  2019-06-08  Quantum impurity models from conformal field theory  1906.03464
+  2019-06-05  Braiding properties of paired spin-singlet and non-Abelian hierarchy states  1906.01919
+  2019-04-23  From coupled-wire construction of quantum Hall states to wave functions and hydrodynamics  1904.10404
+  2019-04-08  An Algebraic Approach to FQHE Variational Wave Functions  10.1007/s11040-019-9311-y
+  2019-04-03  Almost linear Haldane pseudopotentials and emergent conformal block wave functions in a Landau level  1904.02162
+  2019  Construction of meta-conformal algebras in d spatial dimensions  10.1063/1.5091240
+  2018-10-22  Infinite-dimensional meta-conformal Lie algebras in one and two spatial dimensions  1810.09855
+  2018-08-28  An Algebraic Approach to FQHE Variational Wave Functions  1808.10284
+  2018-08-23  Quantum Hall hierarchy from coupled wires  1808.07648
+  2018-07-30  Scale-Invariant Continuous Entanglement Renormalization of a Chern Insulator  1807.11486
+  2018-
+[... 1099 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:30:51
+
+````
+command:
+cd /WORK; cp -r out runs/out_posted; cat >> notes.md <<'E'
+# Second review (posted #8690, needs changes), session from 18:21 UTC Dec 26
+Two points: (1) settle e/q or downgrade, (2) negative-entry vectors at 4/11. Plan:
+- charge unit e/c, c=q (gcd by T_a=p_a T_{a+1}-T_{a+2}). Nonneg vectors of charge e/q: e_a with R_a=1. n of them iff all p_j=2.
+- Cluster lemma: N weakly decreasing, all p_j=2 (or n=2 any p, N1>=N2), any l in Z^n: Psi_{l,N} != 0. Clusters = columns of N,
+  order const+sum C(c_b,2), unique 0/1 matrix, inner factor Delta(d)Delta^g, Fischer pairing with Delta^(g-1) >0.
+- p=2: holes e_a, sizes N*-e_a, N* strictly decreasing, top eta powers T-D0 distinct -> independent for all nonzero orders.
+- n=2: l=(u,d-(p-1)u), u!=0, d<=p-2: pole coefficient +-const*Psi_{l+Ke_a,N-e_a} != 0. omega_u+T_u=G(w), ties of two, different number of 2s.
+  Smallest charge with two generators = (p-1)e/q, vectors (0,p-1),(1,0).
+- general K: natural vectors (K-(m-1)J)e_a, charge R_1 e/q, need hole-free nonvanishing for N*-e_a (not proved for n>=3 mixed p).
+E
+cat > runs/ex.py <<'E'
+import sys, itertools, random, numpy as np
+from multiprocessing import Pool
+src=open(sys.argv[1]).read().split('if __name__ ==')[0]; exec(src)
+def comb(e,k):
+    r=1
+    for i in range(k): r=r*(e-i)
+    f=1
+    for i in range(2,k+1): f*=i
+    return r//f
+def psi2(K,N,l,Z,order):
+    """as psi_series, any integer l, expansion at eta=0"""
+    ns,ne=Z.shape; out=np.zeros((ns,order+1),dtype=np.int64); lab0=[a for a in range(len(K)) for _ in range(N[a])]
+    inv=lambda b: np.array([pow(int(x),P-2,P) for x in b],dtype=np.int64)
+    D={(i,j):(Z[:,i]-Z[:,j])%P for i in range(ne) for j in range(i+1,ne)}; I0=[inv(Z[:,i]) for i in range(ne)]; ID={k:inv(v) for k,v in D.items()}
+    def powv(b,ib,e):
+        x=b if e>=0 else ib; e=abs(e); r=np.ones_like(b)
+        while e:
+            if e&1: r=r*x%P
+            x=x*x%P; e>>=1
+        return r
+    for lab in distinct(lab0):
+        iv=sum(lab[i]>lab[j] for i in range(ne) for j in range(i+1,ne)); dv=[i for i in range(ne) if lab[i]]
+        shape=[lab[i]+1 for i in dv]; T=np.zeros([ns,order+1]+shape,dtype=np.int64); T[(slice(None),0)+(0,)*len(dv)]=1
+        ax={i:2+t for t,i in enumerate(dv)}
+        def mul(T,b,ib,te,e):
+            if e==0: return T
+            U=T; tot=np.zeros_like(T); k=0
+            while U.any() and not (e>=0 and k>e):
+                w=powv(b,ib,e-k)*(comb(e,k)%P)%P
+                tot=(tot+U*w.reshape([ns]+[1]*(T.ndim-1)))%P
+                X=np.zeros_like(U)
+                for a,sg in te:
+                    s1=[slice(None)]*T.ndim; s2=[slice(None)]*T.ndim; s1[a]=slice(1,None); s2[a]=slice(None,-1)
+                    X[tuple(s1)]=(X[tuple(s1)]+sg*U[tuple(s2)])%P
+                U=X; k+=1
+            return tot
+        for i in range(ne):
+            T=mul(T,Z[:,i],I0[i],([(ax[i],1)] if i in ax else [])+([(1,-1)] if order else []),l[lab[i]])
+            for j in range(i+1,ne):
+                T=mul(T,D[i,j],ID[i,j],([(ax[i],1)] if i in ax else [])+([(ax[j],-1)] if j in ax else []),K[lab[i]][lab[j]])
+        fac=1
+        for i in dv: fac*=rising(0,lab[i])
+        out=(out+(-1)**iv*fac*T[(slice(None),slice(None))+tuple(s-1 for s in shape)])%P
+    return out
+def job(t):
+    kind,m,p,Ns=t; K=kmat(m,p); n=len(K)
+    if kind=='holes': # vectors (K-(m-1)J)e_a, sizes N*-e_a
+        L=[[K[b][a]-(m-1) for b in range(n)] for a in range(n)]; S=[[Ns[b]-(a==b) for b in range(n)] for a in range(n)]
+        od=[dot(L[a],S[a]) for a in range(n)]; Z=points(sum(od)+n+6,sum(S[0]),3); rows=[psi2(K,S[a],L[a],Z,od[a]).T for a in range(n)]
+        A=np.concatenate(rows); return t,'rank',rank_mod(A),'of',len(A),'nonzero orders',[int(sum(r.any() for r in R)) for R in rows]
+    if kind=='free':
+        return t,'nonzero',bool(psi2(K,Ns,[0]*n,points(3,sum(Ns),3),0).any())
+if __name__=='__main__':
+    J=[('holes',m,[2],N) for m in (3,5) for N in ([1,2],[2,1],[2,2],[3,2],[2,3],[3,3],[4,3])]
+    J+=[('holes',3,[4],N) for N in ([3,1],[4,1],[5,2],[6,2])]+[('holes',5,[4],[4,1]),('holes',3,[6],[6,1])]
+    J+=[('holes',3,[2,2],N) for N in ([1,1,1],[2,1,1],[2,2,2],[3,2,1])]+[('holes',3,[2,4],N) for N in ([3,3,1],[4,3,1])]+[('holes',3,[4,2],N) for N in ([5,1,1],[6,1,1],[5,2,1])]
+    J+=[('free',3,[2,2,2],N) for N in ([1,1,1,1],[2,1,1,1],[2,2,1,1])]+[('free',1,[2,2,2],[1,1,1,1]),('free',3,[4,4],[5,2,1]),('free',3,[4,4],[7,3,1])]
+    with Pool(24) as po:
+        for r in po.imap(job,J): print(*r,flush=True)
+E
+sed -i 's/^if __name__==.__main__.:/if __name__=="__main__" and True:/' runs/ex.py
+OMP_NUM_THREADS=1 timeout 170 python3 -I runs/ex.py out/verify.py
+
+description:
+Exact rank exploration at the small charges, in parallel
+
+timeout:
+180000
+````
+
+### TOOL CALL WebSearch  2026-12-26T18:30:52
+
+````
+query:
+doctoral thesis hierarchy quantum Hall conformal field theory quasihole operators minimal charge e/q level n independent hole operators Jain K-matrix wave functions proof
+
+mode:
+standard
+````
+
+### TOOL CALL WebSearch  2026-12-26T18:30:52
+
+````
+query:
+nonvanishing of antisymmetrized product of powers of differences with derivatives, Vandermonde differential operator applied to power of Vandermonde nonzero, Fischer inner product, composite fermion quasihole states linear independence LLL projection
+
+mode:
+standard
+````
+
+### TOOL CALL WebSearch  2026-12-26T18:30:53
+
+````
+query:
+quasihole at filling 4/11 hierarchy state smallest charge e/11 hole operators number of independent quasiholes conformal field theory github.io OR zenodo 2026
+
+mode:
+standard
+````
+
+### TOOL RESULT  2026-12-26T18:30:53
+
+````
+('holes', 3, [2], [1, 2]) rank 2 of 3 nonzero orders [1, 2]
+('holes', 3, [2], [2, 1]) rank 3 of 3 nonzero orders [2, 1]
+('holes', 3, [2], [2, 2]) rank 4 of 4 nonzero orders [2, 2]
+('holes', 3, [2], [3, 2]) rank 5 of 5 nonzero orders [3, 2]
+('holes', 3, [2], [2, 3]) rank 5 of 5 nonzero orders [2, 3]
+('holes', 3, [2], [3, 3]) rank 6 of 6 nonzero orders [3, 3]
+('holes', 3, [2], [4, 3]) rank 7 of 7 nonzero orders [4, 3]
+('holes', 5, [2], [1, 2]) rank 2 of 3 nonzero orders [1, 2]
+('holes', 5, [2], [2, 1]) rank 3 of 3 nonzero orders [2, 1]
+('holes', 5, [2], [2, 2]) rank 4 of 4 nonzero orders [2, 2]
+('holes', 5, [2], [3, 2]) rank 5 of 5 nonzero orders [3, 2]
+('holes', 5, [2], [2, 3]) rank 5 of 5 nonzero orders [2, 3]
+('holes', 5, [2], [3, 3]) rank 6 of 6 nonzero orders [3, 3]
+('holes', 5, [2], [4, 3]) rank 7 of 7 nonzero orders [4, 3]
+('holes', 3, [4], [3, 1]) rank 4 of 4 nonzero orders [3, 1]
+('holes', 3, [4], [4, 1]) rank 5 of 5 nonzero orders [4, 1]
+('holes', 3, [4], [5, 2]) rank 9 of 9 nonzero orders [5, 4]
+('holes', 3, [4], [6, 2]) rank 10 of 10 nonzero orders [6, 4]
+('holes', 5, [4], [4, 1]) rank 5 of 5 nonzero orders [4, 1]
+('holes', 3, [6], [6, 1]) rank 7 of 7 nonzero orders [6, 1]
+('holes', 3, [2, 2], [1, 1, 1]) rank 1 of 3 nonzero orders [0, 0, 1]
+('holes', 3, [2, 2], [2, 1, 1]) rank 4 of 4 nonzero orders [2, 1, 1]
+('holes', 3, [2, 2], [2, 2, 2]) rank 6 of 6 nonzero orders [2, 2, 2]
+('holes', 3, [2, 2], [3, 2, 1]) rank 6 of 6 nonzero orders [3, 2, 1]
+('holes', 3, [2, 4], [3, 3, 1]) rank 7 of 7 nonzero orders [3, 3, 1]
+('holes', 3, [2, 4], [4, 3, 1]) rank 8 of 8 nonzero orders [4, 3, 1]
+('holes', 3, [4, 2], [5, 1, 1]) rank 11 of 11 nonzero orders [5, 3, 3]
+('holes', 3, [4, 2], [6, 1, 1]) rank 12 of 12 nonzero orders [6, 3, 3]
+('holes', 3, [4, 2], [5, 2, 1]) rank 16 of 16 nonzero orders [5, 6, 5]
+('free', 3, [2, 2, 2], [1, 1, 1, 1]) nonzero True
+('free', 3, [2, 2, 2], [2, 1, 1, 1]) nonzero True
+('free', 3, [2, 2, 2], [2, 2, 1, 1]) nonzero True
+('free', 1, [2, 2, 2], [1, 1, 1, 1]) nonzero False
+('free', 3, [4, 4], [5, 2, 1]) nonzero True
+('free', 3, [4, 4], [7, 3, 1]) nonzero True
+````
+
+### TOOL RESULT  2026-12-26T18:30:59
+
+````
+Web search results for query: "nonvanishing of antisymmetrized product of powers of differences with derivatives, Vandermonde differential operator applied to power of Vandermonde nonzero, Fischer inner product, composite fermion quasihole states linear independence LLL projection"
+
+Links: [{"title":"$2n$ Quasihole States Realize $2^{n-1}$-Dimensional Spinor Braiding Statistics in Paired Quantum Hall States","url":"https://arxiv.org/pdf/cond-mat/9605145"},{"title":"Wavefunctions and counting formulas for quasiholes of clustered quantum Hall states on a sphere","url":"https://arxiv.org/pdf/cond-mat/0601678"},{"title":"Evaluation and spanning sets of confluent Vandermonde forms","url":"https://arxiv.org/pdf/2209.02523"},{"title":"A minimal and universal representation of fermionic wavefunctions (fermions = bosons + one)","url":"https://arxiv.org/pdf/2510.11431"},{"title":"arxiv.org","url":"https://arxiv.org/abs/2209.02523v1"},{"title":"Quasiholes and fermionic zero modes of paired fractional quantum Hall states: the mechanism for nonabelian statistics","url":"https://arxiv.org/pdf/cond-mat/9609079"},{"title":"pdf.arxiv.org","url":"https://pdf.arxiv.org/pdf/1910.00207"},{"title":"Wronskians and linear independence","url":"https://ar5iv.arxiv.org/html/1301.6598"},{"title":"arxiv.org","url":"https://arxiv.org/pdf/2603.18867"},{"title":"Duality for Bethe algebras acting on polynomials in anticommuting variables","url":"https://arxiv.org/pdf/1907.02117"}]
+
+The search didn't turn up a source that directly proves the specific claim (nonvanishing of an antisymmetrized product of powers of differences with derivatives, tied to the Fischer inner product and LLL projection). The results do touch on nearby pieces.
+
+- **Quasihole linear independence (Read/Green-style papers):** One paper notes that linear independence of the states (2.14) is easily established, for fixed w's. Its argument reduces the paired-state case to Laughlin-type quasiholes, where all the quasihole states are linearly independent.
+- **Clustered quasiholes on the sphere:** A different paper says that the authors were not able to establish the linear independence of the resulting set in general, though it holds in special small-system cases. That is a useful caveat if you need a general proof.
+- **Derivatives of Vandermonde forms:** Sunko's work on confluent Vandermonde forms addresses an algorithm to generate all linearly independent derivatives of a Vandermonde form. It covers the derivative-based generating set you're asking about, though it isn't framed around LLL projection or the Fischer inner product.
+- **Vandermonde derivative identities:** Floater's 2026 preprint shows that sums of pure partial derivatives and mixed partial derivatives of Vandermonde polynomials are zero. That is a related identity, not the nonvanishing statement itself.
+
+I did not find any source connecting the Fischer inner product to these quasihole states. A follow-up search on "Fischer inner product Jack polynomials" or "Read-Rezayi quasihole linear independence proof" might locate the specific nonvanishing lemma.
+
+
+````
+
+### TOOL RESULT  2026-12-26T18:30:59
+
+````
+Web search results for query: "doctoral thesis hierarchy quantum Hall conformal field theory quasihole operators minimal charge e/q level n independent hole operators Jain K-matrix wave functions proof"
+
+Links: [{"title":"www.arxiv.org","url":"https://www.arxiv.org/pdf/0903.0937"},{"title":"Quantum Hall Physics - hierarchies and CFT techniques","url":"https://arxiv.org/pdf/1601.01697"},{"title":"Quantum Hall quasielectron operators in conformal field theory","url":"https://ar5iv.labs.arxiv.org/html/0903.0937"},{"title":"core.ac.uk","url":"https://core.ac.uk/works/636191"},{"title":"web3.arxiv.org","url":"https://web3.arxiv.org/pdf/0704.0570"},{"title":"arxiv.org","url":"https://pdf.arxiv.org/pdf/1004.3657"},{"title":"web3.arxiv.org","url":"https://web3.arxiv.org/pdf/cond-mat/0603125"},{"title":"Conformal Field Theory of Composite Fermions","url":"https://arxiv.org/pdf/cond-mat/0603125"},{"title":"A general approach to quantum Hall hierarchies","url":"https://arxiv.org/pdf/1011.5365"},{"title":"Microscopic theory of the quantum Hall hierarchy","url":"https://arxiv.org/pdf/cond-mat/0702516"}]
+
+I didn't find a doctoral thesis that proves this result. The search turned up papers on the CFT picture of hierarchy and Jain states, and they indicate the level-n hole-operator claim is still a conjecture.
+
+- **Hole operators at level n:** One review states that the authors believe at level n in the hierarchy one can always find n distinct hole operators with the same charge and that only differ by integer units of conformal spin. That is a stated belief, not a proof.
+- **Status of the CFT connection:** A 2010 paper says there is no rigorously proven connection between quantum Hall wave functions and correlators in conformal field theories, though heuristic arguments and many successful wave functions exist.
+- **Jain states:** Hansson, Chang, Jain and Viefers show that the quantum Hall wave functions for the ground states in the Jain series can be exactly expressed in terms of correlation functions of local vertex operators. Their work also gives a direct link between CF states and the K-matrix approach to QH edges developed by Wen.
+- **Quasihole operators in general:** A 2007 paper notes that the K-matrix and l- and t-vector classification of Wen is identical to those given by the CFT construction for composite-fermion wave functions, and the authors propose this holds generally.
+- **Quasielectrons and hierarchy:** A 2009 paper by Hansson, Hermanns and Viefers introduces quasielectron operators and a holomorphic CFT representation for a large set of hierarchical wave functions, and it discusses the fractional statistics of quasiparticles in Abelian hierarchy states.
+
+For the actual proof of the level-n independent hole operators with minimal charge e/q, you would likely need to search arXiv or thesis repositories directly for terms like "hierarchy" with "Hansson" or "Viefers" and "thesis".
+
+
+````
+
+### TOOL RESULT  2026-12-26T18:30:59
+
+````
+Web search results for query: "quasihole at filling 4/11 hierarchy state smallest charge e/11 hole operators number of independent quasiholes conformal field theory github.io OR zenodo 2026"
+
+Links: [{"title":"Prediction of non-Abelian fractional quantum Hall effect at $\\nu = 2 + \\frac{4}{11}$","url":"https://arxiv.org/pdf/2302.02478"},{"title":"www.arxiv.org","url":"https://www.arxiv.org/pdf/2102.04414v1"},{"title":"www.arxiv.org","url":"https://www.arxiv.org/pdf/cond-mat/9304037"},{"title":"pdf.arxiv.org","url":"https://pdf.arxiv.org/pdf/2102.04414"},{"title":"pdf.arxiv.org","url":"https://pdf.arxiv.org/pdf/cond-mat/0604533"},{"title":"pdf.arxiv.org","url":"https://pdf.arxiv.org/pdf/cond-mat/0402326"},{"title":"Residual interactions and correlations among Laughlin quasiparticles: Novel hierarchy states","url":"https://arxiv.org/pdf/cond-mat/0402326"},{"title":"arxiv.org","url":"https://arxiv.org/pdf/cond-mat/0702516v1"},{"title":"Second generation of Moore Read quasiholes in a composite fermion liquid","url":"https://arkadiuszwojs.pwr.edu.pl/wp-content/uploads/2021/08/Second-generation-of-Moore-Read-quasiholes-in-a-composite-fermion-liquid.pdf"},{"title":"arxiv.org","url":"https://arxiv.org/pdf/cond-mat/0308021v4"}]
+
+The search found no sources on the specific quantities you asked about: the number of independent quasiholes at 4/11, a CFT treatment, or any github.io or Zenodo material from 2026. The results do cover related points.
+
+- **Smallest charge e/11:** One paper on a 4/11-type state says the fundamental or smallest charged quasihole is obtained by creating a particle in the $\Phi_{\bar{4}}$ factor. These quasiholes are Abelian and carry a charge of e/11. It also notes that Abelian quasiholes with larger magnitude charge can be produced by creating a hole in the $\Phi_1$ factor which produces excitation of charge 4e/11.
+- **Hierarchy charge pattern:** A hierarchy-state paper says that at each ν = p/q, q odd, there is a state with gap ~1/q and quasiparticles with charge ~e/q. This is consistent with e/11 for 4/11, though the source does not address the quasihole count.
+- **Candidate states:** A 2021 study proposes an Abelian parton state for 4/11 and reports that this state occurs at a shift of S = 5 on the spherical geometry.
+- **Non-Abelian alternative:** A separate line of work interprets 4/11 as a condensate of QHs of the "second generation" Moore-Read state of the CFs.
+
+For the independent-quasihole count and the CFT details, you would need a more targeted search, such as the authors of the parton or hierarchy papers above, or terms like "4/11 parton conformal block quasihole degeneracy."
+
+
+````
+
+### TOOL CALL Bash  2026-12-26T18:32:31
+
+````
+command:
+cd /WORK; cat > runs/edit4.py <<'E'
+import sys
+f=sys.argv[1]; s=open(f).read(); ex=open(sys.argv[2]).read()
+def cut(a,b,new):
+    global s
+    assert s.count(a)==1 and s.count(b)>=1,(a[:50],s.count(a),s.count(b)); i=s.index(a); j=s.index(b,i); s=s[:i]+new+s[j:]
+def rep(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:70]); s=s.replace(a,b)
+rep('"""Checker for the equal-charge quasihole theorem (chiral hierarchy, m odd >= 3, p_j even >= 2).','"""Checker for the equal-charge quasihole theorems (chiral hierarchy, m odd >= 3, p_j even >= 2).')
+# one evaluator for every integer hole vector
+body=ex[ex.index("def comb(e,k):"):ex.index("def job(t):")]
+body=body.replace("def psi2(K,N,l,Z,order):",'def psi_series(K, N, l, Z, order):').replace('"""as psi_series, any integer l, expansion at eta=0"""','''"""Z: array (samples, electrons). Returns array (samples, order+1): Taylor coefficients in eta at 0 of the
+    antisymmetrized one-hole function (2), modulo P, for any integer hole vector l. Sum over all assignments of electrons
+    to groups. Derivatives are taken with nilpotent variables. Does not use the walk."""''')
+cut("def psi_series(","def distinct(lab):",body)
+# claims
+rep("def claim3():\n    ok = True; cnt = 0","def part3a():\n    ok = True; cnt = 0")
+i=s.index('    report(3, ok,'); j=s.index('\n',i); s=s[:i]+'    print(f"  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: {cnt} cases: {ok}")\n    return ok'+s[j:]
+rep("def claim4():","def part3b():"); rep('    report(4, ok, "exact ranks of the full correlators and their hole derivatives")','    return ok')
+rep("# ---------- CLAIM 4: independence of the full correlators, exact ranks ----------","# ---------- CLAIM 3, second part: independence of the full correlators, exact ranks ----------")
+rep("# ---------- CLAIM 5: all derivative orders up to kappa ----------","# ---------- CLAIM 3, third part: all derivative orders up to kappa ----------")
+rep("def claim5():","def part3c():")
+i=s.index('    report(5, ok,'); j=s.index('\n',i); s=s[:i]+'''    return ok
+
+def claim3():
+    ok = part3a() & part3b() & part3c()
+    report(3, ok, "large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j")
+
+# ---------- CLAIM 4: n generators at charge (p-1)e/q when p_1 = ... = p_(n-2) = 2, p_(n-1) = p ----------
+def natural(K, m):
+    """hole vectors l^a = (K - (m-1) t t^T) e_a"""
+    n = len(K); return [[K[b][a] - (m - 1) for b in range(n)] for a in range(n)]
+
+def natural_rank(m, p, Ns):
+    K = kmat(m, p); n = len(K); L = natural(K, m); S = [[Ns[b] - (a == b) for b in range(n)] for a in range(n)]
+    od = [dot(L[a], S[a]) for a in range(n)]; Z = points(sum(od) + n + 6, sum(S[0]), 3)
+    A = np.concatenate([psi_series(K, S[a], L[a], Z, od[a]).T for a in range(n)])
+    return rank_mod(A), len(A)
+
+def poly_mul(f, g):
+    h = {}
+    for a, x in f.items():
+        for b, y in g.items():
+            k = tuple(i + j for i, j in zip(a, b)); h[k] = h.get(k, 0) + x * y
+    return {k: v for k, v in h.items() if v}
+
+def fischer(f, g):
+    r = 0
+    for k, v in f.items():
+        if k in g:
+            w = v * g[k]
+            for e in k: w *= rising(0, e)
+            r += w
+    return r
+
+def claim4():
+    ok = True; cnt = 0
+    for m in (3, 5, 7):
+        for n in (2, 3, 4, 5):
+            for last in (2, 4, 6, 8):
+                p = [2] * (n - 2) + [last]; K = kmat(m, p); R, c = period(m, p); L = natural(K, m)
+                ok &= R == [last - 1] * (n - 1) + [1] and all(dot(R, x) == last - 1 and min(x) >= 0 for x in L)
+                ok &= L == [[(last - 1 if b == n - 1 else 1) if a == b else 0 for b in range(n)] for a in range(n)]
+                sp = [dot(x, solve(K, x)) / 2 for x in L]; ok &= [x - sp[0] for x in sp] == [0] * (n - 1) + [(last - 2) // 2]
+                ok &= all(x.denominator == 1 for a in range(n) for x in solve(K, [u - v for u, v in zip(L[a], L[0])]))
+                cnt += 1
+    print(f"  lattice data of the vectors at charge (p-1)e/q: {cnt} matrices: {ok}")
+    for n, g in ((2, 2), (2, 4), (3, 2)):                       # Fischer identity behind the cluster lemma
+        D = {(0,) * n: 1}
+        for i in range(n):
+            for j in range(i + 1, n):
+                D = poly_mul(D, {tuple(int(t == i) for t in range(n)): 1, tuple(int(t == j) for t in range(n)): -1})
+        pw = [{(0,) * n: 1}]
+        for _ in range(g): pw.append(poly_mul(pw[-1], D))
+        dd = {}
+        for a, x in D.items():
+            for b, y in pw[g].items():
+                if all(j >= i for i, j in zip(a, b)):
+                    v = x * y
+                    for i, j in zip(a, b): v *= rising(0, j) // rising(0, j - i)
+                    k = tuple(j - i for i, j in zip(a, b)); dd[k] = dd.get(k, 0) + v
+        ok &= fischer(dd, pw[g - 1]) == fischer(pw[g], pw[g]) > 0
+    good = [(3, [2], [2, 1]), (3, [2], [4, 3]), (5, [2], [3, 2]), (3, [2, 2], [3, 2, 1]), (3, [4], [4, 1]), (3, [4], [6, 2]), (5, [4], [4, 1]), (3, [6], [6, 1]), (3, [2, 4], [4, 3, 1])]
+    for m, p, Ns in good:
+        r, t = natural_rank(m, p, Ns); ok &= r == t == dot(Ns, [1] * (len(Ns) - 1) + [p[-1] - 1]) - (len(Ns) - 1) - (p[-1] - 1)
+        print(f"  m={m} p={p} N*={Ns}: charge {p[-1]-1}e/{period(m,p)[1]}, all nonzero orders, rank {r}/{t}")
+    for m, p, Ns in [(3, [2], [1, 2]), (3, [2, 2], [1, 1, 1])]:  # controls: sizes that are not strictly decreasing
+        r, t = natural_rank(m, p, Ns); ok &= r < t
+        print(f"  negative control, too small and not strictly decreasing N*={Ns}: rank {r} of {t}")
+    r, t = natural_rank(3, [4, 2], [6, 1, 1]); print(f"  observation only, outside the proved class: m=3 p=[4, 2] N*=[6, 1, 1], charge {period(3,[4,2])[0][0]}e/{period(3,[4,2])[1]}: rank {r}/{t}")
+    report(4, ok, "n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2")
+
+# ---------- CLAIM 5: hole vectors with a negative entry are singular ----------
+def laurent(K, N, l, rest, order, W):
+    """coefficients in t of t^W * (Taylor coefficients in eta at 0) at z_1 = t, other electrons at the rows of rest"""
+    n = len(K); D = W + max(mv(K, N)[a] + l[a] - K[a][a] - a for a in range(n) if N[a]); t = np.arange(1, D + 2, dtype=np.int64)
+    Z = np.array([[x] + list(r) for r in rest for x in t], dtype=np.int64)
+    F = psi_series(K, N, l, Z, order).reshape(len(rest), D + 1, order + 1)
+    F = F * np.array([pow(int(x), W, P) for x in t], dtype=np.int64).reshape(1, -1, 1) % P
+    V = inv_vandermonde(D); C = np.zeros((len(rest), D + 1, order + 1), dtype=np.int64)
+    for e in range(D + 1):
+        for i in range(D + 1): C[:, e] = (C[:, e] + V[e, i] * F[:, i]) % P
+    return C
+
+def pole_test(m, p, N, l):
+    """leading Laurent coefficient at z_1 = eta against the reduced correlators, and nonzero"""
+    K = kmat(m, p); n = len(K); neg = [a for a in range(n) if l[a] < 0]; W = max(a - l[a] for a in neg)
+    rest = points(2, sum(N) - 1, 11); C = laurent(K, N, l, rest, 0, W + 1); want = np.zeros(2, dtype=np.int64)
+    for a in neg:
+        if a - l[a] == W:
+            w = 1
+            for i in range(a): w *= l[a] - i
+            w *= (-1) ** (sum(N[:a]) + K[a][a] * (N[a] - 1))
+            N1 = [x - (b == a) for b, x in enumerate(N)]; l1 = [x + K[b][a] for b, x in enumerate(l)]
+            want = (want + w * psi_series(K, N1, l1, rest, 0)[:, 0]) % P
+    return bool(want.any() and not C[:, 0].any() and np.array_equal(C[:, 1, 0], want)), W
+
+def claim5():
+    ok = True; txt = []
+    # unit charge: c = q, gcd(|R|, c) = 1, and nonnegative vectors of charge e/q
+    for m, *p in PLIST:
+        R, c = period(m, p); K = kmat(m, p); n = len(K); ok &= det(K) == c and np.gcd(sum(R), c) == 1
+        ones = sum(1 for x in R if x == 1); ok &= (ones == n) == all(x == 2 for x in p)
+    for m, p, N, l in [(3, [4], [5, 2], [1, -2]), (3, [4], [6, 2], [1, -2]), (3, [4], [6, 1], [-1, 4]), (3, [4], [5, 2], [2, -5]), (5, [4], [4, 1], [1, -2]), (3, [6], [6, 1], [1, -4]),
+                       (3, [4], [5, 2], [1, -1]), (3, [2, 4], [4, 3, 1], [1, 0, -2]), (3, [2, 4], [4, 2, 1], [-1, 1, 1]), (3, [2, 2], [3, 2, 1], [-1, -2, 4]), (3, [2, 2], [3, 2, 1], [0, -1, 2])]:
+        good, W = pole_test(m, p, N, l); ok &= good; txt.append(f"p={p} l={l} N={N} order {W}")
+        if not good: print("  pole test failed", m, p, N, l)
+    print("  exact pole order at z_1 = eta, coefficient equal to the reduced correlators and nonzero:\\n    " + "\\n    ".join(txt))
+    # combinations at level two: principal parts of all vectors with u != 0 and their derivatives are independent
+    for m, p, N0, d, U in [(3, [4], [6, 2], 1, (-1, 1)), (3, [4], [6, 2], 2, (-1, 1)), (3, [4], [7, 2], 1, (-2, -1, 1)), (3, [6], [6, 1], 3, (-1, 1))]:
+        K = kmat(m, p); vec = lambda u: [u, d - (p[0] - 1) * u]; siz = lambda u: [N0[0] - u, N0[1] + u]; order = 3
+        T = {u: total_degree(K, siz(u), vec(u)) for u in U + (0,)}
+        om = {u: (1 - vec(u)[1] if u > 0 else -u) for u in U}; g = lambda w: w * (d - 1) - p[0] * w * (w + 1) // 2
+        ok &= len({om[u] + T[u] - g(u - 1 if u > 0 else u) for u in U}) == 1
+        W = max(om.values()) + order; rest = points(8, sum(N0) - 1, 13); rows = []
+        U2 = [u for u in U if min(siz(u)) >= 0]
+        for u in U2:
+            C = laurent(K, siz(u), vec(u), rest, order, W); rows += [C[:, :W, k].reshape(-1) for k in range(order + 1)]
+        r = rank_mod(rows); ok &= r == len(rows)
+        z = laurent(K, N0, vec(0), rest, order, W)[:, :W]; ok &= not z.any()          # control: (0,d) has no pole
+        print(f"  m={m} p={p} charge {d}e/{period(m,p)[1]}: principal parts for u in {U2}, orders 0..{order}: rank {r}/{len(rows)}, vector (0,{d}) has no pole")
+    for q1 in range(4, 12, 2):                                                          # nonnegative vectors below (p-1)e/q
+        for d in range(1, q1): ok &= sum(1 for a in range(d + 1) for b in range(d + 1) if (q1 - 1) * a + b == d) == (1 if d < q1 - 1 else 2)
+    report(5, ok, "vectors with a negative entry are singular. At level two with p>=4 there is one generator at each charge below (p-1)e/q, for example at e/11 for 4/11, and two at (p-1)e/q")
+'''+s[j:]
+rep("    # smallest charge e/11 of K = [[3,2],[2,5]]: only one nonnegative vector\n","")
+i=s.index("    R, c = period(3, [4]); ok &= (R, c) == ([3, 1], 11)"); j=s.index("    # size of the common charge at nu = 2/5"); s=s[:i]+s[j:]
+rep('correlators vanish, one nonnegative hole vector of charge e/11 at nu = 4/11, common charge {ch} e at nu = 2/5"','correlators vanish. Common charge of the general construction (claim 3) at nu = 2/5: {ch} e"')
+open(f,'w').write(s)
+E
+python3 -I runs/edit4.py out/verify.py runs/ex.py && cd out && ( time OMP_NUM_THREADS=1 timeout 280 python3 -I verify.py ) > ../runs/v3.txt 2> ../runs/time.txt; echo exit $?; cut -c1-210 ../runs/v3.txt; tail -8 ../runs/time.txt
+
+description:
+Extend the checker with small-charge claims and run it
+
+timeout:
+300000
+````
+
+### TOOL RESULT  2026-12-26T18:32:50
+
+````
+exit 1
+CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
+  negative controls: m = 1 gives zero: True, derivatives removed gives zero: True
+  leading coefficient of the full polynomial equals the walk value C = [2, 2, -2, 4, 2, -16, 16], larger prefixes vanish, m = 1 gives 0
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [4s]
+  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: 1638 cases: True
+  m=3 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=2 N=6: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[4] J=2 N=8: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
+  m=5 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=9: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  negative control, one electron: rank 4 of 8
+  theorem family, m=3 p=[2] sizes=[[4, 0], [3, 1]] Y=20: orders up to [44, 50], rank 96/96, highest nonzero order [44, 51]
+  smaller Y, m=3 p=[2] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[4] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[2, 2] sizes=[[2, 1, 0], [2, 0, 1]] Y=12: orders up to [22, 22], rank 46/46, highest nonzero order [23, 24]
+CLAIM 3: PASS  large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j  [15s]
+  lattice data of the vectors at charge (p-1)e/q: 48 matrices: True
+  m=3 p=[2] N*=[2, 1]: charge 1e/5, all nonzero orders, rank 3/3
+  m=3 p=[2] N*=[4, 3]: charge 1e/5, all nonzero orders, rank 7/7
+  m=5 p=[2] N*=[3, 2]: charge 1e/9, all nonzero orders, rank 5/5
+  m=3 p=[2, 2] N*=[3, 2, 1]: charge 1e/7, all nonzero orders, rank 6/6
+  m=3 p=[4] N*=[4, 1]: charge 3e/11, all nonzero orders, rank 5/5
+  m=3 p=[4] N*=[6, 2]: charge 3e/11, all nonzero orders, rank 10/10
+  m=5 p=[4] N*=[4, 1]: charge 3e/19, all nonzero orders, rank 5/5
+  m=3 p=[6] N*=[6, 1]: charge 5e/17, all nonzero orders, rank 7/7
+  m=3 p=[2, 4] N*=[4, 3, 1]: charge 3e/17, all nonzero orders, rank 8/8
+  negative control, too small and not strictly decreasing N*=[1, 2]: rank 2 of 3
+  negative control, too small and not strictly decreasing N*=[1, 1, 1]: rank 1 of 3
+  observation only, outside the proved class: m=3 p=[4, 2] N*=[6, 1, 1], charge 5e/19: rank 12/12
+CLAIM 4: FAIL  n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2  [16s]
+  exact pole order at z_1 = eta, coefficient equal to the reduced correlators and nonzero:
+    p=[4] l=[1, -2] N=[5, 2] order 3
+    p=[4] l=[1, -2] N=[6, 2] order 3
+    p=[4] l=[-1, 4] N=[6, 1] order 1
+    p=[4] l=[2, -5] N=[5, 2] order 6
+    p=[4] l=[1, -2] N=[4, 1] order 3
+    p=[6] l=[1, -4] N=[6, 1] order 5
+    p=[4] l=[1, -1] N=[5, 2] order 2
+    p=[2, 4] l=[1, 0, -2] N=[4, 3, 1] order 4
+    p=[2, 4] l=[-1, 1, 1] N=[4, 2, 1] order 1
+    p=[2, 2] l=[-1, -2, 4] N=[3, 2, 1] order 3
+    p=[2, 2] l=[0, -1, 2] N=[3, 2, 1] order 2
+  m=3 p=[4] charge 1e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,1) has no pole
+  m=3 p=[4] charge 2e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,2) has no pole
+  m=3 p=[4] charge 1e/11: principal parts for u in [-2, -1, 1], orders 0..3: rank 12/12, vector (0,1) has no pole
+  m=3 p=[6] charge 3e/17: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,3) has no pole
+CLAIM 5: PASS  vectors with a negative ent
+[... 354 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:34:23
+
+````
+command:
+cd /WORK/out; python3 - <<'E'
+s=open('verify.py').read()
+a="- (len(Ns) - 1) - (p[-1] - 1)\n"; assert s.count(a)==1
+s=s.replace(a,"- (p[-1] - 1) + 1     # sum over a of l^a.(N*-e_a) + 1\n"); open('verify.py','w').write(s)
+E
+( OMP_NUM_THREADS=1 python3 -I verify.py > check_output.txt; echo exit $?; grep -E '^CLAIM|ALL|FAILED' check_output.txt | cut -c1-120 ) &
+cat > ../runs/edit5.py <<'E'
+import sys
+f=sys.argv[1]+'/proof.md'; s=open(f).read()
+def rep(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:70]); s=s.replace(a,b)
+rep("## 0. Setting","""## Summary of the answers
+
+Let $e/q$ be the smallest quasihole charge of the state at filling $\\nu$, and $m\\ge3$.
+
+- **Some common charge (Theorem 1, every $K$, every $n\\ge2$).** Every chiral hierarchy state admits $n$ hole generators of equal charge in one sector, with integer spin differences and independent correlators for arbitrarily large sizes. The common charge in this theorem is large, and at such a charge the number of generators is not limited by $n$. The same proof gives any number $J$.
+- **The smallest charge $e/q$.** Here the answer depends on the state. If all $p_j=2$ (the series $\\nu=n/(n(m-1)+1)$) there are $n$ generators at charge $e/q$ (Theorem 2). At level two with $p_1\\ge4$, for example at $\\nu=4/11$, there is exactly one (Theorem 3). So the statement "every level-$n$ state has $n$ generators at charge $e/q$" is false.
+- **Level two completely (Theorem 3).** The smallest charge that carries two generators is $(p_1-1)e/q$, and it carries exactly two. At $\\nu=4/11$ this is $3e/11$.
+
+Hole vectors with negative entries are included in Theorem 3. Their correlators are singular, because the pole at the hole does not cancel in the antisymmetrization.
+
+## 0. Setting""")
+rep("**Theorem.**\n","**Theorem 1.**\n"); rep("## 1. Theorem\n","## 1. Theorem 1: a common charge for every K\n")
+i=s.index("**Size of the charge.** The question"); j=s.index("## 2. Parts 1 and 2")
+s=s[:i]+"""**Size of the charge.** The question sets no bound on the common charge, and Theorem 1 uses this. For $\\nu=2/5$ ($m=3$, $p_1=2$, $n=2$) we have $M=4$, $Y=20$, $l^0=(11,16)$, $l^1=(12,15)$, and the common charge is $27e/5$. These vectors are composites of many fundamental holes. The number of generators at such a charge is not limited by $n$, because $J$ is arbitrary. The small charges, where the level $n$ matters, are treated in section 8.
+
+**Where the content lies.** At a large charge the lattice part is easy. By (5) below the correlators have different total degrees, so plain linear independence follows as soon as they are not zero. The substance is that they are not zero for arbitrarily large sizes, and that they are independent modulo derivatives.
+
+"""+s[j:]
+i=s.index("## 8. Scope: m = 1, and small charges")
+s=s[:i]+r"""## 8. Small charges
+
+### 8.1 The unit of charge
+
+**Lemma 9.** The charges $e\,t^TK^{-1}l$, $l\in\mathbb Z^n$, are exactly the integer multiples of $e/c$. Moreover $\gcd(|R|,c)=1$, so $\nu=|R|/c$ is in lowest terms and $c=q$. The nonnegative vectors of charge $e/q$ are the unit vectors $e_a$ with $R_a=1$. There are $n$ of them if and only if all $p_j=2$.
+
+*Proof.* The charge is $eR\cdot l/c$ by Lemma 1, and $R_n=1$. Let $T_a=\sum_{b\ge a}R_b$ and $T_{n+1}=0$. From $R_a=T_a-T_{a+1}$ and the recursion for $R$ we get $T_a=p_aT_{a+1}-T_{a+2}$ for $a<n$. So $\gcd(T_1,T_2)=\gcd(T_2,T_3)=\dots=\gcd(T_n,0)=1$. Since $R_1=T_1-T_2$ and $c=R_1+(m-1)T_1$, $\gcd(T_1,c)=\gcd(T_1,R_1)=\gcd(T_1,T_2)=1$. If $l\ge0$ and $R\cdot l=1$, then $l=e_a$ with $R_a=1$, because all $R_a\ge1$. If all $q_b=0$ then all $R_a=1$. If some $q_{b}>0$ then $R_{b-1}\geq R_b+q_b>1$. ∎
+
+### 8.2 The cluster lemma
+
+In this subsection and the next, $K$ belongs to the class
+$$\mathcal C:\quad p_1=\dots=p_{n-2}=2,\qquad p_{n-1}=p\ge2\ \text{even}.$$
+It contains all states with all $p_j=2$ (take $p=2$) and all states of level two. Put $g=m-1\ge2$ and $q_n=p-2$. In this class $K_{ab}=g+\delta_{ab}+q_n\delta_{an}\delta_{bn}$ and $R=(p-1,\dots,p-1,1)$.
+We allow any $l\in\mathbb Z^n$ in (2). Then $\Psi_{l,N}$ is a rational function with poles only at $z_i=\eta$. For sizes $N$ let $w(N)=\sum_a(a-1)N_a$, the total number of derivatives in (2).
+
+**Lemma 10.** Let $V(y)=\prod_{1\le j<k\le s}(y_j-y_k)$ and $g\ge1$. Then $V(\partial)V^g\ne0$.
+
+*Proof.* On real polynomials let $\langle f,h\rangle=f(\partial)h|_{y=0}$. Monomials are orthogonal with positive norms, so this is an inner product. The operator $\partial_i$ is the adjoint of multiplication by $y_i$. So $\langle V(\partial)V^g,V^{g-1}\rangle=\langle V^g,V\,V^{g-1}\rangle=\langle V^g,V^g\rangle>0$. ∎
+
+**Lemma 11.** Let $K\in\mathcal C$. Let $N^{(1)},\dots,N^{(k)}$ be size vectors with the same number $N_e\ge1$ of electrons, each weakly decreasing ($N_1\ge N_2\ge\dots\ge N_n\ge0$), with pairwise different $w(N^{(i)})$. Let $l^{(1)},\dots,l^{(k)}\in\mathbb Z^n$ be arbitrary. Then for every fixed $\eta$ the functions $\Psi_{l^{(i)},N^{(i)}}(\cdot,\eta)$ are linearly independent. In particular each of them is not zero.
+
+*Proof.* Suppose $\sum_ix_i\Psi_{l^{(i)},N^{(i)}}=0$ with not all $x_i=0$. Among the $i$ with $x_i\neq0$ take the one with the largest $w$, and write $N=N^{(i)}$, $l=l^{(i)}$. Form clusters $C_1,\dots,C_{N_1}$ of electrons, where $C_\alpha$ has $s_\alpha=\#\{b:N_b\ge\alpha\}$ members. The total number of members is $\sum_bN_b=N_e$. Number the electrons cluster by cluster. Put $z_j=X_\alpha+\varepsilon y_j$ for $j\in C_\alpha$, with distinct $X_\alpha\ne\eta$, and expand in $\varepsilon\to0$.
+
+*Lower bound for every size vector.* Let $N'$ be any size vector with $N_e$ electrons and $l'\in\mathbb Z^n$. Take a term of (2) for $N'$, and let $c^{(\alpha)}_b$ be the number of members of $C_\alpha$ with label $b$. The bracket is $\varepsilon^D$ times a function that is analytic at $\varepsilon=0$, where
+$$D=\sum_\alpha\Big[g\binom{s_\alpha}2+\sum_b\binom{c_b^{(\alpha)}}2+q_n\binom{c_n^{(\alpha)}}2\Big]\ \ge\ D_0:=g\sum_\alpha\binom{s_\alpha}2 .$$
+Each derivative $\partial_{z_j}=\varepsilon^{-1}\partial_{y_j}$ lowers the order by at most one. So $\Psi_{l',N'}$ has order at least $D_0-w(N')$ in $\varepsilon$. For the other indices with $x_{i'}\neq0$ we have $w(N^{(i')})<w(N)$, so they have order larger than $D_0-w(N)$.
+
+*The coefficient of $\varepsilon^{D_0-w(N)}$ for $N$.* Only terms with $D=D_0$ contribute, that is, all $c^{(\alpha)}_b\le1$. Then for every $t$
+$$\sum_{b\le t}N_b=\sum_\alpha\sum_{b\le t}c^{(\alpha)}_b\le\sum_\alpha\min(s_\alpha,t)=\sum_{b\le t}\#\{\alpha:s_\alpha\ge b\}=\sum_{b\le t}N_b .$$
+The last step uses that $N$ is weakly decreasing, so $s_\alpha\ge b$ if and only if $N_b\ge\alpha$. So $\sum_{b\le t}c_b^{(\alpha)}=\min(s_\alpha,t)$ for all $\alpha,t$, which means that $C_\alpha$ carries exactly the labels $1,\dots,s_\alpha$, once each. The terms are products of one bijection for each cluster. The number of inversions between different clusters is the same for all of them. All derivatives must act on the factors inside the clusters. In every such term the exponent between two members of one cluster is $g$, and the factors between clusters and with the hole become functions of $X$ and $\eta$ that do not depend on the bijections. So the coefficient is
+$$\pm\prod_{\alpha<\beta}(X_\alpha-X_\beta)^{\gamma_{\alpha\beta}}\prod_\alpha(X_\alpha-\eta)^{l_1+\dots+l_{s_\alpha}}\ \prod_\alpha\det\big[\partial_{y_j}^{b-1}\big]_{j\in C_\alpha,\,1\le b\le s_\alpha}V(y_{C_\alpha})^g$$
+with integers $\gamma_{\alpha\beta}$. The determinant is $\pm V(\partial)$, so by Lemma 10 this is not zero. Hence $x_i=0$, a contradiction. ∎
+
+### 8.3 Theorem 2: n generators at charge (p-1)e/q
+
+**Theorem 2.** Let $K\in\mathcal C$ with $m\ge3$ and put $l^a=(K-(m-1)tt^T)e_a$. So $l^a=e_a$ for $a<n$ and $l^n=(p-1)e_n$. Let $N^*$ be strictly decreasing with $N^*_n\ge1$, and $\Psi_a=\Psi_{l^a,N^*-e_a}$ for $a=1,\dots,n$.
+
+1. The $l^a$ are distinct, nonnegative, in one class modulo $K\mathbb Z^n$, and have the same charge $(p-1)e/q$. The spins of $l^1,\dots,l^{n-1}$ are equal, and the spin of $l^n$ is higher by the integer $(p-2)/2$.
+2. All $\Psi_a$ have the same number of electrons and the same vector $K(N^*-e_a)+l^a=KN^*-(m-1)t$, so the highest power of each group is the same for all $a$.
+3. For every fixed $\eta_0$ the functions $\partial_\eta^k\Psi_a(\cdot,\eta_0)$ with $1\le a\le n$ and $0\le k\le l^a\cdot(N^*-e_a)$ are linearly independent. All higher derivatives vanish.
+
+In particular, **if all $p_j=2$, the unit vectors $e_1,\dots,e_n$ give $n$ generators at the smallest charge $e/q$.** They are the $n$ fundamental holes, and their primary spins are equal.
+
+*Sizes.* $N^*=sR+(n,n-1,\dots,1)$ with $s=0,1,2,\dots$ is strictly decreasing and grows without bound. By Lemma 1 the highest powers of the groups differ by amounts that do not depend on $s$. So these sizes satisfy the homogeneity condition "up to terms of order one" of arXiv:0712.3848.
+
+*Proof.* 1. $l^a-l^1=K(e_a-e_1)$ because $t\cdot(e_a-e_1)=0$. The charge is $R\cdot l^a/c=(p-1)/q$. For $a\geq2$ the spin difference is $(e_a-e_1)\cdot l^1+\frac12(e_a-e_1)^TK(e_a-e_1)=-1+\frac12(K_{11}+K_{aa}-2K_{1a})=\frac12q_n\delta_{an}$ if $n\ge2$. (For $n=2$, $a=2$ the same computation holds with $K_{12}=m-1$.)
+
+2. $K(N^*-e_a)+l^a=KN^*-(m-1)tt^Te_a=KN^*-(m-1)t$.
+
+3. $\Psi_a$ is a polynomial. Its highest possible power of $\eta$ is $h_a=l^a\cdot(N^*-e_a)$, with coefficient $\pm\Psi_{0,N^*-e_a}$, the correlator without hole. The sizes $N^*-e_a$ are weakly decreasing, have the same number of electrons, and $w(N^*-e_a)=w(N^*)-(a-1)$ are pairwise different. So by Lemma 11 the $n$ functions $\Psi_{0,N^*-e_a}$ are linearly independent. Suppose a relation $\sum c_{ak}\partial_\eta^k\Psi_a(\cdot,\eta_0)=0$ with $k\le h_a$ holds. As in section 7 it holds for all $\eta$ and splits into homogeneous parts, and in each part every $a$ occurs with at most one order $k_a$. Take a part with a nonzero coefficient. The derivative $\partial_\eta^{k_a}\Psi_a$ has $\eta$-degree $h_a-k_a\ge0$ with highest coefficient a nonzero multiple of $\Psi_{0,N^*-e_a}$. Let $h$ be the largest $h_a-k_a$ among the $a$ with $c_{ak_a}\ne0$. The coefficient of $\eta^h$ is a combination of the functions $\Psi_{0,N^*-e_a}$ with $h_a-k_a=h$ and nonzero coefficients. It is not zero, a contradiction. ∎
+
+### 8.4 Hole vectors with a negative entry are singular
+
+**Lemma 12.** Let $K\in\mathcal C$ with $m\ge3$. Let $l\in\mathbb Z^n$ have a negative entry, and let $N$ be strictly decreasing with $N_n\ge1$. Then $\Psi_{l,N}(\cdot,\eta)$ has a pole at $z_1=\eta$. Its order is $\omega=\max\{a-1-l_a:l_a<0\}$, and the coefficient of $(z_1-\eta)^{-\omega}$ is
+$$\sum_{a:\,l_a<0,\ a-1-l_a=\omega}\pm\,l_a(l_a-1)\cdots(l_a-a+2)\ \Psi_{l+Ke_a,\,N-e_a}(z_2,\dots,z_{N_e},\eta)\ \neq0 .$$
+
+*Proof.* Consider the terms of (2) with $g_1=a$, for generic $z_2,z_3,\dots$. If $l_a\ge0$ they are regular at $z_1=\eta$. If $l_a<0$, the bracket is $(z_1-\eta)^{l_a}H$ with $H$ regular, and $\partial_{z_1}^{a-1}$ gives the leading term $l_a(l_a-1)\cdots(l_a-a+2)(z_1-\eta)^{l_a-a+1}H|_{z_1=\eta}$. The numerical factor is not zero because $l_a<0$. In $H|_{z_1=\eta}$ the factors with electron 1 are $\prod_{j>1}(\eta-z_j)^{K_{ag_j}}=\pm\prod_{j>1}(z_j-\eta)^{K_{ag_j}}$, with a sign that depends only on $a$ and $N_a$. The derivatives in the other coordinates commute with setting $z_1=\eta$. So the sum over the remaining labels gives $\pm\Psi_{l+Ke_a,N-e_a}$. The sizes $N-e_a$ are weakly decreasing and nonnegative, have the same number of electrons, and their $w$ are pairwise different. By Lemma 11 the combination is not zero. ∎
+
+### 8.5 Theorem 3: level two completely
+
+Let $n=2$, $m\ge3$, $p=p_1$, so $R=(p-1,1)$ and $q=(p-1)+(m-1)p$. We call sizes *allowed* for a hole vector $l$ if $|E_1(N)-E_2(N)|\le C_0$ for a fixed constant $C_0$. This is the homogeneity condition of arXiv:0712.3848. The vectors of charge $de/q$ are
+$$l^{(u)}=(u,\ d-(p-1)u)=(0,d)+uK\mu,\qquad \mu=e_1-e_2,\ u\in\mathbb Z.$$
+They all lie in one class. For a given number of electrons and given $KN+l$ their sizes are $N^{(u)}=N^{(0)}-u\mu$.
+
+**Theorem 3.** Let $n=2$, $p\ge4$ even, $m\ge3$ odd.
+
+1. Let $1\le d\le p-2$. The vector $(0,d)$ gives a nonzero polynomial correlator for all large allowed sizes. Every other vector of charge $de/q$ gives a singular correlator for all large allowed sizes. So there is exactly one generator at each charge $de/q$ below $(p-1)e/q$, in particular at $e/q$.
+2. Let $1\le d\le p-2$. For every finite set of $u$ and all sufficiently large allowed sizes: if a combination $\sum_{u,k}c_{uk}\partial_\eta^k\Psi_{l^{(u)},N^{(u)}}(\cdot,\eta_0)$ has no pole at $z_1=\eta_0$, then $c_{uk}=0$ for all $u\ne0$. So combinations of singular insertions, their derivatives and displaced copies do not give a further generator. (For displaced copies, poles at different hole positions are separate, so the statement applies at each position.)
+3. At charge $(p-1)e/q$ there are exactly two vectors with nonsingular correlators, $(0,p-1)$ and $(1,0)$, for all large allowed sizes. Their correlators are independent in the sense of Theorem 2, and their spins differ by $(p-2)/2$. So $(p-1)e/q$ is the smallest charge with two generators.
+
+*Proof.* The difference $E_1(N)-E_2(N)$ equals $N_1-(p-1)N_2$ up to a constant that depends on $l$. So for allowed sizes $N_2\to\infty$ and $N_1-N_2\to\infty$ as $N_e\to\infty$. For any fixed $u$ all sizes $N^{(u)}$ and $N^{(u)}-e_a$ are then strictly decreasing with positive entries.
+
+1. A nonnegative vector of charge $de/q$ satisfies $(p-1)l_1+l_2=d<p-1$, so it is $(0,d)$. Its correlator is a polynomial and is not zero by Lemma 11. All other vectors have a negative entry and Lemma 12 applies.
+
+3. For $d=p-1$ the nonnegative solutions are $(0,p-1)$ and $(1,0)$. The other vectors are singular by Lemma 12. The rest is Theorem 2 with $N^*=N^{(0)}+e_2=N^{(1)}+e_1$, which is strictly decreasing for large allowed sizes.
+
+2. We may take $\eta_0=0$ by translation. If the combination is regular at $z_1=0$, then so are its homogeneous parts. In the part of degree $T$ each $u$ occurs with one order $k_u=T_u-T\ge0$, where $T_u$ is the total degree of $\Psi_{l^{(u)},N^{(u)}}$. Suppose some $u\ne0$ occurs with a nonzero coefficient. For $u\ge1$ the only negative entry of $l^{(u)}$ is the second, and for $u\le-1$ it is the first. So by Lemma 12 the pole orders are
+$$\omega_u=1-d+(p-1)u\ (u\ge1),\qquad\omega_u=-u\ (u\le-1),$$
+and $\partial_\eta^{k}$ raises the order by $k$ and multiplies the leading coefficient by a nonzero number. From $T=\frac12N^TKN+l\cdot N-\frac12\sum_aN_aK_{aa}-N_2$ and $\frac12N^TKN+l\cdot N=\frac12v^TK^{-1}v-\frac12l^TK^{-1}l$ with $v=KN+l$ fixed, we get, using $\mu^TK\mu=p$ and $K_{22}-K_{11}=p-2$,
+$$T_u-T_0=ud-\tfrac12pu^2-\tfrac12pu .$$
+So the order of the pole of $\partial_\eta^{k_u}\Psi_{l^{(u)},N^{(u)}}$ is $\omega_u+T_u-T=T_0-T+G(w_u)$ with $G(w)=w(d-1)-\frac12pw(w+1)$, where $w_u=u-1$ for $u\ge1$ and $w_u=u$ for $u\le-1$. The $w_u$ are pairwise different integers. Since $G$ is a quadratic polynomial, it takes each value at most twice. So the highest pole order is attained by one or two values of $u$. By Lemma 12 the coefficients are nonzero multiples of $\Psi_{l^{(u)}+Ke_a,\,N^{(u)}-e_a}$ with $a=2$ for $u\ge1$ and $a=1$ for $u\le-1$. In both cases the sizes are $N^{(0)}-e_1-w_u\mu$. They are strictly decreasing for large allowed sizes, have the same number of electrons, and different $w$-weights. By Lemma 11 the highest pole does not cancel, a contradiction. ∎
+
+**Example $\nu=4/11$.** Here $m=3$, $p=4$, $K=\begin{pmatrix}3&2\\2&5\end{pmatrix}$, $R=(3,1)$, $q=11$. The vectors of charge $e/11$ are $(u,1-3u)$. The vector $(0,1)$ is the only generator. The vector $(1,-2)$ is in the same sector and its spin is higher by 1. Its correlator has a pole of order 3 at the hole with leading coefficient $\pm2\,\Psi_{(3,3),N-e_2}\ne0$. The smallest charge with two generators is $3e/11$, with the vectors $(0,3)$ and $(1,0)$, whose spins differ by 1. At $\nu=2/5$ two generators exist already at $e/5$ by Theorem 2.
+
+**What is not decided at small charge.** For $n\ge3$ and some $p_j>2$, Lemma 9 gives fewer than $n$ nonnegative vectors at $e/q$. For $K\in\mathcal C$ Lemma 12 excludes the vectors with negative entries for strictly decreasing sizes. For other sizes and for $K\notin\mathcal C$ these vectors are not excluded here. For $K\notin\mathcal C$ the vectors $(K-(m-1)tt^T)e_a$ are still nonnegative with equal charge $R_1e/q<e$, but the independence of the correlators without hole for the sizes $N^*-e_a$ is not proved here.
+
+**Remark (what Theorem 1, part 4 leaves out).** The highest possible order of a nonzero $\eta$-derivative is at most $l^j\cdot N^j(s)$, and $\kappa_j(s)=l^j\cdot N^j(s)-\sum_aN^j_a(s)(a-1)$. Relations that involve only orders in this last interval are not excluded by part 4. They do not matter for the question, because part 3 has no restriction on the orders. In Theorem 2 all orders are covered.
+
+## 9. Scope: m = 1
+
+"""+s[s.index("**Proposition 9.** Let $m=1$"):]
+rep("**Proposition 9.** Let $m=1$","**Proposition 13.** Let $m=1$")
+i=s.index("**Remark (charge).** The question fixes no charge."); j=s.index("## 9. Relation to earlier work"); s=s[:i]+s[j:]
+rep("## 9. Relation to earlier work","## 10. Relation to earlier work")
+rep("- arXiv:1601.01697, section V.1.2, states the claim as a belief. Its footnote 51","- arXiv:1601.01697, section V.1.2, notes that there is always a hole of the minimal charge $e/q$, and then states the belief that one can always find $n$ distinct hole operators with the same charge. The sentence does not say that this common charge is $e/q$. Theorem 1 confirms the belief for some common charge. Theorems 2 and 3 show for which of the states treated there it holds at $e/q$. Its footnote 51")
+rep("the triangularity in Lemma 7 and the use of Lemma 8 are the new parts.","the triangularity in Lemma 7 and the use of Lemma 8 are the new parts for Theorem 1. For small charges the new parts are the cluster lemma (Lemma 11) with its positivity argument, and Theorems 2 and 3.")
+rep("The case $m=1$ is treated in section 8.","The case $m=1$ is treated in section 9.")
+s=s.replace("vanish at large size (section 8)","vanish at large size (section 9)")
+open(f,'w').write(s)
+E
+python3 -I ../runs/edit5.py "$PWD"; wait; grep -n ';' proof.md | cut -c1-120; grep -nE 'section 8|Theorem, part|the theorem' proof.md | cut -c1-140; grep -n 'Remark' proof.md | cut -c1-80
+
+description:
+Fix the count, rerun checker, write the new proof sections
+
+timeout:
+200000
+````
+
+### TOOL RESULT  2026-12-26T18:34:41
+
+````
+exit 0
+CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [4s]
+CLAIM 3: PASS  large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_
+CLAIM 4: PASS  n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when al
+CLAIM 5: PASS  vectors with a negative entry are singular. At level two with p>=4 there is one generator at each charge 
+CLAIM 6: PASS  m = 1 has filling above 1 and its correlators vanish. Common charge of the general construction (claim 3)
+ALL CLAIMS PASS
+[1]+  Done                    ( OMP_NUM_THREADS=1 python3 -I verify.py > check_output.txt; echo exit $?; grep -E '^CLAIM|ALL|FAILED' check_output.txt | cut -c1-120 )
+68:**Size of the charge.** The question sets no bound on the common charge, and Theorem 1 uses this. For $\nu=2/5$ ($m=3$, $p_1=2$, $n=2$) w
+301:**Remark (what Theorem 1, part 4 leaves out).** The highest possible order o
+````
+
+### TOOL CALL Bash  2026-12-26T18:36:13
+
+````
+command:
+cd /WORK/out; cut -c1-330 check_output.txt; echo ======; cat README.md | cut -c1-900; echo =====; cat summary.json | cut -c1-1500; echo ====; tail -25 log.md | cut -c1-300; ls -la
+
+description:
+Show checker output and current summary files
+````
+
+### TOOL RESULT  2026-12-26T18:36:13
+
+````
+CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
+  negative controls: m = 1 gives zero: True, derivatives removed gives zero: True
+  leading coefficient of the full polynomial equals the walk value C = [2, 2, -2, 4, 2, -16, 16], larger prefixes vanish, m = 1 gives 0
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [4s]
+  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: 1638 cases: True
+  m=3 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=2 N=6: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[4] J=2 N=8: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
+  m=5 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=9: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  negative control, one electron: rank 4 of 8
+  theorem family, m=3 p=[2] sizes=[[4, 0], [3, 1]] Y=20: orders up to [44, 50], rank 96/96, highest nonzero order [44, 51]
+  smaller Y, m=3 p=[2] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[4] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[2, 2] sizes=[[2, 1, 0], [2, 0, 1]] Y=12: orders up to [22, 22], rank 46/46, highest nonzero order [23, 24]
+CLAIM 3: PASS  large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j  [15s]
+  lattice data of the vectors at charge (p-1)e/q: 48 matrices: True
+  m=3 p=[2] N*=[2, 1]: charge 1e/5, all nonzero orders, rank 3/3
+  m=3 p=[2] N*=[4, 3]: charge 1e/5, all nonzero orders, rank 7/7
+  m=5 p=[2] N*=[3, 2]: charge 1e/9, all nonzero orders, rank 5/5
+  m=3 p=[2, 2] N*=[3, 2, 1]: charge 1e/7, all nonzero orders, rank 6/6
+  m=3 p=[4] N*=[4, 1]: charge 3e/11, all nonzero orders, rank 5/5
+  m=3 p=[4] N*=[6, 2]: charge 3e/11, all nonzero orders, rank 10/10
+  m=5 p=[4] N*=[4, 1]: charge 3e/19, all nonzero orders, rank 5/5
+  m=3 p=[6] N*=[6, 1]: charge 5e/17, all nonzero orders, rank 7/7
+  m=3 p=[2, 4] N*=[4, 3, 1]: charge 3e/17, all nonzero orders, rank 8/8
+  negative control, too small and not strictly decreasing N*=[1, 2]: rank 2 of 3
+  negative control, too small and not strictly decreasing N*=[1, 1, 1]: rank 1 of 3
+  observation only, outside the proved class: m=3 p=[4, 2] N*=[6, 1, 1], charge 5e/19: rank 12/12
+CLAIM 4: PASS  n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2  [16s]
+  exact pole order at z_1 = eta, coefficient equal to the reduced correlators and nonzero:
+    p=[4] l=[1, -2] N=[5, 2] order 3
+    p=[4] l=[1, -2] N=[6, 2] order 3
+    p=[4] l=[-1, 4] N=[6, 1] order 1
+    p=[4] l=[2, -5] N=[5, 2] order 6
+    p=[4] l=[1, -2] N=[4, 1] order 3
+    p=[6] l=[1, -4] N=[6, 1] order 5
+    p=[4] l=[1, -1] N=[5, 2] order 2
+    p=[2, 4] l=[1, 0, -2] N=[4, 3, 1] order 4
+    p=[2, 4] l=[-1, 1, 1] N=[4, 2, 1] order 1
+    p=[2, 2] l=[-1, -2, 4] N=[3, 2, 1] order 3
+    p=[2, 2] l=[0, -1, 2] N=[3, 2, 1] order 2
+  m=3 p=[4] charge 1e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,1) has no pole
+  m=3 p=[4] charge 2e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,2) has no pole
+  m=3 p=[4] charge 1e/11: principal parts for u in [-2, -1, 1], orders 0..3: rank 12/12, vector (0,1) has no pole
+  m=3 p=[6] charge 3e/17: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,3) has no pole
+CLAIM 5: PASS  vectors with a negative entry are 
+[... 15015 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:36:14
+
+````
+command:
+cd /WORK/out; tail -30 sources.md | cut -c1-260; echo; grep -n -A14 'Relation to earlier' proof.md | cut -c1-500; echo; grep -nE 'Fischer|def claim4|def claim5' verify.py | cut -c1-160; sed -n '/^def claim4/,/^def claim6/p' verify.py | cut -c1-190
+
+description:
+Show sources, relation section and the new checker claims
+````
+
+### TOOL RESULT  2026-12-26T18:36:14
+
+````
+# Sources opened
+
+- https://arxiv.org/abs/1601.01697 (Quantum Hall Physics, hierarchies and CFT techniques). Sections II.6, II.7.4 and V.1.2: K-matrix, wave functions, hole
+  operators, and the statement of the open claim with its footnote 51.
+- https://arxiv.org/abs/0712.3848 (Hierarchy wave functions, from conformal correlators to Tao-Thouless states). Introduction and parts of section IV:
+  allowed parent states and hole wave functions.
+- https://arxiv.org/abs/0903.0937 (Quantum Hall quasielectron operators in conformal field theory). Introduction: n hole operators at level n.
+- https://arxiv.org/abs/2006.15814 (Construction of a series of new 2/5 wave functions by conformal field theory). Parts of the main text and appendix C:
+  necessary conditions for nonvanishing projected states.
+- https://arxiv.org/abs/0712.3848, section III (eqs. 18-29): largest-exponent walk for the thin-torus limit, ties broken by convention.
+- https://arxiv.org/abs/1809.00369 (Semi-invariants of binary forms and symmetrized graph-monomials). Introduction: sufficient condition for a nonzero symmetrization.
+- https://arxiv.org/abs/0901.2121 (Topological Entanglement and Clustering of Jain Hierarchy States). Root configurations of Jain states.
+- https://arxiv.org/abs/2309.11910 (Conformal field theory approach to parton fractional quantum Hall trial wave functions). Line on edge counting as an upper bound.
+- https://arxiv.org/abs/1708.00763 (Conformal field theory construction for nonabelian hierarchy wave functions). End of section IV: remark on dependent hole operators.
+- https://arxiv.org/abs/1011.5365 (A general approach to quantum Hall hierarchies). Section 4: dominance argument stated to be short of a full proof.
+- https://arxiv.org/abs/1004.3657 (Quasihole condensates in quantum Hall liquids). Nonvanishing under antisymmetrization imposed as a condition.
+- https://arxiv.org/abs/1302.3808 (The quantum Hall hierarchy in spherical geometry). Nonvanishing imposed as a condition.
+- https://arxiv.org/abs/cond-mat/9602113 (Edge excitations of paired fractional quantum Hall states). Independence checks for paired edge states.
+- https://arxiv.org/abs/math-ph/0401006 (Calculation of some determinants using the s-shifted factorial). Section 3: Vandermonde determinant with shifted factorials.
+
+Opened again or newly in the final session:
+
+- https://arxiv.org/abs/1601.01697: eq. (22) (K-matrix), eqs. (64)-(66) (electron operators and wave functions), section V.1.2 with footnote 51 (the claim).
+- https://arxiv.org/abs/0712.3848: introduction (allowed parents), eqs. (10)-(17) (wave functions, highest powers, group sizes, filling), eqs. (18)-(24) (highest-power rule), eqs. (34)-(37) (hole operators).
+- https://arxiv.org/abs/1708.00763: end of section IV, remark on dependent hole operators for nonabelian hierarchy states.
+- https://arxiv.org/abs/2602.23600 (Second-quantized approach to the study of Halperin state). Abstract and headings only. It treats unsymmetrized two-component states. Not used.
+- https://arxiv.org/abs/2510.23720 and https://arxiv.org/abs/2405.03780. Abstracts only, seen in the search. Not related to the claim. Not used.
+
+311:## 10. Relation to earlier work
+312-
+313-- arXiv:1601.01697, section V.1.2, notes that there is always a hole of the minimal charge $e/q$, and then states the belief that one can always find $n$ distinct hole operators with the same charge. The sentence does not say that this common charge is $e/q$. Theorem 1 confirms the belief for some common charge. Theorems 2 and 3 show for which of the states treated there it holds at $e/q$. Its footnote 51 says "We have not tried to prove this in general, but we have tested several nontrivial
+314-- arXiv:0712.3848, section III, contains the rule "take the coordinate with the highest power, then the next" for the thin-torus limit, and the sizes $R$ in eq. (16). It breaks ties by a convention and does not discuss whether tied orders cancel. Propositions 4 and 5 determine the complete
+[... 7642 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:36:34
+
+````
+command:
+cd /WORK/out; cat > ../runs/edit6.py <<'E'
+import sys,json
+o=sys.argv[1]
+s=open(o+'/verify.py').read()
+a="        ok &= fischer(dd, pw[g - 1]) == fischer(pw[g], pw[g]) > 0\n"
+assert s.count(a)==1
+s=s.replace(a,"""        fo = fischer(dd, pw[g - 1]) == fischer(pw[g], pw[g]) > 0; ok &= fo
+        print(f"  V(d)V^g for {n} variables, g={g}: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: {fo}")
+""")
+open(o+'/verify.py','w').write(s)
+s=open(o+'/proof.md').read()
+def rep(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a); s=s.replace(a,b)
+rep("notes that there is always a hole of the minimal charge $e/q$, and then states the belief that one can always find $n$ distinct hole operators with the same charge. The sentence does not say that this common charge is $e/q$.",
+ "says about hole operators: \"there is always one with the minimal charge $e/q$ for a state with $\\nu=p/q$. We believe that at level $n$ in the hierarchy one can always find $n$ distinct hole operators with the same charge and that only differ by integer units of conformal spin.\" The second sentence does not name the common charge, but it follows the remark on the minimal charge. We therefore answer both readings.")
+rep("The present theorem is about the abelian","The present theorems are about the abelian")
+open(o+'/proof.md','w').write(s)
+E
+python3 -I ../runs/edit6.py "$PWD"
+grep -n 'one with the minimal charge' ../dl -r 2>/dev/null | cut -c1-400 | head -3
+python3 -I /TOOLS/read_paper.py 1601.01697 --grep "minimal charge" | cut -c1-700 | head -12
+rm -rf /tmp/cp3599; mkdir /tmp/cp3599; cp verify.py /tmp/cp3599/
+(cd /tmp/cp3599; OMP_NUM_THREADS=1 python3 -I verify.py > o.txt; echo clean $?) & OMP_NUM_THREADS=1 python3 -I verify.py > check_output.txt; echo exit $?; wait
+diff <(sed 's/\[[0-9]*s\]//' check_output.txt) <(sed 's/\[[0-9]*s\]//' /tmp/cp3599/o.txt) && echo same; grep -E 'V\(d\)|^ALL|FAIL' check_output.txt
+sed -n 1,24p proof.md | cut -c1-420; date -u; python3 -c "
+import json;d=json.load(open('../input/problem.json'));print(list(d));[print(k,':',str(v)[:900]) for k,v in d.items() if k in('question','statement','title','best_known','body','description')]"
+
+description:
+Print Fischer check, verify quote, run checker here and in a clean copy
+
+timeout:
+180000
+````
+
+### TOOL RESULT  2026-12-26T18:36:53
+
+````
+1643: the same charge, but there is always one with the minimal charge $e/q$ for a state with $\nu=p/q$. We believe that at level $n$ in the
+clean 0
+[1]+  Done                    ( cd /tmp/cp3599; OMP_NUM_THREADS=1 python3 -I verify.py > o.txt; echo clean $? )
+exit 0
+same
+  V(d)V^g for 2 variables, g=2: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+  V(d)V^g for 2 variables, g=4: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+  V(d)V^g for 3 variables, g=2: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+ALL CLAIMS PASS
+# n equal-charge quasihole generators at every level of the chiral hierarchy
+
+## Summary of the answers
+
+Let $e/q$ be the smallest quasihole charge of the state at filling $\nu$, and $m\ge3$.
+
+- **Some common charge (Theorem 1, every $K$, every $n\ge2$).** Every chiral hierarchy state admits $n$ hole generators of equal charge in one sector, with integer spin differences and independent correlators for arbitrarily large sizes. The common charge in this theorem is large, and at such a charge the number of generators is not limited by $n$. The same proof gives any number $J$.
+- **The smallest charge $e/q$.** Here the answer depends on the state. If all $p_j=2$ (the series $\nu=n/(n(m-1)+1)$) there are $n$ generators at charge $e/q$ (Theorem 2). At level two with $p_1\ge4$, for example at $\nu=4/11$, there is exactly one (Theorem 3). So the statement "every level-$n$ state has $n$ generators at charge $e/q$" is false.
+- **Level two completely (Theorem 3).** The smallest charge that carries two generators is $(p_1-1)e/q$, and it carries exactly two. At $\nu=4/11$ this is $3e/11$.
+
+Hole vectors with negative entries are included in Theorem 3. Their correlators are singular, because the pole at the hole does not cancel in the antisymmetrization.
+
+## 0. Setting
+
+**Matrix.** Level $n\ge 2$, $m$ odd, $p_1,\dots,p_{n-1}\ge 2$ even. Put $q_b=p_{b-1}-2\ge 0$ for $2\le b\le n$ and $S_a=\sum_{b=2}^{a}q_b$ (so $S_1=0$).
+By eq. (22) of arXiv:1601.01697 with all $\sigma_j=+1$,
+
+$$K_{aa}=m+S_a,\qquad K_{ab}=m-1+S_{\min(a,b)}\quad(a\ne b).$$
+
+With $t=(1,\dots,1)$ and $u_b$ the indicator vector of $\{b,\dots,n\}$ this reads
+
+$$K=I+(m-1)\,tt^T+\sum_{b=2}^{n}q_b\,u_bu_b^T. \tag{1}$$
+
+So $K$ is positive definite for $m\ge 1$. Off-diagonal entries are even and diagonal entries are odd.
+Sat Dec 26 18:36:53 UTC 2026
+['id', 'no', 'title', 'summary', 'statement', 'field', 'sub', 'also', 'tags', 'type', 'status', 'recently_solved', 'year', 'evidence', 'tier', 'checked', 'sources', 'verification', 'difficulty', 'importance', 'entry_point', 'importance_why']
+title : Existence of n equal-charge quasihole operators differing by integer conformal spin at hierarchy level n
+statement : Consider the planar chiral Haldane–Halperin hierarchy construction at level n, with positive-definite hierarchy matrix K and charge vector t=(1,…,1) in the symmetric basis. The n fundamental quasihole vertices correspond to the unit vectors in the integer charge lattice. For a vertex labeled by ℓ, the electric charge is e tᵀK⁻¹ℓ and the primary's conformal spin is ℓᵀK⁻¹ℓ/2. The topological sector identifies ℓ and ℓ+K m for integer m. Does every such hierarchy state admit n distinct CFT hole insertions in one sector at the same positive quasihole charge, with conformal spins differing by integers? At a fixed bulk hole position, require distinct quasihole generators with linearly independent, nonsingular electronic lowest-Landau-level correlators for arbitrarily large allowed particle numbers. Count independent generators modulo displacements or derivative descendants of an already counted
+````
+
+### TOOL CALL Bash  2026-12-26T18:37:32
+
+````
+command:
+cd /WORK/out; cat > README.md <<'E'
+# PC-3599: n equal-charge quasihole generators at every hierarchy level
+
+Let $e/q$ be the smallest quasihole charge, $K$ the chiral hierarchy matrix with odd parent $m\ge3$ and even $p_j\ge2$, and $n\ge2$ the level.
+
+**Result.**
+
+- **Some common charge: yes, for every state.** Every such state has $n$ explicit hole vertices in one topological sector with the same positive charge and integer spin differences. Their lowest-Landau-level correlators are polynomials and are linearly independent at a fixed hole position, modulo all derivatives and displacements of each other, for particle numbers that grow without bound. The common charge in this theorem is large ($27e/5$ at $\nu=2/5$). At such a charge the number of generators is not limited by $n$.
+- **The smallest charge $e/q$: not for every state.** If all $p_j=2$ (for example $\nu=2/5$, $3/7$) there are $n$ generators at $e/q$, given by the unit vectors, with equal primary spins. At level two with $p_1\ge4$ there is exactly one. The counterexample $\nu=4/11$ has only the vector $(0,1)$ at $e/11$. The vector $(1,-2)$ is in the same sector with spin higher by 1, but its correlator has a pole of order 3 at the hole, and the pole does not cancel.
+- **Level two completely.** The smallest charge with two generators is exactly $(p_1-1)e/q$, for example $3e/11$ at $\nu=4/11$ and $e/5$ at $\nu=2/5$.
+- For $m=1$, $n\ge2$ the class is empty, because all homogeneous correlators vanish at large size.
+
+## Claims
+
+1. Large charge, lattice part. The vectors $l^j$ of Theorem 1 are nonnegative, distinct, in one class modulo $K\mathbb Z^n$, with equal positive charge and integer spin differences. Electron number and highest power are equal (proof.md, section 2).
+2. Walk lemma. The signed sum over all tied orders of removing the electron with the highest power is $\pm$ a product of nested determinants, and none of them vanishes (Propositions 4 and 5).
+3. Large charge, every $K$. The $n$ correlators are independent at every size of the sequence, modulo all hole derivatives and displacements. All derivatives up to an order that grows linearly with the electron number are independent too (Theorem 1). The number of generators can be any $J$, so it is not limited by $n$.
+4. Small charge, positive part. If $p_1=\dots=p_{n-2}=2$ and $p_{n-1}=p$, there are $n$ generators at charge $(p-1)e/q<e$, and all their nonzero hole derivatives are independent (Theorem 2). For all $p_j=2$ this is the smallest charge $e/q$.
+5. Small charge, negative part. In the class of claim 4 every hole vector with a negative entry gives a singular correlator for strictly decreasing group sizes (Lemma 12). At level two with $p_1\ge4$ there is exactly one generator at each charge $de/q$ with $d\le p_1-2$, combinations of singular insertions and their derivatives do not help, and there are exactly two generators at $(p_1-1)e/q$ (Theorem 3).
+6. Scope. For $m=1$, $n\ge2$ the filling is above 1 and all homogeneous correlators vanish at large size (Proposition 13). At $\nu=2/5$ the common charge of the construction in claim 3 is $27e/5$.
+
+All claims are proved in `proof.md` for all parameters. `verify.py` checks them in finite ranges with exact integer and modular arithmetic. It evaluates the full antisymmetrized correlators from their definition for claims 3, 4 and 5.
+
+## Reproduce
+
+`python3 -I verify.py` (Python 3 with numpy, about 20 seconds). The output is in `check_output.txt`. Negative controls: $m=1$, removed derivatives, a single electron, and group sizes that are too small and not strictly decreasing (rank 2 of 3 and 1 of 3).
+
+## What stays open
+
+- For $n\ge3$ and some $p_j>2$: the exact smallest charge with $n$ generators, state by state. At $e/q$ there are fewer than $n$ nonnegative vectors. Vectors with negative entries are proved singular only for the class of claim 4 and strictly decreasing group sizes. This does not affect the answers above, because one counterexample settles the statement for every state at $e/q$.
+- Particle numbers outside the stated sequences in Theorems 1 and 2, and hierarchy states with quasihole condensation, whose $K$ is not of the chiral form used here.
+
+## Closest earlier result
+
+arXiv:1601.01697, section V.1.2, states the existence of $n$ equal-charge hole operators as a belief that was tested on several matrices of rank two and three. The sentence follows a remark on the minimal charge $e/q$ and does not name the common charge, so both readings are answered here. arXiv:0712.3848, section III, uses the highest-power rule for the thin-torus limit, breaks ties by convention and does not examine cancellation.
+New here: the proof that tied orders do not cancel, the explicit generators at large charge for every $K$, the cluster lemma, the $n$ generators at charge $(p-1)e/q$, and the proof that $e/q$ carries only one generator at level two with $p_1\ge4$.
+E
+cat > ../runs/res2.py <<'E'
+import json,sys
+f=sys.argv[1]+'/summary.json'; d=json.load(open(f))
+d.update([setup field],claim="full solution",
+title="n equal-charge holes exist at every level n (m>=3), but not always at charge e/q: 4/11 has only one",
+open_part="The whole question: whether every chiral hierarchy state at level n admits n distinct hole insertions of equal positive charge in one sector, with integer spin differences and independent nonsingular correlators. The question leaves the common charge free, and the source sentence follows a remark on the minimal charge e/q, so the answer is given for both readings.",
+result="Let K be a positive definite chiral hierarchy matrix with odd parent $m \\ge 3$ and even $p_j \\ge 2$ at level $n \\ge 2$, and let e/q be the smallest hole charge. If the common charge is free, the answer is yes for every such K: n explicit nonnegative hole vectors in one sector have equal charge, integer spin differences, and correlators that are independent modulo all hole derivatives and displacements for unboundedly many particle numbers. This common charge is large ($27e/5$ at $\\nu = 2/5$), and at such a charge the number of generators is not limited by n. If the common charge must be e/q, the statement is false for some states and true for others. For all $p_j = 2$ the n unit vectors are n generators at e/q, with equal primary spins. At level two with $p_1 \\ge 4$ there is exactly one generator at e/q for all large allowed sizes: every other vector of that charge, such as (1,-2) at $\\nu = 4/11$, has a pole at the hole that does not cancel, also not in combinations with derivatives. At level two the smallest charge with two generators is exactly $(p_1-1)e/q$, for example 3e/11 at $\\nu = 4/11$. For $n \\ge 3$ with some $p_j > 2$ the exact smallest charge stays open, and for $m = 1$, $n \\ge 2$ all homogeneous correlators vanish at large size, so that class is empty.",
+checker_note="The proof is written for all parameters. An exact integer and modular program evaluates the antisymmetrized correlators from their definition and checks full rank of all nonzero hole derivatives in 9 cases at charge (p-1)e/q, the exact pole order and leading coefficient in 11 cases with negative entries, the principal parts of combinations at level two, and the large-charge theorem as before, with negative controls.")
+d["sources"][0]="T. H. Hansson, M. Hermanns, S. H. Simon, S. F. Viefers, Quantum Hall Physics - hierarchies and CFT techniques, https://arxiv.org/abs/1601.01697, K-matrix eq. (22), wave functions eqs. (64)-(66), the remark on the minimal charge e/q and the claim in section V.1.2, footnote 51"
+d["notes"]=[
+"Changed since the posted version (#8690): the smallest charge is now treated. New are Theorem 2 (n generators at charge (p-1)e/q when only the last p_j may exceed 2, hence at e/q for all p_j = 2), Lemma 12 and Theorem 3 (vectors with negative entries are singular, exactly one generator at e/q at level two with p_1 >= 4). The remark that the poles of (1,-2) were not studied is replaced by a proof. The old claims on the large charge are merged into claim 3, and claims 4 and 5 are new.",
+"Changed since the posted version (#8690): the texts now say that at a large charge the number of generators is not limited by n.",
+"Method at large charge: leading-monomial extraction with all ties, nested determinants with Hermite-Genocchi, reduction to a fixed small size, injectivity of the spin lowering operator.",
+"Method at small charge: electrons are brought together in clusters. The leading coefficient is a product of factors V(d)V^(m-1) with V the Vandermonde product, and it is nonzero by positivity of the Fischer inner product.",
+"Hypotheses: K positive definite (all condensates of quasielectrons), m odd and at least 3, p_j even and at least 2, derivatives to the left as in the source. Theorem 3 uses the homogeneity condition of the source (highest powers of the groups differ by a bounded amount).",
+"The spins of the n generators at e/q for all p_j = 2 are equal, so their integer differences are zero.",
+"Open: for n >= 3 with some p_j > 2, the exact smallest charge with n generators, state by state. Vectors with negative entries are proved singular only when p_1 = ... = p_(n-2) = 2 and the group sizes are strictly decreasing.",
+"Closest earlier result: arXiv:1601.01697 states the claim as a belief tested for some matrices of rank two and three. arXiv:0712.3848 uses the highest-power rule without examining cancellation among ties. New: both non-cancellation proofs, the explicit generators, and the counterexample at the smallest charge."]
+json.dump(d,open(f,'w'),indent=1,ensure_ascii=False); print(len(d["title"]), d["result"].count('. ')+1)
+E
+python3 -I ../runs/res2.py "$PWD"
+python3 -I /TOOLS/list_issues.py PC-3599 2>&1 | cut -c1-200 | head -12
+D=$(date -u)
+cat >> log.md <<E
+- Sat Dec 26 18:21:09 UTC 2026 a second report on the posted version (issue #8690) asked for the smallest charge e/q to be settled, and for the vectors with negative entries such as (1,-2) at 4/11 to be treated. Public issue search: only our own post #8690.
+- Sat Dec 26 2026, between 18:21 and 18:34 UTC. exact ranks at small charge: full for all tested strictly decreasing sizes, deficient for sizes [1,2] (2 of 3) and [1,1,1] (1 of 3). This pointed to the condition "strictly decreasing" in Theorem 2.
+- Sat Dec 26 2026, between 18:21 and 18:34 UTC. found the cluster lemma (Lemma 11). It gives n generators at charge (p-1)e/q in the class where only the last p_j may exceed 2, and shows that poles of vectors with negative entries do not cancel. Level two is complete. Not reached: n >= 3 with an earlier p_j > 2.
+- Sat Dec 26 2026, between 18:21 and 18:34 UTC. searched the papers and public issues that cite arXiv:1601.01697 (no proof of the claim seen by title). The list of papers citing arXiv:0712.3848 could not be loaded. Three web searches (doctoral theses, the general theorem on Vandermonde operators, 4/11 with personal pages and Zenodo): no proof and no counterexample found.
+- Sat Dec 26 2026, between 18:21 and 18:34 UTC. checker extended with claims 4 and 5. The first run failed in claim 4 because the expected number of rows was computed wrongly in the checker. The ranks themselves were full. Formula corrected, all claims pass at 18:34.
+- Sat Dec 26 18:36:53 UTC 2026 checker prints the Fischer identity separately. All claims pass here and in a clean copy, with the same output apart from times.
+- $D proof (new section 8), readme and result file updated. Public issue search repeated: see the last line.
+E
+cat >> sources.md <<'E'
+
+Used for the small-charge results (second revision):
+
+- https://arxiv.org/abs/1601.01697, section V.1.2: the sentence on the minimal charge $e/q$ and the belief that follows it, read again and quoted in proof.md, section 10.
+- https://arxiv.org/abs/0712.3848, eqs. (14)-(16): homogeneity condition up to terms of order one, used for the allowed sizes in Theorems 2 and 3.
+- Lists of public papers and issues that cite arXiv:1601.01697, checked by title only. The list of papers citing arXiv:0712.3848 could not be loaded. No further paper was opened.
+E
+echo ---; grep -n ';' README.md log.md sources.md proof.md | cut -c1-120; python3 -c "
+import json;d=json.load(open('summary.json'));print([k for k,v in d.items() if ';' in str(v)])"
+grep -nE 'notes_plan\.md|notes_statement\.md|notes_literature\.md|notes_review\.md|list_issues\.py|[setup file]|user' * | head; grep -n -iE 'Prop(osition)? 9|smallest charge.*open|not study' *.md | cut -c1-160; grep -n 'the theorem\|Theorem, ' proof.md verify.py| cut -c1-140
+
+description:
+Rewrite README and summary.json, append log and sources, rerun issue search, lint
+````
+
+### TOOL RESULT  2026-12-26T18:37:33
+
+````
+99 8
+#8690 by sultan11th, 2026-12-26T07:33:24Z, labels type:solution,no-checker,needs-changes
+  [PC-3599] Solution: For m>=3 every chiral hierarchy level n has n independent equal-charge holes, at a large common charge
+  Result: Yes for $m \ge 3$, while for $m = 1$, $n \ge 2$ the class is empty because the filling is above 1 and all homogeneous correlators vanish at large size. The common charge is large, for exampl
+
+1 issue(s) name PC-3599
+---
+[]
+log.md:24:- Sat Dec 26 06:54:45 UTC 2026 text changed. The size of the charge (27e/5 at filling 2/5), the failure of the count at the smallest charge at 4/11 fo
+verify.py:310:    # (m, p, J, s, highest order). These are the families of the theorem, evaluated from formula (2) without the walk.
+verify.py:335:    # The first case is the family of the theorem (J = 2, s = 0). The other three use smaller Y and other sizes with equal hig
+````
+
+### TOOL CALL Bash  2026-12-26T18:37:41
+
+````
+command:
+cd /WORK/out; sed -i '$d' log.md
+echo "- $(date -u) proof (new section 8), readme, sources and result file updated. Public issue search repeated: only our own post #8690. Revision finished." >> log.md
+sed -n 1,25p verify.py | cut -c1-160; grep -nE 'laim [0-9]|verify' proof.md | cut -c1-160; tail -2 log.md | cut -c1-200; sed -n '/^## 9/,/^## 10/p' proof.md | cut -c1-200 | head -20; rm -rf /tmp/cp3599; cat >> ../notes.md <<E
+
+Second revision finished $(date -u): Theorems 2 and 3 in proof.md section 8, checker passes, claim "full solution" kept, open: n>=3 outside class C at small charge.
+E
+ls
+
+description:
+Finish the log and do a last consistency look
+````
+
+### TOOL RESULT  2026-12-26T18:37:41
+
+````
+#!/usr/bin/env python3
+"""Checker for the equal-charge quasihole theorems (chiral hierarchy, m odd >= 3, p_j even >= 2).
+Exact integer and modular arithmetic only. Run: python3 -I verify.py"""
+import sys, itertools, random, time
+from fractions import Fraction as Fr
+import numpy as np
+
+P = 2**31 - 1            # prime, products of residues fit in int64
+T0 = time.time()
+
+# ---------- model ----------
+def kmat(m, p):
+    n = len(p) + 1
+    S = [sum(x - 2 for x in p[:a]) for a in range(n)]
+    return [[m + S[a] if a == b else m - 1 + S[min(a, b)] for b in range(n)] for a in range(n)]
+
+def mv(K, v): return [sum(x * y for x, y in zip(r, v)) for r in K]
+def dot(u, v): return sum(x * y for x, y in zip(u, v))
+
+def solve(K, b):
+    n = len(K); A = [[Fr(x) for x in K[i]] + [Fr(b[i])] for i in range(n)]
+    for i in range(n):
+        q = next(r for r in range(i, n) if A[r][i] != 0); A[i], A[q] = A[q], A[i]
+        A[i] = [x / A[i][i] for x in A[i]]
+        for r in range(n):
+- Sat Dec 26 18:36:53 UTC 2026 checker prints the Fischer identity separately. All claims pass here and in a clean copy, with the same output apart from times.
+- Sat Dec 26 18:37:41 UTC 2026 proof (new section 8), readme, sources and result file updated. Public issue search repeated: only our own post #8690. Revision finished.
+## 9. Scope: m = 1
+
+**Proposition 13.** Let $m=1$, $n\ge2$, fix $l\ge0$ and a constant $C_0$. For all sizes $N$ with $|E_a(N)-\Phi|\le C_0$ for all $a$ (some $\Phi$) and $N_e$ large enough, $\Psi_{l,N}=0$.
+
+*Proof.* $KN=\Phi t+O(1)$, so $N_e=t^TK^{-1}KN=\Phi|R|/c+O(1)$. For $m=1$, $c=R_1$, and $|R|\ge R_1+1$ because $n\ge2$. So $\Phi+C_0<N_e-1$ for large $N_e$. By Lemma 2 (and its proof when $E<0$) $\Psi
+
+For $m=1$, $n\ge2$ the filling $|R|/c$ is larger than 1. No lowest-Landau-level state with homogeneous density exists, with or without holes. These matrices are not chiral hierarchy states in the sens
+
+## 10. Relation to earlier work
+README.md
+check_output.txt
+log.md
+proof.md
+summary.json
+sources.md
+verify.py
+````
+
+### TOOL CALL Bash  2026-12-26T18:37:48
+
+````
+command:
+cd /WORK/out; python3 -I -c "
+import json;d=json.load(open('summary.json'));print(d['setup field'],'|',d['claim'],'|',len(d['title']),'|',sorted(d))
+print('bad latex:', [k for k in d if '\\\\,' in str(d[k]) or '\$\$' in str(d[k])])"
+grep -cE '^CLAIM [1-6]: PASS' check_output.txt; tail -1 check_output.txt; grep -c ';' README.md proof.md log.md sources.md check_output.txt
+
+description:
+Validate the final result file, checker output and prose
+````
+
+### TOOL RESULT  2026-12-26T18:37:48
+
+````
+[setup value] | full solution | 99 | ['builds_on', 'checker_note', 'claim', 'notes', 'open_part', 'result', 'software', 'sources', 'title', 'verdict']
+bad latex: []
+6
+ALL CLAIMS PASS
+README.md:0
+proof.md:0
+log.md:0
+sources.md:0
+check_output.txt:0
+````
+
+## ASSISTANT  2026-12-26T18:37:49
+
+Done.
+
+## USER  2026-12-26T18:46:27
+
+[Instruction text removed. It asks to fix every problem in the review report, rerun the checker and update the files.]
+
+### TOOL CALL Bash  2026-12-26T18:46:31
+
+````
+command:
+cd /WORK; date -u; ls -la --time-style=full-iso | cut -c30-120; wc notes_review.md; cut -c1-3000 notes_review.md | head -80; python3 -I /TOOLS/list_issues.py PC-3599 2>&1 | cut -c1-220 | head -14
+
+description:
+Read the new review and check public issues
+````
+
+### TOOL RESULT  2026-12-26T18:46:32
+
+````
+Sat Dec 26 18:46:31 UTC 2026
+
+  4096 2026-12-26 18:46:27.679647529 +0000 .
+ 36864 2026-12-26 18:44:39.121665905 +0000 ..
+ 12496 2026-12-26 18:46:27.679647529 +0000 [setup file]
+  6848 2026-12-25 22:53:02.054162390 +0000 notes_statement.md
+  6247 2026-12-26 06:59:03.492558874 +0000 code_search.md
+  4096 2026-12-25 22:51:01.388585103 +0000 dl
+  4096 2026-12-26 06:58:19.260041846 +0000 draft
+  4096 2026-12-25 19:31:29.991415228 +0000 input
+  2297 2026-12-26 18:37:41.205478377 +0000 notes.md
+  4096 2026-12-26 18:37:41.173478059 +0000 out
+  6738 2026-12-25 22:53:02.058162441 +0000 notes_plan.md
+  7315 2026-12-26 02:25:07.745245808 +0000 notes_literature.md
+  4096 2026-12-25 22:51:56.841317587 +0000 probe
+  8262 2026-12-26 18:46:27.679647529 +0000 notes_review.md
+  4096 2026-12-26 18:37:32.921396141 +0000 runs
+  51 1466 8262 notes_review.md
+[setup line removed]
+Closest earlier result: arXiv:1601.01697, section V.1.2 and footnote 51, states the existence of n equal-charge hole operators as a belief that was tested on a few matrices and not proved ("We have not tried to prove this in general"). arXiv:0712.3848, section III, has the highest-power walk without the sum over tied orders.
+[setup line removed]
+
+# Review report on the submission for PC-3599
+
+## Does it settle the whole question?
+
+1. "Does every such hierarchy state admit n distinct CFT hole insertions in one sector at the same positive quasihole charge, with conformal spins differing by integers?" Settled. Theorem 1 gives n (in fact any J) nonnegative vectors in one class modulo K Z^n with equal positive charge and integer spin differences, for every chiral positive definite K with m >= 3. The question does not fix the charge. For the reading "at the smallest charge e/q" the answer is no, by Theorem 3 (level two, p_1 >= 4, for example 4/11).
+2. "At a fixed bulk hole position, require distinct quasihole generators with linearly independent, nonsingular electronic lowest-Landau-level correlators for arbitrarily large allowed particle numbers." Settled. The correlators are polynomials. Theorem 1, part 3, holds at every fixed hole position for the sizes N^j + sR, s = 0, 1, 2, ...
+3. "Count independent generators modulo displacements or derivative descendants of an already counted generator." Settled. Part 3 excludes every relation with derivatives of any order of any generator, and displaced copies are finite Taylor sums.
+4. "Determine whether such generators exist or give a hierarchy counterexample." Settled. Existence for every K at a free common charge. Counterexample 4/11 at the charge e/q.
+
+Narrowing checked. Positive definite K forces all sigma_j = +1 (I redid the 2 x 2 minor, it equals -A p_j - 1). The case m = 1, n >= 2 is not dropped silently: Proposition 13 shows that no homogeneous lowest-Landau-level correlator exists there (filling above 1). "Arbitrarily large" is an unbounded sequence of sizes, not all sizes. That matches the wording of the question.
+
+## What I checked and how
+
+St
+[... 6400 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:46:35
+
+````
+command:
+cd /WORK; diff <(cat [setup file]) /dev/null | grep -nE 'revis|posted|builds_on' | cut -c1-200; sed -n 105,235p out/verify.py | cut -c1-190; echo ......; sed -n 300,384p out/verify.py | cut -c1-200
+
+description:
+Read evaluator and claim 3 code
+````
+
+### TOOL RESULT  2026-12-26T18:46:35
+
+````
+6:< posted a solution.
+85:<   - `builds_on`: earlier submissions it builds on, with issue numbers, or "None"
+            if r:
+                for b in g: g[b].append(det([[f[a][i] for i in I] for a in L + [b]]))
+            else:
+                dets.append(det([[f[a][i] for i in I] for a in L])); prod *= dets[-1]
+        assert k + 1 == len(layers) or set(rest) <= set(own)
+        f = g
+    return pts, prod, dets
+
+# ---------- exact evaluation of the correlators modulo P (independent of the walk) ----------
+def comb(e,k):
+    r=1
+    for i in range(k): r=r*(e-i)
+    f=1
+    for i in range(2,k+1): f*=i
+    return r//f
+def psi_series(K, N, l, Z, order):
+    """Z: array (samples, electrons). Returns array (samples, order+1): Taylor coefficients in eta at 0 of the
+    antisymmetrized one-hole function (2), modulo P, for any integer hole vector l. Sum over all assignments of electrons
+    to groups. Derivatives are taken with nilpotent variables. Does not use the walk."""
+    ns,ne=Z.shape; out=np.zeros((ns,order+1),dtype=np.int64); lab0=[a for a in range(len(K)) for _ in range(N[a])]
+    inv=lambda b: np.array([pow(int(x),P-2,P) for x in b],dtype=np.int64)
+    D={(i,j):(Z[:,i]-Z[:,j])%P for i in range(ne) for j in range(i+1,ne)}; I0=[inv(Z[:,i]) for i in range(ne)]; ID={k:inv(v) for k,v in D.items()}
+    def powv(b,ib,e):
+        x=b if e>=0 else ib; e=abs(e); r=np.ones_like(b)
+        while e:
+            if e&1: r=r*x%P
+            x=x*x%P; e>>=1
+        return r
+    for lab in distinct(lab0):
+        iv=sum(lab[i]>lab[j] for i in range(ne) for j in range(i+1,ne)); dv=[i for i in range(ne) if lab[i]]
+        shape=[lab[i]+1 for i in dv]; T=np.zeros([ns,order+1]+shape,dtype=np.int64); T[(slice(None),0)+(0,)*len(dv)]=1
+        ax={i:2+t for t,i in enumerate(dv)}
+        def mul(T,b,ib,te,e):
+            if e==0: return T
+            U=T; tot=np.zeros_like(T); k=0
+            while U.any() and not (e>=0 and k>e):
+                w=powv(b,ib,e-k)*(comb(e,k)%P)%P
+                tot=(tot+U*w.reshape([ns]+[1]*(T.ndim-1)))%P
+                X=np.zeros_like(U)
+                for a,sg in te:
+                    s1=[slice(None)]*T.ndim; s2=[slice(None)]*T.ndim; s1[a]=slice(1,None); s2[a]=slice(None,-1)
+                    X[tuple(s1)]=(X[tuple(s1)]+sg*U[tuple(s2)])%P
+                U=X; k+=1
+            return tot
+        for i in range(ne):
+            T=mul(T,Z[:,i],I0[i],([(ax[i],1)] if i in ax else [])+([(1,-1)] if order else []),l[lab[i]])
+            for j in range(i+1,ne):
+                T=mul(T,D[i,j],ID[i,j],([(ax[i],1)] if i in ax else [])+([(ax[j],-1)] if j in ax else []),K[lab[i]][lab[j]])
+        fac=1
+        for i in dv: fac*=rising(0,lab[i])
+        out=(out+(-1)**iv*fac*T[(slice(None),slice(None))+tuple(s-1 for s in shape)])%P
+    return out
+def distinct(lab):
+    """distinct arrangements of a multiset"""
+    if not lab: yield (); return
+    for a in sorted(set(lab)):
+        r = list(lab); r.remove(a)
+        for t in distinct(r): yield (a,) + t
+
+def rank_mod(A):
+    A = np.array(A, dtype=np.int64) % P; r = 0
+    for c in range(A.shape[1]):
+        nz = np.nonzero(A[r:, c])[0]
+        if len(nz) == 0: continue
+        i = r + nz[0]; A[[r, i]] = A[[i, r]]
+        A[r] = A[r] * pow(int(A[r, c]), P - 2, P) % P
+        for k in range(r + 1, A.shape[0]):
+            if A[k, c]: A[k] = (A[k] - A[k, c] * A[r]) % P
+        r += 1
+        if r == A.shape[0]: break
+    return r
+
+def points(ns, ne, seed):
+    rng = random.Random(seed)
+    return np.array([[rng.randrange(1, P) for _ in range(ne)] for _ in range(ns)], dtype=np.int64)
+
+def total_degree(K, N, l):
+    n = len(K); q = dot(N, mv(K, N)) - sum(N[a] * (K[a][a] + 2 * a) for a in range(n))
+    assert q % 2 == 0; return q // 2 + dot(l, N)
+
+def kappa(N, l): return sum(N[a] * (l[a] - a) for a in range(len(N)))
+
+FAILS = []
+def report(k, ok, msg):
+    print(f"CLAIM {k}: {'PASS' if ok else 'FAIL'}  {msg}  [{time.time()-T0:.0f}s]", flush=True)
+    if not ok: FAILS.append(k)
+
+PLI
+[... 7370 more characters cut ...]
+````
+
+### TOOL CALL Bash  2026-12-26T18:46:53
+
+````
+command:
+cd /WORK; mkdir -p runs/out_before3; cp out/* runs/out_before3/
+cat > runs/edit7.py <<'E'
+f='out/verify.py'; s=open(f).read()
+a="fac*=rising(0,lab[i])\n"; assert s.count(a)==1
+s=s.replace(a,"fac=fac*rising(0,lab[i])%P       # reduced, so the product with residues stays below 2^62\n")
+open(f,'w').write(s)
+E
+python3 -I runs/edit7.py
+cat > runs/s1.py <<'E'
+import sys,time,numpy as np
+src=open(sys.argv[1]).read().split('if __name__')[0]
+i=src.rfind('\nclaim1()'); src=src[:i] if i>0 else src
+exec(src)
+m,p,J,order=3,[4,2],2,int(sys.argv[2])
+K,M,Y,V0,N,l=family(m,p,J); R,c=period(m,p); s=1
+Ns=[[x+s*y for x,y in zip(N[j],R)] for j in range(J)]
+T=[total_degree(K,Ns[j],l[j]) for j in range(J)]
+print(M,Y,Ns,l,T,flush=True)
+t=time.time(); ns=J*(order+1)+2; Z=points(ns,sum(Ns[0]),7)
+rows=np.concatenate([psi_series(K,Ns[j],l[j],Z,order).T for j in range(J)])
+print(order,rank_mod(rows),len(rows),round(time.time()-t,1))
+E
+tail -15 out/verify.py; grep -n 'def family' -A14 out/verify.py | cut -c1-150
+export OMP_NUM_THREADS=1; for o in 1 6 12; do timeout 100 python3 -I runs/s1.py out/verify.py $o > runs/s1_$o.txt 2>&1 & done; wait; tail -n 3 runs/s1_*.txt
+
+description:
+Reduce the factor and time the new s=1 test at three derivative orders
+
+timeout:
+130000
+````
+
+### TOOL RESULT  2026-12-26T18:47:19
+
+````
+R, c = period(3, p); ok &= sum(R) < c
+    K = kmat(1, [2]); Z = points(5, 5, 9); l = [1, 1]
+    # sizes (2,3) and (3,2): largest exponent below N_e - 1 = 4, so the correlator is zero
+    for N in ([2, 3], [3, 2]):
+        E = [mv(K, N)[a] + l[a] - K[a][a] - a for a in range(2)]
+        ok &= max(E) < 4 and not psi_series(K, N, l, Z, 1).any()
+    ok &= psi_series(kmat(3, [2]), [3, 2], l, Z, 1).any()          # control: m = 3 is not zero
+    # size of the common charge at nu = 2/5
+    l0 = family(3, [2], 2)[5][0]; R, c = period(3, [2]); ch = Fr(dot(R, l0), c); ok &= ch == Fr(27, 5) and l0 == [11, 16]
+    report(6, ok, f"m = 1 has filling above 1 and its correlators vanish. Common charge of the general construction (claim 3) at nu = 2/5: {ch} e")
+
+if __name__ == "__main__":
+    for f in (claim1, claim2, claim3, claim4, claim5, claim6): f()
+    print("ALL CLAIMS PASS" if not FAILS else f"FAILED: {FAILS}")
+    sys.exit(1 if FAILS else 0)
+46:def family(m, p, J, Y=None):
+47-    """vectors l^j and base sizes N^j, j = 0..J-1"""
+48-    K = kmat(m, p); n = len(K); M = J * p[0]
+49-    if Y is None: Y = (m + J) * M
+50-    V0 = [Y + K[a][a] + a for a in range(n)]
+51-    N = [[M - j, j] + [0] * (n - 2) for j in range(J)]
+52-    return K, M, Y, V0, N, [[v - x for v, x in zip(V0, mv(K, Nj))] for Nj in N]
+53-
+54-def rising(x, k):
+55-    r = 1
+56-    for i in range(1, k + 1): r *= x + i
+57-    return r
+58-
+59-# ---------- leading-monomial walk, by brute force over states ----------
+60-def walk(K, N, l, steps, weight=rising, supply=True):
+[1]   Done                    timeout 100 python3 -I runs/s1.py out/verify.py $o > runs/s1_$o.txt 2>&1
+[2]-  Done                    timeout 100 python3 -I runs/s1.py out/verify.py $o > runs/s1_$o.txt 2>&1
+[3]+  Done                    timeout 100 python3 -I runs/s1.py out/verify.py $o > runs/s1_$o.txt 2>&1
+==> runs/s1_1.txt <==
+8 40 [[13, 1, 1], [12, 2, 1]] [[19, 30, 31], [20, 27, 29]] [595, 602]
+1 4 4 5.5
+
+==> runs/s1_12.txt <==
+8 40 [[13, 1, 1], [12, 2, 1]] [[19, 30, 31], [20, 27, 29]] [595, 602]
+12 26 26 25.8
+
+==> runs/s1_6.txt <==
+8 40 [[13, 1, 1], [12, 2, 1]] [[19, 30, 31], [20, 27, 29]] [595, 602]
+6 14 14 11.6
+````
+
+### TOOL CALL Bash  2026-12-26T18:47:35
+
+````
+command:
+cd /WORK; cat > runs/edit8.py <<'E'
+import json
+def ed(f,L):
+    s=open(f).read()
+    for a,b in L:
+        assert s.count(a)==1,(f,s.count(a),a[:80]); s=s.replace(a,b)
+    open(f,'w').write(s)
+ed('out/verify.py',[("(3, [2, 2], 3, 1, 10)]:","(3, [2, 2], 3, 1, 10), (3, [4, 2], 2, 1, 9)]:"),
+ ('f"m={m} p={p} J={J} N={ne}: rank','f"m={m} p={p} J={J} s={s} sizes={Ns}: rank')])
+SCOPE="The count concerns the insertions that the question names: vertices labelled by lattice vectors, their hole derivatives and displaced copies, and finite combinations of these. Other descendants, for example current modes acting on a vertex, are not treated."
+ed('out/proof.md',[("Hole vectors with negative entries are included in Theorem 3.",SCOPE+"\n\nHole vectors with negative entries are included in Theorem 3."),
+ ("So there is exactly one generator at each charge $de/q$ below $(p-1)e/q$, in particular at $e/q$.","So among the vertex insertions there is exactly one generator at each charge $de/q$ below $(p-1)e/q$, in particular at $e/q$.")])
+ed('out/README.md',[("- **Some common charge: yes, for every state.** Every such state","- **At a large common charge: yes, for every state.** Every such state"),
+ ("## Claims\n","**What is counted.** "+SCOPE+"\n\n## Claims\n"),
+ ("about 20 seconds","about 40 seconds"),
+ ("- Particle numbers outside","- Relations among only the very highest hole derivatives at large charge (Theorem 1, part 4). The question does not need them, because independence modulo derivatives of any order is proved.\n- Descendants other than hole derivatives and displacements.\n- Particle numbers outside"),
+ ("## Closest earlier result","## Earlier version\n\nThis revision replaces our own earlier version, issue #8690, which contained only the large-charge theorem. It is an update of that post and not a second, separate result.\n\n## Closest earlier result")])
+f='out/summary.json'; d=json.load(open(f))
+d["title"]="n holes of equal, large charge exist at every level n for m>=3, but not always at e/q (4/11 has one)"
+d["builds_on"]="#8690 (our own earlier version of this result, which this revision replaces)"
+a="If the common charge is free, the answer is yes for every such K: n explicit"; assert a in d["result"]
+d["result"]=d["result"].replace(a,"At a large common charge the answer is yes for every such K: n explicit").replace("This common charge is large ($27e/5$ at $\\nu = 2/5$), and at such a charge","This charge is $27e/5$ at $\\nu = 2/5$, and at such a charge").replace("there is exactly one generator at e/q for all","there is exactly one vertex generator at e/q for all")
+c="and the large-charge theorem as before, with negative controls."; assert c in d["checker_note"]
+d["checker_note"]=d["checker_note"].replace(c,"and the large-charge theorem at the base sizes and one step above them (up to 15 electrons), with negative controls.")
+assert "#8690" in d["notes"][0]
+d["notes"].insert(0,"This is an update of issue #8690, our own earlier post, and should replace its text. It must not be opened as a second issue, because the large-charge part is already there.")
+d["notes"].insert(3,"Changed since the posted version (#8690): a sentence on what is counted, a direct test of the theorem family for p = (4,2) with 15 electrons, and a safer reduction of factorial factors in the checker.")
+d["notes"].insert(-2,SCOPE)
+json.dump(d,open(f,'w'),indent=1,ensure_ascii=False); print(len(d["title"]),d["result"][:900])
+E
+python3 -I runs/edit8.py
+export OMP_NUM_THREADS=1; T=$(mktemp -d /tmp/pc3599.XXXX); cp out/verify.py $T
+(cd $T; python3 -I verify.py > o.txt; echo clean $?) & (cd out; python3 -I verify.py > check_output.txt; echo out $?) &
+python3 -I /TOOLS/list_issues.py PC-3599 2>&1 | cut -c1-120 | tail -3
+wait; diff <(sed 's/\[[0-9]*s\]//' out/check_output.txt) <(sed 's/\[[0-9]*s\]//' $T/o.txt) && echo same
+grep -E '^CLAIM|^ALL|s=1' out/check_output.txt | cut -c1-175; date -u
+
+description:
+Update checker and texts, run checker twice in parallel, search issues
+
+timeout:
+200000
+````
+
+### TOOL RESULT  2026-12-26T18:48:12
+
+````
+100 Let K be a positive definite chiral hierarchy matrix with odd parent $m \ge 3$ and even $p_j \ge 2$ at level $n \ge 2$, and let e/q be the smallest hole charge. At a large common charge the answer is yes for every such K: n explicit nonnegative hole vectors in one sector have equal charge, integer spin differences, and correlators that are independent modulo all hole derivatives and displacements for unboundedly many particle numbers. This charge is $27e/5$ at $\nu = 2/5$, and at such a charge the number of generators is not limited by n. If the common charge must be e/q, the statement is false for some states and true for others. For all $p_j = 2$ the n unit vectors are n generators at e/q, with equal primary spins. At level two with $p_1 \ge 4$ there is exactly one vertex generator at e/q for all large allowed sizes: every other vector of that charge, such as (1,-2) at $\nu = 4/11$, ha
+  Result: Yes for $m \ge 3$, while for $m = 1$, $n \ge 2$ the class is empty because the filling is above 1 and all homo
+
+1 issue(s) name PC-3599
+clean 0
+[1]-  Done                    ( cd $T; python3 -I verify.py > o.txt; echo clean $? )
+out 0
+[2]+  Done                    ( cd out; python3 -I verify.py > check_output.txt; echo out $? )
+same
+CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [4s]
+  m=3 p=[2] J=2 s=1 sizes=[[5, 1], [4, 2]]: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2, 2] J=3 s=1 sizes=[[7, 1, 1], [6, 2, 1], [5, 3, 1]]: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[4, 2] J=2 s=1 sizes=[[13, 1, 1], [12, 2, 1]]: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
+CLAIM 3: PASS  large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j  [33s]
+CLAIM 4: PASS  n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2  [34s]
+CLAIM 5: PASS  vectors with a negative entry are singular. At level two with p>=4 there is one generator at each charge below (p-1)e/q, for example at e/11 for 4/11, and two a
+CLAIM 6: PASS  m = 1 has filling above 1 and its correlators vanish. Common charge of the general construction (claim 3) at nu = 2/5: 27/5 e  [37s]
+ALL CLAIMS PASS
+Sat Dec 26 18:48:12 UTC 2026
+````
+
+### TOOL CALL Bash  2026-12-26T18:48:20
+
+````
+command:
+cd /WORK/out; sed -i 's/ Revision finished\.$//' log.md
+cat >> log.md <<E
+- Sat Dec 26 18:46:31 UTC 2026 a third report found no fatal problem and listed small points. Public issue search: only our own post #8690.
+- Sat Dec 26 2026, between 18:46 and 18:48 UTC. checker: factorial factors are now reduced modulo the prime. Full correlators one step above the base sizes were already tested for p = (2) and (2,2). A case outside the class of Theorem 2 was added, p = (4,2) with 15 electrons and orders 0 to 9 (rank 20 of 20, degree gap 7).
+- Sat Dec 26 18:48:12 UTC 2026 all six claims pass here and in a clean copy, with the same output apart from times (about 40 seconds).
+- $(date -u) texts updated: what is counted (vertex insertions, hole derivatives, displaced copies), large common charge in the title and first lines, top derivative orders listed as open, and the relation to our earlier post #8690, which this revision replaces. Public issue search repeated: only #8690.
+E
+cat >> sources.md <<'E'
+
+Third revision: no new source was opened. The public issue search shows only our own earlier post #8690.
+E
+echo "Third revision done $(date -u): points 1,3,6,7 fixed, see out/log.md." >> ../notes.md
+grep -c ';' README.md proof.md log.md sources.md check_output.txt; grep -nE '(plan|brief|prior|review|notes)\.md|list_issues\.py|[setup file]|user' * ; python3 -I -c "
+import json;d=json.load(open('summary.json'));print(d['setup field'],d['claim'],d['builds_on'],len(d['title']),d['result'].count('. ')+1,[k for k in d if ';' in str(d[k]) or '\\\\,' in str(d[k])])"; sed -n 1,18p README.md | cut -c1-200; ls
+
+description:
+Finish log and sources, then lint the deliverables
+````
+
+### TOOL RESULT  2026-12-26T18:48:20
+
+````
+README.md:0
+proof.md:0
+log.md:0
+sources.md:0
+check_output.txt:0
+[setup value] full solution #8690 (our own earlier version of this result, which this revision replaces) 100 8 []
+# PC-3599: n equal-charge quasihole generators at every hierarchy level
+
+Let $e/q$ be the smallest quasihole charge, $K$ the chiral hierarchy matrix with odd parent $m\ge3$ and even $p_j\ge2$, and $n\ge2$ the level.
+
+**Result.**
+
+- **At a large common charge: yes, for every state.** Every such state has $n$ explicit hole vertices in one topological sector with the same positive charge and integer spin differences. Their lowest
+- **The smallest charge $e/q$: not for every state.** If all $p_j=2$ (for example $\nu=2/5$, $3/7$) there are $n$ generators at $e/q$, given by the unit vectors, with equal primary spins. At level two
+- **Level two completely.** The smallest charge with two generators is exactly $(p_1-1)e/q$, for example $3e/11$ at $\nu=4/11$ and $e/5$ at $\nu=2/5$.
+- For $m=1$, $n\ge2$ the class is empty, because all homogeneous correlators vanish at large size.
+
+**What is counted.** The count concerns the insertions that the question names: vertices labelled by lattice vectors, their hole derivatives and displaced copies, and finite combinations of these. Oth
+
+## Claims
+
+1. Large charge, lattice part. The vectors $l^j$ of Theorem 1 are nonnegative, distinct, in one class modulo $K\mathbb Z^n$, with equal positive charge and integer spin differences. Electron number an
+2. Walk lemma. The signed sum over all tied orders of removing the electron with the highest power is $\pm$ a product of nested determinants, and none of them vanishes (Propositions 4 and 5).
+3. Large charge, every $K$. The $n$ correlators are independent at every size of the sequence, modulo all hole derivatives and displacements. All derivatives up to an order that grows linearly with th
+README.md
+check_output.txt
+log.md
+proof.md
+summary.json
+sources.md
+verify.py
+````
+
+## ASSISTANT  2026-12-26T18:48:22
 
 Done.

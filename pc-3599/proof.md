@@ -1,5 +1,17 @@
 # n equal-charge quasihole generators at every level of the chiral hierarchy
 
+## Summary of the answers
+
+Let $`e/q`$ be the smallest quasihole charge of the state at filling $`\nu`$, and $`m\ge3`$.
+
+- **Some common charge (Theorem 1, every $`K`$, every $`n\ge2`$).** Every chiral hierarchy state admits $`n`$ hole generators of equal charge in one sector, with integer spin differences and independent correlators for arbitrarily large sizes. The common charge in this theorem is large, and at such a charge the number of generators is not limited by $`n`$. The same proof gives any number $`J`$.
+- **The smallest charge $`e/q`$.** Here the answer depends on the state. If all $`p_j=2`$ (the series $`\nu=n/(n(m-1)+1)`$) there are $`n`$ generators at charge $`e/q`$ (Theorem 2). At level two with $`p_1\ge4`$, for example at $`\nu=4/11`$, there is exactly one (Theorem 3). So the statement "every level-$`n`$ state has $`n`$ generators at charge $`e/q`$" is false.
+- **Level two completely (Theorem 3).** The smallest charge that carries two generators is $`(p_1-1)e/q`$, and it carries exactly two. At $`\nu=4/11`$ this is $`3e/11`$.
+
+The count concerns the insertions that the question names: vertices labelled by lattice vectors, their hole derivatives and displaced copies, and finite combinations of these. Other descendants, for example current modes acting on a vertex, are not treated.
+
+Hole vectors with negative entries are included in Theorem 3. Their correlators are singular, because the pole at the hole does not cancel in the antisymmetrization.
+
 ## 0. Setting
 
 **Matrix.** Level $`n\ge 2`$, $`m`$ odd, $`p_1,\dots,p_{n-1}\ge 2`$ even. Put $`q_b=p_{b-1}-2\ge 0`$ for $`2\le b\le n`$ and $`S_a=\sum_{b=2}^{a}q_b`$ (so $`S_1=0`$).
@@ -18,7 +30,7 @@ K=I+(m-1)\,tt^T+\sum_{b=2}^{n}q_b\,u_bu_b^T. \tag{1}
 So $`K`$ is positive definite for $`m\ge 1`$. Off-diagonal entries are even and diagonal entries are odd.
 The signs $`\sigma_j=+1`$ are forced by positive definiteness. If $`\sigma_j=-1`$, the rows $`j,j+1`$ give the principal minor
 $`A(A-p_j+2)-(A+1)^2=-Ap_j-1`$ with $`A=K_{jj}`$, which is negative when $`A\gt 0`$.
-The case $`m\ge 3`$ is the chiral construction of arXiv:0712.3848, where the parent has $`t_1=3,5,\dots`$. The case $`m=1`$ is treated in section 8.
+The case $`m\ge 3`$ is the chiral construction of arXiv:0712.3848, where the parent has $`t_1=3,5,\dots`$. The case $`m=1`$ is treated in section 9.
 
 **Correlators.** Let $`l\in\mathbb Z_{\ge0}^n`$ and let $`N\in\mathbb Z_{\ge0}^n`$ be group sizes with $`N_e=\sum_aN_a`$ electrons. The correlator of the electron operators
 $`V_a=\partial^{a-1}e^{iQ_a\cdot\phi}`$ with one hole vertex $`l`$ at $`\eta`$, without its Gaussian factor and with all derivatives on the left as in eqs. (64)-(66) of arXiv:1601.01697, is
@@ -41,7 +53,7 @@ $`\Psi_{l,N}`$ is a polynomial, so it is nonsingular. It is antisymmetric in $`z
 
 *Proof.* By (1), $`(KR)_a=(m-1)|R|+R_a+\sum_{b=2}^aq_bT_b`$ with $`T_b=\sum_{d\ge b}R_d`$. The recursion says $`R_{a+1}+q_{a+1}T_{a+1}=R_a`$, so $`R_a+\sum_{b\le a}q_bT_b`$ does not depend on $`a`$ and equals $`R_1`$. ∎
 
-## 1. Theorem
+## 1. Theorem 1: a common charge for every K
 
 Let $`m\ge3`$ be odd, $`n\ge2`$, and let $`J\ge2`$ be any integer. The question is the case $`J=n`$. Put
 
@@ -51,7 +63,7 @@ M=Jp_1,\quad Y=(m+J)M,\quad V_a=Y+K_{aa}+a-1,\quad N^j=(M-j)e_1+je_2,\quad l^j=V
 
 and for $`s=0,1,2,\dots`$ let $`N^j(s)=N^j+sR`$, $`\Phi_s=Y+sc`$, $`\Psi_{j,s}=\Psi_{l^j,N^j(s)}`$.
 
-**Theorem.**
+**Theorem 1.**
 
 1. The $`l^j`$ are distinct, have nonnegative entries and lie in one class modulo $`K\mathbb Z^n`$. They have the same charge $`e\,R\cdot l^0/c\gt 0`$. The spins satisfy
    $`\frac12l^{jT}K^{-1}l^j-\frac12l^{0T}K^{-1}l^0=\frac{p_1}2j^2-j(M+p_1-1)`$. These are integers and strictly decrease in $`j`$.
@@ -61,9 +73,9 @@ and for $`s=0,1,2,\dots`$ let $`N^j(s)=N^j+sR`$, $`\Phi_s=Y+sc`$, $`\Psi_{j,s}=\
 
 **Meaning.** The generators $`l^j`$ do not depend on $`s`$. By part 3 the $`J`$ correlators at a fixed hole position are nonzero and linearly independent for every $`s`$. No one of them is a combination of the others, of derivatives of any of them of any order, or of displaced copies
 $`\Psi_{i,s}(\cdot,\eta')`$, $`i\ne j`$. For displacements note that $`\Psi_{i,s}`$ is a polynomial in $`\eta`$, so a displaced copy is a finite Taylor sum of $`\partial_\eta^k\Psi_{i,s}(\cdot,\eta_0)`$.
-With $`J=n`$ this answers the question with yes for every positive definite chiral hierarchy matrix with $`m\ge3`$. For $`m=1`$, $`n\ge2`$ the family of states is empty, because all homogeneous correlators vanish at large size (section 8).
+With $`J=n`$ this answers the question with yes for every positive definite chiral hierarchy matrix with $`m\ge3`$. For $`m=1`$, $`n\ge2`$ the family of states is empty, because all homogeneous correlators vanish at large size (section 9).
 
-**Size of the charge.** The question sets no bound on the common charge, and the theorem uses this. For $`\nu=2/5`$ ($`m=3`$, $`p_1=2`$, $`n=2`$) we have $`M=4`$, $`Y=20`$, $`l^0=(11,16)`$, $`l^1=(12,15)`$, and the common charge is $`27e/5`$, while the smallest charge is $`e/5`$. See the remark on charge in section 8.
+**Size of the charge.** The question sets no bound on the common charge, and Theorem 1 uses this. For $`\nu=2/5`$ ($`m=3`$, $`p_1=2`$, $`n=2`$) we have $`M=4`$, $`Y=20`$, $`l^0=(11,16)`$, $`l^1=(12,15)`$, and the common charge is $`27e/5`$. These vectors are composites of many fundamental holes. The number of generators at such a charge is not limited by $`n`$, because $`J`$ is arbitrary. The small charges, where the level $`n`$ matters, are treated in section 8.
 
 **Where the content lies.** At a large charge the lattice part is easy. By (5) below the correlators have different total degrees, so plain linear independence follows as soon as they are not zero. The substance is that they are not zero for arbitrarily large sizes, and that they are independent modulo derivatives.
 
@@ -251,24 +263,139 @@ $`\sum_{j\in\mathcal J}c_{j,k_j}\partial_\eta^{k_j}\Psi_{j,s}=0`$ for all $`z,\e
 
 *Part 4.* Suppose some coefficient is not zero. Choose $`T`$ such that (6) has a nonzero coefficient, let $`\mathcal J`$ be the set of $`j`$ with $`c_{j,T_j-T}\ne0`$, and let $`i\in\mathcal J`$ have the smallest order $`k_i=T_i-T`$. Put $`\psi=\sum_{j\in\mathcal J}c_{j,T_j-T}(-P)^{T_j-T_i}\varphi_j`$. Then $`P^{k_i}\psi=0`$. By Lemma 2 and antisymmetry each $`\varphi_j`$ has degree at most $`\Phi_s`$ in each variable, and $`P`$ keeps this. $`\psi`$ is homogeneous of degree $`T_i`$, and $`k_i\le\kappa_i(s)=2T_i-N_e\Phi_s`$ by (4). By Lemma 8, $`\psi=0`$. This is a relation in which $`\varphi_i`$ has order $`0`$ and coefficient $`c_{i,k_i}\ne0`$. It contradicts part 3. The bound on $`\kappa_j(s)`$ was shown after (5). ∎
 
-## 8. Scope: m = 1, and small charges
+## 8. Small charges
 
-**Proposition 9.** Let $`m=1`$, $`n\ge2`$, fix $`l\ge0`$ and a constant $`C_0`$. For all sizes $`N`$ with $`|E_a(N)-\Phi|\le C_0`$ for all $`a`$ (some $`\Phi`$) and $`N_e`$ large enough, $`\Psi_{l,N}=0`$.
+### 8.1 The unit of charge
+
+**Lemma 9.** The charges $`e\,t^TK^{-1}l`$, $`l\in\mathbb Z^n`$, are exactly the integer multiples of $`e/c`$. Moreover $`\gcd(|R|,c)=1`$, so $`\nu=|R|/c`$ is in lowest terms and $`c=q`$. The nonnegative vectors of charge $`e/q`$ are the unit vectors $`e_a`$ with $`R_a=1`$. There are $`n`$ of them if and only if all $`p_j=2`$.
+
+*Proof.* The charge is $`eR\cdot l/c`$ by Lemma 1, and $`R_n=1`$. Let $`T_a=\sum_{b\ge a}R_b`$ and $`T_{n+1}=0`$. From $`R_a=T_a-T_{a+1}`$ and the recursion for $`R`$ we get $`T_a=p_aT_{a+1}-T_{a+2}`$ for $`a\lt n`$. So $`\gcd(T_1,T_2)=\gcd(T_2,T_3)=\dots=\gcd(T_n,0)=1`$. Since $`R_1=T_1-T_2`$ and $`c=R_1+(m-1)T_1`$, $`\gcd(T_1,c)=\gcd(T_1,R_1)=\gcd(T_1,T_2)=1`$. If $`l\ge0`$ and $`R\cdot l=1`$, then $`l=e_a`$ with $`R_a=1`$, because all $`R_a\ge1`$. If all $`q_b=0`$ then all $`R_a=1`$. If some $`q_{b}\gt 0`$ then $`R_{b-1}\geq R_b+q_b\gt 1`$. ∎
+
+### 8.2 The cluster lemma
+
+In this subsection and the next, $`K`$ belongs to the class
+
+```math
+\mathcal C:\quad p_1=\dots=p_{n-2}=2,\qquad p_{n-1}=p\ge2\ \text{even}.
+```
+
+It contains all states with all $`p_j=2`$ (take $`p=2`$) and all states of level two. Put $`g=m-1\ge2`$ and $`q_n=p-2`$. In this class $`K_{ab}=g+\delta_{ab}+q_n\delta_{an}\delta_{bn}`$ and $`R=(p-1,\dots,p-1,1)`$.
+We allow any $`l\in\mathbb Z^n`$ in (2). Then $`\Psi_{l,N}`$ is a rational function with poles only at $`z_i=\eta`$. For sizes $`N`$ let $`w(N)=\sum_a(a-1)N_a`$, the total number of derivatives in (2).
+
+**Lemma 10.** Let $`V(y)=\prod_{1\le j\lt k\le s}(y_j-y_k)`$ and $`g\ge1`$. Then $`V(\partial)V^g\ne0`$.
+
+*Proof.* On real polynomials let $`\langle f,h\rangle=f(\partial)h|_{y=0}`$. Monomials are orthogonal with positive norms, so this is an inner product. The operator $`\partial_i`$ is the adjoint of multiplication by $`y_i`$. So $`\langle V(\partial)V^g,V^{g-1}\rangle=\langle V^g,V\,V^{g-1}\rangle=\langle V^g,V^g\rangle\gt 0`$. ∎
+
+**Lemma 11.** Let $`K\in\mathcal C`$. Let $`N^{(1)},\dots,N^{(k)}`$ be size vectors with the same number $`N_e\ge1`$ of electrons, each weakly decreasing ($`N_1\ge N_2\ge\dots\ge N_n\ge0`$), with pairwise different $`w(N^{(i)})`$. Let $`l^{(1)},\dots,l^{(k)}\in\mathbb Z^n`$ be arbitrary. Then for every fixed $`\eta`$ the functions $`\Psi_{l^{(i)},N^{(i)}}(\cdot,\eta)`$ are linearly independent. In particular each of them is not zero.
+
+*Proof.* Suppose $`\sum_ix_i\Psi_{l^{(i)},N^{(i)}}=0`$ with not all $`x_i=0`$. Among the $`i`$ with $`x_i\neq0`$ take the one with the largest $`w`$, and write $`N=N^{(i)}`$, $`l=l^{(i)}`$. Form clusters $`C_1,\dots,C_{N_1}`$ of electrons, where $`C_\alpha`$ has $`s_\alpha=\#\{b:N_b\ge\alpha\}`$ members. The total number of members is $`\sum_bN_b=N_e`$. Number the electrons cluster by cluster. Put $`z_j=X_\alpha+\varepsilon y_j`$ for $`j\in C_\alpha`$, with distinct $`X_\alpha\ne\eta`$, and expand in $`\varepsilon\to0`$.
+
+*Lower bound for every size vector.* Let $`N'`$ be any size vector with $`N_e`$ electrons and $`l'\in\mathbb Z^n`$. Take a term of (2) for $`N'`$, and let $`c^{(\alpha)}_b`$ be the number of members of $`C_\alpha`$ with label $`b`$. The bracket is $`\varepsilon^D`$ times a function that is analytic at $`\varepsilon=0`$, where
+
+```math
+D=\sum_\alpha\Big[g\binom{s_\alpha}2+\sum_b\binom{c_b^{(\alpha)}}2+q_n\binom{c_n^{(\alpha)}}2\Big]\ \ge\ D_0:=g\sum_\alpha\binom{s_\alpha}2 .
+```
+
+Each derivative $`\partial_{z_j}=\varepsilon^{-1}\partial_{y_j}`$ lowers the order by at most one. So $`\Psi_{l',N'}`$ has order at least $`D_0-w(N')`$ in $`\varepsilon`$. For the other indices with $`x_{i'}\neq0`$ we have $`w(N^{(i')})\lt w(N)`$, so they have order larger than $`D_0-w(N)`$.
+
+*The coefficient of $`\varepsilon^{D_0-w(N)}`$ for $`N`$.* Only terms with $`D=D_0`$ contribute, that is, all $`c^{(\alpha)}_b\le1`$. Then for every $`t`$
+
+```math
+\sum_{b\le t}N_b=\sum_\alpha\sum_{b\le t}c^{(\alpha)}_b\le\sum_\alpha\min(s_\alpha,t)=\sum_{b\le t}\#\{\alpha:s_\alpha\ge b\}=\sum_{b\le t}N_b .
+```
+
+The last step uses that $`N`$ is weakly decreasing, so $`s_\alpha\ge b`$ if and only if $`N_b\ge\alpha`$. So $`\sum_{b\le t}c_b^{(\alpha)}=\min(s_\alpha,t)`$ for all $`\alpha,t`$, which means that $`C_\alpha`$ carries exactly the labels $`1,\dots,s_\alpha`$, once each. The terms are products of one bijection for each cluster. The number of inversions between different clusters is the same for all of them. All derivatives must act on the factors inside the clusters. In every such term the exponent between two members of one cluster is $`g`$, and the factors between clusters and with the hole become functions of $`X`$ and $`\eta`$ that do not depend on the bijections. So the coefficient is
+
+```math
+\pm\prod_{\alpha\lt \beta}(X_\alpha-X_\beta)^{\gamma_{\alpha\beta}}\prod_\alpha(X_\alpha-\eta)^{l_1+\dots+l_{s_\alpha}}\ \prod_\alpha\det\big[\partial_{y_j}^{b-1}\big]_{j\in C_\alpha,\,1\le b\le s_\alpha}V(y_{C_\alpha})^g
+```
+
+with integers $`\gamma_{\alpha\beta}`$. The determinant is $`\pm V(\partial)`$, so by Lemma 10 this is not zero. Hence $`x_i=0`$, a contradiction. ∎
+
+### 8.3 Theorem 2: n generators at charge (p-1)e/q
+
+**Theorem 2.** Let $`K\in\mathcal C`$ with $`m\ge3`$ and put $`l^a=(K-(m-1)tt^T)e_a`$. So $`l^a=e_a`$ for $`a\lt n`$ and $`l^n=(p-1)e_n`$. Let $`N^*`$ be strictly decreasing with $`N^*_n\ge1`$, and $`\Psi_a=\Psi_{l^a,N^*-e_a}`$ for $`a=1,\dots,n`$.
+
+1. The $`l^a`$ are distinct, nonnegative, in one class modulo $`K\mathbb Z^n`$, and have the same charge $`(p-1)e/q`$. The spins of $`l^1,\dots,l^{n-1}`$ are equal, and the spin of $`l^n`$ is higher by the integer $`(p-2)/2`$.
+2. All $`\Psi_a`$ have the same number of electrons and the same vector $`K(N^*-e_a)+l^a=KN^*-(m-1)t`$, so the highest power of each group is the same for all $`a`$.
+3. For every fixed $`\eta_0`$ the functions $`\partial_\eta^k\Psi_a(\cdot,\eta_0)`$ with $`1\le a\le n`$ and $`0\le k\le l^a\cdot(N^*-e_a)`$ are linearly independent. All higher derivatives vanish.
+
+In particular, **if all $`p_j=2`$, the unit vectors $`e_1,\dots,e_n`$ give $`n`$ generators at the smallest charge $`e/q`$.** They are the $`n`$ fundamental holes, and their primary spins are equal.
+
+*Sizes.* $`N^*=sR+(n,n-1,\dots,1)`$ with $`s=0,1,2,\dots`$ is strictly decreasing and grows without bound. By Lemma 1 the highest powers of the groups differ by amounts that do not depend on $`s`$. So these sizes satisfy the homogeneity condition "up to terms of order one" of arXiv:0712.3848.
+
+*Proof.* 1. $`l^a-l^1=K(e_a-e_1)`$ because $`t\cdot(e_a-e_1)=0`$. The charge is $`R\cdot l^a/c=(p-1)/q`$. For $`a\geq2`$ the spin difference is $`(e_a-e_1)\cdot l^1+\frac12(e_a-e_1)^TK(e_a-e_1)=-1+\frac12(K_{11}+K_{aa}-2K_{1a})=\frac12q_n\delta_{an}`$ if $`n\ge2`$. (For $`n=2`$, $`a=2`$ the same computation holds with $`K_{12}=m-1`$.)
+
+2. $`K(N^*-e_a)+l^a=KN^*-(m-1)tt^Te_a=KN^*-(m-1)t`$.
+
+3. $`\Psi_a`$ is a polynomial. Its highest possible power of $`\eta`$ is $`h_a=l^a\cdot(N^*-e_a)`$, with coefficient $`\pm\Psi_{0,N^*-e_a}`$, the correlator without hole. The sizes $`N^*-e_a`$ are weakly decreasing, have the same number of electrons, and $`w(N^*-e_a)=w(N^*)-(a-1)`$ are pairwise different. So by Lemma 11 the $`n`$ functions $`\Psi_{0,N^*-e_a}`$ are linearly independent. Suppose a relation $`\sum c_{ak}\partial_\eta^k\Psi_a(\cdot,\eta_0)=0`$ with $`k\le h_a`$ holds. As in section 7 it holds for all $`\eta`$ and splits into homogeneous parts, and in each part every $`a`$ occurs with at most one order $`k_a`$. Take a part with a nonzero coefficient. The derivative $`\partial_\eta^{k_a}\Psi_a`$ has $`\eta`$-degree $`h_a-k_a\ge0`$ with highest coefficient a nonzero multiple of $`\Psi_{0,N^*-e_a}`$. Let $`h`$ be the largest $`h_a-k_a`$ among the $`a`$ with $`c_{ak_a}\ne0`$. The coefficient of $`\eta^h`$ is a combination of the functions $`\Psi_{0,N^*-e_a}`$ with $`h_a-k_a=h`$ and nonzero coefficients. It is not zero, a contradiction. ∎
+
+### 8.4 Hole vectors with a negative entry are singular
+
+**Lemma 12.** Let $`K\in\mathcal C`$ with $`m\ge3`$. Let $`l\in\mathbb Z^n`$ have a negative entry, and let $`N`$ be strictly decreasing with $`N_n\ge1`$. Then $`\Psi_{l,N}(\cdot,\eta)`$ has a pole at $`z_1=\eta`$. Its order is $`\omega=\max\{a-1-l_a:l_a\lt 0\}`$, and the coefficient of $`(z_1-\eta)^{-\omega}`$ is
+
+```math
+\sum_{a:\,l_a\lt 0,\ a-1-l_a=\omega}\pm\,l_a(l_a-1)\cdots(l_a-a+2)\ \Psi_{l+Ke_a,\,N-e_a}(z_2,\dots,z_{N_e},\eta)\ \neq0 .
+```
+
+*Proof.* Consider the terms of (2) with $`g_1=a`$, for generic $`z_2,z_3,\dots`$. If $`l_a\ge0`$ they are regular at $`z_1=\eta`$. If $`l_a\lt 0`$, the bracket is $`(z_1-\eta)^{l_a}H`$ with $`H`$ regular, and $`\partial_{z_1}^{a-1}`$ gives the leading term $`l_a(l_a-1)\cdots(l_a-a+2)(z_1-\eta)^{l_a-a+1}H|_{z_1=\eta}`$. The numerical factor is not zero because $`l_a\lt 0`$. In $`H|_{z_1=\eta}`$ the factors with electron 1 are $`\prod_{j\gt 1}(\eta-z_j)^{K_{ag_j}}=\pm\prod_{j\gt 1}(z_j-\eta)^{K_{ag_j}}`$, with a sign that depends only on $`a`$ and $`N_a`$. The derivatives in the other coordinates commute with setting $`z_1=\eta`$. So the sum over the remaining labels gives $`\pm\Psi_{l+Ke_a,N-e_a}`$. The sizes $`N-e_a`$ are weakly decreasing and nonnegative, have the same number of electrons, and their $`w`$ are pairwise different. By Lemma 11 the combination is not zero. ∎
+
+### 8.5 Theorem 3: level two completely
+
+Let $`n=2`$, $`m\ge3`$, $`p=p_1`$, so $`R=(p-1,1)`$ and $`q=(p-1)+(m-1)p`$. We call sizes *allowed* for a hole vector $`l`$ if $`|E_1(N)-E_2(N)|\le C_0`$ for a fixed constant $`C_0`$. This is the homogeneity condition of arXiv:0712.3848. The vectors of charge $`de/q`$ are
+
+```math
+l^{(u)}=(u,\ d-(p-1)u)=(0,d)+uK\mu,\qquad \mu=e_1-e_2,\ u\in\mathbb Z.
+```
+
+They all lie in one class. For a given number of electrons and given $`KN+l`$ their sizes are $`N^{(u)}=N^{(0)}-u\mu`$.
+
+**Theorem 3.** Let $`n=2`$, $`p\ge4`$ even, $`m\ge3`$ odd.
+
+1. Let $`1\le d\le p-2`$. The vector $`(0,d)`$ gives a nonzero polynomial correlator for all large allowed sizes. Every other vector of charge $`de/q`$ gives a singular correlator for all large allowed sizes. So among the vertex insertions there is exactly one generator at each charge $`de/q`$ below $`(p-1)e/q`$, in particular at $`e/q`$.
+2. Let $`1\le d\le p-2`$. For every finite set of $`u`$ and all sufficiently large allowed sizes: if a combination $`\sum_{u,k}c_{uk}\partial_\eta^k\Psi_{l^{(u)},N^{(u)}}(\cdot,\eta_0)`$ has no pole at $`z_1=\eta_0`$, then $`c_{uk}=0`$ for all $`u\ne0`$. So combinations of singular insertions, their derivatives and displaced copies do not give a further generator. (For displaced copies, poles at different hole positions are separate, so the statement applies at each position.)
+3. At charge $`(p-1)e/q`$ there are exactly two vectors with nonsingular correlators, $`(0,p-1)`$ and $`(1,0)`$, for all large allowed sizes. Their correlators are independent in the sense of Theorem 2, and their spins differ by $`(p-2)/2`$. So $`(p-1)e/q`$ is the smallest charge with two generators.
+
+*Proof.* The difference $`E_1(N)-E_2(N)`$ equals $`N_1-(p-1)N_2`$ up to a constant that depends on $`l`$. So for allowed sizes $`N_2\to\infty`$ and $`N_1-N_2\to\infty`$ as $`N_e\to\infty`$. For any fixed $`u`$ all sizes $`N^{(u)}`$ and $`N^{(u)}-e_a`$ are then strictly decreasing with positive entries.
+
+1. A nonnegative vector of charge $`de/q`$ satisfies $`(p-1)l_1+l_2=d\lt p-1`$, so it is $`(0,d)`$. Its correlator is a polynomial and is not zero by Lemma 11. All other vectors have a negative entry and Lemma 12 applies.
+
+3. For $`d=p-1`$ the nonnegative solutions are $`(0,p-1)`$ and $`(1,0)`$. The other vectors are singular by Lemma 12. The rest is Theorem 2 with $`N^*=N^{(0)}+e_2=N^{(1)}+e_1`$, which is strictly decreasing for large allowed sizes.
+
+2. We may take $`\eta_0=0`$ by translation. If the combination is regular at $`z_1=0`$, then so are its homogeneous parts. In the part of degree $`T`$ each $`u`$ occurs with one order $`k_u=T_u-T\ge0`$, where $`T_u`$ is the total degree of $`\Psi_{l^{(u)},N^{(u)}}`$. Suppose some $`u\ne0`$ occurs with a nonzero coefficient. For $`u\ge1`$ the only negative entry of $`l^{(u)}`$ is the second, and for $`u\le-1`$ it is the first. So by Lemma 12 the pole orders are
+
+```math
+\omega_u=1-d+(p-1)u\ (u\ge1),\qquad\omega_u=-u\ (u\le-1),
+```
+
+and $`\partial_\eta^{k}`$ raises the order by $`k`$ and multiplies the leading coefficient by a nonzero number. From $`T=\frac12N^TKN+l\cdot N-\frac12\sum_aN_aK_{aa}-N_2`$ and $`\frac12N^TKN+l\cdot N=\frac12v^TK^{-1}v-\frac12l^TK^{-1}l`$ with $`v=KN+l`$ fixed, we get, using $`\mu^TK\mu=p`$ and $`K_{22}-K_{11}=p-2`$,
+
+```math
+T_u-T_0=ud-\tfrac12pu^2-\tfrac12pu .
+```
+
+So the order of the pole of $`\partial_\eta^{k_u}\Psi_{l^{(u)},N^{(u)}}`$ is $`\omega_u+T_u-T=T_0-T+G(w_u)`$ with $`G(w)=w(d-1)-\frac12pw(w+1)`$, where $`w_u=u-1`$ for $`u\ge1`$ and $`w_u=u`$ for $`u\le-1`$. The $`w_u`$ are pairwise different integers. Since $`G`$ is a quadratic polynomial, it takes each value at most twice. So the highest pole order is attained by one or two values of $`u`$. By Lemma 12 the coefficients are nonzero multiples of $`\Psi_{l^{(u)}+Ke_a,\,N^{(u)}-e_a}`$ with $`a=2`$ for $`u\ge1`$ and $`a=1`$ for $`u\le-1`$. In both cases the sizes are $`N^{(0)}-e_1-w_u\mu`$. They are strictly decreasing for large allowed sizes, have the same number of electrons, and different $`w`$-weights. By Lemma 11 the highest pole does not cancel, a contradiction. ∎
+
+**Example $`\nu=4/11`$.** Here $`m=3`$, $`p=4`$, 
+```math
+K=\begin{pmatrix}3&2\\2&5\end{pmatrix},
+```
+$`R=(3,1)`$, $`q=11`$. The vectors of charge $`e/11`$ are $`(u,1-3u)`$. The vector $`(0,1)`$ is the only generator. The vector $`(1,-2)`$ is in the same sector and its spin is higher by 1. Its correlator has a pole of order 3 at the hole with leading coefficient $`\pm2\,\Psi_{(3,3),N-e_2}\ne0`$. The smallest charge with two generators is $`3e/11`$, with the vectors $`(0,3)`$ and $`(1,0)`$, whose spins differ by 1. At $`\nu=2/5`$ two generators exist already at $`e/5`$ by Theorem 2.
+
+**What is not decided at small charge.** For $`n\ge3`$ and some $`p_j\gt 2`$, Lemma 9 gives fewer than $`n`$ nonnegative vectors at $`e/q`$. For $`K\in\mathcal C`$ Lemma 12 excludes the vectors with negative entries for strictly decreasing sizes. For other sizes and for $`K\notin\mathcal C`$ these vectors are not excluded here. For $`K\notin\mathcal C`$ the vectors $`(K-(m-1)tt^T)e_a`$ are still nonnegative with equal charge $`R_1e/q\lt e`$, but the independence of the correlators without hole for the sizes $`N^*-e_a`$ is not proved here.
+
+**Remark (what Theorem 1, part 4 leaves out).** The highest possible order of a nonzero $`\eta`$-derivative is at most $`l^j\cdot N^j(s)`$, and $`\kappa_j(s)=l^j\cdot N^j(s)-\sum_aN^j_a(s)(a-1)`$. Relations that involve only orders in this last interval are not excluded by part 4. They do not matter for the question, because part 3 has no restriction on the orders. In Theorem 2 all orders are covered.
+
+## 9. Scope: m = 1
+
+**Proposition 13.** Let $`m=1`$, $`n\ge2`$, fix $`l\ge0`$ and a constant $`C_0`$. For all sizes $`N`$ with $`|E_a(N)-\Phi|\le C_0`$ for all $`a`$ (some $`\Phi`$) and $`N_e`$ large enough, $`\Psi_{l,N}=0`$.
 
 *Proof.* $`KN=\Phi t+O(1)`$, so $`N_e=t^TK^{-1}KN=\Phi|R|/c+O(1)`$. For $`m=1`$, $`c=R_1`$, and $`|R|\ge R_1+1`$ because $`n\ge2`$. So $`\Phi+C_0\lt N_e-1`$ for large $`N_e`$. By Lemma 2 (and its proof when $`E\lt 0`$) $`\Psi_{l,N}`$ has degree less than $`N_e-1`$ in each variable. An antisymmetric polynomial is divisible by $`\prod_{i\lt j}(z_i-z_j)`$, which has degree $`N_e-1`$ in each variable. So $`\Psi_{l,N}=0`$. ∎
 
 For $`m=1`$, $`n\ge2`$ the filling $`|R|/c`$ is larger than 1. No lowest-Landau-level state with homogeneous density exists, with or without holes. These matrices are not chiral hierarchy states in the sense of arXiv:0712.3848, whose parents are $`t_1=3,5,\dots`$ and whose fillings are at most 1. For $`n=1`$ there is nothing to prove, because one vertex is needed.
 
-**Remark (charge).** The question fixes no charge. The charge $`e\,R\cdot l^0/c`$ found here is large, for example $`27e/5`$ at $`\nu=2/5`$. With nonnegative hole vectors, for which every term of (2) is a polynomial, the common charge must be allowed to exceed the smallest charge $`e/q`$. For $`m=3`$, $`p_1=4`$, so 
-```math
-K=\begin{pmatrix}3&2\\2&5\end{pmatrix}
-```
- and $`\nu=4/11`$, we have $`R=(3,1)`$, $`c=11`$. A nonnegative vector of charge $`e/11`$ satisfies $`3l_1+l_2=1`$, so it is $`(0,1)`$ and there is only one. Vectors with a negative entry give terms with poles at the hole, and we do not study whether such poles could cancel in the antisymmetrized sum. The theorem holds for any $`J`$, so at large charge there are more than $`n`$ independent generators. The smallest charge at which $`n`$ generators exist is not determined here.
+## 10. Relation to earlier work
 
-**Remark (what part 4 leaves out).** The highest possible order of a nonzero $`\eta`$-derivative is at most $`l^j\cdot N^j(s)`$, and $`\kappa_j(s)=l^j\cdot N^j(s)-\sum_aN^j_a(s)(a-1)`$. Relations that involve only orders in this last interval are not excluded by part 4. They do not matter for the question, because part 3 has no restriction on the orders.
-
-## 9. Relation to earlier work
-
-- arXiv:1601.01697, section V.1.2, states the claim as a belief. Its footnote 51 says "We have not tried to prove this in general, but we have tested several nontrivial cases of $`K`$-matrices of rank two and three."
-- arXiv:0712.3848, section III, contains the rule "take the coordinate with the highest power, then the next" for the thin-torus limit, and the sizes $`R`$ in eq. (16). It breaks ties by a convention and does not discuss whether tied orders cancel. Propositions 4 and 5 determine the complete set of tied orders and prove that their signed sum is not zero. That, the family $`l^j`$, the triangularity in Lemma 7 and the use of Lemma 8 are the new parts.
-- arXiv:1708.00763, end of section IV, says that for nonabelian hierarchy states the quasihole operators are generically not linearly independent. That concerns states with several symmetrized layers. The present theorem is about the abelian chiral hierarchy only.
+- arXiv:1601.01697, section V.1.2, says about hole operators: "there is always one with the minimal charge $`e/q`$ for a state with $`\nu=p/q`$. We believe that at level $`n`$ in the hierarchy one can always find $`n`$ distinct hole operators with the same charge and that only differ by integer units of conformal spin." The second sentence does not name the common charge, but it follows the remark on the minimal charge. We therefore answer both readings. Theorem 1 confirms the belief for some common charge. Theorems 2 and 3 show for which of the states treated there it holds at $`e/q`$. Its footnote 51 says "We have not tried to prove this in general, but we have tested several nontrivial cases of $`K`$-matrices of rank two and three."
+- arXiv:0712.3848, section III, contains the rule "take the coordinate with the highest power, then the next" for the thin-torus limit, and the sizes $`R`$ in eq. (16). It breaks ties by a convention and does not discuss whether tied orders cancel. Propositions 4 and 5 determine the complete set of tied orders and prove that their signed sum is not zero. That, the family $`l^j`$, the triangularity in Lemma 7 and the use of Lemma 8 are the new parts for Theorem 1. For small charges the new parts are the cluster lemma (Lemma 11) with its positivity argument, and Theorems 2 and 3.
+- arXiv:1708.00763, end of section IV, says that for nonabelian hierarchy states the quasihole operators are generically not linearly independent. That concerns states with several symmetrized layers. The present theorems are about the abelian chiral hierarchy only.
