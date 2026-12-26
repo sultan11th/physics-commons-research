@@ -1,0 +1,36 @@
+   [ok] decoder inequality (Lemma 10)  197311 random cases, largest excess -1.530
+   [ok] overestimates come from below (Lemma 11.4)  46723 cases
+   [ok] density of Re (Lemma 3)  sup 0.3801, variation 1.1179, histogram deviation 0.0026
+   [ok] label counting (4.8), exact  4000 configurations, worst ratio 0.5000
+   [ok] negative control: counting without separation fails  1.562 > 0.016
+   [ok] two-step decoding of the start level within 2.2  V=4.5: 0.82, V=9: 0.85, negative control (V=4.5 read as 9): 0.00
+CLAIM 1: PASS  supporting checks for claim 1 (decoder, density, counting step (4.8)). Proof: proof.md, Section 4
+   [ok] width recursion (Lemma 16), k=1,2,3  r_0 in [32, 40, 75, 200]
+   [ok] merging on a plateau, TV <= 2 Var R e^{-u}  scaled TV per ratio e^u/R  20: 0.11, 100: 0.11, 500: 0.10, 2500: 0.10
+   [ok] negative control: a short plateau does not merge  TV 0.984 with 20 entries at ratio 500
+   [ok] negative control: no overshoot, no merging  TV 1.471 at ratio 0.1
+   [ok] index walk visits p-1 with probability >= 1/2, exact  minimum 1/2
+   [ok] oscillation recursion  divergent 0.624 (still decreasing), summable 0.949
+CLAIM 2: PASS  supporting checks for claim 2 (widths, plateau merging, index walk). Proof: proof.md, Sections 5 to 8
+   [ok] part (A): best admissible sum <= sum 2^-d/(d+1), exact  120 depth functions, worst ratio 0.726
+   [ok] part (B): sum 2^-d/(d+1) <= 4 greedy sum, exact  worst ratio 0.424
+   [ok] negative control: without the gap condition (A) fails  ratio 7
+   [ok] Lemma 1 for M_0, M_1, M_2  600 random arguments
+CLAIM 3: PASS  supporting checks for claim 3 (both sum comparisons, Lemma 1). Proof: proof.md, Section 9
+   [ok] N_G(r) < M_j(r) for all admissible j >= 2  8 pairs (C,r), least margin 359.7
+   [ok] exp(exp(n^a)) lies above the C=1 speed for log n >= e^{1/a}  
+   [ok] sum 2^-d for d=ceil(2 log2 k) converges  partial sum 0.5395 <= sum k^-2
+   [ok] negative control: the speed of claim 5 is not below M_3  
+CLAIM 4: PASS  supporting checks for claim 4 (comparison of N_G with M_j at sample points). Proof: proof.md, Section 9
+   [ok] N_G(r) >= M_3(r)  eps in 1, .5, .2, .1, .05
+   [ok] E_3((log n)^beta) lies below  tau >= 9.5, beta <= .99
+   [ok] critical depth: equal doubling blocks without eps, geometric decay with eps=1  ['0.374', '0.338', '0.333', '0.333'] / ['0.143', '0.061', '0.030', '0.015']
+   [ok] negative control: the speed of claim 4 (C=3) is below M_3  
+CLAIM 5: PASS  supporting checks for claim 5 (comparison of N_G with M_3 at sample points, block sums). Proof: proof.md, Section 9
+   [ok] prescribed orbit (Lemma 15), true forward orbit of 0  12 iterates, relative error 1.2e-318, max |s_n| = e^300
+   [ok] landing law (Lemma 6), distortion <= C e^{-tau}  400 landings, max distortion*e^tau 286.10, max shadowing*e^tau 408.30, |lambda|=150.9
+   [ok] negative control: wrong landing index is rejected  0.004 against 30.00
+   [ok] boxes against annuli (Lemma 4), TV*e^u bounded  ['3.16', '3.15', '3.10']
+CLAIM 6: PASS  supporting checks for claim 6 (one true map in high precision, boxes). Proof: proof.md, Sections 2 and 5
+PASS means that the supporting checks passed. The theorems are proved in proof.md, not by this program.
+ALL PASS
