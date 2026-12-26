@@ -1,0 +1,168 @@
+row 2: 160 vertices, stabiliser 64, facets in H 23600, ridge orbits 221871, ridges 14121120, t 3
+  sets from H: 22227, t 3
+  case 1 done, t 11
+[0] 221871 orbits, 14121120 facets, case 1 done, case 2: 113 orbits, 31 left out by Lemma 7, 82 by recursion, t 11
+  Lemma 7: B has 128 vertices of rank 27, needed 28. Left out (vertices x orbit size): 152x4 144x2 144x2 144x2 144x2 128x4 128x8 128x4 128x4 128x2 128x2 128x2 128x4 120x8 112x4 112x8 112x16 112x8 104x16 104x16 96x16 96x16 96x16 84x32 80x16 80x16 72x8 64x32 64x
+  1/82 closed: vertices 40, t 11 (faces 1, case 1 221758, checks 65, dd 1, memo 0)
+  2/82 closed: vertices 44, t 11 (faces 1, case 1 221758, checks 65, dd 2, memo 0)
+    face with 52 vertices, rank 28, 184 facets in 184 orbits complete, case 2: 44, left out 10, 0 s
+  3/82 closed: vertices 52, t 11 (faces 6, case 1 222265, checks 204, dd 36, memo 0)
+    face with 60 vertices, rank 28, 390 facets in 213 orbits complete, case 2: 62, left out 30, 1 s
+  4/82 closed: vertices 60, t 12 (faces 20, case 1 234922, checks 1140, dd 149, memo 1)
+    face with 50 vertices, rank 28, 568 facets in 568 orbits complete, case 2: 102, left out 2, 1 s
+  5/82 closed: vertices 50, t 12 (faces 20, case 1 243383, checks 1376, dd 240, memo 2)
+    face with 56 vertices, rank 28, 2011 facets in 2011 orbits complete, case 2: 91, left out 24, 2 s
+  6/82 closed: vertices 56, t 13 (faces 21, case 1 259459, checks 1686, dd 418, memo 5)
+    face with 56 vertices, rank 28, 2011 facets in 2011 orbits complete, case 2: 91, left out 24, 2 s
+  7/82 closed: vertices 56, t 13 (faces 21, case 1 259888, checks 1690, dd 429, memo 5)
+    face with 50 vertices, rank 28, 868 facets in 868 orbits complete, case 2: 116, left out 2, 2 s
+  8/82 closed: vertices 50, t 13 (faces 21, case 1 261835, checks 1759, dd 450, memo 6)
+    face with 56 vertices, rank 28, 2902 facets in 2902 orbits complete, case 2: 114, left out 24, 2 s
+  9/82 closed: vertices 56, t 14 (faces 26, case 1 278655, checks 2277, dd 631, memo 11)
+    face with 56 vertices, rank 28, 2902 facets in 2902 orbits complete, case 2: 114, left out 24, 2 s
+  10/82 closed: vertices 56, t 14 (faces 26, case 1 279549, checks 2311, dd 647, memo 12)
+    face with 56 vertices, rank 28, 8075 facets in 4057 orbits complete, case 2: 80, left out 19, 3 s
+  11/82 closed: vertices 56, t 14 (faces 32, case 1 288861, checks 2702, dd 853, memo 14)
+    face with 56 vertices, rank 28, 8075 facets in 4057 orbits complete, case 2: 80, left out 19, 3 s
+  12/82 closed: vertices 56, t 14 (faces 32, case 1 289188, checks 2708, dd 860, memo 14)
+    face with 60 vertices, rank 28, 1252 facets in 644 orbits complete, case 2: 83, left out 26, 1 s
+  13/82 closed: vertices 60, t 15 (faces 32, case 1 291382, checks 2797, dd 900, memo 19)
+    face with 60 vertices, rank 28, 5899 facets in 2968 orbits complete, case 2: 88, left out 38, 3 s
+  14/82 closed: vertices 60, t 15 (faces 32, case 1 296918, checks 3077, dd 966, memo 20)
+    face with 60 vertices, rank 28, 5899 facets in 2968 orbits complete, case 2: 88, left out 38, 3 s
+  15/82 closed: vertices 60, t 16 (faces 36, case 1 303788, checks 3494, dd 1173, memo 22)
+    face with 60 vertices, rank 28, 1995 facets in 1995 orbits complete, case 2: 99, left out 33, 6 s
+  16/82 closed: vertices 60, t 17 (faces 56, case 1 329238, checks 4981, dd 2356, memo 51)
+    face with 56 vertices, rank 28, 15246 facets in 7665 orbits complete, case 2: 96, left out 17, 7 s
+  17/82 closed: vertices 56, t 18 (faces 65, case 1 342071, checks 5997, dd 3179, memo 77)
+    face with 64 vertices, rank 28, 826 facets in 443 orbits complete, case 2: 81, left out 37, 3 s
+  18/82 closed: vertices 64, t 19 (faces 65, case 1 344034, checks 6061, dd 3318, memo 88)
+    face with 64 vertices, rank 28, 3090 facets in 1575 orbits complete, case 2: 113, left out 37, 3 s
+  19/82 closed: vertices 64, t 19 (faces 66, case 1 344831, checks 6098, dd 3416, memo 93)
+    face with 60 vertices, rank 28, 1995 facets in 1995 orbits complete, case 2: 99, left out 33, 6 s
+  20/82 closed: vertices 60, t 19 (faces 68, case 1 348199, checks 6238, dd 3684, memo 108)
+    face with 58 vertices, rank 28, 8240 facets in 8240 orbits complete, case 2: 164, left out 45, 7 s
+  21/82 closed: vertices 58, t 19 (faces 69, case 1 350328, checks 6388, dd 3779, memo 113)
+    face with 64 vertices, rank 28, 1178 facets in 618 orbits complete, case 2: 94, left out 39, 3 s
+  22/82 closed: vertices 64, t 19 (faces 70, case 1 353545, checks 6545, dd 3917, memo 116)
+    face with 58 vertices, rank 28, 8240 facets in 8240 orbits complete, case 2: 164, left out 45, 8 s
+  23/82 closed: vertices 58, t 20 (faces 70, case 1 355335, checks 6607, dd 3932, memo 123)
+    face with 58 vertices, rank 28, 5893 facets in 5893 orbits complete, case 2: 141, left out 39, 8 s
+  24/82 closed: vertices 58, t 20 (faces 71, case 1 358481, checks 6814, dd 4062, memo 136)
+    face with 58 vertices, rank 28, 5893 facets in 5893 orbits complete, case 2: 141, left out 39, 8 s
+  25/82 closed: vertices 58, t 20 (faces 72, case 1 359336, checks 7022, dd 4140, memo 140)
+    face with 60 vertices, rank 28, 4170 facets in 4170 orbits complete, case 2: 156, left out 53, 9 s
+  26/82 closed: vertices 60, t 21 (faces 84, case 1 365897, checks 7797, dd 4664, memo 169)
+    face with 60 vertices, rank 28, 12220 facets in 6151 orbits complete, case 2: 101, left out 35, 8 s
+  27/82 closed: vertices 60, t 22 (faces 91, case 1 370650, checks 8526, dd 4994, memo 178)
+    face with 60 vertices, rank 28, 2870 facets in 2870 orbits complete, case 2: 113, left out 30, 11 s
+  28/82 closed: vertices 60, t 22 (faces 91, case 1 371827, checks 8619, dd 5054, memo 187)
+    face with 60 vertices, rank 28, 4170 facets in 4170 orbits complete, case 2: 156, left out 52, 11 s
+  29/82 closed: vertices 60, t 25 (faces 110, case 1 407854, checks 10740, dd 6007, memo 228)
+    face with 68 vertices, rank 28, 3090 facets in 1586 orbits complete, case 2: 129, left out 59, 3 s
+  30/82 closed: vertices 68, t 25 (faces 113, case 1 411411, checks 10903, dd 6313, memo 249)
+    face with 68 vertices, rank 28, 3076 facets in 1579 orbits complete, case 2: 111, left out 53, 6 s
+  31/82 closed: vertices 68, t 26 (faces 127, case 1 429876, checks 12345, dd 6878, memo 278)
+    face with 64 vertices, rank 28, 30586 facets in 3863 orbits complete, case 2: 50, left out 17, 10 s
+  32/82 closed: vertices 64, t 26 (faces 127, case 1 431533, checks 12438, dd 6919, memo 287)
+    face with 62 vertices, rank 28, 2838 facets in 2838 orbits complete, case 2: 136, left out 46, 13 s
+  33/82 closed: vertices 62, t 27 (faces 138, case 1 450617, checks 13575, dd 7570, memo 346)
+    face with 68 vertices, rank 28, 4897 facets in 2496 orbits complete, case 2: 96, left out 43, 9 s
+  34/82 closed: vertices 68, t 30 (faces 163, case 1 486328, checks 15772, dd 8992, memo 424)
+    face with 68 vertices, rank 28, 7619 facets in 3888 orbits complete, case 2: 105, left out 46, 13 s
+  35/82 closed: vertices 68, t 30 (faces 169, case 1 502861, checks 16570, dd 9489, memo 468)
+    face with 68 vertices, rank 28, 4897 facets in 2496 orbits complete, case 2: 96, left out 43, 9 s
+  36/82 closed: vertices 68, t 31 (faces 172, case 1 505687, checks 16736, dd 9599, memo 478)
+    face with 70 vertices, rank 28, 2771 facets in 1439 orbits complete, case 2: 88, left out 50, 9 s
+  37/82 closed: vertices 70, t 31 (faces 173, case 1 508774, checks 16942, dd 9714, memo 486)
+    face with 70 vertices, rank 28, 2771 facets in 1439 orbits complete, case 2: 88, left out 50, 9 s
+  38/82 closed: vertices 70, t 32 (faces 182, case 1 524385, checks 17856, dd 10522, memo 519)
+    face with 64 vertices, rank 28, 23542 facets in 11802 orbits complete, case 2: 133, left out 45, 16 s
+  39/82 closed: vertices 64, t 32 (faces 183, case 1 526680, checks 17959, dd 10648, memo 521)
+    face with 64 vertices, rank 28, 23542 facets in 11802 orbits complete, case 2: 133, left out 45, 19 s
+  40/82 closed: vertices 64, t 36 (faces 201, case 1 566815, checks 19845, dd 11863, memo 592)
+    face with 70 vertices, rank 28, 11425 facets in 5766 orbits complete, case 2: 146, left out 51, 15 s
+  41/82 closed: vertices 70, t 38 (faces 212, case 1 591992, checks 20977, dd 12659, memo 641)
+    face with 70 vertices, rank 28, 11425 facets in 5766 orbits complete, case 2: 146, left out 51, 15 s
+  42/82 closed: vertices 70, t 38 (faces 213, case 1 597751, checks 21265, dd 12815, memo 672)
+    face with 80 vertices, rank 28, 2904 facets in 423 orbits complete, case 2: 53, left out 36, 5 s
+  43/82 closed: vertices 80, t 40 (faces 226, case 1 621463, checks 22450, dd 13495, memo 751)
+    face with 72 vertices, rank 28, 7142 facets in 3633 orbits complete, case 2: 162, left out 72, 21 s
+  44/82 closed: vertices 72, t 46 (faces 261, case 1 674171, checks 25950, dd 16073, memo 1019)
+    face with 68 vertices, rank 28, 10122 facets in 5140 orbits complete, case 2: 152, left out 54, 28 s
+  45/82 closed: vertices 68, t 49 (faces 279, case 1 713337, checks 27578, dd 17161, memo 1141)
+    face with 68 vertices, rank 28, 19052 facets in 9556 orbits complete, case 2: 149, left out 53, 32 s
+  46/82 closed: vertices 68, t 54 (faces 301, case 1 798242, checks 30850, dd 18972, memo 1297)
+    face with 68 vertices, rank 28, 19052 facets in 9556 orbits complete, case 2: 149, left out 53, 38 s
+  47/82 closed: vertices 68, t 59 (faces 331, case 1 872285, checks 34089, dd 21375, memo 1477)
+    face with 72 vertices, rank 28, 7530 facets in 3827 orbits complete, case 2: 168, left out 76, 30 s
+  48/82 closed: vertices 72, t 59 (faces 332, case 1 876430, checks 34306, dd 21483, memo 1499)
+    face with 78 vertices, rank 28, 14932 facets in 7559 orbits complete, case 2: 174, left out 78, 41 s
+  49/82 closed: vertices 78, t 74 (faces 444, case 1 1100807, checks 47245, dd 29273, memo 2225)
+    face with 78 vertices, rank 28, 14932 facets in 7559 orbits complete, case 2: 174, left out 78, 40 s
+  50/82 closed: vertices 78, t 75 (faces 451, case 1 1113226, checks 48201, dd 29661, memo 2324)
+    face with 82 vertices, rank 28, 13744 facets in 6974 orbits complete, case 2: 157, left out 81, 31 s
+  51/82 closed: vertices 82, t 76 (faces 458, case 1 1127211, checks 49165, dd 30345, memo 2397)
+    face with 78 vertices, rank 28, 24408 facets in 12297 orbits complete, case 2: 186, left out 95, 47 s
+  52/82 closed: vertices 78, t 84 (faces 519, case 1 1231462, checks 55418, dd 34513, memo 2918)
+    face with 78 vertices, rank 28, 24408 facets in 12297 orbits complete, case 2: 186, left out 95, 47 s
+  53/82 closed: vertices 78, t 84 (faces 520, case 1 1231957, checks 55452, dd 34544, memo 2924)
+    face with 82 vertices, rank 28, 13744 facets in 6974 orbits complete, case 2: 157, left out 81, 31 s
+  54/82 closed: vertices 82, t 84 (faces 524, case 1 1235979, checks 55786, dd 34614, memo 2966)
+    face with 72 vertices, rank 28, 14565 facets in 14565 orbits complete, case 2: 211, left out 87, 69 s
+  55/82 closed: vertices 72, t 97 (faces 612, case 1 1413996, checks 65352, dd 40387, memo 3887)
+    face with 82 vertices, rank 28, 31656 facets in 15930 orbits complete, case 2: 192, left out 86, 56 s
+  56/82 closed: vertices 82, t 100 (faces 639, case 1 1448427, checks 68123, dd 42349, memo 4259)
+    face with 82 vertices, rank 28, 31656 facets in 15930 orbits complete, case 2: 192, left out 86, 55 s
+  57/82 closed: vertices 82, t 103 (faces 654, case 1 1477372, checks 69718, dd 43365, memo 4494)
+    face with 84 vertices, rank 28, 13612 facets in 6889 orbits complete, case 2: 171, left out 88, 52 s
+  58/82 closed: vertices 84, t 107 (faces 680, case 1 1537783, checks 72470, dd 45175, memo 4835)
+    face with 72 vertices, rank 28, 14565 facets in 14565 orbits complete, case 2: 211, left out 66, 81 s
+  59/82 closed: vertices 72, t 109 (faces 689, case 1 1565645, checks 73403, dd 45845, memo 5029)
+    face with 96 vertices, rank 28, 22830 facets in 2957 orbits complete, case 2: 96, left out 52, 21 s
+  60/82 closed: vertices 96, t 110 (faces 694, case 1 1575594, checks 73940, dd 46166, memo 5094)
+    face with 84 vertices, rank 28, 13612 facets in 6889 orbits complete, case 2: 171, left out 88, 50 s
+  61/82 closed: vertices 84, t 111 (faces 697, case 1 1582872, checks 74194, dd 46320, memo 5112)
+    face with 70 vertices, rank 28, 32111 facets in 32111 orbits complete, case 2: 254, left out 96, 101 s
+  62/82 closed: vertices 70, t 127 (faces 750, case 1 1831744, checks 80323, dd 49864, memo 5707)
+    face with 72 vertices, rank 28, 24004 facets in 24004 orbits complete, case 2: 239, left out 99, 130 s
+  63/82 closed: vertices 72, t 160 (faces 857, case 1 2330053, checks 93659, dd 58118, memo 6912)
+    face with 80 vertices, rank 28, 42301 facets in 10691 orbits complete, case 2: 171, left out 61, 144 s
+  64/82 closed: vertices 80, t 187 (faces 977, case 1 2654922, checks 109529, dd 68877, memo 8438)
+    face with 96 vertices, rank 28, 34947 facets in 4553 orbits complete, case 2: 130, left out 59, 136 s
+  65/82 closed: vertices 96, t 231 (faces 1272, case 1 3225965, checks 148741, dd 91559, memo 11968)
+    face with 84 vertices, rank 28, 59475 facets in 29955 orbits complete, case 2: 244, left out 124, 206 s
+  66/82 closed: vertices 84, t 274 (faces 1571, case 1 3783672, checks 187930, dd 115472, memo 15292)
+    face with 96 vertices, rank 28, 132901 facets in 33470 orbits complete, case 2: 186, left out 81, 242 s
+  67/82 closed: vertices 96, t 345 (faces 2120, case 1 4629256, checks 263299, dd 161669, memo 21391)
+    face with 104 vertices, rank 28, 97063 facets in 12360 orbits complete, case 2: 156, left out 65, 239 s
+  68/82 closed: vertices 104, t 365 (faces 2313, case 1 4876910, checks 286307, dd 174561, memo 24362)
+    face with 104 vertices, rank 28, 97063 facets in 12360 orbits complete, case 2: 156, left out 65, 246 s
+  69/82 closed: vertices 104, t 377 (faces 2412, case 1 5018514, checks 298355, dd 181707, memo 26101)
+    face with 80 vertices, rank 28, 360464 facets in 45254 orbits complete, case 2: 99, left out 40, 339 s
+  70/82 closed: vertices 80, t 387 (faces 2485, case 1 5114901, checks 307270, dd 186969, memo 27179)
+    face with 80 vertices, rank 28, 222272 facets in 55668 orbits complete, case 2: 184, left out 86, 422 s
+  71/82 closed: vertices 80, t 471 (faces 3079, case 1 6072154, checks 385753, dd 233231, memo 35650)
+    face with 112 vertices, rank 28, 361602 facets in 11612 orbits complete, case 2: 77, left out 24, 310 s
+  72/82 closed: vertices 112, t 471 (faces 3079, case 1 6073164, checks 385855, dd 233367, memo 35666)
+    face with 112 vertices, rank 28, 119988 facets in 7836 orbits complete, case 2: 102, left out 53, 335 s
+  73/82 closed: vertices 112, t 480 (faces 3125, case 1 6212301, checks 394709, dd 237460, memo 36456)
+    face with 90 vertices, rank 28, 99463 facets in 50015 orbits complete, case 2: 312, left out 119, 449 s
+  74/82 closed: vertices 90, t 523 (faces 3501, case 1 6728441, checks 438343, dd 264809, memo 41359)
+    face with 90 vertices, rank 28, 99463 facets in 50015 orbits complete, case 2: 312, left out 119, 440 s
+  75/82 closed: vertices 90, t 528 (faces 3529, case 1 6798065, checks 442581, dd 267392, memo 41760)
+    face with 96 vertices, rank 28, 424455 facets in 106963 orbits complete, case 2: 274, left out 149, 469 s
+  76/82 closed: vertices 96, t 581 (faces 3914, case 1 7389579, checks 489127, dd 298630, memo 48568)
+    face with 112 vertices, rank 28, 322373 facets in 20461 orbits complete, case 2: 122, left out 38, 545 s
+  77/82 closed: vertices 112, t 698 (faces 4829, case 1 8821141, checks 617756, dd 376321, memo 64583)
+    face with 96 vertices, rank 28, 156158 facets in 78535 orbits complete, case 2: 424, left out 195, 604 s
+  78/82 closed: vertices 96, t 710 (faces 4914, case 1 8944404, checks 628305, dd 383700, memo 65835)
+    face with 120 vertices, rank 28, 513457 facets in 32552 orbits complete, case 2: 161, left out 44, 563 s
+  79/82 closed: vertices 120, t 752 (faces 5160, case 1 9566997, checks 665060, dd 407866, memo 70148)
+    face with 112 vertices, rank 28, 377934 facets in 47809 orbits complete, case 2: 242, left out 92, 654 s
+  80/82 closed: vertices 112, t 810 (faces 5472, case 1 10422638, checks 712923, dd 436251, memo 75808)
+    face with 96 vertices, rank 28, 552559 facets in 138773 orbits complete, case 2: 311, left out 109, 693 s
+  81/82 closed: vertices 96, t 819 (faces 5504, case 1 10519847, checks 718297, dd 440702, memo 76440)
+    face with 120 vertices, rank 28, 2088987 facets in 262383 orbits complete, case 2: 284, left out 39, 1134 s
+  82/82 closed: vertices 120, t 1214 (faces 7075, case 1 14731727, checks 941755, dd 578818, memo 113364)
+COMPLETE row 2: the 221871 ridge orbits (14121120 ridges) are all ridges. faces 7075, case 1 14731727, checks 941755, dd 578818, memo 113364, t 1214

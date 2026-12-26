@@ -1,0 +1,19 @@
+# Sources opened
+- https://arxiv.org/abs/2604.22859 : sections 3, 4 and 5.2. The method, the count 49,358, the cutoff 100 and the remark that the list may be complete.
+- https://github.com/christian512/panda : the published lists for the four-by-five and four-by-four scenarios.
+- https://arxiv.org/abs/2611.37893 : Theorem 1, the cutoff on the number of Bob settings.
+- https://arxiv.org/abs/quant-ph/0506182 : Result 1 and Table II, extremal no-signalling boxes with binary outcomes.
+- https://arxiv.org/abs/1501.05407 : abstract and text search. Complete cut polytope facet lists, including K_{1,4,4}.
+- https://openquantumproblems.com/p/N15 : the four-by-five scenario is listed as incomplete, with the partial count 18,277.
+- https://zenodo.org/records/23538697 and https://github.com/tkmt-lab/bell-facet-certificates : record description and README. Certifies that all 49,358 rows are facets, does not claim completeness.
+- https://github.com/omar7550/bell-polytope-complete-facets : README and parts of the (3,3,4,2) note. Completeness proofs for four other scenarios, the no-signalling bypass and the Balinski stopping rule.
+- https://arxiv.org/abs/1812.10017 : section IV.5. At least 18,277 classes, no known total.
+- https://mathieudutsik.github.io/CutPolytopes/index.html : list of complete cut polytope data. K_{1,4,4} is there, K_{1,4,5} is not.
+- https://zenodo.org/records/25191164 : the finite enumeration passage. A procedure in principle, no count for this scenario seen.
+- https://arxiv.org/abs/2612.25647 : one passage that uses an entry of the four-by-five list as an example.
+- https://arxiv.org/abs/2612.17107 : abstract and text search. No mention of this scenario.
+- https://zenodo.org/records/23857784 : description. A (3,4,3,2) list that is not proven complete.
+- https://ar5iv.arxiv.org/html/1501.05407 and arXiv 1501.05407 : table of cut polytopes. K_{1,4,4} has 36,391,264 facets in 175 orbits, used as a check.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/520 : the text of the issue. Completeness of the list for two settings and four outcomes per party, with the same bypass of positivity. Another scenario.
+- https://raw.githubusercontent.com/tkmt-lab/bell-facet-certificates/main/README.md : read again. "This is a finite-list result concerning Gill's question, with no assertion of complete enumeration".
+- https://arxiv.org/abs/math/0702239 : D. Bremner, M. Dutour Sikiric, A. Schuermann, Polyhedral representation conversion up to symmetries. Section 5.2, Theorem 5.1 and the text after it. Adjacency decomposition and the stopping rule from Balinski's theorem.

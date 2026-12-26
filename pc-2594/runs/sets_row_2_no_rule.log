@@ -1,0 +1,225 @@
+# src/sets.cpp on row 2 with HCLASSES = none (separation rule off), 20 threads. Lines for subfaces with fewer than 72 vertices are left out
+row 2: 160 vertices, stabiliser 64, facets in H 0, ridge orbits 221871, ridges 14121120, t 1
+  sets from H: 0, t 1
+  case 1 done, t 1
+[0] 221871 orbits, 14121120 facets, case 1 done, case 2: 221871 orbits, 54 left out by Lemma 7, 221817 by recursion, t 1
+  Lemma 7: B has 128 vertices of rank 27, needed 28. Left out (vertices x orbit size): 152x4 144x2 144x2 144x2 144x2 128x4 128x8 128x4 128x4 128x2 128x2 128x2 128x4 120x8 112x4 112x8 112x16 112x8 104x16 104x16 96x16 96x16 96x16 96x16 88x8 88x16 88x8 88x16 84x32 80x16 80x16 80x16 80x16 80x16 78x32 76x16 76x16 72x8 72x16 72x32 72x
+    face with 72 vertices, rank 28, 1581 facets in 812 orbits complete, case 2: 812, left out 59, 1 s
+  221709/221817 closed: vertices 72, t 1032 (faces 3679, case 1 0, checks 0, dd 2929496, memo 123852)
+    face with 72 vertices, rank 28, 5430 facets in 1416 orbits complete, case 2: 1416, left out 72, 1 s
+  221710/221817 closed: vertices 72, t 1033 (faces 3685, case 1 0, checks 0, dd 2933000, memo 124010)
+    face with 72 vertices, rank 28, 3418 facets in 1751 orbits complete, case 2: 1751, left out 80, 1 s
+  221711/221817 closed: vertices 72, t 1034 (faces 3692, case 1 0, checks 0, dd 2937638, memo 124257)
+    face with 72 vertices, rank 28, 4565 facets in 2315 orbits complete, case 2: 2315, left out 93, 1 s
+  221712/221817 closed: vertices 72, t 1036 (faces 3699, case 1 0, checks 0, dd 2942990, memo 124619)
+    face with 72 vertices, rank 28, 2974 facets in 798 orbits complete, case 2: 798, left out 62, 0 s
+  221713/221817 closed: vertices 72, t 1036 (faces 3705, case 1 0, checks 0, dd 2945143, memo 124747)
+    face with 72 vertices, rank 28, 8890 facets in 2294 orbits complete, case 2: 2294, left out 59, 1 s
+  221714/221817 closed: vertices 72, t 1037 (faces 3713, case 1 0, checks 0, dd 2951150, memo 125127)
+    face with 72 vertices, rank 28, 5936 facets in 1573 orbits complete, case 2: 1573, left out 79, 1 s
+  221715/221817 closed: vertices 72, t 1039 (faces 3719, case 1 0, checks 0, dd 2955579, memo 125340)
+    face with 72 vertices, rank 28, 3704 facets in 1894 orbits complete, case 2: 1894, left out 73, 1 s
+  221716/221817 closed: vertices 72, t 1039 (faces 3734, case 1 0, checks 0, dd 2962332, memo 125705)
+    face with 72 vertices, rank 28, 2892 facets in 775 orbits complete, case 2: 775, left out 61, 0 s
+  221717/221817 closed: vertices 72, t 1040 (faces 3740, case 1 0, checks 0, dd 2964527, memo 125830)
+    face with 72 vertices, rank 28, 5360 facets in 1385 orbits complete, case 2: 1385, left out 54, 1 s
+  221718/221817 closed: vertices 72, t 1041 (faces 3753, case 1 0, checks 0, dd 2970675, memo 126039)
+    face with 72 vertices, rank 28, 6536 facets in 1674 orbits complete, case 2: 1674, left out 51, 1 s
+  221719/221817 closed: vertices 72, t 1042 (faces 3763, case 1 0, checks 0, dd 2976458, memo 126231)
+    face with 72 vertices, rank 28, 3298 facets in 1699 orbits complete, case 2: 1699, left out 115, 1 s
+  221720/221817 closed: vertices 72, t 1043 (faces 3772, case 1 0, checks 0, dd 2981291, memo 126497)
+    face with 72 vertices, rank 28, 6984 facets in 1788 orbits complete, case 2: 1788, left out 54, 1 s
+  221721/221817 closed: vertices 72, t 1044 (faces 3784, case 1 0, checks 0, dd 2988149, memo 126672)
+    face with 72 vertices, rank 28, 5932 facets in 1522 orbits complete, case 2: 1522, left out 51, 1 s
+  221722/221817 closed: vertices 72, t 1045 (faces 3795, case 1 0, checks 0, dd 2994165, memo 126874)
+    face with 72 vertices, rank 28, 10286 facets in 5193 orbits complete, case 2: 5193, left out 95, 3 s
+  221723/221817 closed: vertices 72, t 1048 (faces 3809, case 1 0, checks 0, dd 3010656, memo 127577)
+    face with 72 vertices, rank 28, 1664 facets in 871 orbits complete, case 2: 871, left out 98, 0 s
+  221724/221817 closed: vertices 72, t 1048 (faces 3820, case 1 0, checks 0, dd 3013780, memo 127731)
+    face with 72 vertices, rank 28, 3769 facets in 1917 orbits complete, case 2: 1917, left out 94, 1 s
+  221725/221817 closed: vertices 72, t 1049 (faces 3829, case 1 0, checks 0, dd 3018868, memo 128036)
+    face with 72 vertices, rank 28, 4492 facets in 2295 orbits complete, case 2: 2295, left out 124, 1 s
+  221726/221817 closed: vertices 72, t 1051 (faces 3838, case 1 0, checks 0, dd 3025303, memo 128323)
+    face with 72 vertices, rank 28, 22557 facets in 11421 orbits complete, case 2: 11421, left out 199, 8 s
+  221727/221817 closed: vertices 72, t 1059 (faces 3853, case 1 0, checks 0, dd 3061454, memo 129277)
+    face with 72 vertices, rank 28, 16361 facets in 8288 orbits complete, case 2: 8288, left out 148, 7 s
+  221728/221817 closed: vertices 72, t 1067 (faces 3878, case 1 0, checks 0, dd 3096737, memo 130128)
+    face with 72 vertices, rank 28, 24715 facets in 12465 orbits complete, case 2: 12465, left out 152, 9 s
+  221729/221817 closed: vertices 72, t 1076 (faces 3899, case 1 0, checks 0, dd 3137046, memo 131204)
+    face with 72 vertices, rank 28, 15562 facets in 3950 orbits complete, case 2: 3950, left out 69, 2 s
+  221730/221817 closed: vertices 72, t 1078 (faces 3908, case 1 0, checks 0, dd 3149577, memo 131478)
+    face with 72 vertices, rank 28, 30371 facets in 15328 orbits complete, case 2: 15328, left out 191, 9 s
+  221731/221817 closed: vertices 72, t 1088 (faces 3920, case 1 0, checks 0, dd 3190176, memo 132621)
+    face with 72 vertices, rank 28, 4233 facets in 2157 orbits complete, case 2: 2157, left out 110, 1 s
+  221732/221817 closed: vertices 72, t 1089 (faces 3927, case 1 0, checks 0, dd 3195817, memo 132937)
+    face with 72 vertices, rank 28, 12198 facets in 6212 orbits complete, case 2: 6212, left out 160, 5 s
+  221733/221817 closed: vertices 72, t 1094 (faces 3947, case 1 0, checks 0, dd 3222668, memo 133674)
+    face with 72 vertices, rank 28, 18745 facets in 4796 orbits complete, case 2: 4796, left out 109, 4 s
+  221734/221817 closed: vertices 72, t 1098 (faces 3960, case 1 0, checks 0, dd 3238374, memo 134189)
+    face with 72 vertices, rank 28, 7375 facets in 1916 orbits complete, case 2: 1916, left out 82, 1 s
+  221735/221817 closed: vertices 72, t 1100 (faces 3972, case 1 0, checks 0, dd 3244493, memo 134574)
+    face with 72 vertices, rank 28, 34477 facets in 8715 orbits complete, case 2: 8715, left out 110, 8 s
+  221736/221817 closed: vertices 72, t 1109 (faces 3985, case 1 0, checks 0, dd 3277586, memo 135302)
+    face with 72 vertices, rank 28, 3664 facets in 1876 orbits complete, case 2: 1876, left out 117, 1 s
+  221737/221817 closed: vertices 72, t 1110 (faces 3995, case 1 0, checks 0, dd 3282952, memo 135564)
+    face with 72 vertices, rank 28, 16739 facets in 4244 orbits complete, case 2: 4244, left out 86, 3 s
+  221738/221817 closed: vertices 72, t 1113 (faces 4006, case 1 0, checks 0, dd 3297627, memo 135920)
+    face with 72 vertices, rank 28, 12024 facets in 3065 orbits complete, case 2: 3065, left out 86, 3 s
+  221739/221817 closed: vertices 72, t 1116 (faces 4019, case 1 0, checks 0, dd 3310180, memo 136314)
+    face with 72 vertices, rank 28, 34742 facets in 8733 orbits complete, case 2: 8733, left out 56, 9 s
+  221740/221817 closed: vertices 72, t 1126 (faces 4049, case 1 0, checks 0, dd 3348748, memo 137413)
+    face with 72 vertices, rank 28, 6167 facets in 3124 orbits complete, case 2: 3124, left out 89, 2 s
+  221741/221817 closed: vertices 72, t 1127 (faces 4063, case 1 0, checks 0, dd 3358612, memo 137801)
+    face with 72 vertices, rank 28, 5212 facets in 2650 orbits complete, case 2: 2650, left out 97, 1 s
+  221742/221817 closed: vertices 72, t 1129 (faces 4079, case 1 0, checks 0, dd 3368584, memo 138227)
+    face with 72 vertices, rank 28, 26046 facets in 13136 orbits complete, case 2: 13136, left out 157, 9 s
+  221743/221817 closed: vertices 72, t 1138 (faces 4093, case 1 0, checks 0, dd 3412322, memo 139284)
+    face with 72 vertices, rank 28, 7142 facets in 3633 orbits complete, case 2: 3633, left out 120, 3 s
+  221744/221817 closed: vertices 72, t 1141 (faces 4110, case 1 0, checks 0, dd 3423764, memo 139880)
+    face with 72 vertices, rank 28, 14565 facets in 14565 orbits complete, case 2: 14565, left out 159, 15 s
+  221745/221817 closed: vertices 72, t 1156 (faces 4169, case 1 0, checks 0, dd 3497182, memo 141543)
+    face with 72 vertices, rank 28, 14565 facets in 14565 orbits complete, case 2: 14565, left out 107, 17 s
+  221746/221817 closed: vertices 72, t 1174 (faces 4278, case 1 0, checks 0, dd 3584863, memo 144456)
+    face with 72 vertices, rank 28, 24004 facets in 24004 orbits complete, case 2: 24004, left out 210, 33 s
+  221747/221817 closed: vertices 72, t 1207 (faces 4433, case 1 0, checks 0, dd 3720352, memo 149563)
+    face with 72 vertices, rank 28, 7530 facets in 3827 orbits complete, case 2: 3827, left out 133, 3 s
+  221748/221817 closed: vertices 72, t 1210 (faces 4461, case 1 0, checks 0, dd 3735317, memo 150297)
+    face with 74 vertices, rank 28, 10984 facets in 5548 orbits complete, case 2: 5548, left out 114, 3 s
+  221749/221817 closed: vertices 74, t 1214 (faces 4475, case 1 0, checks 0, dd 3753052, memo 151327)
+    face with 74 vertices, rank 28, 7938 facets in 4025 orbits complete, case 2: 4025, left out 149, 2 s
+  221750/221817 closed: vertices 74, t 1217 (faces 4486, case 1 0, checks 0, dd 3764348, memo 151883)
+    face with 74 vertices, rank 28, 7893 facets in 3998 orbits complete, case 2: 3998, left out 135, 2 s
+  221751/221817 closed: vertices 74, t 1219 (faces 4497, case 1 0, checks 0, dd 3775385, memo 152383)
+    face with 74 vertices, rank 28, 15749 facets in 7997 orbits complete, case 2: 7997, left out 199, 6 s
+  221752/221817 closed: vertices 74, t 1225 (faces 4511, case 1 0, checks 0, dd 3801343, memo 153501)
+    face with 74 vertices, rank 28, 8105 facets in 4104 orbits complete, case 2: 4104, left out 138, 3 s
+  221753/221817 closed: vertices 74, t 1228 (faces 4523, case 1 0, checks 0, dd 3814210, memo 154078)
+    face with 74 vertices, rank 28, 4453 facets in 2269 orbits complete, case 2: 2269, left out 111, 1 s
+  221754/221817 closed: vertices 74, t 1230 (faces 4532, case 1 0, checks 0, dd 3820895, memo 154436)
+    face with 74 vertices, rank 28, 3705 facets in 1895 orbits complete, case 2: 1895, left out 92, 1 s
+  221755/221817 closed: vertices 74, t 1231 (faces 4547, case 1 0, checks 0, dd 3827581, memo 154788)
+    face with 74 vertices, rank 28, 31025 facets in 15635 orbits complete, case 2: 15635, left out 205, 11 s
+  221756/221817 closed: vertices 74, t 1242 (faces 4567, case 1 0, checks 0, dd 3880914, memo 156087)
+    face with 74 vertices, rank 28, 6222 facets in 3160 orbits complete, case 2: 3160, left out 110, 2 s
+  221757/221817 closed: vertices 74, t 1244 (faces 4584, case 1 0, checks 0, dd 3893105, memo 156554)
+    face with 74 vertices, rank 28, 3084 facets in 1591 orbits complete, case 2: 1591, left out 119, 1 s
+  221758/221817 closed: vertices 74, t 1245 (faces 4595, case 1 0, checks 0, dd 3899050, memo 156908)
+    face with 76 vertices, rank 28, 3589 facets in 947 orbits complete, case 2: 947, left out 66, 1 s
+  221759/221817 closed: vertices 76, t 1246 (faces 4621, case 1 0, checks 0, dd 3906927, memo 157312)
+    face with 76 vertices, rank 28, 6165 facets in 3121 orbits complete, case 2: 3121, left out 136, 2 s
+  221760/221817 closed: vertices 76, t 1249 (faces 4635, case 1 0, checks 0, dd 3917019, memo 157847)
+    face with 76 vertices, rank 28, 12690 facets in 3237 orbits complete, case 2: 3237, left out 81, 3 s
+  221761/221817 closed: vertices 76, t 1252 (faces 4663, case 1 0, checks 0, dd 3935344, memo 158355)
+    face with 76 vertices, rank 28, 6310 facets in 1668 orbits complete, case 2: 1668, left out 86, 1 s
+  221762/221817 closed: vertices 76, t 1253 (faces 4675, case 1 0, checks 0, dd 3941883, memo 158652)
+    face with 76 vertices, rank 28, 16562 facets in 4262 orbits complete, case 2: 4262, left out 80, 3 s
+  221763/221817 closed: vertices 76, t 1256 (faces 4696, case 1 0, checks 0, dd 3962019, memo 159351)
+    face with 76 vertices, rank 28, 16627 facets in 4245 orbits complete, case 2: 4245, left out 77, 2 s
+  221764/221817 closed: vertices 76, t 1259 (faces 4715, case 1 0, checks 0, dd 3978682, memo 160027)
+    face with 76 vertices, rank 28, 75772 facets in 19112 orbits complete, case 2: 19112, left out 205, 33 s
+  221765/221817 closed: vertices 76, t 1292 (faces 4733, case 1 0, checks 0, dd 4078917, memo 161780)
+    face with 76 vertices, rank 28, 78558 facets in 19809 orbits complete, case 2: 19809, left out 209, 31 s
+  221766/221817 closed: vertices 76, t 1323 (faces 4762, case 1 0, checks 0, dd 4182569, memo 163527)
+    face with 76 vertices, rank 28, 14688 facets in 7444 orbits complete, case 2: 7444, left out 174, 6 s
+  221767/221817 closed: vertices 76, t 1329 (faces 4797, case 1 0, checks 0, dd 4214393, memo 164659)
+    face with 78 vertices, rank 28, 6748 facets in 3447 orbits complete, case 2: 3447, left out 168, 2 s
+  221768/221817 closed: vertices 78, t 1332 (faces 4828, case 1 0, checks 0, dd 4231404, memo 165368)
+    face with 78 vertices, rank 28, 29746 facets in 15007 orbits complete, case 2: 15007, left out 222, 13 s
+  221769/221817 closed: vertices 78, t 1345 (faces 4886, case 1 0, checks 0, dd 4300517, memo 167857)
+    face with 78 vertices, rank 28, 18524 facets in 9380 orbits complete, case 2: 9380, left out 267, 9 s
+  221770/221817 closed: vertices 78, t 1354 (faces 4912, case 1 0, checks 0, dd 4336496, memo 169098)
+    face with 78 vertices, rank 28, 19684 facets in 9976 orbits complete, case 2: 9976, left out 206, 12 s
+  221771/221817 closed: vertices 78, t 1367 (faces 4969, case 1 0, checks 0, dd 4397330, memo 170782)
+    face with 78 vertices, rank 28, 14932 facets in 7559 orbits complete, case 2: 7559, left out 200, 7 s
+  221772/221817 closed: vertices 78, t 1374 (faces 5000, case 1 0, checks 0, dd 4428286, memo 172069)
+    face with 78 vertices, rank 28, 14932 facets in 7559 orbits complete, case 2: 7559, left out 200, 6 s
+  221773/221817 closed: vertices 78, t 1381 (faces 5030, case 1 0, checks 0, dd 4458297, memo 173224)
+    face with 78 vertices, rank 28, 24408 facets in 12297 orbits complete, case 2: 12297, left out 243, 10 s
+  221774/221817 closed: vertices 78, t 1391 (faces 5052, case 1 0, checks 0, dd 4504022, memo 174460)
+    face with 78 vertices, rank 28, 24408 facets in 12297 orbits complete, case 2: 12297, left out 243, 10 s
+  221775/221817 closed: vertices 78, t 1401 (faces 5073, case 1 0, checks 0, dd 4548589, memo 175772)
+    face with 78 vertices, rank 28, 36268 facets in 18252 orbits complete, case 2: 18252, left out 219, 13 s
+  221776/221817 closed: vertices 78, t 1415 (faces 5096, case 1 0, checks 0, dd 4609877, memo 177454)
+    face with 80 vertices, rank 28, 2588 facets in 386 orbits complete, case 2: 386, left out 45, 1 s
+  221777/221817 closed: vertices 80, t 1416 (faces 5148, case 1 0, checks 0, dd 4616914, memo 178499)
+    face with 80 vertices, rank 28, 3613 facets in 936 orbits complete, case 2: 936, left out 47, 1 s
+  221778/221817 closed: vertices 80, t 1418 (faces 5188, case 1 0, checks 0, dd 4623707, memo 179032)
+    face with 80 vertices, rank 28, 66062 facets in 16798 orbits complete, case 2: 16798, left out 194, 18 s
+  221779/221817 closed: vertices 80, t 1436 (faces 5220, case 1 0, checks 0, dd 4697512, memo 180589)
+    face with 80 vertices, rank 28, 123878 facets in 15641 orbits complete, case 2: 15641, left out 121, 22 s
+  221780/221817 closed: vertices 80, t 1459 (faces 5254, case 1 0, checks 0, dd 4789454, memo 182002)
+    face with 80 vertices, rank 28, 55728 facets in 7122 orbits complete, case 2: 7122, left out 86, 10 s
+  221781/221817 closed: vertices 80, t 1470 (faces 5288, case 1 0, checks 0, dd 4838146, memo 182897)
+    face with 80 vertices, rank 28, 69538 facets in 17564 orbits complete, case 2: 17564, left out 191, 27 s
+  221782/221817 closed: vertices 80, t 1498 (faces 5340, case 1 0, checks 0, dd 4949055, memo 184637)
+    face with 80 vertices, rank 28, 43178 facets in 5518 orbits complete, case 2: 5518, left out 121, 11 s
+  221783/221817 closed: vertices 80, t 1510 (faces 5378, case 1 0, checks 0, dd 4988655, memo 185626)
+    face with 80 vertices, rank 28, 80015 facets in 20186 orbits complete, case 2: 20186, left out 226, 36 s
+  221784/221817 closed: vertices 80, t 1546 (faces 5444, case 1 0, checks 0, dd 5131328, memo 187850)
+    face with 80 vertices, rank 28, 2904 facets in 423 orbits complete, case 2: 423, left out 51, 1 s
+  221785/221817 closed: vertices 80, t 1547 (faces 5476, case 1 0, checks 0, dd 5136915, memo 188465)
+    face with 80 vertices, rank 28, 42301 facets in 10691 orbits complete, case 2: 10691, left out 188, 31 s
+  221786/221817 closed: vertices 80, t 1579 (faces 5557, case 1 0, checks 0, dd 5253536, memo 191392)
+    face with 80 vertices, rank 28, 360464 facets in 45254 orbits complete, case 2: 45254, left out 96, 169 s
+  221787/221817 closed: vertices 80, t 1749 (faces 5668, case 1 0, checks 0, dd 5741087, memo 195888)
+    face with 80 vertices, rank 28, 222272 facets in 55668 orbits complete, case 2: 55668, left out 195, 131 s
+  221788/221817 closed: vertices 80, t 1881 (faces 5783, case 1 0, checks 0, dd 6131337, memo 200746)
+    face with 82 vertices, rank 28, 31656 facets in 15930 orbits complete, case 2: 15930, left out 196, 19 s
+  221789/221817 closed: vertices 82, t 1901 (faces 5891, case 1 0, checks 0, dd 6237731, memo 203527)
+    face with 82 vertices, rank 28, 13744 facets in 6974 orbits complete, case 2: 6974, left out 223, 6 s
+  221790/221817 closed: vertices 82, t 1907 (faces 5963, case 1 0, checks 0, dd 6273700, memo 205054)
+    face with 82 vertices, rank 28, 31656 facets in 15930 orbits complete, case 2: 15930, left out 196, 18 s
+  221791/221817 closed: vertices 82, t 1926 (faces 6072, case 1 0, checks 0, dd 6376453, memo 207779)
+    face with 82 vertices, rank 28, 13744 facets in 6974 orbits complete, case 2: 6974, left out 223, 7 s
+  221792/221817 closed: vertices 82, t 1933 (faces 6151, case 1 0, checks 0, dd 6413869, memo 209363)
+    face with 84 vertices, rank 28, 13612 facets in 6889 orbits complete, case 2: 6889, left out 221, 7 s
+  221793/221817 closed: vertices 84, t 1940 (faces 6215, case 1 0, checks 0, dd 6458757, memo 210731)
+    face with 84 vertices, rank 28, 13612 facets in 6889 orbits complete, case 2: 6889, left out 221, 6 s
+  221794/221817 closed: vertices 84, t 1947 (faces 6268, case 1 0, checks 0, dd 6498222, memo 211940)
+    face with 84 vertices, rank 28, 59475 facets in 29955 orbits complete, case 2: 29955, left out 470, 49 s
+  221795/221817 closed: vertices 84, t 1997 (faces 6439, case 1 0, checks 0, dd 6675482, memo 216174)
+    face with 88 vertices, rank 28, 10511 facets in 741 orbits complete, case 2: 741, left out 25, 5 s
+  221796/221817 closed: vertices 88, t 2003 (faces 6545, case 1 0, checks 0, dd 6698182, memo 219504)
+    face with 88 vertices, rank 28, 11248 facets in 2867 orbits complete, case 2: 2867, left out 95, 4 s
+  221797/221817 closed: vertices 88, t 2007 (faces 6641, case 1 0, checks 0, dd 6725210, memo 221136)
+    face with 88 vertices, rank 28, 8598 facets in 1163 orbits complete, case 2: 1163, left out 72, 3 s
+  221798/221817 closed: vertices 88, t 2010 (faces 6743, case 1 0, checks 0, dd 6746036, memo 224314)
+    face with 88 vertices, rank 28, 209841 facets in 52710 orbits complete, case 2: 52710, left out 337, 98 s
+  221799/221817 closed: vertices 88, t 2110 (faces 6895, case 1 0, checks 0, dd 7137514, memo 230570)
+    face with 88 vertices, rank 28, 90001 facets in 22809 orbits complete, case 2: 22809, left out 459, 48 s
+  221800/221817 closed: vertices 88, t 2158 (faces 6995, case 1 0, checks 0, dd 7294253, memo 234047)
+    face with 90 vertices, rank 28, 99463 facets in 50015 orbits complete, case 2: 50015, left out 503, 117 s
+  221801/221817 closed: vertices 90, t 2276 (faces 7423, case 1 0, checks 0, dd 7855579, memo 244621)
+    face with 90 vertices, rank 28, 99463 facets in 50015 orbits complete, case 2: 50015, left out 503, 116 s
+  221802/221817 closed: vertices 90, t 2393 (faces 7836, case 1 0, checks 0, dd 8383932, memo 255503)
+    face with 96 vertices, rank 28, 22830 facets in 2957 orbits complete, case 2: 2957, left out 81, 9 s
+  221803/221817 closed: vertices 96, t 2403 (faces 7999, case 1 0, checks 0, dd 8434943, memo 259903)
+    face with 96 vertices, rank 28, 34947 facets in 4553 orbits complete, case 2: 4553, left out 145, 18 s
+  221804/221817 closed: vertices 96, t 2422 (faces 8270, case 1 0, checks 0, dd 8548271, memo 267578)
+    face with 96 vertices, rank 28, 48138 facets in 6143 orbits complete, case 2: 6143, left out 36, 27 s
+  221805/221817 closed: vertices 96, t 2450 (faces 8620, case 1 0, checks 0, dd 8719491, memo 277170)
+    face with 96 vertices, rank 28, 156158 facets in 78535 orbits complete, case 2: 78535, left out 893, 185 s
+  221806/221817 closed: vertices 96, t 2637 (faces 9265, case 1 0, checks 0, dd 9652544, memo 292370)
+    face with 96 vertices, rank 28, 132901 facets in 33470 orbits complete, case 2: 33470, left out 412, 99 s
+  221807/221817 closed: vertices 96, t 2737 (faces 9632, case 1 0, checks 0, dd 10087803, memo 301013)
+    face with 96 vertices, rank 28, 424455 facets in 106963 orbits complete, case 2: 106963, left out 937, 295 s
+  221808/221817 closed: vertices 96, t 3034 (faces 10200, case 1 0, checks 0, dd 11156284, memo 315991)
+    face with 96 vertices, rank 28, 552559 facets in 138773 orbits complete, case 2: 138773, left out 722, 553 s
+  221809/221817 closed: vertices 96, t 3589 (faces 10824, case 1 0, checks 0, dd 13036342, memo 340192)
+    face with 104 vertices, rank 28, 97063 facets in 12360 orbits complete, case 2: 12360, left out 201, 48 s
+  221810/221817 closed: vertices 104, t 3638 (faces 11250, case 1 0, checks 0, dd 13325437, memo 352577)
+    face with 104 vertices, rank 28, 97063 facets in 12360 orbits complete, case 2: 12360, left out 201, 49 s
+  221811/221817 closed: vertices 104, t 3689 (faces 11674, case 1 0, checks 0, dd 13614727, memo 365483)
+    face with 112 vertices, rank 28, 119988 facets in 7836 orbits complete, case 2: 7836, left out 216, 85 s
+  221812/221817 closed: vertices 112, t 3776 (faces 12726, case 1 0, checks 0, dd 14065705, memo 389258)
+    face with 112 vertices, rank 28, 377934 facets in 47809 orbits complete, case 2: 47809, left out 288, 318 s
+  221813/221817 closed: vertices 112, t 4097 (faces 14518, case 1 0, checks 0, dd 15752695, memo 442487)
+    face with 112 vertices, rank 28, 322373 facets in 20461 orbits complete, case 2: 20461, left out 89, 149 s
+  221814/221817 closed: vertices 112, t 4249 (faces 15253, case 1 0, checks 0, dd 16350035, memo 470905)
+    face with 112 vertices, rank 28, 361602 facets in 11612 orbits complete, case 2: 11612, left out 48, 128 s
+  221815/221817 closed: vertices 112, t 4380 (faces 15891, case 1 0, checks 0, dd 16889834, memo 493403)
+    face with 120 vertices, rank 28, 513457 facets in 32552 orbits complete, case 2: 32552, left out 93, 421 s
+  221816/221817 closed: vertices 120, t 4805 (faces 18454, case 1 0, checks 0, dd 18868175, memo 582367)
+    face with 120 vertices, rank 28, 2088987 facets in 262383 orbits complete, case 2: 262383, left out 66, 2177 s
+  221817/221817 closed: vertices 120, t 6986 (faces 24068, case 1 0, checks 0, dd 26954510, memo 813452)
+COMPLETE row 2: the 221871 ridge orbits (14121120 ridges) are all ridges. faces 24068, case 1 0, checks 0, dd 26954510, memo 813452, t 6986

@@ -1,0 +1,20 @@
+row 1: 256 vertices, stabiliser 3072, facets in H 560, ridge orbits 276383, ridges 843038852, t 7
+  sets from H: 559, t 9
+  case 1 done, t 9
+[0] 276383 orbits, 843038852 facets, case 1 done, case 2: 10 orbits, 3 left out by Lemma 7, 7 by recursion, t 9
+  Lemma 7: B has 0 vertices of rank 0, needed 28. Left out (vertices x orbit size): 224x8 192x8 192x16
+    face with 128 vertices, rank 28, 2638748 facets in 41994 orbits complete, case 2: 24, left out 13, 563 s
+  1/7 closed: vertices 128, t 662 (faces 1117, case 1 7440518, checks 28921, dd 45507, memo 11190)
+    face with 128 vertices, rank 28, 21324856 facets in 167474 orbits complete, case 2: 15, left out 9, 887 s
+  2/7 closed: vertices 128, t 1142 (faces 3549, case 1 22590056, checks 92891, dd 141059, memo 44356)
+    face with 128 vertices, rank 28, 7967268 facets in 249759 orbits complete, case 2: 37, left out 20, 931 s
+  3/7 closed: vertices 128, t 1590 (faces 5964, case 1 37863441, checks 164411, dd 232672, memo 79457)
+    face with 160 vertices, rank 28, 20728476 facets in 651036 orbits complete, case 2: 57, left out 35, 1800 s
+  4/7 closed: vertices 160, t 2084 (faces 8155, case 1 54145199, checks 224620, dd 321086, memo 128026)
+    face with 192 vertices, rank 28, 61591724 facets in 483635 orbits complete, case 2: 29, left out 16, 1578 s
+  5/7 closed: vertices 192, t 2356 (faces 9674, case 1 62973607, checks 267235, dd 389434, memo 158452)
+    face with 192 vertices, rank 28, 84929100 facets in 333551 orbits complete, case 2: 22, left out 7, 981 s
+  6/7 closed: vertices 192, t 4641 (faces 14676, case 1 90149995, checks 391865, dd 557009, memo 258501)
+    face with 192 vertices, rank 28, 101334809 facets in 795268 orbits complete, case 2: 29, left out 17, 1037 s
+  7/7 closed: vertices 192, t 5214 (faces 17386, case 1 111151997, checks 460276, dd 652538, memo 323167)
+COMPLETE row 1: the 276383 ridge orbits (843038852 ridges) are all ridges. faces 17386, case 1 111151997, checks 460276, dd 652538, memo 323167, t 5214

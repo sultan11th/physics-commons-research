@@ -1,0 +1,89 @@
+# src/rec12.cpp on row 2 without start set, 14 threads. Top level lines only
+rank self test, 20000 sets, disagreements 0
+pool 560 unprocessed classes give 23600 facets
+[0] face inc 160 rank 29 stab 64 start orbits 137 t 5
+[0] t 25 orbits 221813 pending 29110 dd 192704 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:11 90:2 | bank 0 stab 0 link 0 sep 0 seeds 0 light 18 try 0 expand 0
+[0] flags set, known orbits 221871
+dumped
+[0] t 45 orbits 221871 pending 104 dd 220400 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 0 sep 11 seeds 0 light 26 try 0 expand 0
+  [1] closed inc 56 orbits 2902 (known at start 2902) unprocessed 9 (9 facets, B 0) t 46 (+0)
+  [1] closed inc 56 orbits 2011 (known at start 2011) unprocessed 5 (5 facets, B 0) t 46 (+0)
+  [1] closed inc 56 orbits 3840 (known at start 3840) unprocessed 11 (36 facets, B 44) t 46 (+0)
+  [1] closed inc 56 orbits 4057 (known at start 4057) unprocessed 20 (24 facets, B 0) t 47 (+0)
+  [1] closed inc 56 orbits 535 (known at start 535) unprocessed 19 (52 facets, B 48) t 47 (+0)
+  [1] closed inc 58 orbits 5893 (known at start 5893) unprocessed 20 (20 facets, B 0) t 48 (+1)
+  [1] closed inc 58 orbits 8240 (known at start 8240) unprocessed 29 (29 facets, B 26) t 49 (+1)
+  [1] closed inc 60 orbits 4170 (known at start 4170) unprocessed 19 (19 facets, B 0) t 50 (+1)
+  [1] closed inc 60 orbits 1995 (known at start 1995) unprocessed 6 (6 facets, B 0) t 51 (+0)
+  [1] closed inc 60 orbits 3094 (known at start 3094) unprocessed 10 (30 facets, B 40) t 51 (+0)
+  [1] closed inc 60 orbits 2968 (known at start 2968) unprocessed 20 (25 facets, B 0) t 52 (+0)
+  [1] closed inc 60 orbits 1438 (known at start 1438) unprocessed 6 (12 facets, B 0) t 52 (+0)
+  [1] closed inc 62 orbits 1420 (known at start 1420) unprocessed 5 (10 facets, B 0) t 53 (+0)
+  [1] closed inc 64 orbits 790 (known at start 790) unprocessed 9 (18 facets, B 0) t 53 (+0)
+  [1] closed inc 64 orbits 11802 (known at start 11802) unprocessed 31 (43 facets, B 52) t 55 (+2)
+  [1] closed inc 64 orbits 2749 (known at start 2749) unprocessed 21 (21 facets, B 0) t 56 (+0)
+  [1] closed inc 64 orbits 1942 (known at start 1942) unprocessed 6 (28 facets, B 0) t 56 (+1)
+  [1] closed inc 64 orbits 961 (known at start 961) unprocessed 7 (32 facets, B 40) t 57 (+0)
+  [1] closed inc 68 orbits 809 (known at start 809) unprocessed 7 (14 facets, B 0) t 58 (+0)
+  [1] closed inc 68 orbits 2496 (known at start 2496) unprocessed 20 (20 facets, B 0) t 58 (+1)
+  [1] closed inc 68 orbits 2571 (known at start 2571) unprocessed 16 (34 facets, B 44) t 59 (+1)
+  [1] closed inc 68 orbits 800 (known at start 800) unprocessed 5 (10 facets, B 0) t 60 (+0)
+  [1] closed inc 68 orbits 9556 (known at start 9556) unprocessed 35 (46 facets, B 56) t 63 (+3)
+  [1] closed inc 68 orbits 1968 (known at start 1968) unprocessed 14 (29 facets, B 32) t 64 (+0)
+  [1] closed inc 70 orbits 16056 (known at start 16056) unprocessed 22 (44 facets, B 46) t 71 (+7)
+[0] t 71 orbits 221871 pending 67 dd 225545 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 0 sep 28 seeds 5 light 27 try 3 expand 0
+  [1] closed inc 70 orbits 1439 (known at start 1439) unprocessed 15 (16 facets, B 0) t 72 (+1)
+  [1] closed inc 70 orbits 5766 (known at start 5766) unprocessed 31 (34 facets, B 54) t 73 (+1)
+  [1] closed inc 72 orbits 1926 (known at start 1926) unprocessed 19 (40 facets, B 44) t 75 (+1)
+  [1] closed inc 72 orbits 12005 (known at start 12005) unprocessed 27 (52 facets, B 62) t 80 (+5)
+  [1] closed inc 72 orbits 14565 (known at start 14565) unprocessed 46 (46 facets, B 48) t 86 (+5)
+  [1] closed inc 72 orbits 1824 (known at start 1824) unprocessed 17 (36 facets, B 40) t 87 (+1)
+  [1] closed inc 72 orbits 2026 (known at start 2026) unprocessed 9 (46 facets, B 40) t 88 (+1)
+  [1] closed inc 78 orbits 12297 (known at start 12297) unprocessed 49 (55 facets, B 62) t 95 (+6)
+[0] t 95 orbits 221871 pending 56 dd 229503 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 1 sep 45 seeds 8 light 27 try 5 expand 1
+  [1] closed inc 78 orbits 7559 (known at start 7559) unprocessed 42 (47 facets, B 70) t 100 (+5)
+  [1] closed inc 80 orbits 55668 (known at start 55668) unprocessed 71 (195 facets, B 64) t 141 (+40)
+[0] t 141 orbits 221871 pending 52 dd 240574 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 1 sep 80 seeds 11 light 29 try 8 expand 1
+  [1] closed inc 80 orbits 20828 (known at start 20828) unprocessed 41 (78 facets, B 64) t 155 (+14)
+  [1] closed inc 80 orbits 45254 (known at start 45254) unprocessed 36 (186 facets, B 64) t 207 (+53)
+[0] t 207 orbits 221871 pending 50 dd 259689 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 2 sep 130 seeds 15 light 32 try 14 expand 2
+  [1] closed inc 80 orbits 10691 (known at start 10691) unprocessed 46 (92 facets, B 48) t 219 (+11)
+  [1] closed inc 80 orbits 4534 (known at start 4534) unprocessed 20 (60 facets, B 64) t 220 (+1)
+  [1] closed inc 82 orbits 6974 (known at start 6974) unprocessed 49 (59 facets, B 70) t 224 (+3)
+  [1] closed inc 82 orbits 15930 (known at start 15930) unprocessed 59 (77 facets, B 70) t 228 (+4)
+[0] t 228 orbits 221871 pending 46 dd 262418 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 3 sep 147 seeds 17 light 32 try 15 expand 2
+  [1] closed inc 84 orbits 15037 (known at start 15037) unprocessed 48 (99 facets, B 76) t 239 (+10)
+  [1] closed inc 84 orbits 6889 (known at start 6889) unprocessed 46 (51 facets, B 68) t 244 (+5)
+  [1] closed inc 84 orbits 8313 (known at start 8313) unprocessed 26 (55 facets, B 64) t 250 (+5)
+[0] t 250 orbits 221871 pending 40 dd 264956 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:2 | bank 0 stab 0 link 3 sep 164 seeds 20 light 32 try 17 expand 2
+  [1] closed inc 90 orbits 50015 (known at start 50015) unprocessed 85 (98 facets, B 78) t 294 (+43)
+[0] t 294 orbits 221871 pending 39 dd 272275 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:9 90:1 | bank 0 stab 0 link 3 sep 201 seeds 22 light 33 try 20 expand 3
+  [1] closed inc 96 orbits 138773 (known at start 138773) unprocessed 98 (181 facets, B 80) t 480 (+184)
+[0] t 480 orbits 221871 pending 37 dd 310377 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:8 80:1 | bank 0 stab 0 link 6 sep 349 seeds 33 light 40 try 31 expand 5
+  [1] closed inc 96 orbits 106963 (known at start 106963) unprocessed 104 (208 facets, B 84) t 638 (+156)
+[0] t 638 orbits 221871 pending 36 dd 344585 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:7 80:1 | bank 0 stab 1 link 8 sep 475 seeds 41 light 45 try 40 expand 6
+  [1] closed inc 96 orbits 18428 (known at start 18428) unprocessed 41 (149 facets, B 88) t 661 (+23)
+[0] t 661 orbits 221871 pending 35 dd 347644 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:6 80:1 | bank 0 stab 1 link 9 sep 494 seeds 43 light 45 try 42 expand 6
+  [1] closed inc 96 orbits 78535 (known at start 78535) unprocessed 113 (130 facets, B 72) t 769 (+107)
+[0] t 769 orbits 221871 pending 34 dd 366484 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:5 80:1 | bank 0 stab 1 link 10 sep 584 seeds 47 light 47 try 50 expand 7
+  [1] closed inc 96 orbits 10804 (known at start 10804) unprocessed 43 (145 facets, B 80) t 774 (+4)
+  [1] closed inc 96 orbits 53784 (known at start 53784) unprocessed 78 (130 facets, B 88) t 824 (+49)
+[0] t 824 orbits 221871 pending 32 dd 375731 | top 152:1 144:4 128:8 120:3 112:8 104:4 96:3 80:1 | bank 0 stab 1 link 10 sep 628 seeds 50 light 48 try 54 expand 8
+  [1] closed inc 104 orbits 61544 (known at start 61544) unprocessed 87 (151 facets, B 88) t 897 (+72)
+[0] t 897 orbits 221871 pending 31 dd 387199 | top 152:1 144:4 128:8 120:3 112:8 104:3 96:3 80:1 | bank 0 stab 1 link 11 sep 689 seeds 53 light 49 try 59 expand 8
+  [1] closed inc 112 orbits 87427 (known at start 87427) unprocessed 47 (230 facets, B 96) t 1075 (+177)
+[0] t 1076 orbits 221871 pending 29 dd 422931 | top 152:1 144:4 128:8 120:3 112:7 104:2 96:3 80:1 | bank 0 stab 1 link 14 sep 830 seeds 64 light 54 try 72 expand 10
+  [1] closed inc 112 orbits 34266 (known at start 34266) unprocessed 47 (193 facets, B 80) t 1138 (+62)
+[0] t 1138 orbits 221871 pending 28 dd 431899 | top 152:1 144:4 128:8 120:3 112:6 104:2 96:3 80:1 | bank 0 stab 1 link 15 sep 881 seeds 67 light 55 try 77 expand 11
+  [1] closed inc 112 orbits 176237 (known at start 176237) unprocessed 134 (233 facets, B 96) t 1439 (+299)
+[0] t 1439 orbits 221871 pending 27 dd 484955 | top 152:1 144:4 128:8 120:3 112:5 104:2 96:3 80:1 | bank 1 stab 1 link 19 sep 1130 seeds 81 light 62 try 96 expand 13
+  [1] closed inc 112 orbits 122350 (known at start 122350) unprocessed 74 (202 facets, B 96) t 1604 (+164)
+[0] t 1605 orbits 221871 pending 26 dd 514344 | top 152:1 144:4 128:8 120:3 112:4 104:2 96:3 80:1 | bank 1 stab 1 link 21 sep 1263 seeds 91 light 65 try 108 expand 15
+  [1] closed inc 120 orbits 172047 (known at start 172047) unprocessed 107 (360 facets, B 104) t 1918 (+313)
+[0] t 1918 orbits 221871 pending 25 dd 575592 | top 152:1 144:4 128:8 120:2 112:4 104:2 96:3 80:1 | bank 1 stab 1 link 26 sep 1517 seeds 108 light 74 try 127 expand 18
+  [1] closed inc 120 orbits 262383 (known at start 262383) unprocessed 38 (154 facets, B 72) t 2631 (+711)
+[0] t 2631 orbits 221871 pending 24 dd 690896 | top 152:1 144:4 128:8 120:1 112:4 104:2 96:3 80:1 | bank 2 stab 2 link 35 sep 2096 seeds 151 light 91 try 169 expand 25
+[0] stop by Lemma 7: rank of B is 27, needed 28. Unprocessed orbits (vertices x size): 152x4 144x2 128x4 128x8 144x2 144x2 128x4 144x2 128x4 112x2 96x16 112x4 112x8 120x4 128x2 112x4 128x2 96x8 104x8 96x8 128x2 104x8 128x4 80x8
+[0] closed inc 160 orbits 221871 (known at start 221871) unprocessed 24 (120 facets, B 128) t 2631 (+2627)
+DONE idx 2 inc 160 stab 64 ridge orbits 221871 ridges 14121120 neighbour classes 48262 MISSING 0 dd 690896 t 2629.2 | separation: 15293817 faces, 1136503 checks, 503249 links
+comparison with rows_1_2.npz, each ridge as a vertex set up to the stabiliser of row 2: 221871 orbits in both, 0 orbits in only one of them

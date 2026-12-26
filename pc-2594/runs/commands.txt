@@ -1,0 +1,40 @@
+# Command lines for the 113 heavy rows. Run them from the folder that holds list_4522.out.xz. Python needs numpy. LIST.txt and W are names of your choice.
+
+# input files
+mkdir -p W
+python3 -I src/mklist.py list_4522.out.xz W/list.txt
+python3 -I src/mkrid.py list_4522.out.xz rows_1_2.npz W
+#   W/row_1.rid, W/row_2.rid: the output files of rec12.cpp, one line per ridge orbit (listed orbit of the neighbour, size of the orbit, neighbour as 30 integers)
+#   W/start_1.known, W/start_2.known: start sets. They hold the same neighbours, since no facet was added after the start.
+
+# build (g++ with C++17)
+g++ -O3 -march=native -std=c++17 -pthread -o W/rec12 src/rec12.cpp
+g++ -O3 -march=native -std=c++17 -pthread -o W/rec10 src/rec10.cpp
+g++ -O3 -march=native -std=c++17 -pthread -o W/rec5 src/rec5.cpp
+g++ -O3 -march=native -std=c++17 -fopenmp -o W/sets src/sets.cpp
+
+# first program, the runs of proof.md, section 5.6 (arguments: list, row, threads, 52, 82, output prefix, 2000, classes in H, start prefix, 40)
+W/rec12 W/list.txt 2 14 52 82 W/new 2000 0,1,2 W/start 40
+W/rec12 W/list.txt 1 12 52 82 W/new 2000 0,1 W/start 40
+#   Without the start set the program computes it first. Give a prefix without a file, for example W/fresh in the place of W/start. The program then writes the start set there.
+W/rec12 W/list.txt 2 14 52 82 W/again 2000 0,1,2 W/fresh 40
+
+# older program, row 1 only, not needed for the proof and not exactly repeatable (separation rule, but Lemma 2 in the place of the vertex rule, about 5 hours). The last argument is a prefix for saved subfaces.
+W/rec10 W/list.txt 1 10 52 82 W/old 2000 0,1 W/start 40 W/bank
+#   The original run read 124 saved subfaces from earlier runs on row 1 with the same H. They are not kept. Without them the run takes longer.
+
+# second program, proof.md, section 5.7 (arguments: list, row, classes in H, ridge file)
+OMP_NUM_THREADS=20 W/sets W/list.txt 2 0,1,2 W/row_2.rid
+OMP_NUM_THREADS=20 W/sets W/list.txt 1 0,1 W/row_1.rid
+
+# second program with the separation rule switched off (HCLASSES = none), row 2. Only Lemma 7, recursion and exact counts are used
+OMP_NUM_THREADS=20 W/sets W/list.txt 2 none W/row_2.rid
+
+# the 111 heavy rows other than rows 1 and 2
+# first program (arguments: list, rows, threads, 52, 82, output prefix). Writes W/first_ROW.rid
+W/rec5 W/list.txt 3,4,5,6,7,8,13,19,26,52,53,54,55,111,144,153,155,178,181,191,194,195,197,216,237,244,247,277,370,406,412,419,462,488,491,506,594,597,603,629,668,822,835,840,860,866,897,980,1003,1033,1080,1088,1109,1124,1217,1289,1341,1352,1498,1542,1640,1843,1948,2021,2141,2461,2589,2676,2852,2913,3022,3056,3111,3153,3160,3183,3292,3375,3398,3540,3681,3909,3933,3995,4128,4137,4201,4396,4422,4481,4576,4577,4686,4919,5120,5123,5143,5212,5357,5547,5991,6936,8199,8886,10629,13735,19624,22327,26210,32692,34885 20 52 82 W/first
+# second program (arguments: folder of core.py, list, processes, output prefix, rows). Writes W/second_ROW.txt with the orbit of the neighbour and the size, one line per ridge orbit
+python3 -I src/heavy.py src list_4522.out.xz 7 W/second 3,7,8,13,26,52,55,111,153,155,178,181,191,194,216,237,247,419,462,488,491,506,594,597,603,629,668,822,835,840,866,980,1033,1080,1088,1109,1124,1217,1289,1341,1352,1498,1542,1640,1843,1948,2021,2141,2461,2589,2676,2852,2913,3056,3111,3153,3160,3183,3292,3375,3398,3540,3681,3909,3933,3995,4128,4137,4201,4396,4422,4576,4577,4686,4919,5120,5123,5143,5212,5357,5547,5991,6936,8199,8886,10629,13735,19624,22327,26210,32692,34885
+python3 -I src/heavy_sep.py src list_4522.out.xz 13 W/second 4,5,6,19,53,54,144,195,197,244,277,370,406,412,860,897,1003,3022,4481
+# third way: plain double description of the whole facet with the checker (arguments: processes, seconds). In the run of runs/heavy_plain.log 9 processes were used for 246 minutes
+python3 -I verify.py --heavy 9 14760

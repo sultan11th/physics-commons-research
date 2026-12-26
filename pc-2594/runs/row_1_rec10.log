@@ -1,0 +1,25 @@
+# src/rec10.cpp on row 1, older version of the first program, 10 threads. Top level lines only
+rank self test, 20000 sets, disagreements 0
+pool 560 unprocessed classes give 560 facets
+bank W/c1: 124 faces
+loaded 276383 known orbits
+[0] face inc 256 rank 29 stab 3072 start orbits 276383 t 6
+[0] flags set, known orbits 276383
+  [1] closed inc 128 orbits 83752 (known at start 83752) unprocessed 1 (16 facets, bound 26) t 733 (+722)
+[0] t 738 orbits 276383 pending 9 dd 250607 | top 224:1 192:5 160:1 128:2 | bank 8 stab 2 link 35 sep 153 seeds 187 light 98 try 150 expand 44
+  [1] closed inc 128 orbits 124963 (known at start 124963) unprocessed 3 (24 facets, bound 26) t 1368 (+628)
+[0] t 1370 orbits 276383 pending 8 dd 473304 | top 224:1 192:5 160:1 128:1 | bank 28 stab 4 link 67 sep 285 seeds 334 light 163 try 308 expand 78
+  [1] closed inc 128 orbits 21044 (known at start 21044) unprocessed 3 (24 facets, bound 26) t 1558 (+187)
+[0] t 1559 orbits 276383 pending 7 dd 539784 | top 224:1 192:5 160:1 | bank 33 stab 5 link 75 sep 327 seeds 374 light 175 try 368 expand 87
+  [1] closed inc 160 orbits 325866 (known at start 325866) unprocessed 7 (26 facets, bound 26) t 4935 (+3368)
+[0] t 4939 orbits 276383 pending 6 dd 1640026 | top 224:1 192:5 | bank 149 stab 14 link 258 sep 992 seeds 1221 light 505 try 1154 expand 298
+  [1] closed inc 192 orbits 58908 (known at start 58908) unprocessed 4 (22 facets, bound 26) t 6880 (+1939)
+[0] t 6898 orbits 276383 pending 5 dd 2273348 | top 224:1 192:4 | bank 228 stab 19 link 377 sep 1375 seeds 1669 light 654 try 1683 expand 426
+  [1] closed inc 192 orbits 795268 (known at start 795268) unprocessed 5 (22 facets, bound 26) t 16723 (+9820)
+[0] t 16728 orbits 276383 pending 4 dd 5089306 | top 224:1 192:3 | bank 989 stab 41 link 911 sep 3199 seeds 4261 light 1502 try 3707 expand 1054
+  [1] closed inc 192 orbits 483635 (known at start 483635) unprocessed 8 (20 facets, bound 26) t 18643 (+1910)
+[0] t 18646 orbits 276383 pending 3 dd 5587829 | top 224:1 192:2 | bank 1177 stab 46 link 999 sep 3532 seeds 4743 light 1590 try 4210 expand 1179
+  [1] closed inc 192 orbits 137593 (known at start 137593) unprocessed 8 (20 facets, bound 26) t 18959 (+311)
+[0] t 18960 orbits 276383 pending 2 dd 5664560 | top 224:1 192:1 | bank 1198 stab 47 link 1012 sep 3589 seeds 4825 light 1599 try 4308 expand 1198
+[0] closed inc 256 orbits 276383 (known at start 276383) unprocessed 2 (20 facets, bound 27) t 18960 (+18954)
+DONE idx 1 inc 256 stab 3072 ridge orbits 276383 ridges 843038852 neighbour classes 49104 MISSING 0 dd 5664560 t 18958.0 | separation: 309948666 faces, 16494129 checks, 6191360 links

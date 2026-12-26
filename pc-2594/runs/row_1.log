@@ -1,0 +1,53 @@
+pool 560 unprocessed classes give 560 facets
+loaded 276383 known orbits
+[0] face inc 256 rank 29 stab 3072 start orbits 276383 t 5
+[0] flags set, known orbits 276383
+  [1] face inc 128 rank 28 stab 256 start orbits 83752 t 9
+  [1] t 88 orbits 83752 pending 6 dd 26231 | top 112:1 96:5 | bank 0 stab 0 link 3 sep 23 seeds 22 light 11 try 13 expand 4
+  [1] t 116 orbits 83752 pending 5 dd 34180 | top 112:1 96:4 | bank 0 stab 0 link 4 sep 29 seeds 29 light 16 try 17 expand 5
+  [1] closed inc 128 orbits 83752 (known at start 83752) unprocessed 5 (112 facets, B 0) t 116 (+107)
+[0] t 120 orbits 276383 pending 9 dd 34180 | top 224:1 192:5 160:1 128:2 | bank 0 stab 0 link 4 sep 29 seeds 29 light 16 try 17 expand 9
+  [1] face inc 128 rank 28 stab 64 start orbits 124963 t 123
+  [1] t 145 orbits 124963 pending 13 dd 40694 | top 112:3 96:9 80:1 | bank 0 stab 0 link 5 sep 35 seeds 38 light 18 try 22 expand 11
+  [1] t 170 orbits 124963 pending 11 dd 48853 | top 112:3 96:7 80:1 | bank 0 stab 0 link 6 sep 43 seeds 44 light 20 try 28 expand 12
+  [1] closed inc 128 orbits 124963 (known at start 124963) unprocessed 10 (88 facets, B 0) t 181 (+59)
+[0] t 183 orbits 276383 pending 8 dd 51988 | top 224:1 192:5 160:1 128:1 | bank 1 stab 1 link 6 sep 45 seeds 47 light 22 try 28 expand 14
+  [1] face inc 128 rank 28 stab 128 start orbits 21044 t 184
+  [1] t 211 orbits 21044 pending 7 dd 61210 | top 112:3 96:4 | bank 1 stab 1 link 7 sep 53 seeds 55 light 24 try 35 expand 16
+  [1] closed inc 128 orbits 21044 (known at start 21044) unprocessed 4 (32 facets, B 64) t 219 (+35)
+[0] t 220 orbits 276383 pending 7 dd 63492 | top 224:1 192:5 160:1 | bank 1 stab 1 link 7 sep 55 seeds 56 light 24 try 38 expand 16
+  [1] face inc 160 rank 28 stab 64 start orbits 325866 t 226
+  [1] t 247 orbits 325866 pending 27 dd 68889 | top 152:1 144:1 136:3 128:4 120:6 112:6 96:6 | bank 1 stab 1 link 8 sep 61 seeds 68 light 26 try 42 expand 17
+  [1] t 275 orbits 325866 pending 23 dd 75877 | top 152:1 144:1 136:3 128:4 120:6 112:5 96:3 | bank 1 stab 1 link 9 sep 66 seeds 78 light 28 try 47 expand 20
+  [1] t 353 orbits 325866 pending 22 dd 100866 | top 152:1 144:1 136:3 128:4 120:6 112:4 96:3 | bank 2 stab 1 link 12 sep 87 seeds 98 light 36 try 61 expand 24
+  [1] t 498 orbits 325866 pending 21 dd 146656 | top 152:1 144:1 136:3 128:4 120:5 112:4 96:3 | bank 2 stab 1 link 18 sep 126 seeds 136 light 52 try 86 expand 32
+  [1] t 626 orbits 325866 pending 20 dd 186312 | top 152:1 144:1 136:3 128:4 120:4 112:4 96:3 | bank 3 stab 2 link 24 sep 157 seeds 171 light 71 try 102 expand 40
+  [1] t 652 orbits 325866 pending 19 dd 192675 | top 152:1 144:1 136:3 128:4 120:3 112:4 96:3 | bank 3 stab 2 link 25 sep 164 seeds 179 light 73 try 108 expand 42
+  [1] closed inc 160 orbits 325866 (known at start 325866) unprocessed 19 (76 facets, B 96) t 652 (+426)
+[0] t 656 orbits 276383 pending 6 dd 192675 | top 224:1 192:5 | bank 3 stab 2 link 25 sep 164 seeds 179 light 73 try 108 expand 46
+  [1] face inc 192 rank 28 stab 768 start orbits 58908 t 657
+  [1] t 678 orbits 58908 pending 11 dd 197541 | top 176:1 160:2 144:5 128:3 | bank 4 stab 2 link 26 sep 169 seeds 186 light 74 try 112 expand 47
+  [1] t 848 orbits 58908 pending 9 dd 253175 | top 176:1 160:2 144:4 128:2 | bank 5 stab 2 link 35 sep 214 seeds 226 light 90 try 148 expand 57
+  [1] t 923 orbits 58908 pending 8 dd 278791 | top 176:1 160:2 144:3 128:2 | bank 5 stab 2 link 39 sep 234 seeds 240 light 98 try 166 expand 60
+  [1] t 973 orbits 58908 pending 7 dd 290555 | top 176:1 160:2 144:2 128:2 | bank 6 stab 3 link 40 sep 245 seeds 256 light 101 try 175 expand 64
+  [1] closed inc 192 orbits 58908 (known at start 58908) unprocessed 6 (36 facets, B 0) t 984 (+327)
+[0] t 998 orbits 276383 pending 5 dd 293008 | top 224:1 192:4 | bank 6 stab 3 link 41 sep 248 seeds 260 light 102 try 177 expand 79
+  [1] face inc 192 rank 28 stab 128 start orbits 795268 t 1003
+  [1] t 1209 orbits 795268 pending 25 dd 357755 | top 168:1 160:4 144:7 136:1 128:5 120:3 112:2 96:2 | bank 8 stab 3 link 51 sep 302 seeds 322 light 131 try 202 expand 91
+  [1] t 1299 orbits 795268 pending 24 dd 382890 | top 168:1 160:4 144:7 136:1 128:5 120:3 112:1 96:2 | bank 8 stab 3 link 55 sep 325 seeds 349 light 141 try 215 expand 96
+  [1] t 1345 orbits 795268 pending 23 dd 397416 | top 168:1 160:4 144:7 136:1 128:5 120:3 96:2 | bank 9 stab 3 link 56 sep 338 seeds 362 light 144 try 224 expand 99
+  [1] t 1393 orbits 795268 pending 21 dd 412325 | top 168:1 160:4 144:7 136:1 128:4 120:2 96:2 | bank 10 stab 4 link 59 sep 346 seeds 374 light 152 try 232 expand 102
+  [1] t 1437 orbits 795268 pending 20 dd 425629 | top 168:1 160:4 144:7 136:1 128:3 120:2 96:2 | bank 11 stab 4 link 61 sep 357 seeds 386 light 156 try 240 expand 106
+  [1] t 1859 orbits 795268 pending 18 dd 561691 | top 168:1 160:4 144:7 128:2 120:2 96:2 | bank 16 stab 5 link 83 sep 462 seeds 489 light 211 try 312 expand 131
+  [1] closed inc 192 orbits 795268 (known at start 795268) unprocessed 17 (172 facets, B 128) t 1861 (+857)
+[0] t 1864 orbits 276383 pending 4 dd 561691 | top 224:1 192:3 | bank 16 stab 5 link 83 sep 462 seeds 490 light 211 try 312 expand 134
+  [1] face inc 192 rank 28 stab 192 start orbits 137593 t 1866
+  [1] t 1902 orbits 137593 pending 22 dd 572015 | top 176:2 160:6 152:1 144:5 136:2 128:2 120:3 96:1 | bank 16 stab 5 link 84 sep 473 seeds 501 light 213 try 321 expand 136
+  [1] t 1939 orbits 137593 pending 21 dd 583365 | top 176:2 160:6 152:1 144:5 136:2 128:2 120:2 96:1 | bank 16 stab 5 link 86 sep 482 seeds 509 light 215 try 331 expand 138
+  [1] t 1971 orbits 137593 pending 18 dd 593116 | top 176:2 160:6 152:1 144:4 136:2 128:1 120:1 96:1 | bank 17 stab 5 link 87 sep 491 seeds 515 light 216 try 344 expand 139
+  [1] t 2057 orbits 137593 pending 17 dd 617581 | top 176:2 160:6 152:1 144:3 136:2 128:1 120:1 96:1 | bank 18 stab 5 link 90 sep 513 seeds 537 light 222 try 363 expand 144
+  [1] closed inc 192 orbits 137593 (known at start 137593) unprocessed 16 (134 facets, B 64) t 2071 (+205)
+[0] t 2072 orbits 276383 pending 3 dd 622556 | top 224:1 192:2 | bank 18 stab 5 link 91 sep 517 seeds 539 light 222 try 369 expand 145
+[0] closed inc 256 orbits 276383 (known at start 276383) unprocessed 3 (44 facets, B 0) t 2072 (+2067)
+DONE idx 1 inc 256 stab 3072 ridge orbits 276383 ridges 843038852 neighbour classes 49104 MISSING 0 dd 622556 t 2071.0 | separation: 61765883 faces, 1168881 checks, 707026 links
+time: bank 17.9 stab 5.4 link 90.8 sep 517.0 seeds 538.6 light 222.0 try 369.5 expand 144.5

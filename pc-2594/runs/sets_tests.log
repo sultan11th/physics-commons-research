@@ -1,0 +1,15 @@
+# Tests of the second program (src/sets.cpp)
+# 1. complete lists, with the separation rule and without it (none)
+with rule: COMPLETE row 370: the 286 ridge orbits (15896 ridges) are all ridges. faces 11, case 1 2249, checks 1249, dd 275, memo 29, t 7
+none: COMPLETE row 370: the 286 ridge orbits (15896 ridges) are all ridges. faces 40, case 1 0, checks 0, dd 6697, memo 577, t 4
+with rule: COMPLETE row 4481: the 2191 ridge orbits (102460 ridges) are all ridges. faces 83, case 1 58993, checks 6141, dd 4609, memo 1149, t 23
+none: COMPLETE row 4481: the 2191 ridge orbits (102460 ridges) are all ridges. faces 197, case 1 0, checks 0, dd 104931, memo 4880, t 65
+with rule, earlier build: COMPLETE row 406: the 2261 ridge orbits (17537 ridges) are all ridges. faces 50, case 1 17500, checks 3314, dd 1993, memo 249, t 71
+# 2. one orbit hidden with all its images, all neighbours of its facets in H. The program must stop with an error
+hidden orbit 4860, row 406, H = 0,1,2,4,406,2237,4185,4905, 2261 -> 2260 ridge orbits: ERROR UNKNOWN FACET next to a facet of case 1
+hidden orbit 4860, row 4, H = 0,1,2,4,406,2237,4185,4905, 3467 -> 3466 ridge orbits: ERROR double description finds 37 facets, known 36
+hidden orbit 834, row 6, H = 0,1,2,6,19,277,519,1134,1511,4065, 3921 -> 3919 ridge orbits: ERROR double description finds 33 facets, known 32
+hidden orbit 834, row 277, H = 0,1,2,6,19,277,519,1134,1511,4065, 13120 -> 13119 ridge orbits: ERROR double description finds 79 facets, known 78
+hidden orbit 834, row 19, H = 0,1,2,6,19,277,519,1134,1511,4065, 19260 -> 19259 ridge orbits: ERROR double description finds 41 facets, known 40
+# 3. separation rule off, each of the 286 ridge orbits of row 370 deleted once. The program must stop with an error in every case
+errors: 286 of 286

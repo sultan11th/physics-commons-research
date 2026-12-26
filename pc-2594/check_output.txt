@@ -1,0 +1,16 @@
+[   3.8 s] 49358 rows, incidence 29 to 384, 49244 light rows (incidence at most 60), 114 heavy rows
+[   3.9 s] four by four part: 295 classes, 175 up to the party swap (known: 175)
+[   3.9 s] facets of the smaller scenarios inside the list: {(2, 2): 24, (3, 3): 684, (3, 4): 12480, (3, 5): 71340, (4, 4): 36391264}, equal to the published complete counts: True
+[ 229.1 s] light rows and rows 1 and 2 done, 4 process(es)
+CLAIM 1: PASS  49358 rows are facets (valid, rank 29) in 49358 different orbits, 71730724400 facets in total
+CLAIM 2: PASS  all 3727032 ridges of the 49244 light representatives lead to listed orbits, missing 0
+[ 230.1 s] 113 heavy facets with 860647928 ridges, reciprocity checked on 2856277 ordered pairs of orbits, failures 0
+[ 230.1 s] row 1: all 276383 stored ridge orbits tested (listed neighbour, rank 28, different orbits), 843038852 ridges, equal to the table: True
+[ 230.1 s] row 2: all 221871 stored ridge orbits tested (listed neighbour, rank 28, different orbits), 14121120 ridges, equal to the table: True
+[ 241.4 s] 452 stored heavy ridges, 19632 neighbour steps, missing 0
+[ 271.6 s] 11 heavy facets enumerated again in full here, equal to the stored table: True
+CLAIM 3: PASS  tests of the stored ridge data of the 113 heavy facets other than positivity: all stored neighbour orbits are listed, the counts are reciprocal, all 498254 stored ridge orbits of rows 1 and 2 are ridges to listed orbits, and a full enumeration of 11 of the 113 facets gives the stored table
+CLAIM 4: PASS  finite step of Lemma 3 (the rest of the lemma is proved by hand in proof.md): every sign matrix without product form (1048320 of 1048576) has a frustrated 2 x 2 block, CHSH slack there -2 < 0
+[ 275.4 s] negative controls: list without row 40000 is rejected True, altered ridge count is rejected True, tightened inequality is rejected True, wrong relabelings of stored ridges are rejected True
+CLAIM 5: PASS  (conditional) claims 1 to 4 hold and the 4 negative controls are rejected. Completeness of the list follows by proof.md from claims 1 to 4 and the enumerations of the 113 heavy facets. This run does not prove those enumerations. To repeat them use the command lines in runs/commands.txt, and for the 111 heavy facets other than rows 1 and 2 also verify.py --heavy
+[ 275.4 s] finished
