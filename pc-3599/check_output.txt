@@ -1,0 +1,21 @@
+CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
+  negative controls: m = 1 gives zero: True, derivatives removed gives zero: True
+  leading coefficient of the full polynomial equals the walk value C = [2, 2, -2, 4, 2, -16, 16], larger prefixes vanish, m = 1 gives 0
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [3s]
+CLAIM 3: PASS  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: 1638 cases  [3s]
+  m=3 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=2 N=6: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[4] J=2 N=8: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
+  m=5 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 N=9: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  negative control, one electron: rank 4 of 8
+CLAIM 4: PASS  exact ranks of the full correlators and their hole derivatives  [21s]
+  theorem family, m=3 p=[2] sizes=[[4, 0], [3, 1]] Y=20: orders up to [44, 50], rank 96/96, highest nonzero order [44, 51]
+  smaller Y, m=3 p=[2] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[4] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
+  smaller Y, m=3 p=[2, 2] sizes=[[2, 1, 0], [2, 0, 1]] Y=12: orders up to [22, 22], rank 46/46, highest nonzero order [23, 24]
+CLAIM 5: PASS  every order up to kappa_j is nonzero and independent (theorem family with 4 electrons, and 3 cases with smaller Y and 3 electrons)  [21s]
+CLAIM 6: PASS  m = 1 has filling above 1 and its correlators vanish, one nonnegative hole vector of charge e/11 at nu = 4/11, common charge 27/5 e at nu = 2/5  [21s]
+ALL CLAIMS PASS
