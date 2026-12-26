@@ -1,0 +1,59 @@
+  p/q = 1/3, file table_n5_eps0.01.json: tangency defect over all reflections 2.7e-27, closing defect 5.2e-27, winds p times: True, caustic convex: False
+     caustic: radius of curvature >= -4.4e-2, distance from 0 <= 5.7e-1 < 9.8e-1 <= inradius. Table: radius of curvature >= 7.5e-1. Control 1+eps cos(nq): defect >= 4.4e-4
+  p/q = 1/3, n=5, order 9 series, eps=0.002: tangency defect over all reflections 4.5e-17, closing defect 1.2e-16, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 3.8e-1, distance from 0 <= 5.1e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.5e-1. Control 1+eps cos(nq): defect >= 3.2e-6
+  p/q = 1/3, n=7, order 5 series, eps=0.001: tangency defect over all reflections 1.1e-12, closing defect 8.3e-13, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 3.2e-1, distance from 0 <= 5.1e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.5e-1. Control 1+eps cos(nq): defect >= 2.8e-6
+  p/q = 1/4, n=3, order 9 series, eps=0.002: tangency defect over all reflections 5.1e-19, closing defect 7.9e-19, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 6.6e-1, distance from 0 <= 7.2e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.8e-1. Control 1+eps cos(nq): defect >= 4.6e-8
+  p/q = 1/5, n=3, order 7 series, eps=0.002: tangency defect over all reflections 7.8e-17, closing defect 7.1e-17, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 7.8e-1, distance from 0 <= 8.2e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.8e-1. Control 1+eps cos(nq): defect >= 4.1e-10
+  p/q = 2/5, n=3, order 7 series, eps=0.002: tangency defect over all reflections 1.1e-14, closing defect 6.9e-14, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 2.2e-1, distance from 0 <= 3.2e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.8e-1. Control 1+eps cos(nq): defect >= 1.0e-9
+  p/q = 3/8, n=3, order 7 series, eps=0.0005: tangency defect over all reflections 1.9e-19, closing defect 1.8e-18, winds p times: True, caustic convex: True
+     caustic: radius of curvature >= 3.5e-1, distance from 0 <= 3.9e-1 < 9.9e-1 <= inradius. Table: radius of curvature >= 9.9e-1. Control 1+eps cos(nq): defect >= 3.6e-17
+  control: the circle of radius cos(pi/3) as a wrong caustic has tangency defect >= 5.1e-2
+  note: for n=5 and eps=0.01 (file) the envelope of the triangles is not convex yet. Proposition 8.2 needs small eps. At eps=0.002 it is convex
+CLAIM 1: PASS  ILLUSTRATION ONLY (60 digits, approximate tables): chords tangent to the p/q caustic stay tangent and close. Theorem 1 is not tested here
+  file, n=5: chord identities True, |X| <= 3.1e-1 < 9.8e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 1/3 n=5: chord identities True, |X| <= 6.1e-2 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 1/3 n=7: chord identities True, |X| <= 5.7e-2 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 1/4 n=3: chord identities True, |X| <= 2.5e-2 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 1/5 n=3: chord identities True, |X| <= 2.5e-2 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 2/5 n=3: chord identities True, |X| <= 2.5e-2 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  series 3/8 n=3: chord identities True, |X| <= 6.1e-3 < 9.9e-1, the first plus third derivative of h has only the 2n simple zeros pi k/n: True, mode n present (not an ellipse): True
+  control: 1 + 0.01 cos 4q passes the chord identities: False
+CLAIM 2: PASS  1/2 caustic: double normals of length 2, envelope inside the table with n cusps, table not an ellipse. Exact rational arithmetic for these coefficient lists
+  1/3: identity error 6e-59, envelope formula error 2.0e-34, rho(pi-q)rho(q)-1: 0e-59, control without weight >= 7.7e-2
+  1/4: identity error 4.5e-58, envelope formula error 2.3e-33, rho(pi-q)rho(q)-1: 2e-60, control without weight >= 3.0e-2
+  2/5: identity error 7.1e-58, envelope formula error 4.7e-33, rho(pi-q)rho(q)-1: 0e-59, control without weight >= 4.9e-2
+CLAIM 3: PASS  D Lambda_h of the constructed direction equals the weighted sum along gamma, weight has odd logarithm (60 digit test at tables that are not solutions)
+  p/q=1/3 n=5: Lambda constant through order 10: True, formula (3.1): True, first correction: order 3, mode 15, coefficient -5.0000
+  p/q=1/3 n=7: Lambda constant through order 6: True, formula (3.1): True, first correction: order 3, mode 21, coefficient -31.0000
+  p/q=1/4 n=3: Lambda constant through order 10: True, formula (3.1): True, first correction: order 3, mode 9, coefficient 1.5000
+  p/q=1/4 n=5: Lambda constant through order 6: True, formula (3.1): True, first correction: order 3, mode 15, coefficient -3.2500
+  p/q=1/5 n=3: Lambda constant through order 8: True, formula (3.1): True, first correction: order 5, mode 15, coefficient -151.2786
+  p/q=2/5 n=3: Lambda constant through order 8: True, formula (3.1): True, first correction: order 5, mode 15, coefficient -240.7214
+  p/q=1/5 n=9: Lambda constant through order 4: True, formula (3.1): True, first correction: none up to order 3
+  p/q=1/6 n=5: Lambda constant through order 4: True, formula (3.1): True, first correction: none up to order 3
+  p/q=3/7 n=5: Lambda constant through order 4: True, formula (3.1): True, first correction: none up to order 3
+  p/q=3/8 n=3: Lambda constant through order 8: True, formula (3.1): True, first correction: order 7, mode 21, coefficient -109058.8973
+  controls for 1/3: cos5q alone fails by order 4: True . cos5q+cos7q fails at order 2: True . cos5t-cos t passes the second order test: True
+CLAIM 4: PASS  second order formula and formal solutions, exact arithmetic in cyclotomic fields
+  p/q=1/3 n=5: ord 6, omega = pi + 2 pi p/q -34.641016 eps^2 -69.2820 eps^4 ...: True
+  p/q=1/3 n=7: ord 6, omega = pi + 2 pi p/q +48.497423 eps^2 +22793.7886 eps^4 ...: True
+  p/q=1/4 n=3: ord 4, omega = pi + 2 pi p/q -48.000000 eps^2 +4416.0000 eps^4 ...: True
+  p/q=1/4 n=5: ord 4, omega = pi + 2 pi p/q +80.000000 eps^2 -22720.0000 eps^4 ...: True
+  p/q=1/5 n=3: ord 10, omega = pi + 2 pi p/q -5.388336 eps^2 +160.5366 eps^4 ...: True
+  p/q=2/5 n=3: ord 10, omega = pi + 2 pi p/q +59.757559 eps^2 -12202.8910 eps^4 ...: True
+  p/q=1/5 n=9: ord 10, omega = pi + 2 pi p/q -2346.709802 eps^2 +48948432.5030 eps^4 ...: True
+  p/q=1/6 n=5: ord 3, omega = pi + 2 pi p/q -935.307436 eps^2 +4911767.0006 eps^4 ...: True
+  p/q=3/7 n=5: ord 14, omega = pi + 2 pi p/q +1070.562009 eps^2 -8718058.5702 eps^4 ...: True
+  p/q=3/8 n=3: ord 8, omega = pi + 2 pi p/q +337.705627 eps^2 -603232.8412 eps^4 ...: True
+  control: twist changed by 1 leaves a residual: True
+CLAIM 5: PASS  gamma is formally conjugate to the rotation by pi + 2 pi p/q + a_2 eps^2 + ..., a_2 = n cot(n mu)(n cot(n mu) - cot(mu))^2, exact arithmetic
+  E1+ eps^-8 s^-14 (level 12), E2+ eps^-14 s^-22 (level 16), E3+ eps^-21 s^-34 (level 26) e^3, zeta eps^-7 s^-13 (level 22), B eps^-10 s^-14 (level 14), base level 14
+  control: exponent 21 is accepted: False
+CLAIM 6: PASS  bookkeeping of the Newton step: exponents 22 and 14, final level 26, width kept 0.74. Arithmetic of the estimates only
+Theorem 1 (existence) rests on the written proof in proof.md. No line above verifies it.
+time 27.6 s
