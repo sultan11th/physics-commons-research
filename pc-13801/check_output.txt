@@ -1,0 +1,54 @@
+CLAIM 1: PASS  the added term E turns 496 into 504 and gives the BER coefficients through six loops
+    [ok] published large-Nc shock-wave equations give [4, 8, 56, 496, 4824, 49552]
+    [ok] with E in both neighbour equations [4, 8, 56, 504, 4920, 50552]
+    [ok] negative control, term in Gamma only: [4, 8, 56, 488, 4744] is not BER
+    [ok] negative control, term in Gamma2 only: [4, 8, 56, 512, 5000] is not BER
+    [ok] negative control, term virtual part only: [4, 8, 52, 456, 4348] is not BER
+    [ok] negative control, term weight 2 in Gamma only: [4, 8, 56, 504, 5032] is not BER
+    time 0.6 s
+CLAIM 2: PASS  the lemmas of the all-order proof hold
+    [ok] Gaussian lemma for d_s Gamma2 on the exact iterates, orders 0 to 6
+    [ok] differential equation for d_s Gamma on the exact iterates, orders 1 to 6
+    [ok] elimination at large Nc gives gamma(w-gamma)=4-8/(w kappa), polynomial identity
+    [ok] elimination at large Nc and Nf gives w kappa Z y = B y, polynomial identity
+    [ok] similarity transformation to the BER matrices, polynomial identity
+    [ok] C = S(M8-1)S^-1 and c = C(2,2) for every n
+    [ok] kappa = S Y^-1 S^-1 solves the Riccati equation, 9 orders, every n
+    time 0.6 s
+CLAIM 3: PASS  with quarks the added term gives the BER 2x2 anomalous dimension matrix, five loops, every Nf/Nc
+    [ok] published equations equal exp(gamma s) with the shock-wave octet, five loops
+    [ok] four-loop gamma_GG published = (1984-549n+20n^2)/4
+    [ok] completed equations equal exp(gamma s) with the BER matrix, five loops, both components
+    [ok] four-loop gamma_GG completed = (2016-557n+20n^2)/4
+    [ok] constant initial values (Theorem 3), five loops: BER matrix plus a source without s, five choices
+    [ok] the same for the published equations with the shock-wave octet
+    [ok] negative controls: the two crossed combinations fail for every choice
+    [ok] negative control: published equations do not match BER
+    [ok] published equations do match BER through three loops
+    time 3.0 s
+    amplitude: H = 1 1/2 1/8  odd/H = -2 1 1/12  f2 = 1  Nf: -1/4 -3/16  predictions BER -1/4 -3/16  shock -1/4 -5/24
+CLAIM 4: PASS  under assumptions (A1), (A2) of proof.md the two-loop gg->gg amplitude gives f2 = 1, in agreement with the BER octet input (this program tests the arithmetic, not A1, A2)
+    [ok] leading power is helicity independent, H = 1+L^2/2+L^4/8
+    [ok] odd part over H = -2+L^2+L^4/12
+    [ok] second octet coefficient f2 = 1 (BER)
+    [ok] negative control: the coefficient 2 of the shock-wave formula is a different number
+    [ok] Nf part, one loop: -1/4 in the amplitude and in both approaches
+    [ok] Nf part, two loops: -3/16 in the amplitude and in BER
+    [ok] negative control: the shock-wave formula read as an octet amplitude would give -5/24
+    time 3.0 s
+CLAIM 5: PASS  the two octet equations differ by a real-minus-virtual term, and E has the same form
+    [ok] BER octet function is cosh y, shock wave I1(2y)/y (Catalan numbers)
+    [ok] f_BER' - f*f = int_0^y du[f(u)f(y-u)-f(y)] through y^21
+    [ok] its first term is -y^3/6, which lowers f2 from 2 to 1
+    [ok] area of the region of E is (s21-s10)^2/2 and does not depend on eta'
+    [ok] E vanishes on an amplitude that does not depend on the dipole size
+    [ok] effect in formula (1.1) at four loops: -8 (f2_BER - f2_shock) = 504-496
+    time 3.0 s
+CLAIM 6: PASS  intercepts of the two treatments
+    [ok] BER branch point sqrt((17+sqrt(97))/2) in (3.66393, 3.66394)
+    [ok] shock-wave branch point in (3.66074, 3.66075), on the perturbative branch phi<1
+    [ok] no larger real root of the BER condition (proof by monotonicity)
+    [ok] no larger real root of the shock-wave condition (proof by monotonicity)
+    [ok] negative control: the BER bracket is not a root of the shock-wave condition
+    time 3.0 s
+ALL CLAIMS PASS

@@ -1,0 +1,13 @@
+# n=0.4, G2(s,e) on grids with N steps on [0,3], minus the series solution. E: compared with BER. noE: compared with the shock-wave form.
+E (12, 24, 48) (1.0, 3.0) raw 5.728e+01 1.230e+01 2.967e+00 extrap 2.744e-02 series trunc 0.0e+00
+E (12, 24, 48) (0.5, 2.5) raw 1.258e+01 2.740e+00 6.633e-01 extrap 5.109e-03 series trunc 0.0e+00
+E (24, 48, 96) (1.0, 3.0) raw 1.230e+01 2.967e+00 7.354e-01 extrap 3.651e-04 series trunc 0.0e+00
+E (24, 48, 96) (0.5, 2.5) raw 2.740e+00 6.633e-01 1.645e-01 extrap 6.870e-05 series trunc 0.0e+00
+E (36, 72, 144) (1.0, 3.0) raw 5.323e+00 1.310e+00 3.263e-01 extrap 3.116e-05 series trunc 0.0e+00
+E (36, 72, 144) (0.5, 2.5) raw 1.189e+00 2.931e-01 7.301e-02 extrap 5.873e-06 series trunc 0.0e+00
+noE (12, 24, 48) (1.0, 3.0) raw 5.676e+01 1.219e+01 2.941e+00 extrap 2.709e-02 series trunc 0.0e+00
+noE (12, 24, 48) (0.5, 2.5) raw 1.244e+01 2.711e+00 6.563e-01 extrap 5.038e-03 series trunc 0.0e+00
+noE (24, 48, 96) (1.0, 3.0) raw 1.219e+01 2.941e+00 7.290e-01 extrap 3.606e-04 series trunc 0.0e+00
+noE (24, 48, 96) (0.5, 2.5) raw 2.711e+00 6.563e-01 1.628e-01 extrap 6.775e-05 series trunc 0.0e+00
+noE (36, 72, 144) (1.0, 3.0) raw 5.277e+00 1.299e+00 3.235e-01 extrap 3.078e-05 series trunc 0.0e+00
+noE (36, 72, 144) (0.5, 2.5) raw 1.176e+00 2.900e-01 7.224e-02 extrap 5.793e-06 series trunc 0.0e+00

@@ -1,0 +1,13 @@
+n=0.4 E=no  s=1.0 e=3.0 grid [208.238474  63.879886]  BER [209.085803  64.118543]  shock [208.238113  63.879776]  relative distance to BER 4.1e-03, to shock 1.7e-06 ok
+n=0.4 E=no  s=0.5 e=2.5 grid [53.977516 16.389044]  BER [54.25204  16.465672]  shock [53.977448 16.389024]  relative distance to BER 5.1e-03, to shock 1.3e-06 ok
+n=0.4 E=yes s=1.0 e=3.0 grid [209.086168  64.118655]  BER [209.085803  64.118543]  shock [208.238113  63.879776]  relative distance to BER 1.7e-06, to shock 4.1e-03 ok
+n=0.4 E=yes s=0.5 e=2.5 grid [54.252109 16.465693]  BER [54.25204  16.465672]  shock [53.977448 16.389024]  relative distance to BER 1.3e-06, to shock 5.1e-03 ok
+n=1.0 E=no  s=1.0 e=3.0 grid [173.165708  56.406059]  BER [173.781566  56.600118]  shock [173.165489  56.405987]  relative distance to BER 3.5e-03, to shock 1.3e-06 ok
+n=1.0 E=no  s=0.5 e=2.5 grid [45.999092 14.767143]  BER [46.202274 14.831244]  shock [45.999049 14.76713 ]  relative distance to BER 4.4e-03, to shock 9.4e-07 ok
+n=1.0 E=yes s=1.0 e=3.0 grid [173.781788  56.600191]  BER [173.781566  56.600118]  shock [173.165489  56.405987]  relative distance to BER 1.3e-06, to shock 3.6e-03 ok
+n=1.0 E=yes s=0.5 e=2.5 grid [46.202317 14.831258]  BER [46.202274 14.831244]  shock [45.999049 14.76713 ]  relative distance to BER 9.5e-07, to shock 4.4e-03 ok
+n=2.0 E=no  s=1.0 e=3.0 grid [121.105374  44.819791]  BER [121.372845  44.943727]  shock [121.105301  44.819763]  relative distance to BER 2.8e-03, to shock 6.2e-07 ok
+n=2.0 E=no  s=0.5 e=2.5 grid [33.897445 12.211166]  BER [33.990628 12.255247]  shock [33.897431 12.21116 ]  relative distance to BER 3.6e-03, to shock 4.7e-07 ok
+n=2.0 E=yes s=1.0 e=3.0 grid [121.372918  44.943755]  BER [121.372845  44.943727]  shock [121.105301  44.819763]  relative distance to BER 6.3e-07, to shock 2.8e-03 ok
+n=2.0 E=yes s=0.5 e=2.5 grid [33.990643 12.255253]  BER [33.990628 12.255247]  shock [33.897431 12.21116 ]  relative distance to BER 4.7e-07, to shock 3.6e-03 ok
+GRID CHECK PASS
