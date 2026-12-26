@@ -1,0 +1,22 @@
+CLAIM 1: PASS  exact primal and dual solutions at the pair, eta* = 0.681271432149559... and R* = 0.467843729840224... (truncated), R* < 0.46784372985, 52e^4+43e^3-41e^2-7e-1 = 0  [0 s]
+CLAIM 2: PASS  R < R* on the punctured box |alpha|,|beta|,|z1|,|z2| <= 0.06 around the pair (quadratic margin 0.0040 >= 0.003)  [0 s]
+CLAIM 3: PASS  complete subdivision tree of the reduced domain: 8694 leaves, 888 boxes outside the domain, 232 boxes inside the neighbourhood  [0 s]
+CLAIM 4: PASS  R < R* on all 8694 leaves (20675 vertices, all margins > 1e-7, which is the stopping rule and not the true margin, solves per round [(20675, 61614, 8694), (12774, 21591, 3282), (3293, 2566, 332)])  [123 s]
+   test: sin, cos against mpmath: ok
+   test: Lemma 7: 4000 points on cuts of the tree, 2499 with a = c, are covered: ok
+   test: Lemma 8: first order residual 9e-15 -> 1e-29 by a correction of size 6e-15: ok
+   test: symmetries of R: ok
+   test: chart symmetries: ok
+   test: local coordinates match the chart: ok
+   test: leaf bounds dominate the dual value inside the leaf: ok
+   test: R <= R* for 300 random pairs: ok
+   test: local family bound between dual value and R*: ok
+CLAIM 5: PASS  consistency tests of the lemmas and bounds on random data  [131 s]
+   negative control: neighbourhood of radius 0.12 is not certified: ok
+   negative control: truncated tree is rejected: ok
+   negative control: leaves fail for the threshold 0.99 R*: ok
+   negative control: boxes at the optimum fail as leaves: ok
+   negative control: perturbed optimum fails claim 1: ok
+   negative control: a wrong parent measurement gives a worse bound: ok
+CLAIM 6: PASS  negative controls  [137 s]
+ALL CLAIMS PASS
