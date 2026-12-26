@@ -1,0 +1,30 @@
+    n_max=3,4: lambda=0.75 V=1.154700538 K<=6.0
+    n_max=5,6: lambda=0.65079365 V=1.085159018 K<=619.0
+    n_max=7,8: lambda=0.59385452 V=1.050512041 K<=2.506e+6
+    n_max=9,10: lambda=0.55557286 V=1.02900094 K<=3.359e+10
+    n_max=11,12: lambda=0.52745489 V=1.014016736 K<=9.324e+14
+    n_max=13,14: lambda=0.50560133 V=1.002812487 K<=4.48e+19
+CLAIM 1: PASS  dual functional: heavy states obey Phi >= -K/x, so b2^2 <= 2/(3-2 lambda_N) + O(1/M'^2)   [1s]
+    lambda_N against its bound: N=1: 0.75 <= 1.64001, N=5: 0.527455 <= 1.16423, N=10: 0.449933 <= 1.00266, N=25: 0.369375 <= 0.83754
+CLAIM 2: PASS  lambda_N <= (pi^{5/2}/8)/sum_{k<=N} 1/(2k+1) -> 0, so V(n_max) does not increase and tends to sqrt(2/3)   [21s]
+    n_max=2 M'^2=10000: 73 states, 3 exact equations (1 independent), b2=1.414213562373, V(n_max)=1.414213562373, ok
+    n_max=2 M'^2=4: 73 states, 3 exact equations (1 independent), b2=1.414213562373, V(n_max)=1.414213562373, ok
+    n_max=3 M'^2=10000: 118 states, 8 exact equations (3 independent), b2=1.154700538379, V(n_max)=1.154700538379, ok
+    n_max=3 M'^2=4: 118 states, 8 exact equations (3 independent), b2=1.154700538379, V(n_max)=1.154700538379, ok
+    n_max=4 M'^2=10000: 170 states, 15 exact equations (6 independent), b2=1.154700538379, V(n_max)=1.154700538379, ok
+    n_max=4 M'^2=4: 170 states, 15 exact equations (6 independent), b2=1.154700538379, V(n_max)=1.154700538379, ok
+    n_max=5 M'^2=10000: 227 states, 24 exact equations (10 independent), b2=1.08515901759, V(n_max)=1.08515901759, ok
+    n_max=5 M'^2=4: 227 states, 24 exact equations (10 independent), b2=1.08515901759, V(n_max)=1.08515901759, ok
+    n_max=6 M'^2=10000: 291 states, 35 exact equations (15 independent), b2=1.08515901759, V(n_max)=1.08515901759, ok
+    n_max=6 M'^2=4: 291 states, 35 exact equations (15 independent), b2=1.08515901759, V(n_max)=1.08515901759, ok
+    n_max=7 M'^2=10000: 360 states, 48 exact equations (21 independent), b2=1.0505120408, V(n_max)=1.0505120408, ok
+    n_max=7 M'^2=4: 360 states, 48 exact equations (21 independent), b2=1.0505120408, V(n_max)=1.0505120408, ok
+    n_max=8 M'^2=10000: 436 states, 63 exact equations (28 independent), b2=1.0505120408, V(n_max)=1.0505120408, ok
+    n_max=8 M'^2=4: 436 states, 63 exact equations (28 independent), b2=1.0505120408, V(n_max)=1.0505120408, ok
+CLAIM 3: PASS  exact rational spectra with an exact gap reach V(n_max) (n_max=2..8), control rejected   [24s]
+CLAIM 4: PASS  b1 = b2 = V(n_max) at the exact spectra, |b1-b2| <= 2 sqrt((eta+sqrt2/M'^2)/V) (worst ratio 0.549), F->-F reflects   [24s]
+    partial waves nonnegative (levels 1..40), end split exact, first part >= 0: True  control rejected: True
+    Lambda lemma ratio 0.3332 <= 1, largest eps n^(1/4)|V_J|/Q_J sampled 0.04499
+    fixed-u and fixed-t dispersion residuals 2.08e-13 3.23e-21 | M'^2=1+1/eps, sqrt(2/g10): 6: 0.8506515, 11: 0.8261025, 201: 0.8165243, 5001: 0.8164966
+CLAIM 5: PASS  crossing-symmetric amplitude with a pure spin-one rho and exact gap: identities and estimates of the proof   [30s]
+ALL CLAIMS PASS
