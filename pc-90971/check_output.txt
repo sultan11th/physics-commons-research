@@ -1,0 +1,7 @@
+CLAIM 1: PASS  exact splitting, second eigenvalue of K <= 0.2324 for x >= 3, strip bounds ||R|| <= 1.3352, ||Ru||^2 <= 0.4683, u'Ru <= 0.3715  [0 s]
+CLAIM 2: PASS  F'' < 0 for 0 < x <= 1: 25 closed cells in t = x^2, l l_t + t(l l_tt - l_t^2) <= -0.0697  [0 s]
+CLAIM 3: PASS  F'' < 0 for 1 <= x <= 300: 28 + 267 closed cells in log x, F'' <= -0.00201  [47 s]
+CLAIM 4: PASS  F'' < 0 for x >= 300: h h'' <= 0.7246 < 0.9366 <= h'^2 at every such x (1 + h >= 7.1672)  [47 s]
+CLAIM 5: PASS  location of the maximizer of h(x)/x^s: s=1/2: 3.6 < x_s < 3.7, s=1: 1.2 < x_s < 1.21, s=3/2: 0.62 < x_s < 0.64  [47 s]
+controls: true cell accepted True, wrong trial vector rejected True, family with positive curvature rejected True, tail test from x = 30 rejected True
+CLAIM 6: PASS  F'' < 0 on the whole line: cells share endpoints from 0 to 300, tail from 300, controls behave  [47 s]
