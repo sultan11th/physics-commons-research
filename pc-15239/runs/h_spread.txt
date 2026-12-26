@@ -1,0 +1,12 @@
+gauss 50 3976 spread mean 6.61 rms 6.83 q99 10.92 max 13.22 mean at r=1: 1.97 sd 2.19
+gauss 100 1988 spread mean 6.82 rms 7.09 q99 11.93 max 15.59 mean at r=1: 2.04 sd 2.51
+gauss 200 980 spread mean 7.05 rms 7.33 q99 12.31 max 13.84 mean at r=1: 2.16 sd 2.73
+gauss 400 392 spread mean 7.13 rms 7.46 q99 12.77 max 14.19 mean at r=1: 2.22 sd 2.90
+gauss 800 112 spread mean 7.52 rms 7.79 q99 12.01 max 14.86 mean at r=1: 2.33 sd 3.17
+gauss 1600 28 spread mean 7.53 rms 7.85 q99 12.80 max 13.18 mean at r=1: 2.03 sd 3.97
+skew 50 3976 spread mean 6.71 rms 6.90 q99 10.76 max 14.01 mean at r=1: 1.99 sd 2.36
+skew 100 1988 spread mean 6.79 rms 7.02 q99 11.53 max 14.10 mean at r=1: 1.94 sd 2.71
+skew 200 980 spread mean 6.88 rms 7.14 q99 11.98 max 13.87 mean at r=1: 1.90 sd 2.91
+skew 400 392 spread mean 7.07 rms 7.35 q99 12.07 max 15.03 mean at r=1: 2.11 sd 3.07
+skew 800 112 spread mean 7.49 rms 7.86 q99 13.78 max 15.72 mean at r=1: 2.06 sd 3.77
+skew 1600 28 spread mean 6.85 rms 7.12 q99 10.73 max 10.86 mean at r=1: 1.66 sd 3.50

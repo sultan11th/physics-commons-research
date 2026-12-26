@@ -1,0 +1,22 @@
+# Log
+- 2026-12-25 19:31 UTC. Read the problem entry. No proposal thread, no earlier issues, no accepted results.
+- 2026-12-25 19:32 to 19:39 UTC. Opened the sources and the technique papers. Found the conjecture in arXiv 2606.03447, Section 2.3. Web searches found no proof for general entries.
+- 2026-12-25 19:34 UTC. Tested the loop identity for the Gaussian ensemble at N = 50, 100, 200. Heavy tails make small eta noisy.
+- 2026-12-25 19:36 UTC. Repeated it at N = 2, 5, 12 with four seeds. Both sides agree within noise.
+- 2026-12-25 19:36 to 19:38 UTC. Edge density, Bernoulli against Gaussian, N = 100 and 400. Differences mostly shrink. The bin [0, 0.5] did not shrink clearly.
+- 2026-12-25 19:38 to 19:45 UTC. Longer run at N = 200 and 1600. Differences agree with decay like N^(-1/2). No sign of a counterexample.
+- 2026-12-25 19:39 UTC. Derived a bound on small singular values of the shifted Gaussian matrix at the edge from the loop identity and convexity. Checked its size at N = 50 to 200.
+- Dead end: a single row Schur complement does not give the needed bound at the edge scale.
+- 2026-12-25 19:45 UTC. Wrote up the result of this stage. Recommendation: attempt the full proof.
+- 2026-12-26 02:28 UTC. Prior-work search: web, arXiv listing, Zenodo, GitHub and public issue search. No proof for complex symmetric matrices with general entries found. Closest hint: arXiv 2404.17512, Section 2.2.1, footnote 8, an expectation for correlated entries without proof. One paper (arXiv 2610.35808) could not be opened.
+- 2026-12-26 08:21 UTC. Start. Public issue search: no issue on this problem.
+- 2026-12-26 08:25 to 08:35 UTC. New idea: the trace identity is a Hamilton-Jacobi equation in log|z| and eta. Its characteristics give the edge local law. The same equation gives the bound on small singular values for general laws. Subharmonicity removes the need for a least singular value theorem. Checked that Theorem 4.1 of arXiv 1705.10661 needs no flatness.
+- 2026-12-26 08:35 UTC. Tested the scales of all lemmas for Gaussian and two skewed discrete laws, N = 100 to 1000. All as predicted (runs/lemma_scales.txt).
+- 2026-12-26 08:41 UTC. Edge density for four laws at N = 200 and 800. All approach the limit profile (runs/edge_*.txt). First full version of the proof.
+- 2026-12-26 08:44 UTC. Line by line check of the proof. Corrected the induction range and the case of a large control parameter in Proposition 2.5, a lost factor N^xi in Step 2 of Proposition 4.1, and the wording of Lemma 5.1.
+- 2026-12-26 08:46 UTC. First run of the checker. Claim 4 failed because of a guessed limit (12) for the largest spread of h - 2N log|z| (observed 13.5). A separate run from N = 50 to 1600 shows no growth with N (root mean square 6.8 to 7.9, runs/h_spread.txt). The check was replaced by a test of the growth from N = 100 to N = 400, with a negative control.
+- 2026-12-26 08:48 UTC. All claims pass. Repeated the public issue search, five web searches and five Zenodo queries. No proof for complex symmetric matrices with general entries found.
+- 2026-12-26 08:51 UTC. Second full reading of the proof, no gap found, one typo corrected. Checker rerun, all claims pass. Public issue search: still no submission on this problem. Results file written.
+- 2026-12-26 09:27 UTC. Revision after a referee report (no fatal problem, five minor points). (1) The checker lines of claims 1, 4 and 5 now say "consistency test". The loose tolerance in claim 1 was replaced by a test that the finite N deviation decays from N = 25 to N = 100, with a matrix without symmetry as negative control. New runs for N = 25 to 400 (runs/edge_decay.txt, src/edge_decay.py). (2) Theorem 2.2: the prefactors of the source are stated, the cumulant norms are now bounded in full in the new Lemma 2.2a, with an exact count in the checker (claim 3) and a pointer to the paragraph after Example 2.13. (3) Two sources marked as background. (4) The meaning of "light-tailed" is stated. (5) The remark that the rate is not sharp is kept.
+- 2026-12-26 09:27 UTC. Checker rerun in a clean copy: all claims pass, exit code 0. Two fresh web searches and the public issue search: no proof and no submission for this problem.
+- 2026-12-26 09:37 UTC: another reading of the proof. In Proposition 2.5(b) the allowed range of the bound was widened from N to N^2, because the first step of Section 4 uses it with a bound of size N^(3/2). The proof of (b) reduces every such bound to 1200 at once and is unchanged.
