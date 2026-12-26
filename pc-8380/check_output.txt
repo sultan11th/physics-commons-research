@@ -1,0 +1,27 @@
+  order 9 series, eps=0.001: 7 modes, odd modes only: True, radius of curvature >= 0.9759
+    spread of Lambda 8.2e-22 (6 random phases), position miss 3.3e-57, direction defect after 3 bounces 3.1e-20
+  table_n5_eps0.01.json: 40 modes, odd modes only: True, radius of curvature >= 0.7588
+    spread of Lambda 2.6e-29 (6 random phases), position miss 2.1e-58, direction defect after 3 bounces 7.2e-27
+  controls: 1+0.001 cos5q has direction defect >= 4.6e-7. Changing one coefficient of the file by 1e-20 gives spread >= 1.0e-19
+CLAIM 1: PASS  ILLUSTRATION ONLY: two approximate tables of exact constant width close after three bounces up to 1e-19 and 1e-26. Theorem 1 is not tested here
+  identity error 3.9e-56, envelope formula error 8.8e-34, rho(pi-q)rho(q)-1: 2e-59, control without weight >= 3.3e-2
+CLAIM 2: PASS  D Lambda_h of the constructed direction equals the weighted sum along gamma, weight has odd logarithm
+  m=-5: Lambda constant through order 10, h_3 = {15: '-5'}
+  m=7: Lambda constant through order 6, h_3 = {21: '-31'}
+  m=-11: Lambda constant through order 4, h_3 = {33: '-184'}
+  m=13: Lambda constant through order 4, h_3 = {39: '-392'}
+  controls: cos5q alone fails by order 4: True . cos5q+cos7q fails at order 2: True
+CLAIM 3: PASS  formal solution, exact arithmetic, orders 10, 6, 4, 4 for m = -5, 7, -11, 13
+  m=-5: omega = 5pi/3 + sqrt3*(-20 eps^2 + -40 eps^4 + -185320 eps^6 + -27498760 eps^8 + -37854925228/5 eps^10)
+  m=7: omega = 5pi/3 + sqrt3*(28 eps^2 + 13160 eps^4 + 8927576 eps^6)
+  m=-11: omega = 5pi/3 + sqrt3*(-176 eps^2 + -216832 eps^4)
+  m=13: omega = 5pi/3 + sqrt3*(208 eps^2 + 1035008 eps^4)
+  control: wrong twist 29 sqrt3 for m=7 leaves a residual: True
+CLAIM 4: PASS  gamma conjugate to the rotation by 5pi/3 + (sqrt3 m (m-1)^2/9) eps^2 + ..., exact arithmetic
+  f=e^{iz} violates the lemma: True . n=cos5t-cos t passes the second order condition: True . coefficient -sqrt3 (k-1)(l+1): True
+CLAIM 5: PASS  second order obstruction is |v'| = const, so it does not force a disk
+  E1+ eps^-8 s^-14 (level 12), E2+ eps^-14 s^-22 (level 16), E3+ eps^-21 s^-34 (level 26) e^3, zeta eps^-7 s^-13 (level 22), B eps^-10 s^-14 (level 14), base level 14
+  control: exponent 21 is accepted: False
+CLAIM 6: PASS  bookkeeping of the Newton step: exponents 22 and 14, final level 26, width kept 0.74. Arithmetic of the estimates only
+Theorem 1 (existence) rests on the written proof in proof.md. No line above verifies it.
+time 20.4 s

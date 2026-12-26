@@ -1,0 +1,18 @@
+Coefficients of the fitted table, n = 5, eps = 0.01, for two choices of modes and weight.
+Commands, from this folder's parent: hp_table.py OUT_DIR 5 0.01 26 0.05 1e-12 5 FILE 5 and hp_table.py OUT_DIR 5 0.01 40 0.03 1e-12 5 FILE 5
+mode    5  26 modes, weight 0.05: +1.000e-02  40 modes, weight 0.03: +1.000e-02
+mode   15  26 modes, weight 0.05: -5.076e-06  40 modes, weight 0.03: -5.076e-06
+mode   25  26 modes, weight 0.05: +8.425e-09  40 modes, weight 0.03: +6.540e-09
+mode   35  26 modes, weight 0.05: -4.923e-09  40 modes, weight 0.03: -6.210e-09
+mode   45  26 modes, weight 0.05: +3.602e-10  40 modes, weight 0.03: +4.536e-10
+mode   55  26 modes, weight 0.05: -2.387e-12  40 modes, weight 0.03: +9.161e-12
+mode   65  26 modes, weight 0.05: +8.586e-12  40 modes, weight 0.03: +2.164e-11
+mode   75  26 modes, weight 0.05: -3.204e-12  40 modes, weight 0.03: -8.075e-12
+mode   85  26 modes, weight 0.05: +3.194e-13  40 modes, weight 0.03: +6.141e-13
+mode   95  26 modes, weight 0.05: -2.688e-14  40 modes, weight 0.03: -2.543e-13
+mode  105  26 modes, weight 0.05: +8.371e-17  40 modes, weight 0.03: +2.030e-14
+mode  115  26 modes, weight 0.05: +6.413e-15  40 modes, weight 0.03: +1.466e-13
+mode  125  26 modes, weight 0.05: +4.095e-15  40 modes, weight 0.03: +1.010e-13
+mode  135  26 modes, weight 0.05: +4.851e-15  40 modes, weight 0.03: +1.143e-13
+mode  145  26 modes, weight 0.05: -3.191e-15  40 modes, weight 0.03: -7.798e-14
+mode  155  26 modes, weight 0.05: +6.410e-16  40 modes, weight 0.03: +1.251e-14

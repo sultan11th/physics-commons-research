@@ -1,0 +1,8 @@
+step 0 grid 1.60e-04 off-grid 3.12e-04
+step 1 grid 2.29e-08 off-grid 3.52e-08
+step 2 grid 2.17e-14 off-grid 3.70e-14
+step 3 grid 3.95e-23 off-grid 6.73e-23
+step 4 grid 2.84e-24 off-grid 3.80e-24
+step 5 grid 2.84e-24 off-grid 3.80e-24
+step 6 grid 2.84e-24 off-grid 3.80e-24
+last [(7, '1.0e-02'), (91, '8.1e-10'), (175, '-4.6e-11'), (259, '-4.7e-15'), (343, '-3.8e-17'), (427, '-1.2e-17'), (511, '-6.9e-21')]
