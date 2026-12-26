@@ -25,3 +25,11 @@ Opened again or newly in the final session:
 - https://arxiv.org/abs/1708.00763: end of section IV, remark on dependent hole operators for nonabelian hierarchy states.
 - https://arxiv.org/abs/2602.23600 (Second-quantized approach to the study of Halperin state). Abstract and headings only. It treats unsymmetrized two-component states. Not used.
 - https://arxiv.org/abs/2510.23720 and https://arxiv.org/abs/2405.03780. Abstracts only, seen in the search. Not related to the claim. Not used.
+
+Used for the small-charge results (second revision):
+
+- https://arxiv.org/abs/1601.01697, section V.1.2: the sentence on the minimal charge $e/q$ and the belief that follows it, read again and quoted in proof.md, section 10.
+- https://arxiv.org/abs/0712.3848, eqs. (14)-(16): homogeneity condition up to terms of order one, used for the allowed sizes in Theorems 2 and 3.
+- Lists of public papers and issues that cite arXiv:1601.01697, checked by title only. The list of papers citing arXiv:0712.3848 could not be loaded. No further paper was opened.
+
+Third revision: no new source was opened. The public issue search shows only our own earlier post #8690.

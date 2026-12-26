@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checker for the equal-charge quasihole theorem (chiral hierarchy, m odd >= 3, p_j even >= 2).
+"""Checker for the equal-charge quasihole theorems (chiral hierarchy, m odd >= 3, p_j even >= 2).
 Exact integer and modular arithmetic only. Run: python3 -I verify.py"""
 import sys, itertools, random, time
 from fractions import Fraction as Fr
@@ -111,39 +111,49 @@ def nested(m, p, Etop):
     return pts, prod, dets
 
 # ---------- exact evaluation of the correlators modulo P (independent of the walk) ----------
-def psi_series(K, N, l, Z, order, deriv=True):
-    """Z: array (samples, electrons). Returns array (samples, order+1): Taylor coefficients in eta at 0
-    of the antisymmetrized one-hole function. Sum over all assignments of electrons to groups."""
-    n = len(K); ns, ne = Z.shape; out = np.zeros((ns, order + 1), dtype=np.int64)
-    lab0 = [a for a in range(n) for _ in range(N[a])]
-    for lab in sorted(set(itertools.permutations(lab0))) if ne <= 6 else distinct(lab0):
-        inv = sum(1 for i in range(ne) for j in range(i + 1, ne) if lab[i] > lab[j])
-        dv = [i for i in range(ne) if lab[i] > 0 and deriv]
-        shape = [lab[i] + 1 for i in dv]
-        T = np.zeros([ns, order + 1] + shape, dtype=np.int64); T[(slice(None), 0) + (0,) * len(dv)] = 1
-        ax = {i: 2 + t for t, i in enumerate(dv)}
-        def times(T, base, terms, e):
-            """multiply by (base + sum sign * nilpotent(axis))^e"""
-            for _ in range(e):
-                U = T * base.reshape([ns] + [1] * (T.ndim - 1)) % P
-                for axis, sg in terms:
-                    s1 = [slice(None)] * T.ndim; s2 = [slice(None)] * T.ndim
-                    s1[axis] = slice(1, None); s2[axis] = slice(None, -1)
-                    U[tuple(s1)] = (U[tuple(s1)] + sg * T[tuple(s2)]) % P
-                T = U
-            return T
+def comb(e,k):
+    r=1
+    for i in range(k): r=r*(e-i)
+    f=1
+    for i in range(2,k+1): f*=i
+    return r//f
+def psi_series(K, N, l, Z, order):
+    """Z: array (samples, electrons). Returns array (samples, order+1): Taylor coefficients in eta at 0 of the
+    antisymmetrized one-hole function (2), modulo P, for any integer hole vector l. Sum over all assignments of electrons
+    to groups. Derivatives are taken with nilpotent variables. Does not use the walk."""
+    ns,ne=Z.shape; out=np.zeros((ns,order+1),dtype=np.int64); lab0=[a for a in range(len(K)) for _ in range(N[a])]
+    inv=lambda b: np.array([pow(int(x),P-2,P) for x in b],dtype=np.int64)
+    D={(i,j):(Z[:,i]-Z[:,j])%P for i in range(ne) for j in range(i+1,ne)}; I0=[inv(Z[:,i]) for i in range(ne)]; ID={k:inv(v) for k,v in D.items()}
+    def powv(b,ib,e):
+        x=b if e>=0 else ib; e=abs(e); r=np.ones_like(b)
+        while e:
+            if e&1: r=r*x%P
+            x=x*x%P; e>>=1
+        return r
+    for lab in distinct(lab0):
+        iv=sum(lab[i]>lab[j] for i in range(ne) for j in range(i+1,ne)); dv=[i for i in range(ne) if lab[i]]
+        shape=[lab[i]+1 for i in dv]; T=np.zeros([ns,order+1]+shape,dtype=np.int64); T[(slice(None),0)+(0,)*len(dv)]=1
+        ax={i:2+t for t,i in enumerate(dv)}
+        def mul(T,b,ib,te,e):
+            if e==0: return T
+            U=T; tot=np.zeros_like(T); k=0
+            while U.any() and not (e>=0 and k>e):
+                w=powv(b,ib,e-k)*(comb(e,k)%P)%P
+                tot=(tot+U*w.reshape([ns]+[1]*(T.ndim-1)))%P
+                X=np.zeros_like(U)
+                for a,sg in te:
+                    s1=[slice(None)]*T.ndim; s2=[slice(None)]*T.ndim; s1[a]=slice(1,None); s2[a]=slice(None,-1)
+                    X[tuple(s1)]=(X[tuple(s1)]+sg*U[tuple(s2)])%P
+                U=X; k+=1
+            return tot
         for i in range(ne):
-            T = times(T, Z[:, i], ([(ax[i], 1)] if i in ax else []) + ([(1, -1)] if order else []), l[lab[i]])
-            for j in range(i + 1, ne):
-                d = (Z[:, i] - Z[:, j]) % P
-                te = ([(ax[i], 1)] if i in ax else []) + ([(ax[j], -1)] if j in ax else [])
-                T = times(T, d, te, K[lab[i]][lab[j]])
-        fac = 1
-        for i in dv: fac *= rising(0, lab[i])
-        V = T[(slice(None), slice(None)) + tuple(s - 1 for s in shape)]
-        out = (out + (-1) ** inv * fac * V) % P
+            T=mul(T,Z[:,i],I0[i],([(ax[i],1)] if i in ax else [])+([(1,-1)] if order else []),l[lab[i]])
+            for j in range(i+1,ne):
+                T=mul(T,D[i,j],ID[i,j],([(ax[i],1)] if i in ax else [])+([(ax[j],-1)] if j in ax else []),K[lab[i]][lab[j]])
+        fac=1
+        for i in dv: fac=fac*rising(0,lab[i])%P       # reduced, so the product with residues stays below 2^62
+        out=(out+(-1)**iv*fac*T[(slice(None),slice(None))+tuple(s-1 for s in shape)])%P
     return out
-
 def distinct(lab):
     """distinct arrangements of a multiset"""
     if not lab: yield (); return
@@ -280,7 +290,7 @@ def claim2():
     report(2, ok and z1 and z2, f"walk coefficient = +-product of {bl} nonzero nested determinants in {cnt} cases, longest word {big}")
 
 # ---------- CLAIM 3: triangularity at the base sizes ----------
-def claim3():
+def part3a():
     ok = True; cnt = 0
     for m, *p in PLIST:
         n = len(p) + 1; J = n + 1; K, M, Y, V0, N, l = family(m, p, J); d = p[0] - 1
@@ -291,14 +301,15 @@ def claim3():
             ok &= Mr >= 1 and l[js][0] * Mr >= (J - 1) * M
             ok &= all(walk(K, N[j], l[j], L)[0] < seq for j in range(js))
             cnt += 1
-    report(3, ok, f"leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: {cnt} cases")
+    print(f"  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: {cnt} cases: {ok}")
+    return ok
 
-# ---------- CLAIM 4: independence of the full correlators, exact ranks ----------
-def claim4():
+# ---------- CLAIM 3, second part: independence of the full correlators, exact ranks ----------
+def part3b():
     ok = True; txt = []
     # (m, p, J, s, highest order). These are the families of the theorem, evaluated from formula (2) without the walk.
     # The highest order exceeds the largest difference of total degrees, so rows of equal degree from all generators are compared.
-    for m, p, J, s, order in [(3, [2], 2, 0, 6), (3, [2], 2, 1, 6), (3, [4], 2, 0, 9), (5, [2], 2, 0, 6), (3, [2], 3, 0, 10), (3, [2, 2], 3, 0, 10), (3, [2, 2], 3, 1, 10)]:
+    for m, p, J, s, order in [(3, [2], 2, 0, 6), (3, [2], 2, 1, 6), (3, [4], 2, 0, 9), (5, [2], 2, 0, 6), (3, [2], 3, 0, 10), (3, [2, 2], 3, 0, 10), (3, [2, 2], 3, 1, 10), (3, [4, 2], 2, 1, 9)]:
         K, M, Y, V0, N, l = family(m, p, J); R, c = period(m, p)
         Ns = [[x + s * y for x, y in zip(N[j], R)] for j in range(J)]
         ne = sum(Ns[0]); ns = J * (order + 1) + 4
@@ -307,7 +318,7 @@ def claim4():
         r = rank_mod(rows); ok &= r == J * (order + 1) and order <= min(kappa(Ns[j], l[j]) for j in range(J))
         T = [total_degree(K, Ns[j], l[j]) for j in range(J)]; gap = max(T) - min(T); ok &= order >= gap + 1
         full = sum(1 for d in range(max(T) + 1) if all(0 <= t - d <= order for t in T)); ok &= full >= 2
-        txt.append(f"m={m} p={p} J={J} N={ne}: rank {r}/{J*(order+1)}, orders 0..{order}, largest degree gap {gap}, degrees with all generators {full}")
+        txt.append(f"m={m} p={p} J={J} s={s} sizes={Ns}: rank {r}/{J*(order+1)}, orders 0..{order}, largest degree gap {gap}, degrees with all generators {full}")
         # negative control: a repeated generator must lower the rank
         ok &= rank_mod(np.concatenate([rows, rows[:1]])) == r
     # negative control: one electron only. The generators are then derivatives of one another.
@@ -316,10 +327,10 @@ def claim4():
     A = np.concatenate([psi_series(K, [1, 0], l1, Z, 3).T, psi_series(K, [0, 1], l2, Z, 3).T])
     r1 = rank_mod(A); ok &= r1 < 8
     print("  " + "\n  ".join(txt)); print(f"  negative control, one electron: rank {r1} of 8")
-    report(4, ok, "exact ranks of the full correlators and their hole derivatives")
+    return ok
 
-# ---------- CLAIM 5: all derivative orders up to kappa ----------
-def claim5():
+# ---------- CLAIM 3, third part: all derivative orders up to kappa ----------
+def part3c():
     ok = True; txt = []
     # The first case is the family of the theorem (J = 2, s = 0). The other three use smaller Y and other sizes with equal highest powers.
     cases = [(3, [2], None, None), (3, [2], [[3, 0], [2, 1]], 11), (3, [4], [[3, 0], [2, 1]], 11), (3, [2, 2], [[2, 1, 0], [2, 0, 1]], 12)]
@@ -338,7 +349,130 @@ def claim5():
         A = np.concatenate([F[j][:kp[j] + 1] for j in range(2)]); r = rank_mod(A); ok &= r == len(A)
         txt.append(f"{'theorem family' if thm else 'smaller Y'}, m={m} p={p} sizes={sizes} Y={Y}: orders up to {kp}, rank {r}/{len(A)}, highest nonzero order {nz}")
     print("  " + "\n  ".join(txt))
-    report(5, ok, "every order up to kappa_j is nonzero and independent (theorem family with 4 electrons, and 3 cases with smaller Y and 3 electrons)")
+    return ok
+
+def claim3():
+    ok = part3a() & part3b() & part3c()
+    report(3, ok, "large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j")
+
+# ---------- CLAIM 4: n generators at charge (p-1)e/q when p_1 = ... = p_(n-2) = 2, p_(n-1) = p ----------
+def natural(K, m):
+    """hole vectors l^a = (K - (m-1) t t^T) e_a"""
+    n = len(K); return [[K[b][a] - (m - 1) for b in range(n)] for a in range(n)]
+
+def natural_rank(m, p, Ns):
+    K = kmat(m, p); n = len(K); L = natural(K, m); S = [[Ns[b] - (a == b) for b in range(n)] for a in range(n)]
+    od = [dot(L[a], S[a]) for a in range(n)]; Z = points(sum(od) + n + 6, sum(S[0]), 3)
+    A = np.concatenate([psi_series(K, S[a], L[a], Z, od[a]).T for a in range(n)])
+    return rank_mod(A), len(A)
+
+def poly_mul(f, g):
+    h = {}
+    for a, x in f.items():
+        for b, y in g.items():
+            k = tuple(i + j for i, j in zip(a, b)); h[k] = h.get(k, 0) + x * y
+    return {k: v for k, v in h.items() if v}
+
+def fischer(f, g):
+    r = 0
+    for k, v in f.items():
+        if k in g:
+            w = v * g[k]
+            for e in k: w *= rising(0, e)
+            r += w
+    return r
+
+def claim4():
+    ok = True; cnt = 0
+    for m in (3, 5, 7):
+        for n in (2, 3, 4, 5):
+            for last in (2, 4, 6, 8):
+                p = [2] * (n - 2) + [last]; K = kmat(m, p); R, c = period(m, p); L = natural(K, m)
+                ok &= R == [last - 1] * (n - 1) + [1] and all(dot(R, x) == last - 1 and min(x) >= 0 for x in L)
+                ok &= L == [[(last - 1 if b == n - 1 else 1) if a == b else 0 for b in range(n)] for a in range(n)]
+                sp = [dot(x, solve(K, x)) / 2 for x in L]; ok &= [x - sp[0] for x in sp] == [0] * (n - 1) + [(last - 2) // 2]
+                ok &= all(x.denominator == 1 for a in range(n) for x in solve(K, [u - v for u, v in zip(L[a], L[0])]))
+                cnt += 1
+    print(f"  lattice data of the vectors at charge (p-1)e/q: {cnt} matrices: {ok}")
+    for n, g in ((2, 2), (2, 4), (3, 2)):                       # Fischer identity behind the cluster lemma
+        D = {(0,) * n: 1}
+        for i in range(n):
+            for j in range(i + 1, n):
+                D = poly_mul(D, {tuple(int(t == i) for t in range(n)): 1, tuple(int(t == j) for t in range(n)): -1})
+        pw = [{(0,) * n: 1}]
+        for _ in range(g): pw.append(poly_mul(pw[-1], D))
+        dd = {}
+        for a, x in D.items():
+            for b, y in pw[g].items():
+                if all(j >= i for i, j in zip(a, b)):
+                    v = x * y
+                    for i, j in zip(a, b): v *= rising(0, j) // rising(0, j - i)
+                    k = tuple(j - i for i, j in zip(a, b)); dd[k] = dd.get(k, 0) + v
+        fo = fischer(dd, pw[g - 1]) == fischer(pw[g], pw[g]) > 0; ok &= fo
+        print(f"  V(d)V^g for {n} variables, g={g}: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: {fo}")
+    good = [(3, [2], [2, 1]), (3, [2], [4, 3]), (5, [2], [3, 2]), (3, [2, 2], [3, 2, 1]), (3, [4], [4, 1]), (3, [4], [6, 2]), (5, [4], [4, 1]), (3, [6], [6, 1]), (3, [2, 4], [4, 3, 1])]
+    for m, p, Ns in good:
+        r, t = natural_rank(m, p, Ns); ok &= r == t == dot(Ns, [1] * (len(Ns) - 1) + [p[-1] - 1]) - (p[-1] - 1) + 1     # sum over a of l^a.(N*-e_a) + 1
+        print(f"  m={m} p={p} N*={Ns}: charge {p[-1]-1}e/{period(m,p)[1]}, all nonzero orders, rank {r}/{t}")
+    for m, p, Ns in [(3, [2], [1, 2]), (3, [2, 2], [1, 1, 1])]:  # controls: sizes that are not strictly decreasing
+        r, t = natural_rank(m, p, Ns); ok &= r < t
+        print(f"  negative control, too small and not strictly decreasing N*={Ns}: rank {r} of {t}")
+    r, t = natural_rank(3, [4, 2], [6, 1, 1]); print(f"  observation only, outside the proved class: m=3 p=[4, 2] N*=[6, 1, 1], charge {period(3,[4,2])[0][0]}e/{period(3,[4,2])[1]}: rank {r}/{t}")
+    report(4, ok, "n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2")
+
+# ---------- CLAIM 5: hole vectors with a negative entry are singular ----------
+def laurent(K, N, l, rest, order, W):
+    """coefficients in t of t^W * (Taylor coefficients in eta at 0) at z_1 = t, other electrons at the rows of rest"""
+    n = len(K); D = W + max(mv(K, N)[a] + l[a] - K[a][a] - a for a in range(n) if N[a]); t = np.arange(1, D + 2, dtype=np.int64)
+    Z = np.array([[x] + list(r) for r in rest for x in t], dtype=np.int64)
+    F = psi_series(K, N, l, Z, order).reshape(len(rest), D + 1, order + 1)
+    F = F * np.array([pow(int(x), W, P) for x in t], dtype=np.int64).reshape(1, -1, 1) % P
+    V = inv_vandermonde(D); C = np.zeros((len(rest), D + 1, order + 1), dtype=np.int64)
+    for e in range(D + 1):
+        for i in range(D + 1): C[:, e] = (C[:, e] + V[e, i] * F[:, i]) % P
+    return C
+
+def pole_test(m, p, N, l):
+    """leading Laurent coefficient at z_1 = eta against the reduced correlators, and nonzero"""
+    K = kmat(m, p); n = len(K); neg = [a for a in range(n) if l[a] < 0]; W = max(a - l[a] for a in neg)
+    rest = points(2, sum(N) - 1, 11); C = laurent(K, N, l, rest, 0, W + 1); want = np.zeros(2, dtype=np.int64)
+    for a in neg:
+        if a - l[a] == W:
+            w = 1
+            for i in range(a): w *= l[a] - i
+            w *= (-1) ** (sum(N[:a]) + K[a][a] * (N[a] - 1))
+            N1 = [x - (b == a) for b, x in enumerate(N)]; l1 = [x + K[b][a] for b, x in enumerate(l)]
+            want = (want + w * psi_series(K, N1, l1, rest, 0)[:, 0]) % P
+    return bool(want.any() and not C[:, 0].any() and np.array_equal(C[:, 1, 0], want)), W
+
+def claim5():
+    ok = True; txt = []
+    # unit charge: c = q, gcd(|R|, c) = 1, and nonnegative vectors of charge e/q
+    for m, *p in PLIST:
+        R, c = period(m, p); K = kmat(m, p); n = len(K); ok &= det(K) == c and np.gcd(sum(R), c) == 1
+        ones = sum(1 for x in R if x == 1); ok &= (ones == n) == all(x == 2 for x in p)
+    for m, p, N, l in [(3, [4], [5, 2], [1, -2]), (3, [4], [6, 2], [1, -2]), (3, [4], [6, 1], [-1, 4]), (3, [4], [5, 2], [2, -5]), (5, [4], [4, 1], [1, -2]), (3, [6], [6, 1], [1, -4]),
+                       (3, [4], [5, 2], [1, -1]), (3, [2, 4], [4, 3, 1], [1, 0, -2]), (3, [2, 4], [4, 2, 1], [-1, 1, 1]), (3, [2, 2], [3, 2, 1], [-1, -2, 4]), (3, [2, 2], [3, 2, 1], [0, -1, 2])]:
+        good, W = pole_test(m, p, N, l); ok &= good; txt.append(f"p={p} l={l} N={N} order {W}")
+        if not good: print("  pole test failed", m, p, N, l)
+    print("  exact pole order at z_1 = eta, coefficient equal to the reduced correlators and nonzero:\n    " + "\n    ".join(txt))
+    # combinations at level two: principal parts of all vectors with u != 0 and their derivatives are independent
+    for m, p, N0, d, U in [(3, [4], [6, 2], 1, (-1, 1)), (3, [4], [6, 2], 2, (-1, 1)), (3, [4], [7, 2], 1, (-2, -1, 1)), (3, [6], [6, 1], 3, (-1, 1))]:
+        K = kmat(m, p); vec = lambda u: [u, d - (p[0] - 1) * u]; siz = lambda u: [N0[0] - u, N0[1] + u]; order = 3
+        T = {u: total_degree(K, siz(u), vec(u)) for u in U + (0,)}
+        om = {u: (1 - vec(u)[1] if u > 0 else -u) for u in U}; g = lambda w: w * (d - 1) - p[0] * w * (w + 1) // 2
+        ok &= len({om[u] + T[u] - g(u - 1 if u > 0 else u) for u in U}) == 1
+        W = max(om.values()) + order; rest = points(8, sum(N0) - 1, 13); rows = []
+        U2 = [u for u in U if min(siz(u)) >= 0]
+        for u in U2:
+            C = laurent(K, siz(u), vec(u), rest, order, W); rows += [C[:, :W, k].reshape(-1) for k in range(order + 1)]
+        r = rank_mod(rows); ok &= r == len(rows)
+        z = laurent(K, N0, vec(0), rest, order, W)[:, :W]; ok &= not z.any()          # control: (0,d) has no pole
+        print(f"  m={m} p={p} charge {d}e/{period(m,p)[1]}: principal parts for u in {U2}, orders 0..{order}: rank {r}/{len(rows)}, vector (0,{d}) has no pole")
+    for q1 in range(4, 12, 2):                                                          # nonnegative vectors below (p-1)e/q
+        for d in range(1, q1): ok &= sum(1 for a in range(d + 1) for b in range(d + 1) if (q1 - 1) * a + b == d) == (1 if d < q1 - 1 else 2)
+    report(5, ok, "vectors with a negative entry are singular. At level two with p>=4 there is one generator at each charge below (p-1)e/q, for example at e/11 for 4/11, and two at (p-1)e/q")
+
 
 # ---------- CLAIM 6: m = 1 ----------
 def claim6():
@@ -353,11 +487,9 @@ def claim6():
         E = [mv(K, N)[a] + l[a] - K[a][a] - a for a in range(2)]
         ok &= max(E) < 4 and not psi_series(K, N, l, Z, 1).any()
     ok &= psi_series(kmat(3, [2]), [3, 2], l, Z, 1).any()          # control: m = 3 is not zero
-    # smallest charge e/11 of K = [[3,2],[2,5]]: only one nonnegative vector
-    R, c = period(3, [4]); ok &= (R, c) == ([3, 1], 11) and [x for x in itertools.product(range(3), repeat=2) if dot(R, x) == 1] == [(0, 1)]
     # size of the common charge at nu = 2/5
     l0 = family(3, [2], 2)[5][0]; R, c = period(3, [2]); ch = Fr(dot(R, l0), c); ok &= ch == Fr(27, 5) and l0 == [11, 16]
-    report(6, ok, f"m = 1 has filling above 1 and its correlators vanish, one nonnegative hole vector of charge e/11 at nu = 4/11, common charge {ch} e at nu = 2/5")
+    report(6, ok, f"m = 1 has filling above 1 and its correlators vanish. Common charge of the general construction (claim 3) at nu = 2/5: {ch} e")
 
 if __name__ == "__main__":
     for f in (claim1, claim2, claim3, claim4, claim5, claim6): f()

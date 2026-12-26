@@ -1,21 +1,55 @@
 CLAIM 1: PASS  lattice data, equal charge, one class, integer spin differences, equal flux: 720 families, n = 2..5  [1s]
   negative controls: m = 1 gives zero: True, derivatives removed gives zero: True
   leading coefficient of the full polynomial equals the walk value C = [2, 2, -2, 4, 2, -16, 16], larger prefixes vanish, m = 1 gives 0
-CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [3s]
-CLAIM 3: PASS  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: 1638 cases  [3s]
-  m=3 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
-  m=3 p=[2] J=2 N=6: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
-  m=3 p=[4] J=2 N=8: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
-  m=5 p=[2] J=2 N=4: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
-  m=3 p=[2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
-  m=3 p=[2, 2] J=3 N=6: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
-  m=3 p=[2, 2] J=3 N=9: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+CLAIM 2: PASS  walk coefficient = +-product of 20908 nonzero nested determinants in 330 cases, longest word 373  [4s]
+  leading prefix of generator j beats all smaller j, coefficient +-(m-1)^j: 1638 cases: True
+  m=3 p=[2] J=2 s=0 sizes=[[4, 0], [3, 1]]: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=2 s=1 sizes=[[5, 1], [4, 2]]: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[4] J=2 s=0 sizes=[[8, 0], [7, 1]]: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
+  m=5 p=[2] J=2 s=0 sizes=[[4, 0], [3, 1]]: rank 14/14, orders 0..6, largest degree gap 3, degrees with all generators 4
+  m=3 p=[2] J=3 s=0 sizes=[[6, 0], [5, 1], [4, 2]]: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 s=0 sizes=[[6, 0, 0], [5, 1, 0], [4, 2, 0]]: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[2, 2] J=3 s=1 sizes=[[7, 1, 1], [6, 2, 1], [5, 3, 1]]: rank 33/33, orders 0..10, largest degree gap 8, degrees with all generators 3
+  m=3 p=[4, 2] J=2 s=1 sizes=[[13, 1, 1], [12, 2, 1]]: rank 20/20, orders 0..9, largest degree gap 7, degrees with all generators 3
   negative control, one electron: rank 4 of 8
-CLAIM 4: PASS  exact ranks of the full correlators and their hole derivatives  [21s]
   theorem family, m=3 p=[2] sizes=[[4, 0], [3, 1]] Y=20: orders up to [44, 50], rank 96/96, highest nonzero order [44, 51]
   smaller Y, m=3 p=[2] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
   smaller Y, m=3 p=[4] sizes=[[3, 0], [2, 1]] Y=11: orders up to [15, 19], rank 36/36, highest nonzero order [15, 20]
   smaller Y, m=3 p=[2, 2] sizes=[[2, 1, 0], [2, 0, 1]] Y=12: orders up to [22, 22], rank 46/46, highest nonzero order [23, 24]
-CLAIM 5: PASS  every order up to kappa_j is nonzero and independent (theorem family with 4 electrons, and 3 cases with smaller Y and 3 electrons)  [21s]
-CLAIM 6: PASS  m = 1 has filling above 1 and its correlators vanish, one nonnegative hole vector of charge e/11 at nu = 4/11, common charge 27/5 e at nu = 2/5  [21s]
+CLAIM 3: PASS  large common charge, every K: triangular base, exact ranks above the degree gaps, all orders up to kappa_j  [33s]
+  lattice data of the vectors at charge (p-1)e/q: 48 matrices: True
+  V(d)V^g for 2 variables, g=2: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+  V(d)V^g for 2 variables, g=4: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+  V(d)V^g for 3 variables, g=2: nonzero, <V(d)V^g, V^(g-1)> = <V^g, V^g>: True
+  m=3 p=[2] N*=[2, 1]: charge 1e/5, all nonzero orders, rank 3/3
+  m=3 p=[2] N*=[4, 3]: charge 1e/5, all nonzero orders, rank 7/7
+  m=5 p=[2] N*=[3, 2]: charge 1e/9, all nonzero orders, rank 5/5
+  m=3 p=[2, 2] N*=[3, 2, 1]: charge 1e/7, all nonzero orders, rank 6/6
+  m=3 p=[4] N*=[4, 1]: charge 3e/11, all nonzero orders, rank 5/5
+  m=3 p=[4] N*=[6, 2]: charge 3e/11, all nonzero orders, rank 10/10
+  m=5 p=[4] N*=[4, 1]: charge 3e/19, all nonzero orders, rank 5/5
+  m=3 p=[6] N*=[6, 1]: charge 5e/17, all nonzero orders, rank 7/7
+  m=3 p=[2, 4] N*=[4, 3, 1]: charge 3e/17, all nonzero orders, rank 8/8
+  negative control, too small and not strictly decreasing N*=[1, 2]: rank 2 of 3
+  negative control, too small and not strictly decreasing N*=[1, 1, 1]: rank 1 of 3
+  observation only, outside the proved class: m=3 p=[4, 2] N*=[6, 1, 1], charge 5e/19: rank 12/12
+CLAIM 4: PASS  n generators at charge (p-1)e/q for p_1=...=p_(n-2)=2, p_(n-1)=p. This is the smallest charge e/q when all p_j = 2  [34s]
+  exact pole order at z_1 = eta, coefficient equal to the reduced correlators and nonzero:
+    p=[4] l=[1, -2] N=[5, 2] order 3
+    p=[4] l=[1, -2] N=[6, 2] order 3
+    p=[4] l=[-1, 4] N=[6, 1] order 1
+    p=[4] l=[2, -5] N=[5, 2] order 6
+    p=[4] l=[1, -2] N=[4, 1] order 3
+    p=[6] l=[1, -4] N=[6, 1] order 5
+    p=[4] l=[1, -1] N=[5, 2] order 2
+    p=[2, 4] l=[1, 0, -2] N=[4, 3, 1] order 4
+    p=[2, 4] l=[-1, 1, 1] N=[4, 2, 1] order 1
+    p=[2, 2] l=[-1, -2, 4] N=[3, 2, 1] order 3
+    p=[2, 2] l=[0, -1, 2] N=[3, 2, 1] order 2
+  m=3 p=[4] charge 1e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,1) has no pole
+  m=3 p=[4] charge 2e/11: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,2) has no pole
+  m=3 p=[4] charge 1e/11: principal parts for u in [-2, -1, 1], orders 0..3: rank 12/12, vector (0,1) has no pole
+  m=3 p=[6] charge 3e/17: principal parts for u in [-1, 1], orders 0..3: rank 8/8, vector (0,3) has no pole
+CLAIM 5: PASS  vectors with a negative entry are singular. At level two with p>=4 there is one generator at each charge below (p-1)e/q, for example at e/11 for 4/11, and two at (p-1)e/q  [37s]
+CLAIM 6: PASS  m = 1 has filling above 1 and its correlators vanish. Common charge of the general construction (claim 3) at nu = 2/5: 27/5 e  [37s]
 ALL CLAIMS PASS
