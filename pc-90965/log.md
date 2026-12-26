@@ -1,0 +1,17 @@
+Sat Dec 26 13:32:32 UTC 2026 read problem, thread, index. No earlier solution. Start probe of a dual bound.
+Sat Dec 26 13:37:52 UTC 2026 Probe result (floating point). The dual in the spectral density alone shows no gap in truncated runs.
+Sat Dec 26 13:37:52 UTC 2026 Dead end: point-mass multipliers leave the quadratic form indefinite beyond the truncation. A piecewise linear multiplier fixes this.
+Sat Dec 26 13:37:52 UTC 2026 Residual bound on all of L2, sampled over 0.058 <= M <= 0.1156, stays above about 0.11547. Not yet interval certified.
+Sat Dec 26 13:37:52 UTC 2026 Public issue search: no solution, one newer comment asking for a recheck. Triage finished.
+Sat Dec 26 14:22:23 UTC 2026 Prior-work search finished. No public lower bound above 0.11385 and no public enclosure found. Closest source is the proposers' own proof, section 14. The proposal is now accepted as PC-90965.
+Sat Dec 26 14:22:37 UTC 2026 Work session started. Public issue search: no solution under either number.
+Sat Dec 26 14:24:39 UTC 2026 (file time) Multiplier of the form sin(theta) times an even cosine polynomial. With 40 modes and degree 15 the dual value at M = 0.07 is about 1.5e-5 below the value without this restriction. The residual becomes an explicit trigonometric polynomial.
+Sat Dec 26 14:27:10 UTC 2026 (file time) The dual value is concave in 1/M for a fixed multiplier, so end points of an interval suffice. Runs of this time show that three multipliers cover all M.
+Sat Dec 26 14:32:02 UTC 2026 (file time) Dead end: the barrier solver stopped early with a denser constraint grid, and a QR step did not help. The cap of 60 Newton steps was the cause. Raised to 400.
+Sat Dec 26 14:33 UTC 2026 (file time of the certificates, minutes only) First certified enclosure [0.11551, 0.11552]. All claims pass.
+Sat Dec 26 14:36:44 UTC 2026 Independent quadrature, random pairs, 50 digit comparison and finite matrices agree. With floor fraction 0.9 the outer modes dominate at N up to 4000, as the rate in the proof predicts.
+Sat Dec 26 14:38:05 UTC 2026 (clock reading after the step, which began after 14:36:44) Repeated search for prior work (four web searches, one thesis search, citing papers, repository commits, issue thread). Nothing gives a lower bound above 0.11385.
+Sat Dec 26 14:43:48 UTC 2026 Sharper certificates with more modes: enclosure [0.115515, 0.1155173]. All claims pass, independent checks repeated. Write-up updated.
+Sat Dec 26 15:00:55 UTC 2026 Corrections after a review of this folder. Table entry of block C in proof.md repaired (0.1155217). The last integral of (6) is no longer called small, its size and the choice of m0 are stated from a new computation. Explicit rounding slack added to the second cell bound in verify.py. Wording on shared code, on the unrefereed limit theorem and on feasibility at moderate N made precise. The title names liminf and limsup.
+Sat Dec 26 15:00:55 UTC 2026 Entries above that had approximate times now carry file times or clock readings and say so. The first of them also gave a wrong distance to the truncated optimum (4e-6), corrected to 1.5e-5.
+Sat Dec 26 15:00:55 UTC 2026 verify.py rerun: all five claims pass, output identical to the previous one. Independent check rerun, the finite part now prints whether each design is feasible at its N. Public thread and source repository read again at about 15:00 UTC: no solution, no new commit.

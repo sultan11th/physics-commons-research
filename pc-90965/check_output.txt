@@ -1,0 +1,5 @@
+CLAIM 1: PASS  feasible pair with cost < 0.1155173. min R/sin >= 1.777e-06, min(M|g|^2-rho) >= 4.494e-08, 10/9 - int rho^2 >= 3.024e-09, cost <= 0.115517247
+CLAIM 2: PASS  multipliers nonnegative, Lagrangian strongly convex: min p>=1.0e-06 1-sup/alpha>=0.357, min p>=1.0e-06 1-sup/alpha>=0.338, min p>=9.9e-07 1-sup/alpha>=0.327
+CLAIM 3: PASS  six end point bounds >= 0.115515: M=0.115606:0.122352802 M=0.070304:0.115521715 M=0.070304:0.115515735 M=0.069900:0.115515452 M=0.069900:0.115518243 M=0.057999:0.116692335
+CLAIM 4: PASS  the three intervals of M are adjacent and cover [0.058, 0.115515], every pair has M > 0.058
+CLAIM 5: PASS  0.115515 <= c_* <= 0.1155173, width 2.3e-06. 8 negative controls rejected: True

@@ -1,0 +1,27 @@
+M=0.115606  H-check 9.1e-13  cost bound by direct quadrature 0.1223530
+M=0.070304  H-check 9.7e-13  cost bound by direct quadrature 0.1155218
+M=0.070304  H-check 9.8e-13  cost bound by direct quadrature 0.1155159
+M=0.069900  H-check 9.8e-13  cost bound by direct quadrature 0.1155156
+M=0.069900  H-check 9.6e-13  cost bound by direct quadrature 0.1155184
+M=0.057999  H-check 9.8e-13  cost bound by direct quadrature 0.1166924
+random pairs with rho>=0 kept, feasible: 1584  least cost 0.11551726 (must be >= 0.115515)
+least F_s/(2s) minus certified value, six ends: 9.52e-04 3.75e-05 5.22e-07 5.13e-07 1.55e-05 2.00e-04
+random pairs with rho>=0 kept, feasible: 1586  least cost 0.11551730 (must be >= 0.115515)
+least F_s/(2s) minus certified value, six ends: 8.73e-04 3.75e-05 5.29e-07 5.20e-07 1.55e-05 1.87e-04
+random pairs with rho>=0 kept, feasible: 1589  least cost 0.11551732 (must be >= 0.115515)
+least F_s/(2s) minus certified value, six ends: 6.99e-04 3.75e-05 5.40e-07 5.30e-07 1.55e-05 1.85e-04
+N=500 contrast/log N=0.73850 (limit 0.57759)  (N+1)R_N=1.01458  outer part 0.0017  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.2
+N=1000 contrast/log N=0.72235 (limit 0.57759)  (N+1)R_N=1.01870  outer part 0.0007  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.2
+N=2000 contrast/log N=0.70915 (limit 0.57759)  (N+1)R_N=1.02304  outer part 0.0003  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.2
+N=4000 contrast/log N=0.69815 (limit 0.57759)  (N+1)R_N=1.02731  outer part 0.0001  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.2
+N=500 contrast/log N=0.44970 (limit 0.28879)  (N+1)R_N=1.18106  outer part 0.1793  feasible at this N: NO  bound 10/9=1.11111 floor fraction 0.4
+N=1000 contrast/log N=0.43356 (limit 0.28879)  (N+1)R_N=1.10299  outer part 0.0897  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.4
+N=2000 contrast/log N=0.42036 (limit 0.28879)  (N+1)R_N=1.05787  outer part 0.0433  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.4
+N=4000 contrast/log N=0.40936 (limit 0.28879)  (N+1)R_N=1.03339  outer part 0.0205  feasible at this N: yes  bound 10/9=1.11111 floor fraction 0.4
+N=500 contrast/log N=0.28926 (limit 0.12835)  (N+1)R_N=26.10639  outer part 25.6350  feasible at this N: NO  bound 10/9=1.11111 floor fraction 0.9
+N=1000 contrast/log N=0.27312 (limit 0.12835)  (N+1)R_N=37.35892  outer part 36.8138  feasible at this N: NO  bound 10/9=1.11111 floor fraction 0.9
+N=2000 contrast/log N=0.25992 (limit 0.12835)  (N+1)R_N=52.10328  outer part 51.4837  feasible at this N: NO  bound 10/9=1.11111 floor fraction 0.9
+N=4000 contrast/log N=0.24892 (limit 0.12835)  (N+1)R_N=70.51561  outer part 69.8227  feasible at this N: NO  bound 10/9=1.11111 floor fraction 0.9
+table error True
+node error / stated bound 0.005, cell enclosures violated: 0
+int R^2 sin: exact 21.9364828650 quadrature 21.9364828650
