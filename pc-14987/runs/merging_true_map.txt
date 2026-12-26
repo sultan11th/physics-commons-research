@@ -1,0 +1,2 @@
+plateau: 1012 and 1006 samples, KS of first levels 0.937, KS of second levels 0.039, 1% noise level 0.073
+jump: 989 and 967 samples, KS of first levels 0.923, KS of second levels 0.590, 1% noise level 0.074
