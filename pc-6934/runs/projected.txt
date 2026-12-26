@@ -1,0 +1,12 @@
+n=3 m=0.1 N=99 T=1.378e+03 pair success=0.2499 QFI_proj/T=4.140 QFI_joint/T=4.141 QFI_proj*m^2=57.038 QFI_proj/(T/logT)^(2-2/2)=29.926
+n=3 m=0.025 N=1599 T=3.543e+04 pair success=0.2500 QFI_proj/T=3.721 QFI_joint/T=3.721 QFI_proj*m^2=82.393 QFI_proj/(T/logT)^(2-2/2)=38.976
+n=3 m=0.00625 N=25599 T=7.797e+05 pair success=0.2500 QFI_proj/T=3.545 QFI_joint/T=3.545 QFI_proj*m^2=107.975 QFI_proj/(T/logT)^(2-2/2)=48.098
+n=4 m=0.2 N=374 T=7.495e+03 pair success=0.2499 QFI_proj/T=8.270 QFI_joint/T=8.271 QFI_proj*m^4=99.174 QFI_proj/(T/logT)^(2-2/3)=7.820
+n=4 m=0.1 N=2999 T=8.542e+04 pair success=0.2500 QFI_proj/T=10.224 QFI_joint/T=10.224 QFI_proj*m^4=87.337 QFI_proj/(T/logT)^(2-2/3)=5.925
+n=4 m=0.05 N=23999 T=8.874e+05 pair success=0.2500 QFI_proj/T=13.932 QFI_joint/T=13.932 QFI_proj*m^4=77.271 QFI_proj/(T/logT)^(2-2/3)=4.751
+n=4 m=0.025 N=191999 T=8.735e+06 pair success=0.2500 QFI_proj/T=20.594 QFI_joint/T=20.594 QFI_proj*m^4=70.274 QFI_proj/(T/logT)^(2-2/3)=4.026
+n=4 m=0.0125 N=1535999 T=8.299e+07 pair success=0.2500 QFI_proj/T=32.473 QFI_joint/T=32.473 QFI_proj*m^4=65.793 QFI_proj/(T/logT)^(2-2/3)=3.573
+n=4 m=0.00625 N=12287999 T=7.688e+08 pair success=0.2500 QFI_proj/T=53.744 QFI_joint/T=53.744 QFI_proj*m^4=63.049 QFI_proj/(T/logT)^(2-2/3)=3.283
+n=5 m=0.2 N=7499 T=7.509e+05 pair success=0.2500 QFI_proj/T=23.730 QFI_joint/T=23.730 QFI_proj*m^6=1140.423 QFI_proj/(T/logT)^(2-2/4)=1.363
+n=5 m=0.1 N=119999 T=1.717e+07 pair success=0.2500 QFI_proj/T=59.673 QFI_joint/T=59.673 QFI_proj*m^6=1024.527 QFI_proj/(T/logT)^(2-2/4)=0.979
+n=5 m=0.05 N=1919999 T=3.572e+08 pair success=0.2500 QFI_proj/T=175.173 QFI_joint/T=175.173 QFI_proj*m^6=977.812 QFI_proj/(T/logT)^(2-2/4)=0.810

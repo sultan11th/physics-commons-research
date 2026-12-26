@@ -1,0 +1,28 @@
+True k=2 g=10 T=30 eps=0.2403 QFI/T=16.39 8n/T=4.78 bound/T=0.098 | projected on (v+u)/sqrt2: QFI/T=16.36 8n/T=4.80 pair success=0.2493
+True k=2 g=10 T=60 eps=0.2021 QFI/T=21.75 8n/T=4.58 bound/T=0.139 | projected on (v+u)/sqrt2: QFI/T=21.71 8n/T=4.59 pair success=0.2496
+True k=2 g=10 T=125 eps=0.1682 QFI/T=30.06 8n/T=4.42 bound/T=0.200 | projected on (v+u)/sqrt2: QFI/T=30.04 8n/T=4.42 pair success=0.2498
+True k=2 g=10 T=250 eps=0.1414 QFI/T=41.41 8n/T=4.30 bound/T=0.283 | projected on (v+u)/sqrt2: QFI/T=41.40 8n/T=4.30 pair success=0.2499
+True k=2 g=10 T=500 eps=0.1189 QFI/T=57.51 8n/T=4.22 bound/T=0.401 | projected on (v+u)/sqrt2: QFI/T=57.51 8n/T=4.22 pair success=0.2500
+True k=2 g=10 T=1000 eps=0.1000 QFI/T=80.32 8n/T=4.15 bound/T=0.566 | projected on (v+u)/sqrt2: QFI/T=80.32 8n/T=4.15 pair success=0.2500
+True k=2 g=10 T=2000 eps=0.0841 QFI/T=112.59 8n/T=4.11 bound/T=0.801 | projected on (v+u)/sqrt2: QFI/T=112.59 8n/T=4.11 pair success=0.2500
+True k=2 g=10 T=4000 eps=0.0707 QFI/T=158.24 8n/T=4.08 bound/T=1.133 | projected on (v+u)/sqrt2: QFI/T=158.24 8n/T=4.08 pair success=0.2500
+True k=2 g=10 T=8000 eps=0.0595 QFI/T=222.77 8n/T=4.06 bound/T=1.602 | projected on (v+u)/sqrt2: QFI/T=222.77 8n/T=4.06 pair success=0.2500
+True k=2 g=10 T=16000 eps=0.0500 QFI/T=314.06 8n/T=4.04 bound/T=2.266 | projected on (v+u)/sqrt2: QFI/T=314.06 8n/T=4.04 pair success=0.2500
+True k=2 g=512 T=30 eps=0.0898 QFI/T=5.90 8n/T=4.12 bound/T=0.098 | projected on (v+u)/sqrt2: QFI/T=5.90 8n/T=4.13 pair success=0.2500
+True k=2 g=512 T=60 eps=0.0755 QFI/T=6.70 8n/T=4.09 bound/T=0.139 | projected on (v+u)/sqrt2: QFI/T=6.70 8n/T=4.09 pair success=0.2500
+True k=2 g=512 T=125 eps=0.0629 QFI/T=7.91 8n/T=4.06 bound/T=0.200 | projected on (v+u)/sqrt2: QFI/T=7.91 8n/T=4.06 pair success=0.2500
+True k=2 g=512 T=250 eps=0.0529 QFI/T=9.55 8n/T=4.04 bound/T=0.283 | projected on (v+u)/sqrt2: QFI/T=9.55 8n/T=4.04 pair success=0.2500
+True k=2 g=512 T=500 eps=0.0445 QFI/T=11.87 8n/T=4.03 bound/T=0.401 | projected on (v+u)/sqrt2: QFI/T=11.87 8n/T=4.03 pair success=0.2500
+True k=2 g=512 T=1000 eps=0.0374 QFI/T=15.14 8n/T=4.02 bound/T=0.566 | projected on (v+u)/sqrt2: QFI/T=15.14 8n/T=4.02 pair success=0.2500
+True k=2 g=512 T=2000 eps=0.0314 QFI/T=19.77 8n/T=4.02 bound/T=0.801 | projected on (v+u)/sqrt2: QFI/T=19.77 8n/T=4.02 pair success=0.2500
+True k=2 g=512 T=4000 eps=0.0264 QFI/T=26.32 8n/T=4.01 bound/T=1.133 | projected on (v+u)/sqrt2: QFI/T=26.32 8n/T=4.01 pair success=0.2500
+True k=2 g=512 T=8000 eps=0.0222 QFI/T=35.59 8n/T=4.01 bound/T=1.602 | projected on (v+u)/sqrt2: QFI/T=35.59 8n/T=4.01 pair success=0.2500
+True k=2 g=512 T=16000 eps=0.0187 QFI/T=48.66 8n/T=4.01 bound/T=2.266 | projected on (v+u)/sqrt2: QFI/T=48.66 8n/T=4.01 pair success=0.2500
+True k=3 g=10 T=125 eps=0.3047 QFI/T=93.27 8n/T=4.74 bound/T=1.267
+True k=3 g=10 T=500 eps=0.2418 QFI/T=230.83 8n/T=4.47 bound/T=3.191
+True k=3 g=10 T=2000 eps=0.1919 QFI/T=577.67 8n/T=4.29 bound/T=8.042
+True k=3 g=10 T=8000 eps=0.1523 QFI/T=1451.63 8n/T=4.19 bound/T=20.264
+True k=3 g=512 T=125 eps=0.1581 QFI/T=29.11 8n/T=4.20 bound/T=1.267
+True k=3 g=512 T=500 eps=0.1255 QFI/T=67.04 8n/T=4.13 bound/T=3.191
+True k=3 g=512 T=2000 eps=0.0996 QFI/T=162.70 8n/T=4.08 bound/T=8.042
+True k=3 g=512 T=8000 eps=0.0791 QFI/T=403.82 8n/T=4.05 bound/T=20.264
