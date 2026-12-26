@@ -1,0 +1,58 @@
+CLAIM 1 (illustration of the Theorem by stored flows): the theorem itself is proved by hand in proof.md and is not tested by a program.
+   [ok] EXACT wall velocity is (-sin, eps cos (1-2 al sin^2))
+   [ok] EXACT chart maps the unit circle to the wall
+   eps=0.1, al=0.5438181, off-centre flow: Lagrangian Euler residual 3.8e-07, Jacobian spread 1.2e-06, wall error 2.3e-07, vorticity spread by the chain rule 4.4e-04
+   [ok] NUMERICAL eps=0.1: off-centre flow, Lagrangian residual, Jacobian and wall to 1e-5, vorticity to 5e-4
+   [ok] NUMERICAL its stagnation point is at x=0.0300, the mirror image has it at x=-0.0300
+   [ok] NUMERICAL symmetric flow in the same vessel, Lagrangian residual 2.0e-12, other errors at most 1.9e-08, stagnation point at the centre
+   [ok] control: a flow with one coefficient changed by 5 percent is rejected
+   [ok] control: a wall with sin^3 coefficient al/2 is rejected
+   eps=0.5, al=0.7356761, off-centre flow: Lagrangian Euler residual 2.6e-08, Jacobian spread 2.4e-07, wall error 8.0e-11, vorticity spread by the chain rule 1.9e-04
+   [ok] NUMERICAL eps=0.5: off-centre flow, Lagrangian residual, Jacobian and wall to 1e-5, vorticity to 5e-4
+   [ok] NUMERICAL its stagnation point is at x=0.0500, the mirror image has it at x=-0.0500
+   [ok] NUMERICAL symmetric flow in the same vessel, Lagrangian residual 1.2e-08, other errors at most 3.0e-05, stagnation point at the centre
+   [ok] control: a flow with one coefficient changed by 5 percent is rejected
+   [ok] control: a wall with sin^3 coefficient al/2 is rejected
+CLAIM 2 (Lemmas 2 and 3): the limit flow is isochronal, and every order in eps^2 is solvable by smooth functions.
+   [ok] EXACT dY/dp = j, psi0_Y = -2p, psi0_YY = -2/j
+   [ok] EXACT d(psi0)/d(rho) = -j, so the area function is pi(I1-s)
+   [ok] EXACT kernel element e of L
+   [ok] control: 1-al+al x^2+al p^2 is not in the kernel
+   [ok] EXACT phi_k has zero mean, n<6
+   [ok] EXACT L phi_k is a function of rho, n<6
+   [ok] EXACT mean of a(x)e, n<6
+   [ok] EXACT wall values of phi_k, n<6
+   [ok] EXACT c_n d_n = 1/(2n+1), n<6
+   [ok] EXACT j M' - al M = j^2 (M/j)'
+   distance of the exact flow from the limit flow at eps=0.1, 0.05: 6.761e-04, 1.702e-04, ratio 3.97
+   [ok] NUMERICAL the correction is of order eps^2 (ratio near 4)
+CLAIM 3 (Lemmas 5 and 6): the leading form is coercive on even-even functions with zero circle means, also for al slightly above 1/2.
+   [ok] EXACT trace identity on zero-mean polynomials up to degree 8
+   [ok] control: it fails for rho, which has nonzero mean
+   lowest even ratio at al=0.4,0.5,0.55,0.6: 0.9865, 0.9920, 0.9939, 0.9955
+   [ok] NUMERICAL even class stays coercive (Galerkin values, not a proof)
+   with circle means allowed, al=0.6: -0.6000
+   [ok] control: without the zero-mean condition coercivity fails at al=0.6
+CLAIM 4 (Lemma 7): the lowest odd eigenvalue is positive below al=1/2 and negative above, so it crosses zero.
+   [ok] EXACT d_p(nu f_p)+2 al nu^2 f = -2 nu^2 (1-2al(1-x^2)) for f=1-rho
+   [ok] control: the same with 1-al(1-x^2) fails
+   [ok] EXACT wall value of e is 1-2al(1-x^2)
+   [ok] EXACT Jacobi identity: nu g_p^2-2al nu^2 g^2 = nu e^2 z_p^2 + d_p(nu e e_p z^2)
+   eps=0.1 al=0.5200: odd eigenvalues 67.143, 205.769 (flow errors 5e-09)
+   eps=0.1 al=0.5700: odd eigenvalues -98.414, 78.600 (flow errors 8e-08)
+   [ok] NUMERICAL sign change at eps=0.1, second eigenvalue positive
+   eps=0.5 al=0.7000: odd eigenvalues 9.715, 48.754 (flow errors 6e-06)
+   eps=0.5 al=0.7700: odd eigenvalues -17.288, 35.337 (flow errors 2e-04)
+   [ok] NUMERICAL sign change at eps=0.5, second eigenvalue positive
+CLAIM 5 (Lemma 10): at the stagnation point the common-period constraint leaves only integer exponents.
+   [ok] NUMERICAL (30 digits) mean of g_1 equals D/mu^2 at five complex exponents
+   [ok] control: D/(mu^2+1) is rejected
+   [ok] EXACT for degree n=1..7 exactly two zero-mean polynomials with P(pi) a multiple of R^(n-2)
+   [ok] EXACT x^2-p^2 and xp are the ones of degree two
+
+Summary (PASS means that the checks above passed. The general statements, the Theorem included, are proved by hand in proof.md)
+CLAIM 1: PASS (illustration of the Theorem, not a machine proof)
+CLAIM 2: PASS (identities of Lemmas 2 and 3)
+CLAIM 3: PASS (identities of Lemmas 5 and 6)
+CLAIM 4: PASS (identities of Lemma 7, eigenvalue illustration)
+CLAIM 5: PASS (identities of Lemma 10)

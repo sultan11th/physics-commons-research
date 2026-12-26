@@ -1,0 +1,18 @@
+0.5 16 crossing al 0.7370033 [-1.66974484e-05  4.50023757e+01] coef ['1e+00', '6e-01', '3e-01', '5e-02']
+fit err [0.59300602] [0.12348005] offset -43.51741768309674
+pred dx/s by degree ['1e-05', '1e-01', '2e-01', '2e-01', '2e-01', '1e-01', '1e-01', '7e-02', '1e-02']
+  lin resid jac max 2.3e-01 rms 3.4e-02
+  lin resid vort max 3.3e+00 rms 3.8e-01
+  lin resid wall max 2.9e-03 rms 1.5e-03
+0.5 24 crossing al 0.7344279 [-1.70431571e-05  4.33786952e+01] coef ['1e+00', '6e-01', '3e-01', '1e-01', '4e-02', '7e-03']
+fit err [0.05137486] [0.0095784] offset -51.19985416105439
+pred dx/s by degree ['1e-06', '9e-02', '2e-01', '2e-01', '2e-01', '1e-01', '1e-01', '7e-02', '5e-02', '3e-02', '2e-02', '1e-02', '2e-03']
+  lin resid jac max 7.5e-02 rms 9.5e-03
+  lin resid vort max 1.5e+00 rms 1.4e-01
+  lin resid wall max 4.9e-04 rms 2.5e-04
+0.5 32 crossing al 0.7343738 [-1.70037952e-05  4.33212999e+01] coef ['1e+00', '6e-01', '3e-01', '1e-01', '4e-02', '1e-02', '5e-03', '9e-04']
+fit err [0.00181224] [0.00032994] offset -52.53533274020931
+pred dx/s by degree ['1e-07', '8e-02', '1e-01', '2e-01', '2e-01', '1e-01', '1e-01', '7e-02', '5e-02', '3e-02', '2e-02', '1e-02', '1e-02', '6e-03', '4e-03', '2e-03', '3e-04']
+  lin resid jac max 1.7e-02 rms 1.9e-03
+  lin resid vort max 4.3e-01 rms 3.3e-02
+  lin resid wall max 6.6e-05 rms 3.4e-05
