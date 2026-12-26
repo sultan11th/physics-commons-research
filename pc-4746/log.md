@@ -1,0 +1,16 @@
+# Log
+- 2026-12-25 22:30 UTC. Read the problem entry. No earlier solution is listed.
+- 2026-12-25 22:35 UTC. Read the key parts of the sources and searched for newer work. No proof of the interacting case found.
+- 2026-12-25 22:39 UTC. First grid probe done. The symmetric doublet splits at first order. The trap scan was confounded by the coarse grid (dead end).
+- 2026-12-25 22:40 UTC. Exact residue test and tunnelling gap test done. Both agree with the planned rank argument.
+- 2026-12-25 22:41 UTC. Wrote the plan. One hard step remains: the large-barrier limit for singular pair potentials.
+- 2026-12-26 00:23 UTC. Did the prior-work search. No proof of the one-body density statement found. Closest: arXiv:2611.15832, Theorem 3 (general N-body perturbations). The non-interacting input is in arXiv:0911.5650, Proposition 3.2.
+- 2026-12-26 06:21 UTC. Session start. Public issue search: no submission on this problem.
+- 2026-12-26, between 06:21 and 06:29 UTC (no separate time was noted). The large-barrier route was dropped before any work on its open step. New route: oscillating one-body potentials change the effective mass, which makes the coupling of w a free parameter, and analytic continuation reaches the non-interacting operator.
+- 2026-12-26 06:29 UTC (time of the saved script). First run of the checker had failed: grids too coarse, and tuning the strength of w gave no level crossing. Scan over tuned potentials found a crossing.
+- 2026-12-26 06:30 UTC (time of the saved script). One comparison at a single eps still failed (finite eps error). It was replaced by a convergence test in eps. All checks passed after that.
+- 2026-12-26 06:34 UTC (time of the saved file). Proof written and checked again step by step. Perturbations can be taken small in sup norm. The sign of w and the regularity of the domain are not needed. Repeated web and public issue search around this time: no earlier proof found.
+- 2026-12-26 06:35 UTC. Deliverables written.
+- 2026-12-26 06:47 UTC. Read the review report. No fatal problem, six minor points. Public issue search: no submission on this problem.
+- 2026-12-26 06:50 UTC. Revision after the report. (1) Corollary 4 added: b can vanish outside a bounded set, so the smaller space L^p+L^inf_eps is covered. (2) The checker output now says that PASS is not a machine proof. (3) Lemma 7 added: the continuation step is proved from the matrix theorem of Rellich, and Kato's theorem number is given. (4) Remark 5 added on general symmetric interactions. (5) The entries of 06:35 in this log were split and dated from saved files where possible. (6) The README states that no outside expert has read the proof.
+- 2026-12-26 06:50 UTC. New test for Corollary 4 added to the checker. Checker rerun: all claims pass. Web search repeated: no earlier proof found.

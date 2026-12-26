@@ -1,0 +1,39 @@
+Claim 2: effective kinetic energy from bounded oscillating potentials
+  [2] mean of (1+lam cos)^-2 equals (1-lam^2)^(-3/2) (series to order 12) ok 
+  [2] normalisation 1 and harmonic mean tau(lam) by quadrature           ok max error 3.3e-16
+  [2] ground state substitution identity (symbolic)                      ok 
+  [2] flux p^2*(tau/p^2) is constant (symbolic)                          ok 
+      eps=1/8   relative error of E_0..E_3 against tau*T+v+W: 1.07e-01 (cell tau 0.44319), 9.12e-02 (tau 0.43390)
+      eps=1/16  relative error of E_0..E_3 against tau*T+v+W: 2.54e-02 (cell tau 0.44319), 7.66e-03 (tau 0.43390)
+      eps=1/32  relative error of E_0..E_3 against tau*T+v+W: 6.19e-03 (cell tau 0.44319), 1.27e-02 (tau 0.43390)
+  [2] E_j -> E_j(tau T+v+W), N=2, singular w                             ok 
+  [2] negative control: tau=1 (no effective mass) is rejected            ok misfit 0.42
+  [2] E_j -> E_j(tau T+v), d=2, N=1                                      ok relative error 1.7e-02
+Claim 4: rational independence type statement for one-body levels
+  [4] expansion of the resolvent on exp(i xi x) b: residual O(|xi|^-5)   ok 
+  [4] chi f (h-lam)(chi f) = |chi'|^2 f^2 + divergence                   ok 
+  [4] half Laplacian of f^2 = |f'|^2 + (v-lam) f^2                       ok 
+  [4] Vandermonde invertible for distinct levels, singular for repeated ones ok 
+  [4] second variation: order |xi|^-4 term 4|(chi f)'|^2-|chi' f|^2      ok ratio-1: 0.044, 0.010
+  [4] two-body sums coincide for v=0 and separate for a small v          ok 5 coincidences, then min gap 2.0e-02
+Claims 1, 3, 5: an interacting degenerate level, tested directly (d=1, N=2, singular w)
+  [1] w=6 exp(-r)/sqrt(r), v0=c cos(2 pi x): found c with E_5=E_6        ok c=20.840369, E_5=255.42336, gap 1.2e-12
+  [1] a potential of sup norm 0.01 makes E_5 and E_6 simple              ok gap 1.55e-04
+      eps=1/12: gap 5.1949 with the oscillating potential, 1.9317 predicted by tau T + V + W
+      eps=1/24: gap 2.6017 with the oscillating potential, 1.9044 predicted by tau T + V + W
+      eps=1/48: gap 1.9624 with the oscillating potential, 1.8003 predicted by tau T + V + W
+  [3] tau T + V + W = tau (T + V/tau + W/tau): levels agree              ok 
+  [3] oscillating potential splits the pair, gap tends to the prediction like eps^2 ok misfits 3.263 0.697 0.162
+  [3] discriminant: identically 0 for a persistent pair, nonzero polynomial otherwise ok 
+  [5] a direction with zero first-order splitting splits at second order ok first order 8e-17, gaps 6.77e-05 2.72e-04, exponent 2.01
+  [5] cutting b off at |x|=R: discrete levels converge as R grows        ok errors 5.3e-02 5.6e-03 2.5e-04 9.6e-09
+  [5] a generic direction splits at first order                          ok exponent 0.97
+
+NOTE: PASS below means that exact identities and finite tests of the lemmas succeeded.
+NOTE: this is not a machine proof of the theorem. The proof is in proof.md.
+CLAIM 1: PASS  (density theorem, proved in proof.md Sections 1 to 6. Here only a finite test on an interacting pair)
+CLAIM 2: PASS  (effective kinetic energy lemma, proved in Section 2. Here exact identities and finite tests of the limit)
+CLAIM 3: PASS  (transfer to the non-interacting operator, proved in Sections 4 and 5. Here only finite tests of the mechanism)
+CLAIM 4: PASS  (one-body lemma, proved in Section 3. Here exact identities and finite tests)
+CLAIM 5: PASS  (corollaries, proved in Section 7. Here only finite tests)
+time 23 s
