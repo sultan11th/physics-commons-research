@@ -1,0 +1,3 @@
+Leaf margins R* - bound when all corner programs are solved accurately (gap 1e-6 for corner values, 0.002 relative for the remainder).
+Same certified bound functions as in verify.py. 8694 leaves.
+smallest 8.8e-06, quantiles 0.1%: 9.8e-06, 1%: 1.5e-05, 10%: 5.4e-05, 50%: 4.3e-04, 90%: 4.2e-03
