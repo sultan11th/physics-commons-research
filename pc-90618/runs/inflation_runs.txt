@@ -1,0 +1,24 @@
+verify.py --inflation X for other radius enlargements per operation (default 4e-13, see check_output.txt)
+
+X = 4e-16
+CLAIM 3: PASS  hypotheses (G1)-(G7) hold for 217 base pieces, pairwise disjoint in a (10 further pieces not used)
+CLAIM 4: PASS  measure of stochastic lambda in [3.92,4] >= 0.01194 >= 1/100 (all pieces lie in 3.92803 < lambda < 3.99993)
+CLAIM 5: PASS  density: at least 0.9894 of [3.998921056,3.998925272] and at least 0.7686 of [3.995962344,3.996468436] is stochastic
+exit 0
+
+X = 4e-12
+CLAIM 3: FAIL  hypotheses (G1)-(G7) hold for 66 base pieces, pairwise disjoint in a (161 further pieces not used)
+CLAIM 4: PASS  measure of stochastic lambda in [3.92,4] >= 0.01007 >= 1/100 (all pieces lie in 3.92806 < lambda < 3.99990)
+CLAIM 5: FAIL  density: at least 0.9548 of [3.946487020,3.946526884] and at least 0.7686 of [3.995962344,3.996468436] is stochastic
+exit 1
+
+X = 4e-11
+CLAIM 3: FAIL  hypotheses (G1)-(G7) hold for 15 base pieces, pairwise disjoint in a (212 further pieces not used)
+CLAIM 4: FAIL  measure of stochastic lambda in [3.92,4] >= 0.00486 >= 1/100 (all pieces lie in 3.92814 < lambda < 3.99959)
+CLAIM 5: FAIL  density: at least 0.8169 of [3.999179325,3.999581308] and at least 0.7686 of [3.995962344,3.996468436] is stochastic
+exit 1
+
+X = 2e-10
+CLAIM 3: FAIL  hypotheses (G1)-(G7) hold for 3 base pieces, pairwise disjoint in a (224 further pieces not used)
+CLAIM 4: FAIL  measure of stochastic lambda in [3.92,4] >= 0.00031 >= 1/100 (all pieces lie in 3.92924 < lambda < 3.98577)
+exit 1

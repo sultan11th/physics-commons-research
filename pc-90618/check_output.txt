@@ -1,0 +1,27 @@
+CLAIM 1: PASS  test (not a proof) of the ball arithmetic: 13500 random enclosures with inflation 4e-16 and 2700 with the inflation 4e-13 in use, against 50-digit mpmath: 0 violations
+CLAIM 2: PASS  loss table is monotone and F(T)<=T in all 58725 cells. Example: loss<=0.0614 for r=0.01, g=0.05
+   K |w| pieces unused  length(lambda)  kept(lambda)
+   2  2      4     0     0.007243       0.000506
+   2  3      8     0     0.003877       0.002285
+   2  4     15     1     0.001895       0.001622
+   2  5     31     1     0.001065       0.000999
+   2  6     62     2     0.000570       0.000554
+   3  1      2     0     0.003277       0.000887
+   3  2      4     0     0.001665       0.001258
+   3  3      7     1     0.000703       0.000642
+   3  4     15     1     0.000393       0.000379
+   3  5     30     2     0.000200       0.000196
+   4  0      1     0     0.001610       0.000584
+   4  1      2     0     0.000808       0.000647
+   4  2      4     0     0.000406       0.000376
+   4  3      7     1     0.000170       0.000165
+   4  4     15     1     0.000094       0.000092
+   5  0      1     0     0.000402       0.000328
+   5  1      2     0     0.000201       0.000188
+   5  2      4     0     0.000101       0.000098
+   6  0      1     0     0.000100       0.000094
+   6  1      2     0     0.000050       0.000049
+CLAIM 3: PASS  hypotheses (G1)-(G7) hold for 217 base pieces, pairwise disjoint in a (10 further pieces not used)
+CLAIM 4: PASS  measure of stochastic lambda in [3.92,4] >= 0.01194 >= 1/100 (all pieces lie in 3.92803 < lambda < 3.99993)
+CLAIM 5: PASS  density: at least 0.9894 of [3.998921056,3.998925272] and at least 0.7686 of [3.995962344,3.996468436] is stochastic
+NEGATIVE CONTROLS: PASS  a table 20 percent too small: rejected, a parameter disc that is too small: rejected, an extension radius beyond the critical value: rejected, a ball shrunk by 5 percent: rejected, piece next to the period-4 window, K=2 and empty w: rejected, a root, an exponential and a logarithm with relative error 1e-11: rejected
