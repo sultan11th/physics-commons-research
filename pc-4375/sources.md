@@ -1,0 +1,24 @@
+# Sources opened
+
+- https://arxiv.org/abs/2606.19420 : conventions, eqs (62)-(65), and the open statement in section 3.3.
+- https://arxiv.org/abs/2211.12488 : section 3.1 and appendix B, the moment argument for the pion amplitude, and the remark after eq. (25).
+- https://arxiv.org/abs/2203.11950 : count of null constraints and meaning of the Mandelstam order (a few lines only).
+- https://arxiv.org/abs/2008.12698 : Theorem 7.1, Carleman's condition for the Stieltjes moment problem.
+- https://arxiv.org/abs/2610.31578 : abstract and a word search, no treatment of this kink found.
+- https://arxiv.org/abs/2612.41357 : sections 6.2, 6.3, 6.4.3, 6.7 and appendix F.1. Positive impact-parameter profile K₀, and the one-third share of the rho in pion scattering.
+- https://arxiv.org/abs/2610.31578 : text around eqs (65)-(67) and appendix H. Massive-pion version of the 1/3 endpoint, which relies on arXiv:2211.12488.
+- https://arxiv.org/abs/2203.11950 : section 5.2, the numerical gap study with an isolated rho.
+- https://inspirehep.net : citation lists of arXiv:2606.19420 (12 records) and arXiv:2211.12488 (94 records).
+- https://arxiv.org/abs/2606.19420 : read again, eqs (20)-(22), (46)-(50), (62)-(65) and the text of section 3.3. Sum rules, positivity condition and the open statement.
+- https://arxiv.org/abs/2211.12488 : read again, eqs (39)-(45) and the start of appendix B, including the remark on indeterminacy.
+- https://arxiv.org/abs/2203.11950 : eqs (33) and (38), the two families of null constraints.
+- https://arxiv.org/abs/2201.11575 : sections 3, 4.1 and A.1. Double-contour method for positivity of string residues, adapted in section 6 of the proof.
+- https://arxiv.org/abs/2608.25183 : abstract and section headings only. Not used in the proof.
+- https://ddd.uab.cat/pub/tesis/2026/hdl_10803_697974/fs1de1.pdf : Sciotti, PhD thesis, UAB 2026. Word search only. It reprints the moment argument of arXiv:2211.12488. No treatment of the form factor kink was seen.
+- https://indico.global/event/16114/contributions/162740/attachments/74824/145173/Rastelli.pdf : Rastelli, talk slides. Word search only. No proof of the limit was seen.
+- https://www.unirioja.es/cu/jvarona/downloads/CompletenessDeltas.pdf : M. Perez Riera and J. L. Varona, On completeness of orthogonal systems and Dirac deltas, J. Comput. Appl. Math. 58 (1995) 225-231. Section 2, eq. (4): for a determinate measure 1/K_n(a,a) tends to the mass at a. Used only in a remark. It cites Shohat and Tamarkin, p. 45, for this. That book was not opened.
+- https://arxiv.org/abs/2008.12698 : also Theorem 5.1, Carleman's condition on the real line.
+- https://arxiv.org/abs/math/9907110 : Berg, Chen and Ismail, introduction and part of section 2. Hamburger's determinacy criterion with the same minimum. Not used in the proof.
+- https://arxiv.org/abs/math-ph/9906008 : word search only, for a statement on point masses. Not used.
+- https://arxiv.org/abs/1812.06560 : abstract and word search only, on Christoffel functions and point masses. Not used.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/7131 : Physics Commons issue 7131 on PC-10339 by wwwbxy123, posted 2026-12-25, with its public proof.md, Theorem 4.2(c). Closed-form finite-gap bound on the rho share that tends to 1/3 with the constraints of all orders. Found after the proof was finished. Not used.

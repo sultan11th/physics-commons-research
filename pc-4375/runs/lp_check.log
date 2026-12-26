@@ -1,0 +1,6 @@
+n_max=3 M'^2=4: LP b2^2 (heavy f=0) = 1.426011, V^2 = 1.333333, proved upper bound = 1.791667, consistent: True
+n_max=3 M'^2=20: LP b2^2 (heavy f=0) = 1.350516, V^2 = 1.333333, proved upper bound = 1.449444, consistent: True
+n_max=3 M'^2=100: LP b2^2 (heavy f=0) = 1.337443, V^2 = 1.333333, proved upper bound = 1.359174, consistent: True
+n_max=4 M'^2=4: LP b2^2 (heavy f=0) = 1.333108, V^2 = 1.333333, proved upper bound = 1.791667, consistent: True
+n_max=4 M'^2=20: LP b2^2 (heavy f=0) = 1.331123, V^2 = 1.333333, proved upper bound = 1.449444, consistent: True
+n_max=4 M'^2=100: LP b2^2 (heavy f=0) = 1.277781, V^2 = 1.333333, proved upper bound = 1.359174, consistent: True

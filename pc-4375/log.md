@@ -1,0 +1,20 @@
+# Log (UTC)
+
+- 2026-12-25 19:45. Read the problem entry. No earlier issue names the problem.
+- 2026-12-25 19:47. Read section 3.3 of arXiv:2606.19420 and section 3.1 and appendix B of arXiv:2211.12488.
+- 2026-12-25 19:50. Reduced the question to a Stieltjes moment problem with moments (q!)^2. A first version left out the q = 1 moment and gave a weaker bound. Corrected.
+- 2026-12-25 19:53. Linear programs in double precision agree with the limit for orders 3 and 4. From order 5 on they are unreliable at large gap (dead end).
+- 2026-12-25 19:54. Explicit spectra in 120-digit arithmetic reach the predicted limit for orders 4, 5, 6. A first run had a scalar-weight bug, now fixed. Orders 7 and 8 are not verified, because some weights were slightly negative.
+- 2026-12-25 19:55. Decision: attempt a full proof.
+- 2026-12-25 23:04. Prior-work search done. The value and the moment method are public (arXiv:2211.12488, eqs (38)-(45) and appendix B). Its eq. (44) reproduces the finite-order values for 2, 4, 6 and 8 moments. The run with 80 moments failed on a singular matrix. No public proof with an exact gap was found. Two 2026 theses and one set of talk slides were not read.
+- 2026-12-25 23:04 to 23:32. Public issue search at the start and at 23:31: no issue on this problem.
+- 2026-12-25 23:04 to 23:32. Upper bound with explicit finite-gap error, attainability by Gauss nodes plus a repair lemma, explicit polynomials for the rate. These replace the appeal to Carleman's theorem.
+- 2026-12-25 23:04 to 23:32. Dead end: the first program for exact spectra used fractions throughout and the numbers grew too large. Replaced by high-precision values plus a small exact solve.
+- 2026-12-25 23:04 to 23:32. Dead end: direct positivity of all partial waves of the Beta-function amplitude M_eps. The end part at z = -1 has alternating sign and was not controlled exactly. Replaced by a bound on that part and a small explicit correction of the amplitude.
+- 2026-12-25 23:04 to 23:32. Linear programs: for order 4 the first grid was cut at impact parameter 60 and stayed below the limit. A cut at 20000 comes closer. On a finite grid they are lower bounds only.
+- 2026-12-25 23:36. Full proof written. Separate exact test of the identities of the proof: no mismatch.
+- 2026-12-25 23:37. Search for prior work repeated (two web searches, sources reread). No public proof found. README and sources written.
+- 2026-12-25 23:38. Proof reread line by line. One credit sentence corrected: the determinant ratio in eq. (44) of arXiv:2211.12488 equals lambda_N (checked numerically). Checker rerun from a clean copy: all claims pass. Public issue search: no issue on this problem. Deliverables final.
+- 2026-12-26 00:10. Revision after an internal review, which found no error in the claims. Changes: (1) "decreases" replaced by "does not increase and tends to", because V is equal for n_max = 2N+1 and 2N+2. (2) The sentence that linked the 1/log bound to the slow numerical convergence was corrected. Only an upper bound on the rate is proved. (3) Remark added on the classical theorem for Christoffel functions, with an opened reference and the symmetrisation it needs. (4) arXiv:2612.41357 added to the closest results. (5) Size of spins and masses in the certificates explained. (6) The all-orders amplitude is marked as an addition with constants that are not computed. (7) Independent constraints counted (28 at n_max = 8) with a new program. (8) The checker stops with a clear message when mpmath is missing.
+- 2026-12-26 00:10. Checker rerun from a clean copy: exit 0, all claims pass. Public issue search: no issue on this problem. The results did not change.
+- 2026-12-26 00:17. Last check of public posts before release found a related result, Physics Commons issue 7131 on PC-10339, Theorem 4.2(c). It bounds the rho share at finite gap with the constraints of all orders. The question here stays open after it, because it does not treat fixed n_max, attainability or the form factor kink. Credit added to README.md, proof.md and sources.md, and the list of new points was made more precise. No claim changed.
