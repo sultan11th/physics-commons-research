@@ -1,0 +1,9 @@
+# output of src/small_polynomial.py (numerical test, not part of the proof), control first
+control digits 105 degree <= 2 coefficients <= 10^12: [1, -4, -1]
+control digits 165 degree <= 6 coefficients <= 10^12: [1, -4, -1, 0, 0, 0, 0]
+counterexample_n37.json digits 195 degree <= 8 coefficients <= 10^12: none
+counterexample_n37.json digits 255 degree <= 12 coefficients <= 10^12: none
+counterexample_n37.json digits 315 degree <= 16 coefficients <= 10^12: none
+counterexample_n37.json digits 375 degree <= 20 coefficients <= 10^12: none
+counterexample_n37.json digits 385 degree <= 24 coefficients <= 10^10: none
+counterexample_n37.json digits 401 degree <= 30 coefficients <= 10^8: none

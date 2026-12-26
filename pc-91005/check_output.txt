@@ -1,0 +1,48 @@
+  counterexample_n37.json
+    test 1 (exact masses): pass
+    test 2 (mirrored word): pass
+    test 3 (motion from the gaps): pass
+    38 particles, 117 contacts, intermediate masses in [0.333347394317, 0.666652607685], least mass minus 1/3 > 0.000014060
+    least time between consecutive contacts > 0.049013, widest gap or time enclosure 6.4e-50, contacts per pair 2222222223323357853587533233222222222
+  counterexample_n79.json
+    test 1 (exact masses): pass
+    test 2 (mirrored word): pass
+    test 3 (motion from the gaps): pass
+    80 particles, 205 contacts, intermediate masses in [0.334305076789, 0.665704428689], least mass minus 1/3 > 0.000971743
+    least time between consecutive contacts > 0.034567, widest gap or time enclosure 3.2e-38, contacts per pair 2222222222222222222222222222334445554443444555444332222222222222222222222222222
+  counterexample_n40.json
+    test 1 (exact masses): pass
+    test 2 (mirrored word): pass
+    test 3 (motion from the gaps): pass
+    41 particles, 116 contacts, intermediate masses in [0.333679703537, 0.666321508663], least mass minus 1/3 > 0.000346370
+    least time between consecutive contacts > 0.346752, widest gap or time enclosure 4.0e-52, contacts per pair 2222222333333233455445543323333332222222
+CLAIM 1: PASS  exact mirror-symmetric masses exist next to the stored decimals, all intermediate ones in (1/3, 1)
+CLAIM 2: PASS  for these exact masses the mirrored word ends with velocities exactly (0,...,0,1)
+CLAIM 3: PASS  the stored positive rational gaps produce exactly this word, with all contact times distinct
+CLAIM 4: PASS  supremum of the least intermediate mass > 0.3343050767 (largest certified minimum)
+  counterexample_n37.json: free decimal simulation, 38 particles, 117 contacts, same order: True, velocity error 1.8e-85, duration 1132.67, next contact not before 3e+83
+  counterexample_n79.json: free decimal simulation, 80 particles, 205 contacts, same order: True, velocity error 1.8e-85, duration 1092.73, next contact not before 2e+84
+  counterexample_n40.json: free decimal simulation, 41 particles, 116 contacts, same order: True, velocity error 2.1e-85, duration 1134.90, next contact not before 1e+84
+  known three-particle chain (n = 2): free decimal simulation, 3 particles, 4 contacts, same order: True, velocity error 2.9e-90, duration 2.62, next contact not before 3e+89
+CLAIM 5: PASS  a separate decimal simulation, given only masses and gaps, finds the same order and final velocities
+  interval self-test against exact fractions: True
+  control mass 1 shifted by 1e-10              fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control mass 1 shifted by 1e-65              fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control mass 2 shifted by 1e-10              fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control mass 2 shifted by 1e-65              fails [1, 2, 3] (Krawczyk inclusion fails for mass 2)
+  control mass 10 shifted by 1e-10             fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control mass 10 shifted by 1e-65             fails [1, 2, 3] (Krawczyk inclusion fails for mass 10)
+  control mass 18 shifted by 1e-10             fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control mass 18 shifted by 1e-65             fails [1, 2, 3] (Krawczyk inclusion fails for mass 18)
+  control mass 1 set to 1/3 (90 digits)        fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control gap 2 tripled                        fails [3] (contact 5: pair 2 met earlier or at the same time)
+  control gap 5 negative                       fails [3] (every gap must be positive)
+  control all gaps equal                       fails [3] (contact 2: pair 0 met earlier or at the same time)
+  control last prefix contact removed          fails [1, 2, 3] (Krawczyk inclusion fails for mass 1)
+  control one contact removed from the order   fails [3] (contact 58: pair 18 met earlier or at the same time)
+  control first two contacts exchanged         fails [3] (contact 0: pair 1 does not approach)
+  control middle contact left out              fails test 2 (mirrored word: contact 67 does not approach)
+  control last contact left out                fails test 2 (mirrored word: wrong final velocities)
+  known three-particle chain: failed tests with floor 1/5: [], root box holds sqrt(5)-2: True, failed tests with floor 1/3: [1]
+CLAIM 6: PASS  arithmetic self-test and negative controls, each control fails the expected test
+ALL CLAIMS PASS
