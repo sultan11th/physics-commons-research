@@ -1,0 +1,9 @@
+sym 0.2 40 0.59 res 3.8e-10 max 6.7e-09
+off s=0.05 al=0.589934 res 3.9e-05 max 3.1e-04
+off s=0.10 al=0.594630 res 1.5e-04 max 1.1e-03
+sym 0.3 40 0.634 res 1.5e-09 max 2.5e-08
+off s=0.05 al=0.637479 res 3.7e-05 max 3.4e-04
+off s=0.10 al=0.640615 res 1.4e-04 max 1.2e-03
+sym 0.5 40 0.72 res 1.5e-08 max 1.7e-07
+off s=0.05 al=0.732346 res 4.8e-05 max 5.7e-04
+off s=0.10 al=0.733916 res 1.7e-04 max 1.9e-03
