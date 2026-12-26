@@ -1,0 +1,24 @@
+- Fri Dec 25 22:49:37 UTC 2026 read the entry and the source review (1601.01697, section V.1.2). Reduced independence over derivatives in the hole position to nonvanishing of hole-free antisymmetrized states. Started numerical probe.
+- Fri Dec 25 22:52:54 UTC 2026 first run failed because one Python lacked sympy. Switched to the system Python.
+- Fri Dec 25 22:52:54 UTC 2026 exact small cases: hole-free states nonzero for m = 3, zero for m = 1. Derivative rank full in 5 of 5 cases.
+- Fri Dec 25 22:52:54 UTC 2026 dead end: the plain leading-monomial walk fails on the last electron of hole-free states. Fixed with an exact core of 3 to 6 electrons.
+- Fri Dec 25 22:52:54 UTC 2026 hole at the origin: 549 random cases up to n = 6, no vanishing and no cancelled weight.
+- Fri Dec 25 22:52:54 UTC 2026 block test: 1782 of 1784 blocks with distinct labels equal a determinant. 83 blocks repeat a label and need a separate argument.
+- Fri Dec 25 22:52:54 UTC 2026 four web searches found no proof and no counterexample. Triage finished with a decision to attempt.
+- Sat Dec 26 02:25:03 UTC 2026 prior-work search. Fourteen web searches (physics, mathematics, unpublished pages) and parts of sixteen papers. No proof and no counterexample found. No public issue on this problem.
+- Sat Dec 26 02:25:03 UTC 2026 closest method found: arXiv:0712.3848, section III, uses the same largest-exponent walk, breaks ties by convention and does not check for cancellation.
+- Sat Dec 26 02:25:03 UTC 2026 caution noted: arXiv:1708.00763 says hole operators are generically not independent for nonabelian hierarchy states. This is a different class of states.
+- Note on times: entries with one shared time stamp were written together at the end of a work step. The entries of the final session below were first written with one stamp at 06:35:54. They now carry the time or the interval in which the step was done.
+- Sat Dec 26 06:21:40 UTC 2026 final session started. Public issue search: no issue on this problem.
+- Sat Dec 26 2026, between 06:21 and 06:30 UTC. found the block structure of the tied removal orders for general n and p. The signed sum is a product of nested determinants. Each one is an integral of a Vandermonde product against positive measures (Hermite-Genocchi), so it is not zero.
+- Sat Dec 26 2026, between 06:21 and 06:30 UTC. dead end avoided: hole-free states fail at the last electrons of the walk. Choosing hole vectors for which all highest powers are equal reduces every large size to a fixed small size, where only groups 1 and 2 occur.
+- Sat Dec 26 2026, between 06:21 and 06:30 UTC. derivative orders: the lowering operator of the spin algebra is injective on positive weights. This gives independence up to an order that grows linearly with the particle number.
+- Sat Dec 26 2026, between 06:21 and 06:30 UTC. wrote the checker. All six claims pass, including direct evaluation of the full correlators. The case with 9 electrons was added at 06:30.
+- Sat Dec 26 06:30:53 UTC 2026 second public issue search: no issue. After it, repeated the web search (four searches, two in the thorough mode, one for Zenodo and personal pages). No proof and no counterexample found.
+- Sat Dec 26 06:34:38 UTC 2026 full proof written.
+- Sat Dec 26 2026, between 06:34 and 06:35 UTC. reread the proof step by step. Restated the lemma on coefficients of larger exponent sequences so that it also covers negative exponents.
+- Sat Dec 26 06:35:54 UTC 2026 third public issue search: no issue. First version of all files finished.
+- Sat Dec 26 06:52:21 UTC 2026 a referee report on the first version found no fatal problem and listed points to fix. Public issue search: no issue.
+- Sat Dec 26 2026, between 06:52 and 06:54 UTC. Checker extended. Claim 2 now tests the extraction lemma on full polynomials (7 cases). Claim 4 uses derivative orders above the largest degree gap (up to order 10, 6 to 9 electrons for three generators). Claim 5 includes the theorem family.
+- Sat Dec 26 2026, between 06:52 and 06:54 UTC. The first run of the extended checker failed in claim 2. The cause was a badly chosen control with m = 1, where the smaller correlator is itself zero. Replaced by a control where it is not zero. All claims pass at 06:54.
+- Sat Dec 26 06:54:45 UTC 2026 text changed. The size of the charge (27e/5 at filling 2/5), the failure of the count at the smallest charge at 4/11 for nonnegative hole vectors, the open smallest charge, and the empty case m = 1 are now in the result lines.
