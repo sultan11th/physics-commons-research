@@ -1,0 +1,5 @@
+K 12 q 10 drift 0 close pairs 450 min N|X1-X2|/(||H||+eps H) = 3.47e-11 at H=115.12
+K 12 q 10 drift 1 close pairs 450 min N|X1-X2|/(||H||+eps H) = 7.65e-02 at H=0.87
+K 20 q 20 drift 1 close pairs 450 min N|X1-X2|/(||H||+eps H) = 3.60e-02 at H=1.20
+K 6 q 10 drift 0 close pairs 450 min N|X1-X2|/(||H||+eps H) = 3.67e-11 at H=44.06
+K 6 q 10 drift 1 close pairs 450 min N|X1-X2|/(||H||+eps H) = 7.74e-02 at H=0.90

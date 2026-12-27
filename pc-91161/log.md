@@ -1,0 +1,18 @@
+- 2026-12-27 09:46:11 UTC: read the problem entry. No earlier answer in the public issue search.
+- 2026-12-27 09:50:10 UTC: opened the sources and ran two literature searches. No proof or disproof of the floor was found.
+- 2026-12-27 09:50:10 UTC: found a candidate family for a negative answer (two fast profiles with nearly equal frequencies and a slow drift).
+- 2026-12-27 09:50:10 UTC: dead end. With sine arcs of 138 degrees the outer curve cannot be closed for large drift angles. Flat-topped arcs of 106 degrees work.
+- 2026-12-27 09:50:10 UTC: sampled tests of the limiting surface and of one finite loop show no crossing. Controls without drift do cross. These tests are not proofs.
+- 2026-12-27 12:14:17 UTC: prior-work search finished. No public proof or disproof of the floor for embedded loops was found. Low power for self-intersecting loops is already public in the note of Zhang and Cui.
+- 2026-12-27 12:19:14 UTC: scanned the shape of both curves and the offset of the outer curve. Small offsets are always feasible. Chose $\beta$ and $ as arclength figure eights.
+- 2026-12-27 12:20:46 UTC: local chord ratio measured on nine drift directions for n=3, 5, 8. No crossing at drift 1 and 0.8. Crossings at drift 0.1, as expected. An earlier run was discarded because the minimiser ran to the trivial point and one curve inversion had not converged.
+- 2026-12-27 12:22:42 UTC: finite loops embedded in the samples. Harmonics below the resonance fall to rounding level when q grows. Resonant harmonics do not.
+- 2026-12-27 12:24:56 UTC: repeated the public issue search and the citation lists. No answer to this question was found. Fresh web searches (general, theses, personal pages and records, general theorem) found none either.
+- 2026-12-27 12:27:41 UTC: proof written, constants and order of choices checked again.
+- 2026-12-27 12:29:14 UTC: checker passes for every claim run separately. Two early test thresholds were wrong and were changed: the mean of beta' needed finer sampling, and a guessed decay factor of 10 per doubling was replaced by monotone decrease plus the final size.
+- 2026-12-27 12:29:26 UTC: direct search for self-contacts of X(t,.) in space, without the chord criterion. No contact with drift. Contacts to 1e-11 without drift.
+- 2026-12-27 12:30:01 UTC: deliverables written.
+- 2026-12-27 12:45:23 UTC: read a review of these files. It found no error in the proof and listed six minor points. The proposal is now accepted as PC-91161. The public statement of the proposal issue agrees with the one used here (only the consent boxes at the end differ). The separate listing page was not compared.
+- 2026-12-27 12:45:23 UTC: computed partial sums of the power of finite samples. The total is large at moderate K (thousands), because the resonant harmonics just above l n = K are strong. This is now stated in all files.
+- 2026-12-27 12:47:28 UTC: checked the high harmonics up to L = 30000. A first version showed no decay. The cause was aliasing on a grid that was too coarse. On finer grids each factor falls to rounding level or keeps falling away from its tangent image, as Lemma 7 says. The decay starts late.
+- 2026-12-27 12:49:06 UTC: changes: sharper and simpler bound in Lemma 6 (and in the exact test), sample sizes stated, existence-only status stated first, model stated with the conjecture, remark on wound loops, labels of claims 5 and 6 in the checker made more modest.

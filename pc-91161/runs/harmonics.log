@@ -1,0 +1,35 @@
+12 160 0.6 mean 1.6169700850267773e-16 dev 0.0003270883477352049 e 1.4947310370336318e-06 t 9
+1 max|IA| 5.57e-15 med 3.64e-15 j*max 6.15e-11 t 10
+2 max|IA| 1.16e-14 med 7.37e-15 j*max 2.56e-10 t 10
+3 max|IA| 1.44e-14 med 9.78e-15 j*max 4.76e-10 t 10
+4 max|IA| 2.39e-14 med 1.39e-14 j*max 1.06e-09 t 10
+5 max|IA| 7.99e-06 med 2.74e-14 j*max 4.41e-01 t 10
+6 max|IA| 1.91e-03 med 9.87e-04 j*max 1.26e+02 t 11
+12 20 0.6 mean 1.6345793353115628e-16 dev 0.0003226614923755866 e 1.49473103701618e-06 t 12
+1 max|IA| 1.61e-04 med 8.32e-06 j*max 2.22e-01 t 12
+2 max|IA| 9.44e-06 med 1.90e-07 j*max 2.60e-02 t 12
+3 max|IA| 1.46e-08 med 1.53e-09 j*max 6.03e-05 t 12
+4 max|IA| 3.02e-09 med 1.44e-10 j*max 1.67e-05 t 12
+5 max|IA| 3.18e-03 med 2.05e-04 j*max 2.20e+01 t 12
+6 max|IA| 8.07e-03 med 2.77e-03 j*max 6.68e+01 t 12
+12 40 0.6 mean 1.8091494376088849e-16 dev 0.00032569179117369895 e 1.4947310370216168e-06 t 12
+1 max|IA| 1.57e-05 med 1.83e-07 j*max 4.33e-02 t 12
+2 max|IA| 1.71e-09 med 5.48e-12 j*max 9.43e-06 t 12
+3 max|IA| 7.08e-13 med 5.10e-15 j*max 5.86e-09 t 12
+4 max|IA| 1.29e-14 med 6.87e-15 j*max 1.42e-10 t 12
+5 max|IA| 1.05e-03 med 2.14e-06 j*max 1.45e+01 t 12
+6 max|IA| 4.28e-03 med 1.94e-03 j*max 7.09e+01 t 12
+12 80 0.6 mean 1.4147505685765486e-16 dev 0.0003271636191425342 e 1.4947310369830878e-06 t 11
+1 max|IA| 3.29e-09 med 2.11e-12 j*max 1.82e-05 t 11
+2 max|IA| 8.73e-15 med 5.42e-15 j*max 9.63e-11 t 11
+3 max|IA| 1.33e-14 med 6.41e-15 j*max 2.21e-10 t 11
+4 max|IA| 1.58e-14 med 9.72e-15 j*max 3.50e-10 t 11
+5 max|IA| 1.33e-04 med 1.27e-09 j*max 3.67e+00 t 12
+6 max|IA| 2.94e-03 med 1.59e-03 j*max 9.74e+01 t 12
+12 80 0.8 mean 1.4747521238055172e-17 dev 0.00038185308948190944 e 6.487660792323888e-07 t 11
+1 max|IA| 2.08e-05 med 1.78e-09 j*max 1.15e-01 t 11
+2 max|IA| 4.88e-09 med 5.91e-15 j*max 5.39e-05 t 11
+3 max|IA| 2.47e-12 med 5.78e-15 j*max 4.09e-08 t 11
+4 max|IA| 2.58e-14 med 1.15e-14 j*max 5.70e-10 t 11
+5 max|IA| 2.11e-03 med 1.15e-03 j*max 5.84e+01 t 12
+6 max|IA| 9.40e-03 med 1.33e-03 j*max 3.11e+02 t 12
