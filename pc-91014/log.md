@@ -1,0 +1,20 @@
+# Log
+- 2026-12-27 09:30 UTC. Read the problem entry, the proposal and its thread. No earlier answer in the public issue search.
+- 2026-12-27 09:33 UTC. Read the two statements that the problem is open. Two web searches found no answer. Ran the long-wave limit system. The gain grows as the scaled viscosity falls.
+- 2026-12-27 09:36 UTC. Ran the full system in long-wave variables. Gain up to 1.98, independent of the wavelength in one comparison.
+- 2026-12-27 09:37 UTC. Dead end. The first closed form used a wrong transport law. Its numbers are discarded.
+- 2026-12-27 09:39 UTC. Corrected closed form gives gains up to 6.82. A periodic-box test of the convexity bound was spoiled by a mean offset. A half-plane solver replaced it.
+- 2026-12-27 09:41 UTC. Outlined a proof of the negative answer. It is not yet written in full.
+- 2026-12-27 10:55 UTC. Prior-work search finished. No public proof or disproof found. The original paper on T x R also states that the plane problem is open. One related thesis could not be opened (access refused).
+- 2026-12-27 11:50 UTC. Started the full proof. Public issue search: no answer posted.
+- 2026-12-27, between 11:50 and 11:59 UTC. Proof completed on paper. The entropy estimate of the outline is not needed, because the viscous error in the convexity inequality is an exact derivative plus a term bounded by the mass.
+- 2026-12-27 11:59 UTC. First run of the checks. The balance law behind Lemma 5 holds and converges. The full-system test had a wrong sign in the buoyancy term, and the limit solver had grid noise. Both were errors in the test code and were corrected.
+- 2026-12-27 12:02 UTC. The limit solver was unstable on the fine grid because the time step ignored the vertical speed. Corrected with an adaptive step.
+- 2026-12-27 12:06 UTC. Proof written. Extra runs of the full system: gain 1.537 at M=100 on two grids, 1.999 for longer time.
+- 2026-12-27 12:08 UTC. The first test of claim 5 failed: the gains with and without temperature differ by 0.0207 and the guessed limit was 0.02. Replaced by a test of the predicted scaling. When h is halved the difference falls to 0.00146, a factor 14 (prediction 16).
+- 2026-12-27 12:09 UTC. All claims pass in 74 s. Repeated the searches for prior work and the public issue search. Nothing found that answers the question.
+- 2026-12-27 12:10 UTC. Reread the proof line by line (constants, limits, equality cases). Final public issue search done. Deliverables complete.
+- 2026-12-27 12:55 UTC. Started the revision after a report on the proof and the checker. The report found no error in the proof and listed nine minor points.
+- 2026-12-27 12:58 UTC. Lemma 1(i) now has a complete local existence proof with the continuation criterion. Lemma 6 now derives the Duhamel formula from the weak form. The checker labels its CLAIM lines as consistency tests, tests the Hopf-Cole bound inside the range eta <= 1/1600, and checks the constants of Section 8. The texts now say that global existence for small data is not decided, that no simulation can test the bound of Lemma 7, and that a specialist reading is advisable. All checks pass in 83 s.
+- 2026-12-27 12:58 UTC. Tried to open arXiv 2308.07524. It is withdrawn and its text is unavailable. Recorded in the source list and not used.
+- 2026-12-27 12:58 UTC. Repeated the public issue search. No issue on this problem. Deliverables complete.

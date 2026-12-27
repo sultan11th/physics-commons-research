@@ -1,0 +1,4 @@
+M=40 h=0.3 L=40 temperature=on grid 384x768 dt=0.004 s<=2: delta=90.379 max E/delta=1.3332
+M=100 h=0.3 L=40 temperature=on grid 256x512 dt=0.005 s<=2: delta=225.95 max E/delta=1.5372
+M=100 h=0.3 L=40 temperature=on grid 384x768 dt=0.004 s<=2: delta=225.95 max E/delta=1.5372
+M=100 h=0.3 L=640 temperature=on grid 384x768 dt=0.004 s<=3: delta=56.48 max E/delta=1.9992
