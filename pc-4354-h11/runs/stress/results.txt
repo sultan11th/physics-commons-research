@@ -1,0 +1,13 @@
+# 4x3 sites, 5+5 electrons, strong layers (g from .8 to 1.6). Exact energy per site and production sampler (6 walkers, 40 s)
+6 exact -0.59961784
+st_6.out sign 0.7208 E -0.59959(0.00007 walkers)(0.00008 bins) bins 373506 kurt 3.6
+  layers 6 update error median, 99.9%, max: 1.336e-12 5.343e-10 1.466e-08 373506
+10 exact -0.61010981
+st_10.out sign 0.4343 E -0.61011(0.00025 walkers)(0.00019 bins) bins 239195 kurt 3.7
+  layers 10 update error median, 99.9%, max: 8.214e-10 1.866e-06 9.858e-05 239195
+13 exact -0.61691999
+st_13.out sign 0.2352 E -0.61691(0.00054 walkers)(0.00036 bins) bins 184279 kurt 3.6
+  layers 13 update error median, 99.9%, max: 2.253e-07 1.461e-03 9.891e-02 184279
+16 exact -0.60039122
+st_16.out sign 0.1435 E -0.60210(0.00056 walkers)(0.00061 bins) bins 151773 kurt 3.8
+  layers 16 update error median, 99.9%, max: 3.186e-05 5.004e-01 1.000e+09 151773

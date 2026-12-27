@@ -1,0 +1,2 @@
+# F5, relative update error of the Green function: checks, median, 99 percent, 99.9 percent, maximum, mean
+215506 7.831e-08 2.992e-06 1.111e-05 3.616e-04 2.64398e-07

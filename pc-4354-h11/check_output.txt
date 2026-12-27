@@ -1,0 +1,41 @@
+Claim 1. The auxiliary-field formula gives the exact energy of the stored state (no time-step error).
+   2x2, 1+1 electrons, random parameters: full Fock space -2.829419866997, sum over all fields -2.829419866997, exact ground state -3.207751
+   2x2, 2+2 electrons, random parameters: full Fock space -0.232942047077, sum over all fields -0.232942047077, exact ground state -1.320235
+   2x3, 2+2 electrons, random parameters: full Fock space -3.952497272532, sum over all fields -3.952497272532, exact ground state -4.580883
+   5x1, 2+2 electrons, random parameters: full Fock space -1.386851410384, sum over all fields -1.386851410384, exact ground state -2.725713
+   2x3, 3+3 electrons, random parameters: full Fock space 1.107170483933, sum over all fields 1.107170483933, exact ground state -2.177794
+   2x3, 6 layers: Fock space -0.574855, numpy sampler -0.572473(0.003016), 0.8 sigma, per site
+   2x4, 12 layers: Fock space -0.512831, numpy sampler -0.504848(0.003406), 2.3 sigma, per site
+CLAIM 1: PASS  largest difference between the two exact evaluations 3.1e-16, sampler within 4 sigma
+Claim 2. Energies per site of the five stored states from the raw bins.
+   F1:  9 layers, E = -0.69867 +- 0.00008  (single bins 0.00005, blocks of 10 bins 0.00005, walkers 0.00008), sign 0.5254, 5 walkers, 3.95e+07 samples, orbital gap of the determinant 0.283
+   F2: 10 layers, E = -0.69910 +- 0.00005  (single bins 0.00005, blocks of 10 bins 0.00004, walkers 0.00001), sign 0.3690, 7 walkers, 6.82e+07 samples, orbital gap of the determinant 0.283
+   F3: 11 layers, E = -0.69867 +- 0.00043  (single bins 0.00043, blocks of 10 bins 0.00036, walkers 0.00027), sign 0.2306, 3 walkers, 2.3e+06 samples, orbital gap of the determinant 0.283
+   F4: 12 layers, E = -0.69967 +- 0.00011  (single bins 0.00008, blocks of 10 bins 0.00009, walkers 0.00011), sign 0.1356, 21 walkers, 1.72e+08 samples, orbital gap of the determinant 0.283
+   F5: 13 layers, E = -0.69976 +- 0.00013  (single bins 0.00013, blocks of 10 bins 0.00013, walkers 0.00013), sign 0.0674, 27 walkers, 3.09e+08 samples, orbital gap of the determinant 0.283
+CLAIM 2: PASS  F5: E + 2 standard errors = -0.69951 <= -0.69950
+Claim 3. Independent measurement of the stored states with the numpy sampler of this file.
+   F1 in this run: -0.6958(0.0029) against -0.69867, 1.0 sigma
+   F1 stored longer numpy run: -0.69855(0.00017) against -0.69867, 0.7 sigma
+   F4 stored longer numpy run: -0.70104(0.00379) against -0.69967, -0.4 sigma
+   F5 stored longer numpy run: -0.70289(0.00190) against -0.69976, -1.6 sigma
+CLAIM 3: PASS  all comparisons within 4 sigma
+Claim 4. Estimate of E0 from the gain between F1 and F5 and exact small-lattice ratios.
+   2x4, 3+3: E0 = -0.718758, ratios 2.14 1.82 1.56
+   3x3, 4+4: E0 = -0.560139, ratios 1.57 4.64 4.96
+   2x5, 4+4: E0 = -0.682856, ratios 1.07 1.12 1.19
+   2x5, 3+3: E0 = -0.840382, ratios 0.72 0.68 0.63
+   3x3, 3+3: E0 = -0.841340, ratios 0.30 0.31 0.31
+   3x4, 5+5: E0 = -0.668990, ratios 1.77 2.05 2.24
+   gain F1 to F5 0.00109, ratio median 1.38, range 0.30 to 4.96
+CLAIM 4: PASS  E0 = -0.7013, statistical error 0.0003, systematic range -0.7052 to -0.7001
+Claim 5. Negative controls. Wrong inputs must be rejected.
+   field strength wrong by 2 percent: exact check rejects it: True
+   F1 with a damaged last layer: -0.6171(0.0072), 11.4 sigma away from F1, rejected: True
+CLAIM 5: PASS  both wrong inputs are rejected
+Claim 6. Rounding errors of the production sampler on F5 are far below the statistical error.
+   11 configurations sampled by the C++ program, recomputed here with 60 digits (residual of the orbitals 3e-59)
+   signs right: True, largest error of the local energy per site: C++ 1.5e-08, numpy 9.8e-10
+   stored result of all 438 configurations: largest C++ error 6.7e-08, mean 1.9e-10, agrees with this run: True
+CLAIM 6: PASS  all signs right, all errors below 1e-6 per site, against a standard error of 1.3e-04
+ALL CLAIMS PASS
