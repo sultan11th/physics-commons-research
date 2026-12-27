@@ -1,0 +1,12 @@
+# Sources opened
+
+- Proposal #10113 (PC-91141), https://github.com/OpenRSI-Foundation/physics-commons/issues/10113 . The statement and the accepted form of a disproof.
+- X. Zhang and Z. Cui, note and code, https://github.com/DelicateNorman/stellar-triples/tree/8133885c2d6afa6d1bca75c1ee9d5db45bd7fda9 . Read sections 1 to 13 and 22 of proof.md. Used the projection to a line, the lemma on exponential sums, the product identity for the triple data, the tuned factors, the bound 4n-4 and the test p+q>2n.
+- Issue #10640 by Qingyun Qian, https://github.com/OpenRSI-Foundation/physics-commons/issues/10640 , with its proof at https://github.com/QingyunQian/OpenProblemHunter/tree/66267454e81cfe153f32b7a8f299cca3f6cec2ae/problems/PC-91141-stellar-three-photon-resolution . Read the issue, and searched proof.md and read its section 5.2. Counterexamples at n=5 and n=6, numerical roots for n=7 to 10. Section 5.2 names the two pairs of distinct four-point supports from an exploratory classification without proof, and leaves n=4 open.
+- Issue #10666 by Yohtaro Soga, https://github.com/OpenRSI-Foundation/physics-commons/issues/10666 , with its proof at https://github.com/gawakkyu0603-bit/physics/tree/main/OpenRSI-Physics/physics-commons-pc91141/general . Read the issue and the first part of solution.md. Counterexamples for every n>=5, posted 2026-12-27 12:06 UTC. It says that n=4 remains open. Nothing was taken from it.
+- arXiv:2512.13485, https://arxiv.org/abs/2512.13485 . Abstract only. Third-order intensity correlations give the cosine of the closure phase.
+- arXiv:1701.08947, https://arxiv.org/abs/1701.08947 . Abstract only. Almost sure recovery of sparse signals from Fourier intensities.
+- arXiv:1807.07237, https://arxiv.org/abs/1807.07237 . Propositions 1 and 2. Moment comparison for atomic distributions.
+- arXiv:1304.6608, https://arxiv.org/abs/1304.6608 . Section 2, the passage that quotes the classification of Z-related four-element sets in cyclic groups by Rosenblatt. It concerns sets without weights in cyclic groups, not weighted measures on a line.
+- cedrati/Homometry, main note on triples, https://github.com/cedrati/Homometry/blob/HEAD/triples/notes/01_main_note.md . Sections 1, 2 and 7. Product formula for triple counts of homometric pairs.
+- arXiv:2611.40405, https://arxiv.org/abs/2611.40405 . Abstract and section headings only. Stability of sparse periodic phase retrieval, a different question.

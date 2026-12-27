@@ -1,0 +1,5 @@
+2x2   smallest ratio 2.3303e-02  (per seed: 2.46e-02 2.33e-02 2.37e-02 2.35e-02 2.57e-02)  largest norm 1.000
+grid  smallest ratio 1.4380e-02  (per seed: 1.84e-02 1.50e-02 1.44e-02 1.77e-02 1.45e-02)  largest norm 3.000
+F1    smallest ratio 5.5437e-02  (per seed: 5.54e-02 5.54e-02 5.54e-02 5.54e-02 5.54e-02)  largest norm 3.000
+F2    smallest ratio 2.8455e-02  (per seed: 2.85e-02 2.85e-02 2.85e-02 2.85e-02 2.85e-02)  largest norm 5.828
+F3    smallest ratio 3.2810e-01  (per seed: 3.28e-01 3.30e-01 3.29e-01 3.29e-01 3.29e-01)  largest norm 5.828

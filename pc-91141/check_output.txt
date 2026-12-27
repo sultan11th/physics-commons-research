@@ -1,0 +1,62 @@
+Claim 1: classification for at most four atoms
+   [ok] supports in {0..N}, N<=80: all 156 pairs with equal difference sets that are not mirror images are the three listed types
+   [ok] family F1: product form, zeros and equal autocorrelation
+   [ok] family F2: zeros modulo k^2=1+bc and the other weights
+   [ok] family F3: C=(1,-s,s^2-1), B=(1,s,1,1/s), zeros
+   [ok] all homometric pairs with span <=8 and integer weights 1..8 are in the families: {'grid': 48, '2x2': 98, 'F1': 6}
+   [ok] the example (1,4,3,0,4)/12, (2,5,0,3,2)/12 of the proposers' note is F1 with t=beta=1/2, after a reflection of the first image
+   [ok] F3 at s=3 is a homometric pair and is recognized
+   [ok] negative control: a changed weight is rejected
+CLAIM 1: PASS  homometric pairs with at most 4 atoms: 2x2 products, four-site grids, F1, F2, F3 (not a machine proof, the proof is in proof.md, exhaustive finite tests here)
+Claim 2: d^8 <= C E at n=4, algebraic inputs of the proof and a direct test
+   [ok] three-site factor: kappa_3 = delta g3, kappa_5 = delta g5
+   [ok] on g3=0: g5 = -3(2 sigma-1)(sigma-1)
+   [ok] Jacobian of (g3,g5) is nonzero at the four common zeros
+   [ok] F1, factor B: formulas for kappa_3 and kappa_5
+   [ok] F1: on the zero curve of kappa_3 the kappa_5 bracket is a positive multiple of (3-q)(3q-1), q in [3/2,2]
+   [ok] F2: elimination, both kappa_3 zero forces k=1 or k^2=32
+   [ok] F2: c<=1 forces k<=4, so k^2=32 is excluded
+   [ok] F3, factor C: kappa_3
+   [ok] F3, factor B: kappa_3 is positive for s>1
+      test: smallest E/d^8 in 1886 members (2x2, grid, F1, F2, F3): 1.15e+00 5.69e-03 4.62e-02 1.40e-01 3.39e+00
+   [ok] test: E/d^8 stays above 1e-6 in the sample
+CLAIM 2: PASS  algebra of the proof that d^8 <= C_4 E at n=4, checked exactly, and a sampling test (not a machine proof, the compactness steps are only in proof.md)
+Claim 3: exponent 8 cannot be lowered at n=4
+      U = 5/162 5/18 14/27 14/81   V = 7/81 7/18 25/54 5/81
+   [ok] rational positive pair with 4 atoms, equal weighted differences, orders 5 and 3
+   [ok] negative control: the pair does not reach p+q=10
+CLAIM 3: PASS  a 4-atom pair with p+q=8, so d^8 is the best power at n=4
+Claim 4: construction for all n>=5, n=2m+d, degrees (m, m+d), d=1,2, real m>=2
+   [ok] d=1: V_1 = 0 identically for a = a(m,b)
+   [ok] d=1: formula for U_2
+   [ok] d=1: formula for U_1
+   [ok] d=1: formula for V_2
+   [ok] d=1: formula for c1 b2 + c2 b1
+   [ok] d=1: formula for c1 b2' + c2 b1'
+   [ok] d=1: 0 < lo < hi < 1
+   [ok] d=1: U_2 bracket positive at lo, negative at hi: a root b in (lo,hi)
+   [ok] d=1: denominators positive and 2 < a < 3 on (lo,hi)
+   [ok] d=1: V_2, c1b2+c2b1, c1b2'+c2b1' positive on (lo,hi)
+   [ok] d=2: V_1 = 0 identically for a = a(m,b)
+   [ok] d=2: formula for U_2
+   [ok] d=2: formula for U_1
+   [ok] d=2: formula for V_2
+   [ok] d=2: formula for c1 b2 + c2 b1
+   [ok] d=2: formula for c1 b2' + c2 b1'
+   [ok] d=2: 0 < lo < hi < 1
+   [ok] d=2: U_2 bracket positive at lo, negative at hi: a root b in (lo,hi)
+   [ok] d=2: denominators positive and 2 < a < 3 on (lo,hi)
+   [ok] d=2: V_2, c1b2+c2b1, c1b2'+c2b1' positive on (lo,hi)
+   [ok] negative control: the sign certificate rejects a bracket that changes sign
+   [ok] negative control: V_2 is not certified on the too long interval (lo,1/2)
+CLAIM 4: PASS  for every n>=5 two homometric n-atom probabilities with orders p+q=2n+2 (sign certificates, all m>=2)
+Claim 5: explicit pairs, independent of the certificates of claim 4
+   [ok] factor lemma: odd centred moments vanish below order 2m+1 and not at 2m+1 (random rational a, m=1..8)
+      test: n=5 p=7 q=5 b=0.181204 a=2.162987 d(1)=5.64933e-02 growth of d^2n/E per halving of h: 3.964 3.991 3.998 3.999
+      test: n=6 p=9 q=5 b=0.710068 a=2.053473 d(1)=1.71614e-02 growth of d^2n/E per halving of h: 3.970 3.993 3.998 4.000
+      test: n=7 p=9 q=7 b=0.207485 a=2.254790 d(1)=4.70108e-02 growth of d^2n/E per halving of h: 3.974 3.994 3.998 4.000
+      test: n=8 p=11 q=7 b=0.597196 a=2.112871 d(1)=2.50461e-02 growth of d^2n/E per halving of h: 3.978 3.994 3.999 4.000
+   [ok] test, n=5..24, at a 330-bit rational approximation of the root b: U_2 vanishes to 85 digits, V_1=0 exactly, the other n weights of each image are positive, equal weighted differences, p+q=2n+2, and for n=5..8 d^(2n)/E grows by about 4 per halving (the exact statement is claim 4)
+   [ok] negative control: b=1/5 instead of the root gives 6 atoms in U
+CLAIM 5: PASS  numerical confirmation of claim 4: approximate pairs for n=5..24 and direct growth of d^(2n)/E for n=5..8
+ALL 5 CLAIMS PASS
