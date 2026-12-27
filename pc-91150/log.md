@@ -1,0 +1,27 @@
+- Sun Dec 27 08:04:17 UTC 2026 read entry, fetched proposer's note
+- Sun Dec 27 08:13:16 UTC 2026 Derived a candidate limit problem. The endpoint budget splits into plateau costs and a transport cost with a Chebyshev-type cell problem.
+- Sun Dec 27 08:13:16 UTC 2026 Dead end: a staircase of endpoint pairs built without feedback gave electron errors growing like n squared above the prediction.
+- Sun Dec 27 08:13:16 UTC 2026 With feedback the error over prediction was 1.168 at n=20 and 1.053 at n=60.
+- Sun Dec 27 08:13:16 UTC 2026 Candidate limit equals K up to c near 0.005733 and grows after that. The upper bound is not proved yet.
+- Sun Dec 27 12:15:35 UTC 2026 Prior-work search finished. No public source gives the critical limit. The closest is the proposer's note. Several classical papers on monosplines of least norm could not be opened.
+- Note on times. The next entries were first written in one block at 12:43:29 UTC. They are dated here by the modification times of the files each step produced, so each time is when the step ended.
+- Sun Dec 27 12:25:14 UTC 2026 Half-cell recursion programmed. A longest cell splits into two independent half-cells, which gives the transport cost. Proof by counting sign changes.
+- Sun Dec 27 12:25:41 UTC 2026 Reduced two-site problem programmed. Threshold near 0.005733 and limit ratio near 1.5865.
+- Sun Dec 27 12:28:14 UTC 2026 First explicit pairs up to N = 10000. The ratio to K grows with N, but the yield was still above 1, so these pairs were not admissible.
+- Sun Dec 27 12:31:27 UTC 2026 Pairs with smaller plateau height and yield below 1. Ratio to K 0.914, 1.061, 1.156 at N = 3000, 10000, 40000 with c near 10.5.
+- Sun Dec 27 12:33:27 UTC 2026 Checker claims 1 to 4 pass, after a correction of the interval power at an exact zero.
+- Sun Dec 27 12:34:27 UTC 2026 Table claim passes. The first check of the finite pair failed because the Bernstein boxes were too wide, not because the bound was exceeded. Added bisection.
+- Sun Dec 27 12:35:05 UTC 2026 Final finite pair written, yield 0.996 before the top-up.
+- Sun Dec 27 12:39:35 UTC 2026 Proof written. Upper bound by weak limits and scaled windows, reduction to two sites, compensation step for equal yields, explicit matching fits.
+- Sun Dec 27 12:40:57 UTC 2026 First full run of the checker, all six claims pass.
+- Sun Dec 27 12:41:47 UTC 2026 Repeated the search of public issues, the proposers' repository, citing papers and the web. No other answer found.
+- Sun Dec 27 12:42:52 UTC 2026 Random attack on the two-site reduction. The first two versions were not informative (weak starts, then a wrong choice of path value). The corrected version reproduces the two-site values and found nothing larger. The proposal thread was read right after it.
+- Sun Dec 27 12:44:16 UTC 2026 Extended the monotonicity check of the plateau weight to all of [1,12], reran the program, all claims pass.
+- Sun Dec 27 13:02:46 UTC 2026 Revision after an internal report. It found no error in the result and listed eight points (three in the checker, one overclaim on convergence, compressed proof steps, missing literature, log dates, problem number).
+- Sun Dec 27 13:04:51 UTC 2026 Checker corrected. Case C of claim 3 now includes the box that contains 1.5625. Claim 4 rounds the end point 71/25 upward. The interval power function has range guards. A first cut-off at 1e-150 made the interval self-test fail, because the power 2.5 underflows there. The cut-off is now 1e-120 and the self-test passes. No claimed number changed.
+- Sun Dec 27 13:06:16 UTC 2026 Proof expanded at the end of Lemma 8 with bound (6), in the covering of Lemma 9, and in the caps and error accounting of Section 5. The cap formulas were tested on 300 random rational cases and the sizes of the caps agree with the stated orders.
+- Sun Dec 27 13:07:57 UTC 2026 Full run of the corrected checker, all six claims pass, exit code 0. Output saved.
+- Sun Dec 27 13:08:20 UTC 2026 Removed the unproved statement on the size of the corrections in N. Observed convergence is called slow and no rate is claimed. Problem number PC-91150 added. Public issue search repeated, no issue on this problem.
+- Sun Dec 27 13:09:19 UTC 2026 Larger finite pair with N = 160000 finished. Ratio to K 1.198 at effective c near 10.65, yield 0.972. The local exponents of the gap vary between about 0.22 and 0.39, so no exponent is quoted as a rate.
+- Sun Dec 27 13:09:27 UTC 2026 Bibliographic search for the classical monospline papers. Barrar and Loeb 1980 and five papers of Zhensykbaev added to the list of sources not opened.
+- Sun Dec 27 13:14:56 UTC 2026 Reread the expanded proof sections. A further illustration run at N = 400000 was stopped after 11 minutes without output. No claim uses it. Deliverables final.

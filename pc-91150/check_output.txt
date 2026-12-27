@@ -1,0 +1,7 @@
+interval self-test: ok
+CLAIM 1: PASS  spectral identities exact, control with altered D rejected: True  (0 s)
+CLAIM 2: PASS  a(0)=1.414213562 a(1)=2.506433086 a(2)=3.460182305 a(3)=4.333299732 a(4)=5.151293417 a(5)=5.92807775, increments decrease up to m=110, control a(1)=2.51 rejected: True  (25 s)
+CLAIM 3: PASS  g convex and increasing, cases B and C dominated, control with cheap site 9 rejected: True  (0 s)
+CLAIM 4: PASS  c* in [0.00573307,0.00573308], Phi=K up to c*, limit ratio 1.58649552, control with 0.8 load rejected: True  (1 s)
+CLAIM 5: PASS  Phi/K in c=0.01:[1.0019,1.0022] c=0.1:[1.0488,1.0491] c=1:[1.1602,1.1605] c=10:[1.3075,1.3078] c=100:[1.4435,1.4438], control 1.30 at c=10 rejected: True  (3 s)
+CLAIM 6: PASS  N=987 lists 987,910 eps<=3.401421e-13 |Y-Y~|>=1.959380e-03 ratio/K=0.7085 at c=10.141, control with one weight changed by 2 percent rejected: True  (3 s)
