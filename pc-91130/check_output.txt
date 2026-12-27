@@ -1,0 +1,21 @@
+    rational elimination of the stated system agrees with the one-solve formula: True
+    samples 2164, sup |remainder-B| sqrt(p) = 0.2790, sup over p>1000 = 0.00673
+    negative controls (must be rejected): Lambda+0.1 -> 0.837 0.0133, missing sqrt(1-d) -> 0.848 0.0161, constant B(0) -> 6.622 0.0777
+CLAIM 1: PASS  p[S_N-C]-A log p = B + o(1): direct solves up to N=16384, integral and nonintegral p  [15 s]
+    Lambda in [3.27920087947926164729885617641, 3.27920088010419186305366056175]
+    B(0) in [0.211518520155806910472557506399, 0.211518520196116827216083244223]
+    B(1/2) in [0.284598463761822132628652638781, 0.284598463806595192963251332324]
+    Lambda from the integral definition 3.279200880104180058
+    series summed to 30 digits by extrapolation 3.279200880104180058
+CLAIM 2: PASS  series for Lambda equals its integral definition, enclosures of B(0) and B(1/2), continuity at 0  [15 s]
+    half-line equation residuals 3.7e-08 3.7e-08 3.7e-08 3.8e-08 3.9e-08  asymptotic error ratio sup 0.0027 (control 0.1)  ramp-sum ratio sup 0.0090
+CLAIM 3: PASS  explicit half-line solution, its expansion and its ramp sums  [16 s]
+    claims 4 to 6 are numerical tests of bounds that are proved in proof.md, whose error constants are not computed
+    moment identity error 8.5e-22, best stability constants for N=16..2048: 0.576 0.486 0.431 0.391 0.375
+CLAIM 4: PASS  stability of the mass functional: |L_p(v)| <= C sqrt(p log(2p) log(eN)/N) ||Hv||_1  [16 s]
+    ||H ut - 1||_1 sqrt(N)/log(eN)^2: 0.0289 0.0246 0.0218 0.0199  control with a wrong constant: 0.0495 0.0676 0.0964 0.1428
+CLAIM 5: PASS  explicit trial vector solves the system up to an l1 error C log(eN)^2/sqrt(N)  [16 s]
+    sup |rem-B-tri/sqrt(p)|/bound = 0.0092 (without tri: 0.0939)
+    sqrt(p)(rem-B) at p=k+0,1/2,1,3/2: 0.017 -0.240 0.016 0.260 0.015 -0.240 0.015 0.260 0.014 -0.240 0.014 0.260
+CLAIM 6: PASS  remainder = tri(p)/sqrt(p) + O(log(2p)^2/p + sqrt(p) log(eN)^3/N), rate p^{-1/2} is sharp  [16 s]
+ALL CLAIMS PASS
