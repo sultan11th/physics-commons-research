@@ -1,0 +1,6 @@
+CLAIM 1: PASS constants (PROOF): b_2 = -0.0583328181207064623453 +- 1e-21, b_* = 1.4194974462722288437153 +- 1e-21, (b_*-log 2) - b_2 in (0.78468308383298, 0.784683083833)  [5 s]
+CLAIM 2: PASS kernel lemma: int (u-1)/((u+1)Gamma(u)) du >= 0.637484913313 (PROOF), smallest kernel value on the grid 6.45e-03 > 0 (TEST), control at b_2+0.01: -3.21e-02 < 0  [6 s]
+CLAIM 3: PASS TESTS of the converse (its proof is Part A of proof.md): phase bounds, distance bounds and Im P = Q tr K on 1499 random designs (smallest margin 9.1e-04, smallest c_n 5.215 > b_2), edge identity residual 2.2e-13 at r_1=1.321172  [6 s]
+CLAIM 4: PASS certified numbers and TESTS for the construction (its proof is Part B of proof.md): int e^{-bu}(u-1)(u-3)/Gamma >= 0.093659 for b_2<=b<=b_2+1/8 and int e^{-2u}(u-1)/Gamma <= -0.0430591957 (PROOF), sign patterns, Lemma 8 on 60 sets, Lemma 9 constant -0.10, Lemma 7 errors ['0.043', '0.021', '0.012'] (TESTS)  [19 s]
+CLAIM 5: PASS exact certificate (PROOF): n=2001, sign changes/degree [(742, 742), (1259, 1259)], so alpha_{n,2} >= 39031/100000 and c_n <= 0.44757 < b_*-log 2 = 0.72635 (control: width 3 on a 4-level set gives 0 of 4), eigenvalue TEST at n=21: widths within 8e-15 of 0.7  [47 s]
+ALL PASS

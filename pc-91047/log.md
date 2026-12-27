@@ -1,0 +1,19 @@
+- Sat Dec 26 19:33:57 UTC 2026 read problem entry, comments and index. No posted solution. Start full triage.
+- Sat Dec 26 19:36:16 UTC 2026 read the proposers' note. Upper bound comes from the alternating split, lower bound from phase counting. Start finite-n optimisation.
+- Sat Dec 26 19:38:16 UTC 2026 finite-n optimum beats the split clearly (n=24: 0.359 against 0.899). Derived the n to infinity edge model. Test non-alternating splits in it.
+- Sat Dec 26 19:39:59 UTC 2026 candidate limit: root of int exp(-bu)(u-2)/Gamma(u) du = 0, from split with S2={1}. Found converse idea through positive kernels. Test both.
+- Sat Dec 26 19:42:57 UTC 2026 b_2=-0.0583328181207. Kernel positivity holds on the grid, with equality only at k=1, t=2. First large-n sign test used bad sample points, rerun with points inside gaps.
+- Sat Dec 26 19:45:31 UTC 2026 sign test fixed, alternating split tends to its known limit. Simple family with S2={1}+far levels is worse on a coarse grid. Check it in the exact edge model with fine b scan.
+- Sat Dec 26 19:47:14 UTC 2026 alternating-tail family fails for M >= 10. Equally spaced second block {1+Mj} gives constants that tend to -0.05833. Converse sketch complete, construction needs a balance step far from the edge. Decision: attempt.
+- Sat Dec 26 20:10:05 UTC 2026 prior-work search finished. Papers, citing papers, public issues, thesis indexes, GitHub, Zenodo and recent preprints searched. No source gives the limit or a bound better than the proposers' note. Nearest mathematics is arXiv 2612.00388, with a different functional. No matching thesis was found by title, and none was opened.
+- Sun Dec 27 01:12:33 UTC 2026 re-derived the converse in full, designed the construction with slowly changing densities, wrote the interior lemma. Finite-n search started (odd n), an even-n run was stopped because the symmetric start is not the alternating split.
+- Sun Dec 27 01:22:23 UTC 2026 proof.md written (Parts A and B). verify.py claims 1 to 4 pass. Next: exact finite-n certificate from the search.
+- Sun Dec 27 01:25:24 UTC 2026 finite-n scan of a structured family: c=0.4468 at n=2001 and 0.4380 at n=6001 (best found in a scan). Certificate for n=2001 checked in exact arithmetic.
+- Sun Dec 27 01:25:24 UTC 2026 the first run of the full checker failed claim 5. Cause: the added eigenvalue test used width 0.9 at n=21, which that split cannot realise. Changed to 0.7 with a reality check of the zeros, and kept 0.9 as a negative control.
+- Sun Dec 27 01:25:24 UTC 2026 repeated the public issue search, the citing-paper lists and four web searches (papers, thesis, personal pages, general theorem). Nothing gives the limit.
+- Sun Dec 27 01:26:58 UTC 2026 all deliverables written. Full checker passes with exit code 0.
+- Sun Dec 27 01:44:13 UTC 2026 referee report received: no gap in the proof, six minor points (output rounding, claim labels, scope of the finite examples, uncertified n=6001 value, credit and problem number, two small proof points). Start fixing all of them.
+- Sun Dec 27 01:45:58 UTC 2026 checker: printed bounds are now rounded outward from the exact interval ends (helper tested on 3000 random fractions, 0 failures). Claim lines mark PROOF and TEST parts. Claims 3 and 4 say that their proof is in proof.md.
+- Sun Dec 27 01:45:58 UTC 2026 (N3) is now certified on the whole interval from b_2 to b_2+1/8 (lower bound 0.093659), so Lemma 12 holds for every epsilon below 1/4 and needs no continuity argument.
+- Sun Dec 27 01:45:58 UTC 2026 texts: n=6001 value marked as not certified, finite examples marked as no evidence for the limit, no effective n, proposers' note named under builds_on, problem number PC-91047, source of the divergence of sum 1/r_j stated in A2 (e).
+- Sun Dec 27 01:45:58 UTC 2026 full checker rerun: ALL PASS, exit code 0. Public issue search repeated, no issue names PC-91047.
