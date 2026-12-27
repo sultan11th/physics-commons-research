@@ -1,0 +1,11 @@
+CLAIM 1: PASS  f is a rank 3 matroid on 13 points, inequality value at f = -1, number of terms = 28, controls True
+CLAIM 2: PASS  exact identity with 40 Shannon terms and 18 copy equalities (two steps), 116 of 116 corrupted certificates rejected
+CLAIM 3: PASS  smallest value on 1500 random linear polymatroids = 0, value 0 on 50 of 50 Desargues configurations
+CLAIM 4: PASS  Theorem 2 construction, exact tests
+   random instances 200: 0 failures in 91243 separations, 91 full Shannon checks, all restrictions equal f: True
+     (with separating nonadjacent pairs 8, triangle nodes 15, line separators of size >= 3: 29, at least 3 nodes: 74)
+   nested graphs 350: 0 failures in 165827 separations (with nonadjacent pairs 331, two planes glued along such a pair 91)
+   two successive full copies of f13 as one instance, |M| = 36: 0 failures in 229 sampled separations
+   control, triangles as planes: ring instance 1 failures of 24 (correct rule: 0), 25 of 40 nested graphs fail
+CLAIM 5: PASS  f has a full copy over each of its 54 flats, so one copy step cannot prove the inequality, two steps do (Theorem 2, here sampled: 54000 Shannon inequalities, 300 restriction values per transversal)
+seed 17 exit code 0

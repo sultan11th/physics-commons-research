@@ -1,0 +1,15 @@
+# Log
+- 2026-12-27 07:23 UTC. Read the problem entry and the public issue search. No earlier posts.
+- 2026-12-27 07:31 UTC. Linear programs show that one copy step on a 13-point rank 3 matroid forces a Vámos vector on four composite variables. Toy tests of the gluing rule for GMAXE extensions gave 0 violations in the two predicted good cases and 9 in the predicted bad case.
+- 2026-12-27 07:32 UTC. Checked four papers. None answers the question. Proof sketch recorded. The GMAXE half is not yet proved.
+- 2026-12-27 13:25 UTC. Prior-work search in papers, citing papers, theses, public issues, GitHub, Zenodo and personal pages. No source separates the iterated Copy Lemma from GMAXE. The Desargues argument behind the copy half is public. One thesis could not be opened.
+- 2026-12-27 13:25 UTC. Main session started. Public issue search: nothing on this problem.
+- 2026-12-27 13:33 UTC. Full proof of the GMAXE half found. Key change against the sketch: triangles of the decomposition become collinear, so every piece is a plane or a line. Explicit two-step inequality derived by hand, exact certificate built.
+- 2026-12-27, between 13:33 and 13:51 UTC (exact time not recorded). Checker written. The construction passed all random instances at the first run. A generator for the hard case (separating nonadjacent pairs) and a sharper negative control were added. Five seeds, no failure. The wrong rule fails on most of these graphs.
+- 2026-12-27, between 13:33 and 13:51 UTC (exact time not recorded). The checker was made faster (about 75 seconds). Claim 5 (single copies over all flats) was added.
+- 2026-12-27, between 13:33 and 13:51 UTC (exact time not recorded). Prior-work search repeated (web, citing papers, public issues). Nothing found.
+- 2026-12-27 13:51 UTC. Proof, README and result written. Final run of the checker.
+- 2026-12-27 14:05 UTC. Revision after an internal report. No error in the proof or in the certificate was reported. Seven minor points were repaired.
+- 2026-12-27 14:08 UTC. Checker: all choices are now made in sorted order, so the output is the same in every run (compared for three runs). Times go to the error stream. Claim 5 now also samples Shannon inequalities and separations for each of the 54 full copies.
+- 2026-12-27 14:08 UTC. Text: attribution of the two classical lemmas after opening arXiv:1304.6448 and arXiv:1811.03351, the partial result on the converse direction (issue 10012 on PC-5400), a remark on partial transversals, exact wording on what is tested and what is sampled, precise place of Theorem 1.5 in the Zenodo record, missing times in this log given as intervals.
+- 2026-12-27 14:11 UTC. Final run of the checker: exit code 0, five claims pass. Eight more seeds (1600 random instances, 2800 nested graphs, 2088460 separations) without a failure. They replace the four older seed logs, which came from the earlier version of the checker.
