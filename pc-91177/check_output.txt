@@ -1,0 +1,11 @@
+CLAIM 1: PASS  source and photon identities, exact rational arithmetic, 300 random cases  [0 s]
+  P_* in [0.5396467581267844, 0.5396467581267860]
+CLAIM 2: PASS  interval enclosures and P_* against 50-digit arithmetic  [1 s]
+CLAIM 3: PASS  r>=24: P>=4/5, exact inequalities at r=24  [1 s]
+  leaves by type (first bound small, first bound, second bound, no source): [11, 527178, 167601, 169683]
+CLAIM 4: PASS  r<=24: P>=P_*+0.04min(sqrt(r-1),1), 864473 leaves tested, 0 failed, tree complete: True  [38 s]
+  150 sources, 1200000 rays: wrongly counted rays 0, unresolved 201
+  sampled P-P_*-0.04min(sqrt(r-1),1): smallest 0.0031.  proof bound minus sampled value: largest -0.0002
+CLAIM 5: PASS  independent rest-sky sampling with quartic roots (test, not part of the proof)  [42 s]
+CLAIM 6: PASS  negative controls are rejected  [44 s]
+ALL PASS
