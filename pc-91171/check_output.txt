@@ -1,0 +1,42 @@
+python 3.12.9 numpy 2.3.4 scipy 1.16.3
+Lemma 4, largest observed constants (i), (ii) and worst excess in (iii):
+  varrho=0.0625 S=3e+00  0.473 0.664 -1.3e-05
+  varrho=0.0625 S=3e+01  0.463 0.820 -7.9e-05
+  varrho=0.0625 S=1e+03  0.482 0.874 -1.8e-05
+  varrho=0.0625 S=1e+05  0.465 0.897 -6.0e-06
+  varrho=0.0625 S=1e+07  0.472 0.915 -1.6e-04
+  varrho=0.0100 S=3e+00  0.481 0.736 -8.5e-06
+  varrho=0.0100 S=3e+01  0.476 0.865 -1.7e-05
+  varrho=0.0100 S=1e+03  0.480 0.914 -7.8e-05
+  varrho=0.0100 S=1e+05  0.484 0.893 -2.0e-05
+  varrho=0.0100 S=1e+07  0.468 0.926 -1.0e-04
+  negative control, no slope cutoff: constant (i) becomes 4595.1 (must exceed 4)
+  one-crossing estimate (14) for single pairs, varrho^4 * largest ratio: 0.003, uniform in S and Delta (must be at most 1)
+random unitary devices: identities (1), (11) and P<=B(V,s): True, largest identity error 3.5e-14
+random perm devices: identities (1), (11) and P<=B(V,s): True, largest identity error 5.3e-14
+random substochastic devices: identities (1), (11) and P<=B(V,s): True, largest identity error 7.7e-14
+explicit device: load, N, probes n, bound on gap, n^(4/3)*bound, gap from solved balances, n^(4/3)*gap
+  V=1.8654 N=100 n=1192 bound 7.3228e-02 scaled 926 gap 2.7173e-02 scaled 343.4  ok 1s
+  V=1.8654 N=200 n=2236 bound 3.0428e-02 scaled 890 gap 1.1658e-02 scaled 340.9  ok 3s
+  V=1.8654 N=400 n=4628 bound 1.1225e-02 scaled 866 gap 4.4108e-03 scaled 340.2  ok 8s
+  V=1.8654 N=800 n=9018 bound 4.4546e-03 scaled 836 gap 1.8490e-03 scaled 347.1  ok 43s
+  V=1.0000 N=150 n=1754 bound 1.1837e-02 scaled 250 gap 8.1979e-03 scaled 173.4  ok 1s
+  V=1.0000 N=250 n=2942 bound 6.0207e-03 scaled 254 gap 4.2941e-03 scaled 181.0  ok 3s
+  V=1.0000 N=400 n=4628 bound 3.2413e-03 scaled 250 gap 2.3021e-03 scaled 177.6  ok 8s
+  V=2.5000 N=150 n=1754 bound 1.8041e-01 scaled 3816 gap 2.1225e-02 scaled 449.0  ok 1s
+  V=2.5000 N=400 n=4628 bound 4.3967e-02 scaled 3391 gap 6.0739e-03 scaled 468.4  ok 8s
+  V=2.5000 N=800 n=9018 bound 1.6898e-02 scaled 3172 gap 2.5968e-03 scaled 487.4  ok 43s
+  V=1.8654: n^(4/3) times the loss bound never exceeds 1.1 times its value at the smallest size: True
+  V=1.0000: n^(4/3) times the loss bound never exceeds 1.1 times its value at the smallest size: True
+  V=2.5000: n^(4/3) times the loss bound never exceeds 1.1 times its value at the smallest size: True
+  negative control, windows widened by 3 delta: consistent = False (must be False)
+Lemma 1: lower bound for sup B_* in [0.45031814, 0.45031814], pi^2/24 in [0.41123352, 0.41123352]
+Lemma 2 in exact rational arithmetic, and it fails for loads with nonzero torque: True
+For claims 1 to 4 PASS means: all tests of the ingredients passed. The theorems themselves rest on the written proof.
+CLAIM 1: PASS  (tests only) Lemma 4, estimate (14) and identities (1), (11). Theorem gap >= c n^(-4/3): proof.md section 4
+CLAIM 2: PASS  (tests only) explicit device, all balances, loss bounds. Theorem gap <= C n^(-4/3): proof.md section 3
+CLAIM 3: PASS  (tests only) follows from claims 1 and 2. Theorem limit = 4/3, also at fixed load: proof.md sections 3 and 4
+CLAIM 4: PASS  (tests only) permutation and substochastic devices. Theorem same order for both classes: proof.md section 4.6
+CLAIM 5: PASS  (exact rational tests) two hubs resolve every balanced load system. Proof: proof.md Lemma 2
+CLAIM 6: PASS  (rigorous, exact rational intervals) sup B_* > 0.45 > pi^2/24, the one computed step of the proof, Lemma 1
+time 119 s
