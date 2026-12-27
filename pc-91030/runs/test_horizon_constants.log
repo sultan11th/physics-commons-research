@@ -1,0 +1,12 @@
+smallest N|p|q at t_b 0.0472 (stated >= 0.0370)
+kG      largest 0.4988, stated bound 0.922
+k1      largest 0.4442, stated bound 0.951
+Khat    largest 0.4445, stated bound 1.06
+flux    largest 1.0691, stated bound 1.225
+eK      largest 4.8088, stated bound 6.46
+J       largest 1.2773, stated bound 1.55
+growth  largest 0.8109, stated bound 1
+chi2    largest 1.0674, stated bound 1.5
+dchi2   largest 1.5760, stated bound 7.5
+chiX    largest 0.0134, stated bound 1
+PASS

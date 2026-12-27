@@ -1,0 +1,2 @@
+bracket margins S-R 0.0602, R-(S-m) 0.0361 (both must be >0)
+D>=D_low violations 0 min ratio 1.000000 min D-D_app for d>=401, b<=1: -10.69 (bound -17)
