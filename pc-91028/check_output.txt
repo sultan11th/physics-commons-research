@@ -1,0 +1,22 @@
+Python 3.12.9, numpy 2.3.4, scipy 1.16.3, mpmath 1.4.1, sympy 1.14.0
+  random geometries at load 1, gamma from 1e-3 to 1e12: 240 counts, nonzero: 0
+  negative controls (h/eps^3 < 0.2), roots in the right half plane: [2, 2]
+CLAIM 1: PASS  finite test of: stability above lambda_* at every strength (proved in proof.md, not by this program)
+  random loads in [0,1]: 160 counts, nonzero: 0   control at load 25 (must be nonzero): 4
+  circle estimate of Lemma 7 on 45 circles: True
+CLAIM 2: PASS  finite test of: no crossing for any load in [0,1] (proved in proof.md, not by this program)
+  lambda_* in [0.317784377403800719423001, 0.317784377403800719423002] (rounded outward), later nodes give at most 0.000746
+  mode 9, G=gamma/k=0.1: largest crossing h/s^3 = 0.31750, limit formula 0.31757
+  mode 9, G=gamma/k=1: largest crossing h/s^3 = 0.29785, limit formula 0.29792
+  mode 9, G=gamma/k=10: largest crossing h/s^3 = 0.08263, limit formula 0.08267
+  mode 17, G=gamma/k=0.1: largest crossing h/s^3 = 0.31752, limit formula 0.31757
+  mode 17, G=gamma/k=1: largest crossing h/s^3 = 0.29788, limit formula 0.29792
+  mode 17, G=gamma/k=10: largest crossing h/s^3 = 0.08265, limit formula 0.08267
+CLAIM 3: PASS  threshold constant exact, all later nodes lower, strength-dependent bound matches the full equation
+  smallest |shear|/|slope| over 44 pinned modes: 14.582 (Lemma 4 states > 7), tip pair minimum: 0.791
+CLAIM 4: PASS  pinned reaction exceeds 7 times the end slope, tip values never vanish
+  symbolic identities (pairing, energy, tip determinants): True
+  crossing at k=26.694872479, h/s^3=0.29784965: tip residual 8.28e-47, flux identity error 1.26e-48
+  node inequality |m|^2+var = mu e^{-L}Re m (1+o(1)): ratio 0.99995496
+CLAIM 5: PASS  exact identities, and the node balance at a true crossing below threshold
+ALL PASS
