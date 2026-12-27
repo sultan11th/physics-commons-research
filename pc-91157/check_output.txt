@@ -1,0 +1,56 @@
+Claim 1: the pair of kernels
+  [1] ok   Lemma 1 in exact rationals for M = 1..40
+  [1] ok   M = 1: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 2: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 3: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 4: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 6: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 9: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 13: sign pattern, positive weights, K(0), friction, envelope
+  [1] ok   M = 1: autocorrelations recomputed from the kernels agree at lags 0..0, e(1) = -1.16e-5
+  [1] ok   M = 2: autocorrelations recomputed from the kernels agree at lags 0..1, e(2) = 4.81e-9
+  [1] ok   M = 3: autocorrelations recomputed from the kernels agree at lags 0..2, e(3) = -2.24e-12
+  [1] ok   M = 4: autocorrelations recomputed from the kernels agree at lags 0..3, e(4) = 1.0e-15
+  [1] ok   negative control: moving the first node by 0.01 changes |e(1)| from 6.0e-59 to 8.92e-11
+Claim 2: explicit lower bound
+  [2] ok   Lemma 2 constants (K(0), friction, positivity on [-0.94,0], envelope)
+  [2] ok   Lemma 2 spectral constant
+  [2] ok   Lemma 4 constant
+  [2] ok   Section 4 constants (relative perturbation below 1/2, total variation below 0.062)
+  [2] ok   final constants 0.0016 and 1/2000
+  [2] ok   M = 1: exact L2 gap * sqrt(Lambda) = 0.0063061 >= 0.00345
+  [2] ok   M = 2: exact L2 gap * sqrt(Lambda) = 0.0063187 >= 0.00345
+  [2] ok   M = 3: exact L2 gap * sqrt(Lambda) = 0.0063258 >= 0.00345
+  [2] ok   M = 4: exact L2 gap * sqrt(Lambda) = 0.0063309 >= 0.00345
+  [2] ok   M = 6: exact L2 gap * sqrt(Lambda) = 0.006337 >= 0.00345
+  [2] ok   M = 9: exact L2 gap * sqrt(Lambda) = 0.006342 >= 0.00345
+  [2] ok   M = 13: exact L2 gap * sqrt(Lambda) = 0.0063455 >= 0.00345
+  [2] ok   N = 3, M = 1: exact divergence 3.208e-9 < 0.0076, smallest eigenvalue 0.144 >= 0.0152
+  [2] ok   N = 40, M = 1: exact divergence 3.159e-7 < 0.0076, smallest eigenvalue 0.050 >= 0.0152
+  [2] ok   N = 60, M = 1: exact divergence 4.864e-7 < 0.0076, smallest eigenvalue 0.050 >= 0.0152
+  [2] ok   N = 2981, M = 2: divergence 3.216e-12 up to 8e-18 (second order expansion with remainder bound) < 0.0076
+Claim 3: the answer is No
+  [3] ok   for C = 1, 10, 10^3, 10^6 the bound at log N = (2000 C + 1)^2 exceeds C / log N
+  [3] ok   Lambda <= 8 log log N for log N from e to 10^9
+Claim 4: stability estimate (tests of the lemmas on random kernels)
+  [4] ok   Lemma 5: |C|,|C'|,|C''| <= 20 E on 300 random kernels, largest ratio 1.143
+  [4] ok   formula (3) for K1 - K0 in Laplace form
+  [4] ok   |B(iy)| >= exp(pi|y|)/9
+  [4] ok   constants of the Poisson step
+  [4] ok   Poisson integral v >= x l / 4 at 25 random points (closed form)
+  [4] ok   barrier W equals 2 log(1/x) on the arc, is positive on the axis, at most 2 log 2 on (0,1)
+  [4] ok   negative control: sin(pi t) has type pi, vanishes at all integers and is 1 at t = 1/2, so type below pi is needed
+Claim 5: upper bound and exact order
+  [5] ok   Lemma 9: mass of nu above 1/44 is at least 1/4, F = 9861
+  [5] ok   spectral density bound and sum of squared autocorrelations on 300 random kernels
+  [5] ok   failure probability of the covariance step is negligible for log N >= 120
+  [5] ok   explicit constants: A_1 = 6.083e+05 < 6.1e5, A_2 = 2.445e+09 < 2.5e9, F <= 9862, A = 2.6e9
+  [5] ok   for the pairs of Claim 1 gap * sqrt(Lambda) stays bounded, maximum 0.006346
+
+CLAIM 1: PASS  two kernels in the class with equal autocorrelations at lags 0..M-1 and rates up to 3(4+4 log M)
+CLAIM 2: PASS  R_N >= 0.0016 (4+4 log ceil(log N/8))^(-1/2) for N >= 3, so R_N >= (log log N)^(-1/2)/2000 for N >= 16
+CLAIM 3: PASS  no C gives R_N <= C/log N, the answer is No
+CLAIM 4: PASS  stability: precision exp(-L) at lags 1..L/2 gives kernel error O((log L)^(-1/2)) (proved in proof.md, lemmas tested by the program)
+CLAIM 5: PASS  R_N = O((log log N)^(-1/2)), so the exact order is (log log N)^(-1/2) (proved in proof.md, lemmas tested by the program)
+failed checks: none
+time 3 s

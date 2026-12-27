@@ -1,0 +1,7 @@
+m =   1  value 0.05169 at X = 95.0  1/value^2 = 374.2
+m =   2  value 0.04550 at X = 119.6  1/value^2 = 483.0
+m =   4  value 0.04011 at X = 150.6  1/value^2 = 621.6
+m =   8  value 0.03588 at X = 189.6  1/value^2 = 776.6
+m =  16  value 0.03266 at X = 238.8  1/value^2 = 937.7
+m =  32  value 0.03009 at X = 300.6  1/value^2 = 1104.8
+m =  64  value 0.02815 at X = 300.6  1/value^2 = 1261.5
