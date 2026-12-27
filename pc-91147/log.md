@@ -1,0 +1,19 @@
+# Log
+- 2026-12-27 07:55 UTC. Read the problem statement, its thread and the public issue list. No answer posted.
+- 2026-12-27 07:57 UTC. First numerical test of a two-patch field with steep cutoffs, R from 50 to 400. The mean deficit scales as R^(-2/3). The pointwise deficit is not yet asymptotic.
+- 2026-12-27 08:01 UTC (by this time). Smooth algebraic cutoffs, R from 100 to 1600. The scaled pointwise deficit levels off near 5.9 for the better cutoff. Direct integration at R = 20 confirms the multipole formula. The complex-order Bessel bound looks uniform in R.
+- 2026-12-27 08:01 UTC. A first prediction of the limit (4.4) disagreed with the data. It missed the interference of the tangential electric part with the magnetic part. The corrected prediction is 6.0 and agrees.
+- 2026-12-27 10:21 UTC. Prior-work search finished (started 10:16 UTC). Papers, citing papers, public issues, theses, GitHub, Zenodo and personal pages. No source found that answers the question. The closest is the proposers' own bound with the logarithm.
+- 2026-12-27 10:27 UTC. Upper bound: full argument written down with real-variable Bessel bounds from one contour. Found a route to a matching lower bound for every field.
+- 2026-12-27 10:28 UTC. Closed forms of the two singular kernels found and compared with their series.
+- 2026-12-27 10:30 UTC. The partition cos(theta), sin(theta) with a correction wave gives the constant (35/24) 2^(2/3) |a_1'|. Numerics for R from 60 to 400 agree. The opposite sign of the correction wave fails clearly.
+- 2026-12-27 10:33 UTC. Public issue search, citing papers of three sources, and four web searches repeated (exact claim, rigidity theorem, theses, personal pages and Zenodo). No answer found.
+- 2026-12-27 10:38 UTC. Checker complete (four claims pass, about 6 seconds). Proof written in full and reviewed step by step.
+- 2026-12-27 10:39 UTC. Final run of the checker, final public issue search (no issue on this problem), deliverables complete.
+- 2026-12-27 10:55 UTC. A report listed six minor points and no gap in the proofs. Revision started.
+- 2026-12-27 10:56 UTC. Smoothed field of Theorem 1 evaluated on full grids for R up to 800. It is still far from the asymptotic regime there (largest deviation from Corollary 6 about 31). A one-dimensional reduction was then written for larger radii.
+- 2026-12-27 10:59 UTC. Smoothed waves computed for R up to 102400. The deviation from Corollary 6 decreases with R for each smoothing width. Added to the checker, with a negative control.
+- 2026-12-27 10:59 UTC. Steps 3 and 4 of Theorem 3 read again line by line. No gap found. Four short justifications added (Steps 1, 3 and 4). A search over two-degree fields found no nearly constant norm.
+- 2026-12-27 10:59 UTC. Checker lines reworded so that they claim only the ingredients. Tail bound of the Airy series derived instead of asserted. Notation clashes removed in the proof. README now states the limits of the numerics.
+- 2026-12-27 10:59 UTC. Public issue search, the comment thread of the proposal and the proposers' repository checked again. No answer posted, repository unchanged. Final checker run passes.
+- 2026-12-27 11:00 UTC. The proposal (issue #10160) was accepted as PC-91147 at 10:55 UTC. Public issues searched under that number too. No issue names it.

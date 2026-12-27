@@ -1,0 +1,4 @@
+R=100 eps=0.25 grid=194x388 deficit*R^(2/3): max 4.486 min -4.729 mean 2.384 | Corollary 6: max 39.463 min -2.297 | max near the foci 4.001 | sup|difference| 36.196 rms 4.627 | z at max 0.325
+R=200 eps=0.25 grid=360x718 deficit*R^(2/3): max 5.462 min -5.088 mean 2.539 | Corollary 6: max 39.258 min -2.430 | max near the foci 3.763 | sup|difference| 34.974 rms 4.432 | z at max -0.394
+R=400 eps=0.25 grid=684x1368 deficit*R^(2/3): max 6.435 min -3.342 mean 2.668 | Corollary 6: max 39.510 min -2.445 | max near the foci 4.014 | sup|difference| 33.451 rms 4.217 | z at max 0.887
+R=800 eps=0.25 grid=1330x2660 deficit*R^(2/3): max 8.770 min -1.144 mean 2.782 | Corollary 6: max 39.516 min -2.459 | max near the foci 3.998 | sup|difference| 31.095 rms 3.921 | z at max 0.889

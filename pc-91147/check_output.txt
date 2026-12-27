@@ -1,0 +1,31 @@
+  [   0.3s] contour inequality Re(sinh t - t) <= -u^3/12: True (leading coefficient -0.0947 < -1/12, interval sweep max -3.48e-03)
+  [   0.5s] Bessel lemma, scaled sup of d^k_mu J (k=0..4), dJ/dR at nu, J_nu R^(1/3) at R=30000: [0.675 1.109 1.392 3.907 6.898 0.224 0.675] bounded in R: True
+  [   0.5s] R=50.0 mean scaled deficit 1.9648, grid max 3.787, grid max/min away from +-x and poles 2.633 / 1.126, (|a|^2-1)R^(2/3)=2.6864
+  [   0.6s] R=100.0 mean scaled deficit 2.1045, grid max 4.632, grid max/min away from +-x and poles 2.844 / 1.170, (|a|^2-1)R^(2/3)=2.5630
+  [   0.9s] R=200.0 mean scaled deficit 2.1953, grid max 4.681, grid max/min away from +-x and poles 2.707 / 1.436, (|a|^2-1)R^(2/3)=2.4867
+  [   1.4s] R=280.5 mean scaled deficit 2.2270, grid max 5.401, grid max/min away from +-x and poles 2.707 / 1.537, (|a|^2-1)R^(2/3)=2.4606
+  [   1.4s] smoothed waves eps=0.25 R=400: R^(2/3)(I0-I) in [-3.55, 6.77], Corollary 6 in [-7.26, 38.40], sup difference 33.46, max near +-x 6.10
+  [   1.5s] smoothed waves eps=0.25 R=1600: R^(2/3)(I0-I) in [-4.95, 12.25], Corollary 6 in [-7.41, 38.49], sup difference 28.92, max near +-x 11.36
+  [   1.8s] smoothed waves eps=0.25 R=6400: R^(2/3)(I0-I) in [-7.15, 19.55], Corollary 6 in [-7.05, 38.42], sup difference 20.85, max near +-x 18.30
+  [   4.8s] smoothed waves eps=0.25 R=25600: R^(2/3)(I0-I) in [-6.68, 25.87], Corollary 6 in [-7.29, 38.51], sup difference 14.14, max near +-x 24.15
+  [   4.8s] smoothed waves eps=0.45 R=400: R^(2/3)(I0-I) in [-2.21, 15.76], Corollary 6 in [-4.19, 28.99], sup difference 14.77, max near +-x 15.76
+  [   4.8s] smoothed waves eps=0.45 R=1600: R^(2/3)(I0-I) in [-4.25, 22.22], Corollary 6 in [-4.02, 29.67], sup difference 8.50, max near +-x 22.22
+  [   5.1s] smoothed waves eps=0.45 R=6400: R^(2/3)(I0-I) in [-4.32, 25.67], Corollary 6 in [-3.99, 29.70], sup difference 4.70, max near +-x 25.67
+  [   8.1s] smoothed waves eps=0.45 R=25600: R^(2/3)(I0-I) in [-3.82, 28.39], Corollary 6 in [-4.06, 29.89], sup difference 1.99, max near +-x 28.39
+  [   8.1s] the difference from Corollary 6 decreases with R: True; negative control (opposite sign of the h term) fails to match: True
+  [   8.2s] negative control (wrong sign of the correction wave) is far from flat: True
+CLAIM 1: PASS  ingredients of Theorem 1 pass (the theorem itself is proved in proof.md, not by this program)
+  [   8.2s] degrees 7..16, max|s.a|=3.3e-16, |int a|=6.0e-17, norm error 1.6e-14, output formula error 4.6e-15 (field scale 0.10), negative control True
+CLAIM 2: PASS  transversality, darkness, norm and output formula of Lemma 3 pass at R=14 (proved for all R in proof.md)
+  [   8.2s] a_1' enclosed in [-1.0187929717,-1.0187929716]: True; C* in [2.35846484, 2.35846484]
+  [   8.3s] mean of F/kappa = 35/24
+  [   8.5s] identities for D1, D2, F and the interference cancellation at 40 random points: True; negative control True
+  [   8.5s] multiplier limits at R=2e5: -1.6168, 1.6161, 0.8086 against -kappa, kappa, kappa/2 with kappa=1.6172
+CLAIM 3: PASS  ingredients of Theorem 2 pass, and (35/24) 2^(2/3) |a_1'| < 2.3585 is certified (the limsup bound is proved in proof.md)
+  [  10.5s] spin ladder in exact arithmetic, l=4,5: True; negative control True
+  [  11.8s] singular kernels eta^(2k) q_k(x)/(1-x)^(k+1), k=2,4, exact with 6 coefficients each: True
+  [  11.9s] l * relative L2 error of w_2k = S_k w_0 at l=30,60,120: k=2 [0.21 0.11 0.05], k=4 [0.79 0.41 0.21]: True
+  [  11.9s] plane-wave pairs: |grad h|=1, w_4 and w_8 unimodular: True; negative control (angle 1.2) not constant: True
+  [  12.1s] R^(2/3)(1-gain) for all multipoles except the two best magnetic degrees, minimum over 85 radii: 1.314
+CLAIM 4: PASS  ingredients of Theorem 3 pass (the theorem itself is proved in proof.md by compactness, not by this program)
+ALL CHECKS: PASS  (12s)

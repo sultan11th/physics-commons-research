@@ -1,0 +1,10 @@
+R=1600 eps=0.25 points=7500 R^(2/3)(I0-I): max 12.245 min -4.948 | Corollary 6: max 38.490 min -7.415 | where I0=1: max 11.169 | near +-x (rho<2eps): max 11.363 | difference: sup 28.920 rms 4.2525
+R=1600 eps=0.45 points=7500 R^(2/3)(I0-I): max 22.219 min -4.252 | Corollary 6: max 29.668 min -4.016 | where I0=1: max 3.982 | near +-x (rho<2eps): max 22.219 | difference: sup 8.496 rms 1.8387
+R=6400 eps=0.25 points=7500 R^(2/3)(I0-I): max 19.551 min -7.150 | Corollary 6: max 38.421 min -7.046 | where I0=1: max 12.778 | near +-x (rho<2eps): max 18.304 | difference: sup 20.847 rms 3.1758
+R=6400 eps=0.45 points=7500 R^(2/3)(I0-I): max 25.672 min -4.323 | Corollary 6: max 29.695 min -3.987 | where I0=1: max 3.131 | near +-x (rho<2eps): max 25.672 | difference: sup 4.698 rms 0.9933
+R=25600 eps=0.12 points=7500 R^(2/3)(I0-I): max 15.046 min -5.267 | Corollary 6: max 44.796 min -6.965 | where I0=1: max 12.423 | near +-x (rho<2eps): max 13.492 | difference: sup 31.346 rms 2.7715
+R=25600 eps=0.25 points=7500 R^(2/3)(I0-I): max 25.866 min -6.682 | Corollary 6: max 38.505 min -7.291 | where I0=1: max 8.289 | near +-x (rho<2eps): max 24.149 | difference: sup 14.142 rms 2.0846
+R=25600 eps=0.45 points=7500 R^(2/3)(I0-I): max 28.391 min -3.816 | Corollary 6: max 29.892 min -4.061 | where I0=1: max 3.525 | near +-x (rho<2eps): max 28.391 | difference: sup 1.993 rms 0.3672
+R=51200 eps=0.25 points=7500 R^(2/3)(I0-I): max 28.379 min -7.077 | Corollary 6: max 38.443 min -6.974 | where I0=1: max 6.157 | near +-x (rho<2eps): max 26.746 | difference: sup 10.673 rms 1.5608
+R=51200 eps=0.45 points=7500 R^(2/3)(I0-I): max 28.408 min -4.298 | Corollary 6: max 29.461 min -4.130 | where I0=1: max 3.535 | near +-x (rho<2eps): max 28.408 | difference: sup 1.194 rms 0.2405
+R=102400 eps=0.12 points=7500 R^(2/3)(I0-I): max 24.144 min -7.370 | Corollary 6: max 44.843 min -8.303 | where I0=1: max 12.136 | near +-x (rho<2eps): max 22.667 | difference: sup 22.304 rms 2.0282

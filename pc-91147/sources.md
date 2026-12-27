@@ -1,0 +1,17 @@
+# Sources opened
+- https://github.com/DelicateNorman/dark-sphere-bound (fixed version d3c7a46, proof.md). Partial results in section 3 and the statement that the general answer is unknown to the proposers. Proofs there were not checked.
+- https://arxiv.org/abs/2612.12442 (abstract and headings). Uniformly bounded bases of spherical harmonics from Gaussian beams. It does not state the question.
+- https://arxiv.org/abs/2606.09554 (abstract and headings). Limits on local force and stiffness. It does not state the question.
+- https://arxiv.org/abs/math/0608129 (introduction, Theorem 1.1). Bennett and Seeger. Uniform L^p to L^q bounds for the Fourier extension operator on large spheres. No pointwise floor.
+- https://arxiv.org/abs/math-ph/0002038 (abstract, end of introduction). Toth and Zelditch. Quasimodes as semiclassical Lagrangian distributions.
+- https://arxiv.org/abs/2209.03403 (section 1.3). Han. Scalar spherical harmonics with controlled sup norm.
+- https://arxiv.org/abs/2612.12442 (now also introduction, Theorem 1.2). Dai and Ran. Two-degree uniformly bounded bases on the two-sphere.
+- https://arxiv.org/abs/physics/0312023 (sections 1 and 2.2). Matzner and McDonald. Isotropic coherent radiation from two polarizations.
+- https://arxiv.org/abs/2312.12617 (section 3.1). Orthogonally polarized beams that fill nodal surfaces of a bottle beam.
+- https://arxiv.org/abs/2606.16426 (abstract and headings). Upper bounds on optical force and stiffness.
+- https://arxiv.org/abs/2610.19648 (abstract). Sharp radial-angular mixed norm extension inequality.
+- https://dlmf.nist.gov/10.9 (formulas 10.9.6 and 10.9.17). Integral representations of J_nu, the starting point of Lemmas 1 and 2.
+- https://dlmf.nist.gov/9.5 (formula 9.5.4). Contour integral of Ai.
+- https://dlmf.nist.gov/9.9 (table of zeros). Value of the first zero of Ai'. It is also enclosed independently in verify.py.
+- https://dlmf.nist.gov/10.60 (formula 10.60.7). Plane wave expansion.
+- https://arxiv.org/abs/1008.3571 (abstract and headings). Rauch, Optimal Focusing for Monochromatic Scalar and Electromagnetic Waves. Sharp sup-norm bounds for given far-field energy. It does not treat a floor on a sphere.

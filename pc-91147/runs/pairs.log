@@ -1,0 +1,6 @@
+l=2,3 starts=12: smallest variance found 0.0371, its L1 distance of |V|^2 from 1: 0.1193, its min |V|^2: 0.0344
+l=4,5 starts=12: smallest variance found 0.0522, its L1 distance of |V|^2 from 1: 0.1738, its min |V|^2: 0.1608
+l=8,9 starts=12: smallest variance found 0.0865, its L1 distance of |V|^2 from 1: 0.2167, its min |V|^2: 0.0002
+l=12,13 starts=12: smallest variance found 0.1308, its L1 distance of |V|^2 from 1: 0.2974, its min |V|^2: 0.0001
+l=16,17 starts=12: smallest variance found 0.1686, its L1 distance of |V|^2 from 1: 0.3233, its min |V|^2: 0.0013
+l=24,25 starts=12: smallest variance found 0.2209, its L1 distance of |V|^2 from 1: 0.3736, its min |V|^2: 0.0268

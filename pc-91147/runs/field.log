@@ -1,0 +1,8 @@
+R=60.0 corr=1 sg=-1 norm=1.172771 mean_def=2.0073 maxdef=7.3791 at z=0.037,x=-0.998 far:max=5.4639 min=-1.7077
+R=60.0 corr=1 sg=1 norm=1.172771 mean_def=2.0073 maxdef=4.0121 at z=0.037,x=0.998 far:max=2.7072 min=1.1205
+R=120.0 corr=1 sg=-1 norm=1.104375 mean_def=2.1324 maxdef=10.3850 at z=-0.021,x=-0.999 far:max=6.0276 min=-2.0126
+R=120.0 corr=1 sg=1 norm=1.104375 mean_def=2.1324 maxdef=4.6372 at z=0.021,x=-0.999 far:max=2.7720 min=1.2493
+R=240.0 corr=1 sg=-1 norm=1.064006 mean_def=2.2132 maxdef=10.1852 at z=0.019,x=1.000 far:max=6.2693 min=-2.0867
+R=240.0 corr=1 sg=1 norm=1.064006 mean_def=2.2132 maxdef=5.4579 at z=0.019,x=-1.000 far:max=2.7105 min=1.4571
+R=400.0 corr=1 sg=-1 norm=1.044926 mean_def=2.2536 maxdef=12.6464 at z=-0.011,x=1.000 far:max=6.4660 min=-2.1740
+R=400.0 corr=1 sg=1 norm=1.044926 mean_def=2.2536 maxdef=5.4942 at z=-0.025,x=-0.999 far:max=2.6306 min=1.7010
