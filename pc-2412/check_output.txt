@@ -1,0 +1,43 @@
+   chain J=4: exact, right angles found 12, rectangle corners 12, common denominator with 18 digits, ok=True
+   chain J=5: exact, right angles found 16, rectangle corners 16, common denominator with 72 digits, ok=True
+   chain J=7: exact, right angles found 24, rectangle corners 24, common denominator with 336 digits, ok=True
+   chain J=9: exact, right angles found 32, rectangle corners 32, common denominator with 2231 digits, ok=True
+   negative control (one coordinate of the y_j shifted) rejected: True
+CLAIM 1: PASS  chains of right triangles with one common product, no other right angles (exact)
+   identity F' = sum Z^4 - sum Z^2 Z^2 - Z_J^2 for J=4,5,6: True
+   J=   4: X(t*)=   1.639 >= J/40=  0.10, invariants off by 2.2e-11, ok=True
+   J=   6: X(t*)=   1.795 >= J/40=  0.15, invariants off by 1.9e-11, ok=True
+   J=  10: X(t*)=   2.159 >= J/40=  0.25, invariants off by 6.5e-11, ok=True
+   J=  20: X(t*)=   3.224 >= J/40=  0.50, invariants off by 2.9e-10, ok=True
+   J=  50: X(t*)=   6.733 >= J/40=  1.25, invariants off by 1.1e-09, ok=True
+   J= 100: X(t*)=  12.765 >= J/40=  2.50, invariants off by 2.3e-09, ok=True
+   J= 200: X(t*)=  24.950 >= J/40=  5.00, invariants off by 4.2e-09, ok=True
+   J= 400: X(t*)=  49.413 >= J/40= 10.00, invariants off by 7.3e-09, ok=True
+   negative control (weak pumps Y_j=0.1): X(t*)=2.005 < J/40=5.0: True
+CLAIM 2: PASS  cascade lemma: exact identity, transport bound and constants
+   cubic sorting error below 1e-9: True, resonant terms 20 = 4(J-1) = 20, reduction error below 1e-12: True
+   negative controls: moved leaf y_3 loses 4 resonant terms: True, reduction without the phases i^j fails: True
+CLAIM 3: PASS  three-wave reduction around the background mode: identities and list of resonant terms
+   (a) s=1.5 sign(W)=-1: A=0.05, d/A=6.7e-1358, |m|/Q=8.1e-906, W/(A Q^-s)=3.0e-953, ok=True
+   (a) s=1.5 sign(W)=+0: A=0.05, d/A=3.9e-1357, |m|/Q=2.6e-905, W/(A Q^-s)=0.0, ok=True
+   (a) s=1.5 sign(W)=+1: A=0.0707, d/A=6.1e-1358, |m|/Q=9.6e-906, W/(A Q^-s)=2.5e-953, ok=True
+   (a) s=2.0 sign(W)=-1: A=0.05, d/A=1.8e-1810, |m|/Q=1.1e-905, W/(A Q^-s)=4.2e-962, ok=True
+   (a) s=2.0 sign(W)=+0: A=0.05, d/A=1.0e-1809, |m|/Q=2.6e-905, W/(A Q^-s)=0.0, ok=True
+   (a) s=2.0 sign(W)=+1: A=0.0707, d/A=2.5e-1810, |m|/Q=1.5e-905, W/(A Q^-s)=4.2e-962, ok=True
+   (b) s=2.5: q^(2+2s)|w-p/q|=1.0, theta=0.833, A=1.9e-156, A^3Q^(s-2)=2.9e-374, d/A=4.6e-313, W/(A Q^-s)=2.1e-408, base norm=0.0624, ok=True
+   (b) s=4.0: q^(2+2s)|w-p/q|=1.0, theta=1.83, A=5.7e-114, A^3Q^(s-2)=1.4e-216, d/A=3.2e-135, W/(A Q^-s)=9.8e-286, base norm=0.0078, ok=True
+   (b) s=7.0: q^(2+2s)|w-p/q|=1.0, theta=3.83, A=1.8e-667, A^3Q^(s-2)=6.7e-1131, d/A=4.6e-552, W/(A Q^-s)=3.7e-814, base norm=0.000122, ok=True
+   negative control (theta=1/2 for s=4 violates A^3 Q^(s-2) -> 0): True
+CLAIM 4: PASS  parameter choices of Theorem 2 on concrete tori, with constant c > 0 in the approximation condition
+   |amplitude|/delta of z1 z2 z3 y2 y3 at t=200. Cascade model: [0.225 0.345 0.911 0.225 0.411]
+   (rate 2*A*delta = 0.009. w is the potential on the high modes, small compared with the rate or not, see (H3))
+   NLS tuned, W_m=0,     B=A^2,     w=0   : [0.225 0.344 0.912 0.225 0.411] deviation 0.000, as expected: True
+   NLS tuned, W_m=-0.12, B=A^2-W_m, w=0   : [0.225 0.344 0.912 0.225 0.411] deviation 0.000, as expected: True
+   NLS tuned, W_m=+0.12, B=A^2-W_m, w=5e-5: [0.225 0.344 0.912 0.225 0.411] deviation 0.000, as expected: True
+   NLS wrong, W_m=0,     B=0,       w=0   : [0.745 0.666 0.038 0.745 0.999] deviation 0.874, as expected: True
+   NLS wrong, W_m=-0.12, B=A^2,     w=0   : [0.742 0.669 0.046 0.742 0.999] deviation 0.865, as expected: True
+   NLS tuned, W_m=0,     B=A^2,     w=0.05: [0.73  0.661 0.172 0.73  0.985] deviation 0.740, as expected: True
+CLAIM 5: PASS  direct Galerkin simulation follows the cascade when A^2 = 2<c,d> + W_m and W is small on the high modes, and is blocked otherwise
+   q^(2s) max|W| on q*Lambda      : [2.905, 4.18, 6.544, 10.787, 18.389, 32.09] (control, no translation: grows)
+   q^(2s) max|W| on best translate: [0.1556, 0.1159, 0.0858, 0.0695, 0.0597, 0.0526] (tends to 0)
+CLAIM 6: PASS  square torus: translation invariance of defects, averaging over translates, constants
