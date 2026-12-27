@@ -1,0 +1,22 @@
+# Sources opened
+- https://arxiv.org/abs/2612.15214 : abstract and part of Section 1.2. States that the whole-plane problem for this dissipation is unresolved.
+- https://arxiv.org/abs/2612.33394 : abstract and part of Section 1.2. States that the same problem is open.
+- https://arxiv.org/abs/2612.00915 : abstract. Uniform global H^2 stability on the torus for the same dissipation.
+- https://arxiv.org/abs/2306.08286 : abstract. Partial dissipation results on the plane.
+- https://arxiv.org/abs/2607.19071 : abstract. Horizontal dissipation in both equations on the plane.
+- https://arxiv.org/abs/2612.03895 : abstract. Stability in three-dimensional whole space.
+- https://par.nsf.gov/servlets/purl/10413153 : Adhikari, Ben Said, Pandey, Wu (2022), introduction and Theorem 1.1. Stability on T x R. States that the problem on R^2 is open, also for the system without temperature.
+- https://arxiv.org/abs/2611.23937 : introduction and Theorem 1.1. Weighted H^2 stability on R^2 for Navier-Stokes with viscosity in one direction.
+- https://arxiv.org/abs/2601.16110 : abstract and parts of the introduction. Fractional horizontal dissipation on R^2.
+- https://arxiv.org/abs/2611.03224 : abstract and part of the introduction. Same topic, s < 1.
+- https://arxiv.org/abs/2609.38584 : abstract and Theorem 1.1. Loss of H^2 regularity for the inviscid stratified system.
+- https://arxiv.org/abs/1903.08244 : abstract and parts of Section 1. Lagrangian formulas for the inviscid Prandtl system.
+- https://arxiv.org/abs/1808.05967 , https://arxiv.org/abs/1803.07826 , https://arxiv.org/abs/2612.10408 , https://arxiv.org/abs/2404.00985 , https://arxiv.org/abs/2608.19931 , https://arxiv.org/abs/2609.12383 , https://arxiv.org/abs/2112.13579 : abstracts only.
+- https://github.com/DelicateNorman/stratified-plane (commit 31fb3ed) : log.md and parts of proof.md. Small fixed fractional gain with time of order delta^{-4}. No large gain.
+- https://par.nsf.gov/servlets/purl/10413153 : reread the introduction. Quotes that the plane problem is open with temperature (1.2) and without temperature (1.3).
+- https://arxiv.org/abs/2611.23937 : reread the assumptions (reflection symmetry, polynomial weight) and the remark on low frequencies on the plane.
+- https://arxiv.org/abs/2607.19071 : checked how it cites the 2022 paper. The 2022 theorem itself is on T x R.
+- https://github.com/DelicateNorman/stratified-plane : commit list, no change after 26 December 2026.
+- https://arxiv.org/abs/2306.08286 : Section 1.1, remark that local well-posedness in H^m, m >= 3, is known for the inviscid system.
+- https://arxiv.org/abs/2308.07524 : Jin, Kwak and Lkhagvasuren, on horizontal dissipation. Only the record was seen. arXiv marks the paper as withdrawn and the text is unavailable. The mirror page https://www.alphaxiv.org/abs/2308.07524v1 gives the withdrawal date 26 January 2024. The abstract as summarized there concerns a stability result in the space H^{0,s} on the plane and calls the problem for smooth solutions open. Not used.
+- Web searches (five, 27 December 2026) for an instability or growth result on the plane, for the growth mechanism, and for theses or personal pages. No match found. One related thesis could not be opened (access refused).
