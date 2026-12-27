@@ -1,0 +1,35 @@
+Claim 1: forest bound for complex potentials, structure of the Jacobian
+  [1] ok   definition of phi(X|Y) equals the recursion, exact arithmetic, 104 random complex instances
+  [1] ok   forest bound holds on the same instances
+  [1] ok   negative control: too small stability constant is caught (20 of 30)
+  [1] ok   -F'(u) = M+T+K against complex step differentiation at fixed density, 18 lattice gases, max error 1.7e-16
+  [1] ok   the row of T+K at the core stays O(e^-beta u) for core heights up to 30, max ratio 0.05
+  [1] ok   negative control: a wrong coefficient of the rank one term is caught, error 7.1e-05
+  [1] ok   forest resummation t^{|X|+|P|} sum H agrees with brute force up to three integrated points
+  [1] ok   formula (1.1) of Lemma 2 with two marked points agrees with brute force on a ring, up to two integrated points
+  [1] ok   formula (1.1) counts all rooted forests exactly for |X|<=2, |P|<=3, up to seven integrated points, shapes by number of branch points for |X|=1, |P|=3: [16, 13, 6, 0]
+  [1] ok   negative control: dropping chains and branch points gives a wrong count
+Claim 2: weighted coercivity by hidden cells
+  [2] ok   latent graph construction: total mass one and exact product law of isolated cells, 40 instances
+  [2] ok   explicit bound <= conditional variance <= Var(H_v-cN), smallest ratio bound/variance 1.2e-06
+  [2] ok   negative control: the bound multiplied by a large constant is violated
+  [2] ok   ring of 12 sites, best constant in A >= c e^-u for core heights 2,6,12,24: 0.0132, 0.0102, 0.0101, 0.0101
+Claim 3: Lipschitz bound of the Jacobian relative to e^{-beta u}
+  [3] ok   constant for core heights 1,8,16,30: 0.085, 0.117, 0.107, 0.087
+Claim 4: convergence of the regularized iteration
+  [4] ok   ring of 12 sites: the L2 error never increases
+  [4] ok   lam=0.001: residual 1.6e-09, off core 2.3e-08, core error 0.049 | lam=0.1: residual 1.6e-09, off core 2.4e-08, core error 0.050 | lam=1.0: residual 1.6e-09, off core 2.4e-08, core error 0.050
+  [4] ok   radial model: Jacobian symmetric and nonnegative
+  [4] ok   radial model, L2 error, V residual, V error: k=10: 6.21e-02 7.7e-08 1.00e-01 | k=100: 6.07e-02 7.4e-09 1.00e-01 | k=300: 6.03e-02 1.1e-09 1.00e-01 | k=1000: 5.96e-02 6.8e-10 1.00e-01 | k=1500: 5.94e-02 4.9e-10 1.00e-01
+Claim 5: logarithmic rate
+  [5] ok   radial model: |e_k-e_0| <= C k e^-u with C = 5.19 (allowed 125.0), so the core error is frozen where k e^-u is small
+  [5] ok   radial model: L2 error times (log(k rho^2/lam))^{3/(2 alpha)}: 0.1064, 0.1085, 0.1103, 0.1108
+  [5] ok   negative control: a geometric or power law decay is excluded, error ratio k=1500 to 1000 is 0.996
+  [5] ok   radial model: the V error stays at the initial core value
+
+The lines below report tests on finite analogues. The continuum statements are proved in proof.md, not by this program.
+CLAIM 1: PASS (finite tests of the forest bound and of the structure of the Jacobian, proof: Lemmas 1, 2, 5)
+CLAIM 2: PASS (finite tests of the weighted coercivity, proof: Lemmas 4, 5)
+CLAIM 3: PASS (finite tests of the relative Lipschitz bound, proof: Lemma 6)
+CLAIM 4: PASS (iteration on lattice gases and a closure model, proof: Theorem 1)
+CLAIM 5: PASS (rate in a closure model, proof: Theorem 2)
