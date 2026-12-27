@@ -1,0 +1,20 @@
+    g = 0.85707658, dust exponent theta = 0.8566447725, g - theta = 0.00043181
+CLAIM 1: PASS  c=5001/10000, a=43/50 is admissible and h=623/1250 satisfies (H) in exact arithmetic, 4 wrong inputs rejected
+    (H) agrees with theta < g on 1500 random triples (68 true, 1432 false)
+    explicit corollary certified at the extreme value of c-1/2: exactly for a = 7/8, 9/10, 19/20, 49/50, rounded down for a = 0.854, 0.86
+CLAIM 2: PASS  (H) is the condition a < A(c,h), the explicit corollary and four pairs up to c=0.5003 are certified by intervals, none meets the published escape condition
+    lanes seen ['D', 'H', 'P1', 'P2'], smallest filler fraction 0.001600, smallest unused dust count 5
+CLAIM 3: PASS  every mask is a subset of {1..n} with exactly max(1,floor(cn)) elements, n = 3000 to 29999, control with h=0.51 fails
+    transient: the dust rate exceeds g = 0.857077 up to ordinal 534674 = 213 L, at ordinal 1000000 it is 0.856707
+    dust: rate in [0.85824,0.86000], last rate 0.85825, theta 0.85664, largest of 482 full kernel columns 0.0240, max |D/Z-0.05| = 0.0215 up to ordinal 400000
+CLAIM 4: PASS  dust lane: exact ratio identity, growth rates and kernel column sums below 1 on the integer recursion, one sample path
+    lane normalizer: |log V - g log(n/s)| < 0.0007. Eight cycles end near log n = 8.87e+08, sum of Z/W at the ends of B = 0.3664
+CLAIM 5: PASS  lanes H and P: exact variation of constants on a sample path of the array, power law and summable contamination in log time
+    worst case on E: S/W >= 3/4 at the ends of B, S/W <= -11/32 at the ends of C, S/W >= 1/4 always for the positive prefix
+    true walk at c=0.5001, a=0.86, first phase, n = 50000 to 400000: H/W in [-1.003,-0.997] for the negative prefix, [0.993,1.000] for the positive one
+CLAIM 6: PASS  signs of S on the event E for both prefixes: exact worst-case margins, 3 controls fail, first phase simulated at the pair of claim 1
+    block model, heavy prefix negative: signs of S at phase ends -+-+-+-, H/W in [-1.000,-0.996], max Z/W at ends of B 0.041
+    block model, heavy prefix positive: signs +++++++, min S/sqrt(n) = 653
+    controls: wrong sign pattern in 5 of 5 runs without filler (-------), in 5 of 5 runs with T too small (--------)
+ILLUSTRATION: as expected  block model at c=0.2, outside the range of the question, not part of any claim
+ALL CLAIMS PASS

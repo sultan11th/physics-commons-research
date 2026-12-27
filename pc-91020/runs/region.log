@@ -1,0 +1,8 @@
+c=0.50001  a_*=0.853550  A(c)=0.907648 at delta=1-c-h=9.988e-05  escape condition of 10033 from a=0.993722
+c=0.5001  a_*=0.853518  A(c)=0.875847 at delta=1-c-h=7.543e-04  escape condition of 10033 from a=0.980459
+c=0.5002  a_*=0.853483  A(c)=0.862545 at delta=1-c-h=1.387e-03  escape condition of 10033 from a=0.972627
+c=0.5003  a_*=0.853447  A(c)=0.853713 at delta=1-c-h=1.984e-03  escape condition of 10033 from a=0.966719
+c=0.50031  a_*=0.853444  A(c)=0.852962 at delta=1-c-h=2.042e-03  escape condition of 10033 from a=0.966191
+c=0.505  a_*=0.851781  A(c)=0.766668 at delta=1-c-h=2.842e-02  escape condition of 10033 from a=0.879366
+c=0.509  a_*=0.850357  A(c)=0.743787 at delta=1-c-h=5.524e-02  escape condition of 10033 from a=0.850357
+largest c with A(c)>a_*(c): 0.5003035272469954
