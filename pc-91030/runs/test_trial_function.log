@@ -1,0 +1,9 @@
+M 0.5822405264650125059 M3 0.055453327047466401757 0.090054665713944609924 0.96342386534805756839
+1.6940658945086006781e-21 0.0 3.3881317890172013563e-21
+CK -8.4173597684984795649e-6 (cut at 1.99)
+mu 0.0054 b 0.9159 S id 2.5e-21 S<=up True N>=low True slack 4.98e-01 3.30e-02 Qll ok True
+mu 0.4741 b 0.9088 S id 1.3e-20 S<=up True N>=low True slack 1.63e+00 2.66e-01 Qll ok True
+mu 0.4692 b 0.9956 S id 1.7e-21 S<=up True N>=low True slack 2.04e+00 3.00e-01 Qll ok True
+mu 0.0084 b 0.3971 S id 1.3e-19 S<=up True N>=low True slack 4.00e-02 6.84e-03 Qll ok True
+mu 0.8610 b 0.8680 S id 2.9e-20 S<=up True N>=low True slack 2.61e+00 5.73e-01 Qll ok True
+mu 0.5232 b 0.1594 S id 2.2e-19 S<=up True N>=low True slack 5.61e-02 3.51e-02 Qll ok True

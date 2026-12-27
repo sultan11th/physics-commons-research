@@ -1,0 +1,15 @@
+CLAIM 1: PASS  exact map to an equation linear in b: 19 symbolic identities, original equation agrees at 24 points to 9.9e-09  [2s]
+LEMMA 4 TEST: PASS  original equation at 56 complex b: |D|/bound <= 2.7e-08 for |b|>=1 and <= 4.4e-03 for |b|<=1  [6s]
+SELF TEST: PASS  781 enclosures contain the 50 digit value  [6s]
+CLAIM 2: PASS  trapezoid error of the momentum integral <= 5.46e-05 for 4<=d<=400 (step 0.2, line integral <= 1.14e+09). 21 stated constants tested in ball arithmetic  [6s]
+CLAIM 3: PASS  R_0/Delta R > 1 for 46<=d<=400. d=46: >= 1+7.65e-06. 47<=d<=400: >= 1+7.32e-05, smallest at d=47  [20s]
+CLAIM 4: PASS  R_0/Delta R < 1 for 4<=d<=45. d=45: <= 1-7.67e-05, 4<=d<=44: <= 1-1.86e-04  [20s]
+CLAIM 5: PASS  R_0/Delta R > 1 for all d>=401: D-D_app >= -15.83 on 0<b<=1 (32380 boxes, bound -17 used), loss <= 33.46 < 34.14. ratio >= 1+(2log2-1)/d-7.6 d^(-3/2)  [24s]
+CLAIM 6: PASS  R_0-Delta R in [-0.0140619, -0.0113804] at d=45 and in [0.0011729, 0.0038555] at d=46. Tested: inside [-0.01407, -0.01138] and [0.00117, 0.00386]  [24s]
+CROSS CHECK: PASS  45 of 45 published uncertified values of R_0-Delta R (d=4..48) lie inside the certified enclosures
+NEGATIVE CONTROL: PASS  (R_0>Delta R at d=45, d=47 with a damaged second square, a corner bound that is too strong, R_0<Delta R at d=46, a gap interval at d=46 that is too narrow: all refused)
+   d=4 ratio in [0.74061285, 0.74125364]
+   d=10 ratio in [0.95144166, 0.95162477]
+   d=45 ratio in [0.99990513, 0.99992323]
+   d=46 ratio in [1.00000765, 1.00002516]
+ALL CLAIMS PASS 29s
