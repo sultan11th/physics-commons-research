@@ -1,0 +1,26 @@
+   beta=1 gamma=1 z=0.5  log(ratio/K) at N=50,100,200,400: +0.00424 +0.00209 +0.00105 +0.00052 True control True
+   beta=1 gamma=3 z=0.5  log(ratio/K) at N=50,100,200,400: +0.20920 +0.10672 +0.05384 +0.02706 True control True
+   beta=4 gamma=1 z=0.5  log(ratio/K) at N=50,100,200,400: -0.01670 -0.03004 +0.02024 +0.01075 True control True
+   beta=1.4 gamma=2.5 z=0.8  log(ratio/K) at N=50,100,200,400: +0.12326 +0.06057 +0.03188 +0.01520 True control True
+   beta=3 gamma=0.5 z=0.3  log(ratio/K) at N=50,100,200,400: -0.00827 +0.00243 -0.00211 -0.00028 True control True
+   transfer operator against exact recursion at gamma=2: 2.1e-12
+CLAIM 1: PASS (45 s) numerical evidence for the limit, proof in proof.md
+   12 exact equalities and 12 negative controls (wrong angle law): True
+CLAIM 2: PASS (0 s)
+   max |remainder| j^1.5/(1+k)^4 = 4.800 (control with v/2: 395), min v_j/(3/(8 beta j sin^2 theta)) = 5.334, max |coupling| j = 1.304
+CLAIM 3: PASS (0 s)
+   power 6 combined with powers 2 and 4, difference between size n and size N, max over n up to 20000:
+   beta=1 z=0.5  N=50: 0.3377 0.3389  N=200: 0.0952 0.0952 True
+   beta=2 z=0.7  N=50: 0.0536 0.0972  N=200: 0.0179 0.0405 True
+   beta=4 z=0.5  N=50: 0.0357 0.0619  N=200: 0.0282 0.0087 True
+   power 1, beta=2, n=4N: N=20 -0.01670, N=80 -0.00490
+CLAIM 4: PASS (25 s) numerical evidence for the limit, proof in proof.md
+   closed product at even powers and Barnes form of A: True
+   beta=1 gamma=2 z=0.3 log(ratio/K): +0.02453 +0.00617 +0.00154 True
+   beta=1 gamma=4 z=0.3 log(ratio/K): +0.21772 +0.05527 +0.01388 True
+   beta=2 gamma=2 z=0.3 log(ratio/K): +0.00782 +0.00103 +0.00052 True
+   beta=2 gamma=4 z=0.3 log(ratio/K): +0.05900 +0.01217 +0.00363 True
+   beta=4 gamma=2 z=0.3 log(ratio/K): +0.03077 -0.00730 +0.01064 True
+   beta=4 gamma=4 z=0.3 log(ratio/K): +0.06906 -0.01790 +0.01649 True
+   beta=2, gamma=2: K = 1.0000000000, formula (10) as we read it gives 0.1591549431 = 1/(2 pi)
+CLAIM 5: PASS (0 s)
