@@ -1,0 +1,11 @@
+# Sources opened
+
+1. M. Levitin, L. Parnovski, I. Polterovich, D. Sher, "Sloshing, Steklov and corners: asymptotics of sloshing eigenvalues", arXiv 1709.01891v5, https://arxiv.org/abs/1709.01891v5 . Used: Theorem 1.1 and Proposition 1.3 (planar eigenvalue asymptotics with absolute index). Also its remarks that the planar beach solutions are due to Peters.
+2. J. Mayrand, C. Senecal, S. St-Amant, "Asymptotics of sloshing eigenvalues for a triangular prism", arXiv 2007.15160v1, https://arxiv.org/abs/2007.15160v1 . Used: Theorems 1.4 to 1.8, Conjectures 1.9 and 1.11, Section 5.2 (statement that general angles are open, and the suggestion to use Peters' ideas for them). Formulas (16) to (18) are compared with ours in the checking program.
+3. X. Zhang, Z. Cui, "Counting gravity waves in a prismatic tank" (public note of the proposers), https://github.com/DelicateNorman/prism-waves , commit c3a5971, file proof.md. Read: Sections 3 to 6 and 9 to 19. It claims the law at angles pi/(2q), pi/(2r) with q, r at least 2, and gives the general formula for C as a local calculation.
+4. J. Park, "Edge spectral invariants and second-order Steklov asymptotics for the regular tetrahedron", arXiv 2611.02733, https://arxiv.org/abs/2611.02733 . Read: Section 1. A dihedral trace invariant with a continuous angle and a two-term law with o(L) for the regular tetrahedron. Not used in the proof.
+5. V. Ivrii, "Spectral asymptotics for Dirichlet to Neumann operator", arXiv 1802.07524, https://arxiv.org/abs/1802.07524 . Read: the passages on inner edges, whose sharper asymptotics are left for later work. Not used in the proof.
+6. "Scattering for the Dirichlet-to-Neumann map and the Steklov spectrum", arXiv 2610.34588, https://arxiv.org/abs/2610.34588 . Read: parts of the introduction. Massive Dirichlet-to-Neumann maps and curvilinear polygons. Not used in the proof.
+7. "Spectral properties of the Dirichlet-to-Neumann map for the Helmholtz equation", arXiv 2604.11526v1, https://arxiv.org/abs/2604.11526v1 . A survey cited in the question. Read: the passages on sloshing around Section 8.1. It cites source 2 and gives no law for prisms at general angles there. Not used in the proof.
+
+The papers of Peters (1950 and 1952) on waves over sloping beaches were not opened. They are mentioned only as credited in source 1.
