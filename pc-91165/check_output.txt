@@ -1,0 +1,29 @@
+    certified: 0.948640236398442921367502528596 <= a <= 0.948640236398442921367502528597
+    distance to direct quadrature of the definition: 2.3e-41
+    negative control: band [1/8,1/4] gives 0.9428417031, rejected: True
+CLAIM 1: PASS  0.94864023639844292136 < a < 0.94864023639844292137, inside the published bracket (0.94458, 0.96172)
+    Im q > 0 and Re q' > 0 at 4800 random points of the quadrant, 400 random admissible band pairs: True
+    negative control: far to the left of the quadrant the signs fail at 200 of 200 points
+    omega(s) >= c implies omega(s/n^2) >= c for c <= a: 120 points tested by direct integration, 0 violations
+CLAIM 2: PASS  level sets {omega >= c} are convex for omega(sigma*) < c < 1 and stable under s -> s/n^2 for omega(sigma*) < c <= a. Proved in proof.md section 3. Checked here: the algebra, and the signs and the dilation property on samples
+    x^2 d^2/dx^2 of one pole term, and s G(s) -> 6 at s = 0: True
+    identity x^2 F'' = A G + T Psi, largest defect 1.5e-13
+    Mobius inversion of T on Taylor coefficients of order 2 to 12, defect 8.94e-15
+    loop, primal: lambda2/(1-theta(1-lambda2)) = c2: True
+    value at 0, primal: lambda_a+(1-lambda_a)c1 = a: True
+    second branch: t*-a = c1(1-a)(a/c2-1)/((1-c1) den) > 0: True
+    control: weight c2/c1 is rejected: True
+CLAIM 3: PASS  supporting identities and exponent algebra checked for the upper bound Omega(eps) <= C log(1/eps)^p eps^a. The bound itself is proved in proof.md section 5
+    kernel of V, the substitution z = -4 pi^2/b^2 and the moments of kappa: True
+    dual identities for random filters, largest defect 4.15e-14
+    loop, dual: theta lambda2/(1-theta(1-lambda2)) = c1: True
+    value at a, dual: c1(1-lambda_a)+lambda_a = a: True
+CLAIM 4: PASS  supporting identities and exponent algebra checked for the lower bound Omega(eps) >= C^-1 log(1/eps)^-p eps^a. The bound itself is proved in proof.md section 6
+    eps 1e-6: bracket [3.056e-06, 2.150e-05] contains the published 9.5189e-06: True
+    X=[1.0,6.0] B=[0.125,0.2]: predicted 0.94864, slope 0.93790, with one log factor 0.95128, rival 0.94462, log10 bracket at 1e-60 [-56.30, -55.08]
+    X=[3.0,6.0] B=[0.5,0.9]: predicted 0.69197, slope 0.67837, with one log factor 0.69175, rival 0.66646, log10 bracket at 1e-60 [-39.36, -37.62]
+    X=[2.0,5.0] B=[0.5,2.0]: predicted 0.60781, slope 0.59607, with one log factor 0.60945, rival 0.60124, log10 bracket at 1e-60 [-34.62, -32.93]
+    control: for the second band pair the rival exponent is more than 0.02 away from the fit and is rejected
+    for the bands of the question these numbers are too coarse to separate a from the rival. Only the proof decides
+CLAIM 5: PASS  numerical consistency checked for: the limit exists and equals a. The statement itself is proved in proof.md sections 5 and 6. The grid brackets down to eps = 1e-60 are evidence only
+ALL CLAIMS PASS

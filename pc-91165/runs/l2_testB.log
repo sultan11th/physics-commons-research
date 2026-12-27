@@ -1,0 +1,6 @@
+bands 2 5 1/2 2 N 110
+20 -9.9072 
+30 -15.8319 slope 0.59248 slope+dlogl/dl 0.61009
+40 -21.7397 slope 0.59078 slope+dlogl/dl 0.60327
+50 -27.7452 slope 0.60055 slope+dlogl/dl 0.61024
+60 -33.7799 slope 0.60347 slope+dlogl/dl 0.61139
