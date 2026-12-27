@@ -1,0 +1,70 @@
+--- claim 1, 0 s
+  [1] ok   interval: P(g>3.66) > 1/8192 
+  [1] ok   interval: mass constant (2-12/tau^2)/e > 0.40 
+  [1] ok   interval: fourth moment, constant part < 308 
+  [1] ok   interval: fourth moment, c^2 part < 167 
+  [1] ok   interval: fourth moment, |c|>1/2 < 167 
+  [1] ok   interval: energy, radial part < 1 
+  [1] ok   interval: number of good functions > k 
+  [1] ok   interval: tau^2/b <= 2600 ln k needs ln 4096 <= 12 ln 2 
+  [1] ok   interval: 4 ln q + 1.4 < q/4 at q = 101 
+  [1] ok   interval: ratio of the tail terms < 0.6 
+  [1] ok   interval: 8*81*2048/99^3 < 1.4 
+  [1] ok   interval: sum r^2 < 4.1 m 
+  [1] ok   interval: sum over scales of the cost < 362 m 
+  [1] ok   interval: number of sets < 134400 (k-1) 
+  [1] ok   interval: total loss < 2^6000000 
+  [1] ok   interval: case n < 4096 k 
+  [1] ok   all partitions of small random graphs, smallest rho per k k=2:0.837 k=3:0.866 k=4:0.922 k=5:0.965 k=6:0.996
+  [1] ok   negative control: c = 2^(-5000000) is not certified by these constants 
+--- claim 2, 0 s
+  [2] ok   E det >= det of the fractional sets (exact) 13 instances
+  [2] ok   E prod|A_i| <= prod of the masses (exact) 
+  [2] ok   a disjoint family reaches the fractional ratio (exact) 
+  [2] ok   negative control: masses above 1 break the lemma 116 violations found
+--- claim 3, 0 s
+  [3] ok   moments of (g-tau)_+ for K = 8192 .. 1e10 
+  [3] ok   fourth moment bound J(xi) <= (308/K + 167 xi^2)/tau^4 max ratio 0.059
+  [3] ok   energy <= 2|e|^2 and mass bound (Monte Carlo) largest energy ratio 0.700
+  [3] ok   level sets and the bound mu >= 1/(24 R) on graphs 337 sets
+  [3] ok   negative control: plain thresholds are not disjoint 
+--- claim 4, 2 s
+  [4] ok   min|F| delta <= |dF| 
+  [4] ok   ball mass <= 64/49 
+  [4] ok   a slow growth radius exists 
+  [4] ok   supports are disjoint 
+  [4] ok   energy of the star map 
+  [4] ok   mass of the layers <= N/q^2 
+  [4] ok   energy of the leftover kernel 
+  [4] ok   tr(K Pi) <= sqrt(2 eps) m 
+  [4] ok   tr K(1-Pi) <= E/Lambda 
+  [4] ok   leftover mass <= tr K 
+  [4] ok   every vertex is served, in a layer, or left over 
+  [4] ok   error of F ~ omega e 
+      79 scales, 1822 cells
+  [4] ok   all statements again with parameters that force leftovers 237 runs, 104 with a leftover region
+  [4] ok   negative control: the identity kernel is not caught by m modes 
+--- claim 5, 5 s
+  [5] ok   r is 1-Lipschitz and at most 1 
+  [5] ok   cells have diameter <= R/8, half of the mass is padded 
+  [5] ok   ||G|| <= 2 
+  [5] ok   tr G >= sum r^2/2 and tr(G Pi) <= 2m 
+  [5] ok   tr(G L) <= 4 sum E/(beta c)^2 
+  [5] ok   sum r^2 <= 2(2m + 4 sum E/(beta c)^2/Lambda) 
+  [5] ok   at most 4 sum r^2 centres 
+  [5] ok   cost <= 16 sum r^2 
+  [5] ok   total cost over all scales 
+      largest sum r^2 / m = 2.234
+  [5] ok   negative control: a radius that is 1.5 times too large is detected 
+--- claim 6, 5 s
+  [6] ok   eigenvalue count >= N_s - 1 - 2 cost_s at every scale 
+  [6] ok   Cauchy-Binet selection from two overlapping families 
+  [6] ok   rounding with p = 1/2 gives k disjoint cells 
+  [6] ok   pdet = principal minor times n/|C| 
+  [6] ok   negative control: the count without the cost term fails 169 violations found
+CLAIM 1: PASS Theorem, constants of the proof and small graphs
+CLAIM 2: PASS rounding lemma
+CLAIM 3: PASS localized sets at one scale
+CLAIM 4: PASS star maps at every scale
+CLAIM 5: PASS one clustering for all scales
+CLAIM 6: PASS counting, selection and merger
