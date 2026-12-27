@@ -1,0 +1,83 @@
+python 3.12.9 numpy 2.3.4 sympy 1.14.0
+   [ok] I1 = x+y, D = x-y
+   [ok] I2 = 2xy - s^2/2
+   [ok] coefficient maps equal the matrices used below and are invertible
+   [ok] V=q x^2 <=> (g1,g2,a2,b1)=q(1,0,1,2)/4
+   [ok] V=t x^3 <=> (l1,l2,a3,b2,b3,b4)=t(1,0,1,3,3,0)/8
+   [ok] coefficient of x^2 is g1+a2+b1, of x^3 is l1+a3+b2+b3
+   [ok] equal quartic couplings mean n(3x^2+y^2)
+   [ok] equal sextic couplings mean n(4x^3+4xy^2), a light-heavy coupling
+   [ok] xy coefficient is 2(g1-a2)
+   [ok] x^2y and y^3 coefficients are 3(l1-a3)+(b2-b3) and (l1-a3)-(b2-b3)
+   [ok] xy^2 coefficient is 3(l1+a3)-(b2+b3)
+CLAIM 1: PASS  invariants, dictionary, meaning of the reported and of the naive pattern (exact)  (0 s)
+   [ok] V=F(x)+G(y): the six light-heavy flows vanish at every heavy mass
+   [ok] V=F(x)+G(y): the light flows do not contain the heavy mass or G
+   [ok] loop parts on V=q x^2+t x^3: g1:g2:a2:b1=1:0:1:2, any heavy mass
+   [ok] loop parts: l1:l2:a3:b2:b3:b4=1:0:1:3:3:0, any heavy mass
+   [ok] sum rules: g1+a2+b1 and l1+a3+b2+b3 flow as the separate O(4) model
+   [ok] sum rules for arbitrary light-heavy couplings at infinite heavy mass
+   [ok] their finite-mass correction starts at order 1/P^2
+   [ok] uniform Z: common loop factor 1-eta/5
+   [ok] uniform Z: full beta functions keep 1:0:1:2 and 1:0:1:3:3:0 for every eta
+   [ok] control: on equal couplings the flow does not keep them equal
+   [ok] control: with generic light-heavy couplings beta_g1-beta_a2 is not zero
+   [ok] anomaly-free limit equals the printed N_f-general beta functions of the source at N_f=2: m^2, g1, g2, l1, l2
+   [ok] anomaly-free limit: no anomalous coupling is generated
+CLAIM 2: PASS  LPA flow of all ten couplings, sum rules, uniform field renormalization (exact)  (4 s)
+   light-heavy eigenvalues (H of canonical dimension): [-0.8878  4.0128 -0.3663  4.9913  0.375   1.125  -1.      0.    ]
+   same, H normalised to unit mass (shift by the number of H fields): [1.1122 6.0128 1.6337 6.9913 4.375  5.125  3.     6.    ]
+   m^2+a=-9/41, g1=a2=0.32994 b1=0.65987, l1=a3=0.30994 b2=b3=0.92983
+   [ok] (1+m^2+a, q, t) = (32/41, 3p^3/64, 10q^2/(9p)) solves the light equations exactly
+   [ok] it is the only one with q nonzero
+   [ok] at infinite heavy mass the flow is graded by the number of H fields
+   [ok] det of the H^2 block is 6669/1024
+   [ok] det of the H^4 block is -27/64
+   [ok] only the (H^2)^3 coupling is marginal, and it enters no other flow
+   [ok] with uniform Z its eigenvalue is 3 eta (canonical dimension of a sextic coupling)
+   [ok] for every value d of the (H^2)^3 coupling the point is a fixed point: a line, with l1-a3=d/4 and b2-b3=-3d/4
+   [ok] all are positive after the shift
+   [ok] at d=0 the reported pattern g1=a2!=b1, l1=a3!=b2=b3 is reproduced
+CLAIM 3: PASS  the O(4) fixed point at infinite heavy mass in the sextic LPA: existence, uniqueness up to the marginal (H^2)^3 coupling, couplings (exact)  (4 s)
+   18 random truncations with up to 6 derivatives, 3 regulators, eta=0 and 0.07: P -> 10P reduces all corrections by 9.97..10.03 and the sum-rule corrections by 98..100
+   [ok] every flow closes on the chiral invariants (residual 5e-17)
+   [ok] decoupled form, finite P: light-heavy flows vanish (5e-15)
+   [ok] sums equal the closed O(4) formula (1e-12)
+   [ok] ratios 1:0:1:2 and 1:0:1:3:3:0 (2e-16)
+   [ok] generic couplings: distance to the P=infinity flow is O(1/P)
+   [ok] generic couplings: sum-rule error is O(1/P^2)
+   [ok] control: the O(5) flow does not match (gap 1e-04)
+   [ok] control: generic light-heavy couplings break beta_g1=beta_a2 (gap 4e-03)
+CLAIM 4: PASS  ratios and sum rules at derivative orders 2, 4, 6 for random truncations  (5 s)
+   alpha=2: m^2+a=-0.49609 q=1.78332 t=2.19132 z1=0.10699 y0=0.30948 eta=0.04370
+   loop parts g1,g2,a2,b1: [ 0.406864 -0.        0.406864  0.813729]  l1,l2,a3,b2,b3,b4: [-0.035909 -0.       -0.035909 -0.107728 -0.107728  0.      ]
+   light-heavy exponents with H at unit mass: [1.1418 1.5606 3.     3.027  3.0813 3.1243]  smallest |eigenvalue| with canonical or uniform H dimension: 0.384
+   alpha=1: m^2+a=-0.33366 q=1.39530 t=2.29760 z1=0.14488 y0=0.42803 eta=0.05011
+   loop parts g1,g2,a2,b1: [0.313869 0.       0.313869 0.627738]  l1,l2,a3,b2,b3,b4: [-0.043172  0.       -0.043172 -0.129515 -0.129515  0.      ]
+   light-heavy exponents with H at unit mass: [1.1338 1.5508 3.     3.0307 3.0945 3.1468]  smallest |eigenvalue| with canonical or uniform H dimension: 0.399
+   [ok] alpha=2: fixed point solved (1e-15), eta=0.0437>0
+   [ok] alpha=2: ratios 1:0:1:2 and 1:0:1:3:3:0
+   [ok] alpha=2: sums equal an independent O(4) code (1e-12 potential and Z, 2e-06 derivative couplings)
+   [ok] alpha=2: product form is preserved at finite P=7, all 7 mixed derivative couplings included (1e-14)
+   [ok] alpha=2: generic light-heavy couplings leave all light flows and eta unchanged at P=infinity (1e-15), error O(1/P^2) (factor 101)
+   [ok] alpha=2: no resonance, the fixed point is isolated, all unit-mass exponents positive
+   [ok] alpha=1: fixed point solved (9e-15), eta=0.0501>0
+   [ok] alpha=1: ratios 1:0:1:2 and 1:0:1:3:3:0
+   [ok] alpha=1: sums equal an independent O(4) code (7e-13 potential and Z, 7e-06 derivative couplings)
+   [ok] alpha=1: product form is preserved at finite P=7, all 7 mixed derivative couplings included (2e-14)
+   [ok] alpha=1: generic light-heavy couplings leave all light flows and eta unchanged at P=infinity (7e-15), error O(1/P^2) (factor 99)
+   [ok] alpha=1: no resonance, the fixed point is isolated, all unit-mass exponents positive
+CLAIM 5: PASS  solved O(4) fixed point at order d^2 with eta>0, 25-coupling chiral truncation (numerical)  (16 s)
+   full-potential LPA, exponents Delta in the sectors l=0,2,4: {0: [0.0, 1.7568, 3.7341], 2: [1.1524, 3.3332, 5.6572], 4: [2.7685, 5.2093, 7.7544]}  nu=0.8044
+   start P=0.5, 12 e-folds: P=1.7e+10 q=0.022286 (O(4) value 0.022286), g1:a2:b1 raw 1:1.002:-2.002, H at unit mass 1:1.00000:2.00000, sextic at unit mass 1:1.0000:3.0000:3.0000
+   start P=3, 12 e-folds: P=8.2e+10 q=0.022286 (O(4) value 0.022286), g1:a2:b1 raw 1:1.002:-2.002, H at unit mass 1:1.00000:2.00000, sextic at unit mass 1:1.0000:3.0000:3.0000
+   [ok] lowest exponent is 0 (constant function), all others are positive
+   [ok] no exponent equals 2 in l=0,2 or 1 in l=0,2,4: no resonance
+   [ok] start P=0.5: the light couplings reach the O(4) values
+   [ok] start P=0.5: unit-mass ratios reach 1:0:1:2 and 1:0:1:3:3:0
+   [ok] start P=0.5, control: the raw ratio b1/g1 does not approach 2
+   [ok] start P=3: the light couplings reach the O(4) values
+   [ok] start P=3: unit-mass ratios reach 1:0:1:2 and 1:0:1:3:3:0
+   [ok] start P=3, control: the raw ratio b1/g1 does not approach 2
+CLAIM 6: PASS  full-potential LPA exponents and critical trajectories from a finite anomaly (numerical)  (21 s)
+ALL CLAIMS PASS   total 21 s

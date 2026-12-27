@@ -1,0 +1,1 @@
+The parts of verify.py as separate modules. flow8.py: order-d^2 flow of the 8-field model. lpa.py: exact LPA algebra. full_lpa.py: full-potential spectrum. o4_bruteforce.py: independent O(4) flow. verify.py does not import them.
