@@ -1,0 +1,17 @@
+enclosure tests against mpmath (50 digits): ok, 2202 comparisons
+rounding tests (Gauss nodes, interval class) against mpmath: ok, 521 comparisons
+ellipse tables against direct complex evaluation: ok, 14779592 comparisons
+quadrature tests against torus sums: ok, widest F enclosure 2.2e-06
+CLAIM 1: PASS  F_x>0 on region I: harmful/leading <= 0.9499, small-tau tail 0.0014, large-tau tail 0.0418, h>=9.94
+CLAIM 2: PASS  no interior critical point in 118 of 118 slabs, leaves: F_x 263719, F_y 292421, F_xx 7975, F_ss 19241, outside 6889, triangle 53, nodes 1526015 (cpu 306 s)
+CLAIM 3: PASS  value exclusions: near the triangle for t in [0.552,0.5536] margin 6.48e-05, large y margin 4.95e-03
+CLAIM 4: PASS  triangle is the unique minimizer for t>=1: margins 0.0336 0.000427 0.0096
+negative control rejected: yes  (Part I with the corner t=0.55, y=0.866)
+negative control rejected: yes  (tree with one split replaced by a leaf)
+negative control rejected: yes  (tree with its last level removed)
+negative control rejected: yes  (claim F_x nonzero on a cell touching the mirror line x=0)
+negative control rejected: yes  (Part III with A0=2 in place of 3.62)
+negative control rejected: yes  (ellipse tables compared on ellipses 2 percent larger)
+negative control rejected: yes  (large y threshold 1.0 at t=0.8)
+CLAIM 5: PASS  main theorem: claims 1 to 4 hold and their regions cover all t>0 (coverage True)
+time 330 s

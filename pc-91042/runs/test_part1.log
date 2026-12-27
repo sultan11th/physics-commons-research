@@ -1,0 +1,20 @@
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.999, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.995, 'E derivative': 0.417, 'E': 0.029, 'main part of R': 0.382, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.992, 'F_x lower bound': 0.78}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.998, 'r_N': 0.5, 'r_Nx': 0.499, 'r_2': 0.499, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.357, 'E': 0.031, 'main part of R': -0.08, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.992, 'F_x lower bound': 0.783}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.999, 'r_N': 0.5, 'r_Nx': 0.499, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.437, 'E': 0.034, 'main part of R': 0.456, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.99, 'F_x lower bound': 0.723}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 1.0, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.995, 'E derivative': 0.464, 'E': 0.026, 'main part of R': 0.405, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.991, 'F_x lower bound': 0.829}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 1.0, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.471, 'E': 0.036, 'main part of R': 0.473, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.991, 'F_x lower bound': 0.817}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.999, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.429, 'E': 0.029, 'main part of R': 0.452, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.991, 'F_x lower bound': 0.818}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.999, 'r_N': 0.5, 'r_Nx': 0.499, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.383, 'E': 0.035, 'main part of R': 0.157, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.992, 'F_x lower bound': 0.779}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 0.998, 'r_N': 0.5, 'r_Nx': 0.499, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.995, 'E derivative': 0.418, 'E': 0.034, 'main part of R': 0.514, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.99, 'F_x lower bound': 0.775}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 1.0, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.996, 'E derivative': 0.453, 'E': 0.035, 'main part of R': 0.069, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.992, 'F_x lower bound': 0.751}
+instances 15 violations 0 []
+largest ratio left/right: {'r_d': 1.0, 'r_N': 0.5, 'r_Nx': 0.5, 'r_2': 0.5, 'Nx-N1x against its direct sum': 0.0, 'lambda0 lower bound': 0.995, 'E derivative': 0.448, 'E': 0.034, 'main part of R': 0.425, 'mu lower bound': 1.0, 'rho pointwise / rho in verify.py': 0.991, 'F_x lower bound': 0.685}

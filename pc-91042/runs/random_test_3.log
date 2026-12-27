@@ -1,0 +1,6 @@
+t 0.1525  free search 1.62726423 at (0.0594,3.0992), distance to mirror shapes 5.9e-02, minus best mirror value 1.8e-14
+t 0.5793  free search -0.46421217 at (0.5000,0.8660), distance to mirror shapes 1.1e-06, minus best mirror value 3.9e-13
+t 1.5227  free search -3.90824187 at (0.5000,0.8660), distance to mirror shapes 3.0e-07, minus best mirror value 6.5e-12
+t 0.3744  free search 0.35176611 at (0.0000,1.7068), distance to mirror shapes 1.1e-05, minus best mirror value -7.7e-15
+t 0.5305  free search -0.27859914 at (0.0000,1.0000), distance to mirror shapes 6.7e-07, minus best mirror value 9.0e-14
+violations 0 smallest difference -7.7e-15

@@ -1,0 +1,24 @@
+# Log (UTC)
+- 2026-12-26 19:22 Read the problem entry, the proposal and its thread. No solution posted.
+- 2026-12-26 19:23 Scanned shapes for t = 0.25 to 1.25, then finely from 0.50 to 0.595. No interior minimizer. Opened the cited papers. Two web searches found no closer result.
+- 2026-12-26 19:24 Mapped the sign of the shift derivative. A horizontal push alone fails at t=0.57, y=1.2.
+- 2026-12-26 19:25 Tested convexity in the Gram matrix, large-t slices, the two-step term and a cell covering. The covering is cheap. Values alone do not decide the shift for t = 0.3 and 0.4.
+- 2026-12-26 19:26 Tested closed-walk terms 2 to 40. All have the helpful sign for t up to 0.45 at sampled points. Dead end for a term-by-term proof at all t: signs fail at t=0.5, y=2.5.
+- 2026-12-26 19:27 Wrote up the assessment. All numbers so far are floating point, none certified.
+- 2026-12-27 07:16 Prior-work search in papers, citing papers, public issues, theses, repositories, Zenodo and web pages. No source for the main statement was found. The closest is the proposers' note. One thesis could not be opened. Found a published sign theorem for the x-derivative of the planar theta sum.
+- 2026-12-27 12:55 Started the main session. Public issue search: #10376 (t at least 1) is the only result. Read its manuscript in full and found the argument sound.
+- 2026-12-27 13:00 Row expansion and rearrangement give the sign of F_x on Region I. A first corner choice failed (ratio 1.012), slightly larger corners pass (ratio 0.950).
+- 2026-12-27 13:12 Box tree for t from 0.25 to 1. Dead ends: splitting by hull radii never ended, derivative tests near the triangle at t = 0.5528 cannot work because the Hessian vanishes there. Replaced by a value comparison.
+- 2026-12-27 13:35 Full tree built (118 slabs). A first check run stopped on a shared file handle, no verdict. Fixed.
+- 2026-12-27 13:37 All parts pass: Region I, tree, triangle neighbourhood, large y. Public issue search repeated, nothing new.
+- 2026-12-27 13:43 Merged checker passes. Replaced an unproved allowance for omitted bonds by computed bounds. Later fixed two rounding steps that were not strictly outward and ran all checks again.
+- 2026-12-27 13:44 Prior-work searches (web, theses, personal pages and repositories, general boundary theorems, citing papers of 1511.01185 and 2203.00264). No earlier proof found.
+- 2026-12-27 13:47 Random test of the final statement. The first version reported one violation at t = 0.1222. Cause: its search over mirror shapes stopped at y = 3.5 and the minimum lies higher. With a wider mirror search 50 of 50 instances agree.
+- 2026-12-27 13:54 Independent test of every inequality of Section 1. The first version flagged one quantity because of cancellation in the test itself. With a direct sum 150 of 150 instances agree.
+- 2026-12-27 13:56 Independent test of derivatives, suprema and quadrature bounds of Section 3. No violation.
+- 2026-12-27 14:12 Revision after the report. It found no fatal problem and listed six minor points. All were addressed as follows.
+- 2026-12-27 14:16 Rounding: every interval operation now rounds outward by one floating point step. Claims 1, 3 (large y) and 4 now run in intervals too, before they were plain sums with margins. The allowances for matrix products and quadrature sums are proved in Section 6, and the Gauss nodes are compared with 50 digit values.
+- 2026-12-27 14:16 The triangle is evaluated on an interval that contains the irrational height. The bound 20 for the imaginary part of the logarithm is replaced by the proved value 3 pi / 2. The margin near the triangle rises from 6.2e-5 to 6.4e-5.
+- 2026-12-27 14:16 The ellipse tables are tested entry by entry with separate code (14779592 comparisons, no violation), with a new negative control.
+- 2026-12-27 14:17 Text: the corner .866 below sqrt(3)/2 is explained and checked, and the status as second result after issue #10376 is stated. The unchanged certificate passes the stricter checker. The companion tests were rerun (60 instances for Section 1, 48 boxes for Section 3) without violation. Public issue search repeated, nothing new.
+- 2026-12-27 14:23 Final single-core run of the revised checker: exit 0, all five claims pass, seven negative controls rejected, 330 s.

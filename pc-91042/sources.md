@@ -1,0 +1,13 @@
+# Sources opened
+- https://arxiv.org/abs/1511.01185 (Theorem 4.3 read): the triangular lattice is the unique minimizer of the first Laplacian moment for completely monotone weights. The logarithm is not treated.
+- https://arxiv.org/abs/math-ph/0504027 (abstract read): evaluates the log integral with three bond directions.
+- https://arxiv.org/abs/2110.08728 (abstract and heading of Theorem 1.1 read): minimizers for sums of two completely monotone lattice sums lie on a boundary curve.
+- https://arxiv.org/abs/2610.35437 (abstract, parts of the introduction, Open Problem 1.1 read): phase diagram for a difference of two theta functions.
+- https://raw.githubusercontent.com/DelicateNorman/gaussian-spring-mirrors/e0a724c6edd78d07543a22d3e8c0b304e2d34a50/proof.tex (read through a page-reading tool that extracts statements): partial results for large and small t without explicit thresholds.
+- https://arxiv.org/abs/2203.00264 (Theorems 3.1 and 3.2 and Lemma 2.3 read): the x-derivative of theta(a) - b theta(2a) is negative on the open half fundamental domain for a >= 1 and b below about 3.80. The case b = 0 gives the sign for a single theta sum.
+- https://arxiv.org/abs/2605.07580 (Theorems 1.1 to 1.3 and Corollary 1.1 read): extrema of ratios of theta functions.
+- https://arxiv.org/abs/2610.37520 (abstract and Corollary 16.3 read): a nonlinear heat-kernel functional on flat tori selects the hexagonal lattice in the small-time limit.
+- https://arxiv.org/abs/1110.6841 (Corollaries 2 and 3 read): spanning trees of nearest-neighbour discrete tori and the shape A2.
+- https://arxiv.org/abs/1502.03839 (abstract and section headings read): triangular optimality for pair energies.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/9311 (thread read): the problem was accepted on 2026-12-27.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/10376 (issue text and the manuscript read in full): the triangular lattice is the unique minimizer for t at least 1. Its argument is repeated with credit in Section 5 of proof.md.
