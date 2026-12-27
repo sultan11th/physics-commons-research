@@ -1,0 +1,55 @@
+   ok   (E1) f^2 >= 2 log p on [1,1e12]
+   ok   (E2) f^2 <= 1+2 log(1+2p)
+   ok   f^2 increasing
+   ok   (E3) 0 <= tau <= 2p^4 (closed form)
+   ok   inequality (1) on 480 random cases
+   ok   scaling (E6), worst relative error 2.8e-12
+   ok   splitting of u^3 in Step 4, 10^6 samples
+   ok   trial energy / (alpha Z^2 I G/r) at alpha^3Z^2=1e3,1e5,1e7: 0.0091 -0.0497 -0.0624 (negative)
+   ok   negative control: f^2 >= 2.2 log p is false and is rejected
+CLAIM 1: PASS  liminf N/Z >= nu > 1 when alpha^3 Z^2 -> infinity with alpha*lambda bounded (proved in proof.md, ingredients tested)  [0s]
+   ok   d = 11/12600
+   ok   certified lower bound I >= 0.038670625
+   ok   same trial function by quadrature 0.0386706
+   ok   certified upper bound I <= 0.046120342
+   ok   largest quotient on 180 random functions 0.03743
+   ok   Sobolev constant
+   ok   negative control: the claim I >= 0.0390 is not certified by this trial function
+CLAIM 2: PASS  0.0386 <= I <= 0.0462, I attained (attainment proved in proof.md)  [1s]
+   ok   key inequality of Step 2 on 20000 nonradial samples, worst ratio 0.11932 <= 0.125
+   ok   negative control: constant 1/9 instead of 1/8 fails
+   ok   spherical mean identity, error 7.4e-08
+   ok   kernel bound of Step 3 on 80 cases
+   ok   Riccati blow-down of Step 4 in 50 of 50 random cases
+   ok   weight inequality of Proposition 8, 200000 samples
+CLAIM 3: PASS  every maximizer has electron number strictly between 1 and 2 (proved without symmetry, ingredients tested)  [3s]
+   ok   quotient 0.0400383, from the multiplier 0.0400383
+   ok   virial A/D = 4.000000
+   ok   electron number 1.452253 (quadrature), 1.452253 (flux)
+   ok   Z=   500 alpha^3Z^2=  0.0972 excess=     0.0128 excess/Z=0.000026 saved 0.000026
+   ok   Z=  1600 alpha^3Z^2=   0.996 excess=     0.0122 excess/Z=0.000008 saved 0.000008
+   ok   Z=  2000 alpha^3Z^2=    1.56 excess=     0.0119 excess/Z=0.000006 saved 0.000006
+   ok   Z=  3000 alpha^3Z^2=     3.5 excess=    64.0824 excess/Z=0.021361 saved 0.021359
+   ok   Z=  5000 alpha^3Z^2=    9.72 excess=   503.7834 excess/Z=0.100757 saved 0.100748
+   ok   Z= 10000 alpha^3Z^2=    38.9 excess=  2072.7209 excess/Z=0.207272 saved 0.207246
+   ok   Z= 20000 alpha^3Z^2=     156 excess=  5778.5916 excess/Z=0.288930 saved 0.288882
+   ok   Z= 50000 alpha^3Z^2=     972 excess= 17992.3170 excess/Z=0.359846 saved 0.359763
+   ok   Z=  3000 started from a profile perturbed by 20 percent in the core: excess/Z=0.021361
+   ok   Z= 10000 started from a profile perturbed by 20 percent in the core: excess/Z=0.207272
+        Z=   500 log(q)/Lambda=0.1265  log(-E/(alpha Z^{5/3}))/Lambda=0.1108  E(direct)/E(dilation identity)=1.0000
+        Z=  1600 log(q)/Lambda=0.2505  log(-E/(alpha Z^{5/3}))/Lambda=0.2456  E(direct)/E(dilation identity)=1.0000
+        Z=  2000 log(q)/Lambda=0.2738  log(-E/(alpha Z^{5/3}))/Lambda=0.2700  E(direct)/E(dilation identity)=1.0000
+        Z=  3000 log(q)/Lambda=0.3135  log(-E/(alpha Z^{5/3}))/Lambda=0.3111  E(direct)/E(dilation identity)=1.0000
+        Z=  5000 log(q)/Lambda=0.3573  log(-E/(alpha Z^{5/3}))/Lambda=0.3560  E(direct)/E(dilation identity)=1.0000
+        Z= 10000 log(q)/Lambda=0.4039  log(-E/(alpha Z^{5/3}))/Lambda=0.4033  E(direct)/E(dilation identity)=1.0000
+        Z= 20000 log(q)/Lambda=0.4368  log(-E/(alpha Z^{5/3}))/Lambda=0.4366  E(direct)/E(dilation identity)=1.0000
+        Z= 50000 log(q)/Lambda=0.4645  log(-E/(alpha Z^{5/3}))/Lambda=0.4645  E(direct)/E(dilation identity)=1.0463
+   ok   energy by direct summation agrees with the dilation identity to 0.2 percent for Z <= 20000, so E<0 (at Z=50000 cancellation spoils the direct sum)
+   ok   log(-E/(alpha Z^{5/3}))/Lambda increases toward 1/2 for Z=3000..50000 (weak illustration: uncertified critical points)
+CLAIM 4: PASS  log(-E_Z) = (4 pi^2 alpha I/(3 lambda)+o(1)) Z^{4/3} (theorem, proved in proof.md, the numbers here only illustrate it)  [5s]
+CLAIM 5: PASS  radial solution of the core problem: I about 0.040038, about 1.4523 electrons per unit nuclear charge (numerical)  [5s]
+   ok   excess/Z increases for Z >= 3000
+   ok   for Z <= 2000 the excess is below 0.219
+   ok   negative control: a wrong reference value 0.30 at Z=50000 is rejected
+CLAIM 6: PASS  radial critical points at alpha=1/137, lambda=1/9: excess about 0.012 at Z=2000, 64 at 3000, 2073 at 10000, 17992 at 50000 (numerical, saved profiles confirmed by a second discretization)  [5s]
+ALL CLAIMS PASS
