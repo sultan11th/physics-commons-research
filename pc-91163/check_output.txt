@@ -1,0 +1,60 @@
+SCOPE. The general theorems are proved in proof.md, not by this program. The program checks the identities and constants
+used there, exact finite chains, and random samples. A PASS line means that all checks listed for that claim succeeded.
+No chain with slope below the old bound 0.519355 is certified numerically here: the two Coulomb chains have slopes 0.566 and 0.647.
+
+CLAIM 1 checks: slopes <= s0 give Delta_k >= 1/|P_end - P_0|
+  [ok] 1: kernel (al+2)cosA cosB - cos(A-B) = cosA cosB (al+1 - tanA tanB) 
+  [ok] 1: tan(2 arctan s0) = sqrt2 
+  [ok] 1: all interval coefficients nonnegative at slope 0.5176380902, exact enclosures (3960 coefficients)
+  [ok] 1: D(h)+D(q) >= D(u)+D(v)+w_{0,M-1} on 3000 random integer instances 
+  [ok] 1: (float) 40 random 8-site quantum chains, exponent 1, slope 0.5176: min Delta_k/w_end >= 1 (1.2433)
+  [ok] 6: (float) 40 random 8-site quantum chains, exponent 0.5, slope 0.4745: min Delta_k/w_end >= 1 (1.0942)
+  [ok] 6: (float) 40 random 8-site quantum chains, exponent 3, slope 0.6180: min Delta_k/w_end >= 1 (1.0167)
+  [ok] 1: negative control: slope 0.53 has a negative coefficient 
+CLAIM 2 checks: exact structure of the chain
+  [ok] 2: 2 sum w s s' = sum a (h-h')^2 - const, random integer weights 
+  [ok] 2: G(n omega) = (al+1) eps^2 n^2 and G(v+n omega) = (al+1)(eps^2 n^2 - 2 eps p (n+1)) 
+  [ok] 2: Legendre: second difference = 2(P2 d^2 + P4 d^4 + ...), min P4 = -3/7 
+  [ok] 2: every coefficient outside the active cross pairs is positive, a_II >= 1/eps-2, translation formulas (6 chains, exact) 
+  [ok] 2: weight enclosures [W, W+1]/10^60 against mpmath with 90 digits 
+  [ok] 2: (float) coordinates: increasing x, all slopes +-tan(theta), M = 4N+2 
+CLAIM 3 checks: uniform constants for 0 < eps <= 1/10 and N+1 >= 2/eps^4
+  [ok] 3: 0.5145 < p < 0.57736 (p decreases from 1/sqrt3 to its value at eps = 1/10) 
+  [ok] 3: |omega|^2 <= 1.1255 and |omega|^5 <= 1.344 
+  [ok] 3: A(n) >= 0.83 eps^4/n^3 (0.8353)
+  [ok] 3: half-line coupling 1-1/|omega| >= 0.48 eps >= 0.83 eps^4 
+  [ok] 3: |r_n| <= 1.003 eps 
+  [ok] 3: B(1) <= -0.086 eps^3 (0.08639)
+  [ok] 3: X+ (inner) <= 2.05 eps^5 (2.0429)
+  [ok] 3: half-line cross terms <= 0.7/(N+1) <= 0.35 eps^4 
+  [ok] 3: all three gaps of E are >= 1.1 eps^4 (1.220 eps^4, 1.100 eps^4, 31.981)
+  [ok] 3: bounds for A(n), B(n) at random eps, n (exact enclosures) (400 samples)
+CLAIM 4 checks: explicit finite chains
+  [ok] 4: p=5146/10000, eps=0.09986, N=20113, M=80454, slope 0.56611: criterion (J=9.262e-05, X- in [-1.774e-04,-1.774e-04], X+<=3.224e-05, 3Y<=3.945e-04, a_II>=8.01, gap of E >= 2.415e-04)
+  [ok] 4: this N satisfies N+1 >= 2/eps^4 and eps <= 1/10, slope < 0.5662 
+  [ok] 4: p=41/100, eps=0.30226, N=800, M=3202, slope 0.64687: criterion (J=4.765e-03, X- in [-2.209e-03,-2.209e-03], X+<=1.561e-03, 3Y<=1.548e-03, a_II>=1.31, gap of E >= 2.591e-03)
+  [ok] 4: (float) descent over balanced states of the 3202-site chain stays above the reference (best 1.296e-03, alternating state 1.296e-03)
+  [ok] 4: negative control: same chain with centre bond of length 1 fails the criterion 
+  [ok] 4: negative control: 10 periods per side fail the criterion 
+CLAIM 5 checks: slopes tend to s0
+  [ok] 5: tan(theta)^2 = (1-p)/(1+p) equals s0^2 at p = 1/sqrt3 
+  [ok] 5: (2/3) / ((1+p) sqrt(1-p^2)) = s0 at p = 1/sqrt3, and (1+p)^3 (1-p) decreases for p > 1/2 
+  [ok] 5: 0.51763809020 < s0 < 0.51763809021 
+  [ok] 5: slope < s0 (1+eps) at eps = 1/10 ... 1/100000 
+  [ok] 5: eps = 1/302 gives slope < 0.519353 < 0.519355 (M = 66545356926 sites suffice)
+  [ok] 5: sites: 8/eps^4 + 2 with eps = delta/s0 is at most 0.58/delta^4 + 2 
+CLAIM 6 checks: repulsion r^(-alpha), threshold tan(arctan(sqrt(1+alpha))/2)
+  [ok] 6: Gegenbauer coefficients C2, C4 
+  [ok] 6: limit of A(1)/eps^4 = al(al+1)(5al+6)/(6(al+2)) > 0 
+  [ok] 6: tan^2(2 theta) = 1+al at cos(2 theta) = 1/sqrt(al+2) 
+  [ok] 6: exponent 2, eps=0.1009, M=1602, slope 0.6313 (threshold 0.5774): criterion (gap of E >= 7.31e-04)
+  [ok] 6: exponent 6, eps=0.0533, M=26, slope 0.7258 (threshold 0.6911): criterion (gap of E >= 2.75e-05)
+  [ok] 6: exponent 6: exact enumeration of all balanced states, M=18, minimum above the reference (difference 1.030e-05, 24310 states up to a flip)
+  [ok] 6: negative control: centre bond of length 1, a balanced state is below the reference (-4.376e-04)
+time 3.2 s
+CLAIM 1: PASS  [proof: Section 1. checked: identities, samples] slopes <= s0 imply Delta_k >= 1/|P_end-P_0| > 0
+CLAIM 2: PASS  [proof: Sections 3, 4. checked: identities, 6 chains exactly] height form and signs of the couplings
+CLAIM 3: PASS  [proof: Sections 3 to 5. checked: all constants, samples] Delta_{M/2} < 0 for every eps <= 1/10 and N+1 >= 2/eps^4
+CLAIM 4: PASS  [checked: criterion (5.1) in integer arithmetic] the chains with 80454 and 3202 sites have Delta_{M/2} < 0 for small hopping
+CLAIM 5: PASS  [proof: Lemma 2.1, Section 5. checked: slope bound] slopes tend to s0, so with claims 1 and 3 s_c = (sqrt3-1)/sqrt2
+CLAIM 6: PASS  [asymptotic theorem, proof: Section 6. checked: identities, finite chains for alpha = 2, 6] threshold tan(arctan(sqrt(1+alpha))/2) for r^(-alpha)
