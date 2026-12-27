@@ -1,0 +1,21 @@
+# Sources opened
+
+- https://arxiv.org/abs/1812.02841 (Miller, Walkington, Wang). Two-sided bounds with constant 4 for Dirichlet and Neumann eigenvalues (Section 1, Theorem 6.5).
+- https://arxiv.org/abs/1111.1055 (Lee, Oveis Gharan, Trevisan). Higher-order Cheeger inequalities, Theorem 1.2, Section 1.1 and Lemma 3.3.
+- https://arxiv.org/abs/2507.16531. Section 1 sentence on the lack of a universal theory for CG beads. Searched for that sentence only.
+- https://arxiv.org/abs/2511.01464. Sentence on tractable computation of mapping entropy. Searched for that term only.
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7659038/ (Giulini et al.). Remark on the Gaussian network model. First 100000 characters only.
+- https://arxiv.org/abs/2308.10160 (Makarychev, Makarychev, Shan, Vijayaraghavan). Theorems 1.1 and 1.3, loss log k for buffered partitions, with arbitrary vertex weights.
+- https://arxiv.org/abs/1111.0965 (Louis, Raghavendra, Tetali, Vempala). Theorem 1.3, the Gaussian argmax algorithm (Figure 1) and the remark on Rayleigh quotients in Section 3.1.
+- https://arxiv.org/abs/2609.35369 (Li). Version 1, Theorem 1.1 with equation (1.4), and version 2, Theorem 1.1 and Section 1.1.
+- https://arxiv.org/abs/1111.1055. Also Theorem 4.6, disjoint functions with loss log^2 k.
+- https://arxiv.org/abs/1705.08643 (Hassannezhad, Miclo). Introduction, Proposition A and equation (7), one eigenvalue at a time.
+- https://arxiv.org/abs/2608.21466. Abstract and section headings, trace objective for partitions of Markov chains.
+- https://arxiv.org/abs/2610.39239. Abstract, Bregman objectives for partitions.
+- https://cs.uwaterloo.ca/~lapchi/papers/ASGT.pdf (Lau, manuscript of 16 September 2026). Pages 98 and 99, Question 7.16 and Theorem 7.17.
+- https://zenodo.org/records/25667808. Theorem 1.1, k-way expansion with constant 54 k^2.
+- https://par.nsf.gov/servlets/purl/10583799 (Kidder, Noid). Keyword scan for bounds and determinants only.
+- https://arxiv.org/abs/1306.2410 (Chen, Dafnis, Paouris). Section 3.3, equation (3.13), Gaussian hypercontractivity of Nelson. Used in the fourth moment bound.
+- https://arxiv.org/abs/2204.02095 (Streaming Facility Location in High Dimension via Geometric Hashing). Definition 2.1, the radius of Mettu and Plaxton. Used as the model for the radii in Section 4 of the proof. The original paper of Mettu and Plaxton could not be read here (no PDF text tool).
+- https://arxiv.org/abs/1412.0036 (Nikolov, Randomized Rounding for the Largest Simplex Problem). Lemma 9 and its proof, expected determinant under independent sampling by Cauchy-Binet. Credited for the technique of Lemma 2.
+- https://arxiv.org/abs/2004.07886 (Madan, Nikolov, Singh, Tantipongpipat, Maximizing Determinants under Matroid Constraints). Abstract and the introduction on earlier rounding algorithms. Credited for the technique of Lemma 2.
