@@ -1,0 +1,75 @@
+Claim 2 checks: exact noise decomposition against state vectors
+  ok    24 random signed states, angles up to 1.55 rad  [max deviation 4.1e-15]
+  ok    negative control: incoherent order three is detected  [deviation 1.3e-01]
+Claim 3 checks: Lemma 4, the slice expansion (5.3), the rank bound and the expansion (4.4)
+  ok    Lemma 4 on 400 rational instances (exact arithmetic)
+  ok    Lemma 4 for the worst projection, 20000 vectors  [max omega/(1-kappa) = 1.699 <= 3, max omega = 1.000]
+  ok    negative control: constant 1 instead of 3 fails
+  ok    slice expansion (5.3) against the full tensor, 30 signed matrices with giant entries  [3.3e-15]
+  ok    losses in every slice obey Lemma 4
+  ok    rank of every slice is at most d
+  ok    negative control: without symmetry the rank bound fails
+  ok    expansion (4.4) and Q = tr W^2  [2.1e-15]
+Claim 4 checks: 6 V_3 against the bound of Proposition 7 (consistency test, the proof is in proof.md)
+    family    m    6V_3     bound    repeated-leaf |D|^2/N
+    f0         6  0.1974   0.1962   0.0225
+    f0         9  0.1875   0.1857   0.0131
+    f0        12  0.1817   0.1785   0.0091
+    f0.02      6  0.1586   0.1504   0.0193
+    f0.02      9  0.1608   0.1504   0.0118
+    f0.02     12  0.1640   0.1540   0.0085
+    f0.1       6  0.1083   0.0767   0.0136
+    f0.1       9  0.1188   0.0823   0.0087
+    f0.1      12  0.1190   0.0827   0.0061
+    f0.3       6  0.0980   0.0154   0.0059
+    f0.3       9  0.0952   0.0149   0.0030
+    f0.3      12  0.0964   0.0153   0.0020
+    f0.5       6  0.0917   0.0000   0.0028
+    f0.5       9  0.0953   0.0000   0.0012
+    f0.5      12  0.0960   0.0000   0.0007
+    pairs      6  0.2784   0.0546   0.0136
+    pairs      9  0.2915   0.0575   0.0085
+    pairs     12  0.2950   0.0584   0.0062
+    squares    6  0.3633   0.0943   0.0124
+    squares    9  0.3764   0.0849   0.0081
+    squares   12  0.3754   0.0782   0.0059
+    giant      6  0.2066   0.0636   0.0177
+    giant      9  0.1864   0.0568   0.0104
+    giant     12  0.1857   0.0551   0.0074
+    gauss      6  0.2335   0.0945   0.0186
+    gauss      9  0.2462   0.1256   0.0142
+    gauss     12  0.2401   0.1405   0.0110
+  ok    bound holds and the repeated-leaf term decreases in every family
+  ok    negative control: a bound larger by 10 percent fails for uniform signs
+Claim 5 checks: scalar inequality (interval arithmetic) and constants
+    C_0 in [3.71139173074486, 3.71139173074487] (width 5e-18)
+    C_1 in [3.81303968544634, 3.81303968544635] (width 5e-18)
+    u_1 in [0.56935870218617, 0.56935870218618] (width 5e-19)
+  ok    C_1 = 3.8130396854..., C_0 = 3.7113917307...
+  ok    (25/16)(beta/6)sqrt(3/2) < 0.581 < 0.632 < 1-1/e
+  ok    F_0((3/2)^(1/3)) > 5.4 > C_1, and F_0 increases from 0.6 on  [F_0 = 5.4801]
+  ok    Lemma 8 on 400000 random points  [min gap 7.1e-10]
+  ok    negative control: a loss constant 40 times larger breaks Lemma 8
+  ok    exp enclosure
+Claim 6 checks: explicit family for m a power of two (codegrees by enumeration, values by intervals)
+  ok    m = 2: regular of degree m^2, codegrees m and 0
+  ok    m = 4: regular of degree m^2, codegrees m and 0
+  ok    m = 8: regular of degree m^2, codegrees m and 0
+    m = 2^3   d xi^2 in [3.58810293974324, 3.58810293974325] (width 4e-62)
+    m = 2^6   d xi^2 in [3.81902798042804, 3.81902798042805] (width 2e-58)
+    m = 2^10  d xi^2 in [3.81372204176303, 3.81372204176304] (width 1e-53)
+    m = 2^15  d xi^2 in [3.81306162918041, 3.81306162918042] (width 1e-47)
+    m = 2^20  d xi^2 in [3.81304037179343, 3.81304037179344] (width 1e-41)
+  ok    distance to C_1 is below 6/m for m = 2^3 ... 2^20  [at 2^20: 6.9e-07]
+  ok    finite sizes lie on both sides of C_1: below at m = 8, above at m = 64
+  ok    negative control: the value C_1 + 0.001 is not a lower bound
+    circulant sample m = 30: d xi^2 = 3.83038
+    circulant sample m = 60: d xi^2 = 3.82827
+    circulant sample m = 90: d xi^2 = 3.82456
+
+CLAIM 1: PASS  lim m^2 S_m = C_1 for arbitrary signs (proved in proof.md, not by this program, whose checks of the ingredients pass)
+CLAIM 2: PASS  exact noise decomposition (1.1), (1.2)
+CLAIM 3: PASS  Lemma 4, slice expansion with rank at most d, expansion for repeated leaves
+CLAIM 4: PASS  order-three bound of Proposition 7 (proved in proof.md, here only a consistency test on signed families)
+CLAIM 5: PASS  scalar inequality of Section 7 with C_1 as the minimum
+CLAIM 6: PASS  explicit graphs reach C_1 in the limit

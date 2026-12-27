@@ -1,0 +1,18 @@
+# Sources opened
+- https://github.com/DelicateNorman/signed-ising-squeezing/blob/082d3e0040cc864ccf2b6be51088330c861db7c7/proof.tex : definitions, noise decomposition, the bounds C_0 and C_1, the open question on page 1, the cancellation example on page 8.
+- https://github.com/DelicateNorman/signed-ising-squeezing/blob/082d3e0040cc864ccf2b6be51088330c861db7c7/audit.md and https://github.com/DelicateNorman/signed-ising-squeezing/blob/082d3e0040cc864ccf2b6be51088330c861db7c7/README.md : read in part. The audit says the gap between the signed bound and the nonnegative optimum is unresolved.
+- https://arxiv.org/abs/2605.03032 : abstract and section headings only.
+- https://arxiv.org/abs/1612.07805 : abstract and section headings only.
+- https://arxiv.org/abs/2611.39668 : Sec. IV and Appendix B. Approximate formula for optimal Ising squeezing from an effective number of partners. It keeps only the linear shared-partner term and gives no lower bound.
+- https://arxiv.org/abs/1612.07805 : supplement S1.2 also read. Leading diagrams for power-law couplings.
+- https://arxiv.org/abs/quant-ph/0106065 : Sec. III.2. Dimerized and random Ising chains.
+- https://arxiv.org/abs/2412.10010 : abstract, headings and keyword hits. Sparse graphs that imitate all-to-all dynamics.
+- https://arxiv.org/abs/2602.13026 : abstract, headings and keyword hits. Weighted graph states for metrology.
+- https://arxiv.org/abs/1204.6479 and https://arxiv.org/abs/1306.0172 : abstract, headings or keyword hits only.
+- https://arxiv.org/abs/1004.3026 : Sec. 2.4, Lemmas 2.18 and 2.19. Inequalities for complete bipartite densities in signed graphons.
+- https://arxiv.org/abs/2005.09251 : Lemma 3.1 and Proposition 3.2. Upper bounds for signed kernels.
+- https://arxiv.org/abs/0909.0206 : Theorem 2.3. Higher order Welch bounds by rank and trace of Hadamard powers.
+- https://github.com/Identity-Operator/ising-squeezing-arrays : README and file list. Code and data of arXiv 2611.39668.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/9732 : problem statement and thread. One automatic comment.
+- https://arxiv.org/abs/2611.17885 : abstract and section headings. Lower bounds for homomorphism densities of nonnegative graphons. Not used, no signed or bounded-degree statement.
+- Final search on 2026-12-27: public issues, commit list of the proposers' repository (still one commit), citing papers of 2611.39668 and 1612.07805, three web searches (exact claim, theses, general inequality with personal pages and Zenodo). No source with the signed bound.
