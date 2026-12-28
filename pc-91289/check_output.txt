@@ -1,0 +1,18 @@
+  point 0/541, 3 s
+  point 100/541, 36 s
+  point 200/541, 71 s
+  point 300/541, 107 s
+  point 400/541, 144 s
+  point 500/541, 181 s
+CLAIM 1: PASS  dim W <= 884, 541 even and 343 odd functions independent (smallest singular values > 0.07 and > 0.05), so the 541 points determine every even function
+CLAIM 2: PASS  h(P) <= gamma = 12.7508678341 for all rank-3 projectors: Q0 >= 2e-8 (exact integer minors), exact residual about 2.3e-13, correction of Q0 below 1e-11
+CLAIM 3: PASS  at F_B the target exceeds gamma by more than 0.0054, and the two-copy rank-2 profiles match at F = 1/sqrt2 > F_B. With proof.md, sections 2 and 8: Schmidt number exactly 4
+CLAIM 4: PASS  F = 0.6580366801 violates the necessary condition of proof.md, Lemma 10 (excess about 1.5e-07), so F* < 0.6580366801 < F_B - 3.263e-7
+CLAIM 5: PASS  exact rank-3 decomposition at F = 0.658036656 with 5 seeds, relative weights ['0.539', '0.00206', '0.0302', '1.26e-09', '0.429'], so F* >= 0.658036656
+CONTROL a changed certificate entry is rejected: PASS
+CONTROL the exclusion test does not fire at F = 0.6580366790: PASS
+CONTROL the exact positivity test rejects the too large floor 4e-8: PASS
+CONTROL the five seeds do not give the excluded F: PASS
+CONTROL identity at 3 fresh random projectors, floating point, error 5.3e-14: PASS
+REMARK after Lemma 10: the plain stability bound does not exclude F = 0.65803700447, which is 2.0e-9 below F_B: PASS
+ALL PASS 201 s

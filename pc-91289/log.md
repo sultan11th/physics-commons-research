@@ -1,0 +1,30 @@
+# Log (UTC, 2026-12-28)
+
+- 11:22 Read the problem entry and the review thread. No earlier solution found in the issue index.
+- 11:23 to 11:25 Numerical hull test over rank-three projectors. The target lies outside the hull at distance 0.0108 in three runs.
+- 11:24 to 11:32 Relaxations of degree two to four. All too weak (best bound about 13.08, needed below 12.7153). Dead end.
+- 11:33 Numerical cutoff over all rank-three seeds: 0.65803665624 in three runs, 3.5e-7 below the Bell value.
+- 11:44 8,772 random starts. Largest value of the separating functional 12.7045717.
+- 11:45 Degree-five sum-of-squares relaxation gives 12.70462, below the needed 12.7153362. Floating point only, not yet a proof.
+- 11:47 One block family alone gives 12.7051.
+- 11:48 Wrote the plan. Next step is an exact rational certificate.
+- 12:00 Prior-work search finished. No public answer for four copies found. The closest result is the three-copy theorem in Wang's main manuscript, which uses the same strategy and must be cited.
+- 12:03 Exact character count: the space of invariant functions of degree at most five has dimension 884.
+- 12:04 Wrote an exact integer evaluator for the Gram matrices at projectors with small dyadic entries.
+- 12:06 Ranks at 1,100 such projectors: 541 even and 343 odd functions, sum 884. So finitely many exact evaluations decide the polynomial identity.
+- 12:07 to 12:08 Infeasible interior-point solves stalled with a residual that was too large. Dead end. Replaced by a primal barrier method that starts from a feasible point.
+- 12:10 Found a sharper stability step: a term quadratic in P C(P) fits into the same function space. The implied gap rises from about 5e-9 to about 3e-7.
+- 12:11 to 12:14 Tuned the functional and the multiplier. Best bound about 3.27e-7 below the Bell value. The numerical truth is about 3.50e-7.
+- 12:14 Lower bound: linear program over numerically optimal rank-three seeds, rounded to integers. Five seeds suffice.
+- 12:17 First certificate failed: rounding the block bases afterwards moved the solution out of the cone. Fixed by rounding the bases first and solving again.
+- 12:21 The checker passed all claims (12 processes).
+- 12:22 to 12:26 Independent tests: direct contraction of two Gram entries, invariance under local unitaries, permutations and the flip, local maximisation of the functional (12.750598, below the bound) and of the full condition over rank-three matrices (no violation).
+- 12:22 Repeated the public issue search and the literature search. No competing answer. The last commit of the proposer's repository is still that of 09:31 UTC.
+- 12:26 Audit of the checker: added the imaginary part to one rounding allowance, and made the printed bounds the tested ones.
+- 12:32 Final run of the checker on one core: all claims and controls pass in 220 s. The search code was also run again from the start in an empty folder. It made a new certificate that passes as well. Public issues and the proposer's repository checked once more: no competing answer.
+- 12:46 An internal review found no fatal problem and listed nine minor points. All were handled as follows.
+- 12:47 to 12:48 New certificate with a shifted barrier problem. The smallest eigenvalue rises from 2.6e-9 to 3.1e-8, and the bound improves slightly from 12.7508741666 to 12.7508678341. The bounds on F* are kept as they were. Shifts of 3e-8 and more with a smaller duality gap failed numerically.
+- 12:49 Read Roy (arXiv 0806.2317) and Rump (BIT 2006) and cited them for the representations on the Grassmannian and for the Cholesky bound.
+- 12:50 Checker: positivity of the certificate is now an exact integer test with floor 2e-8, the Cholesky step is a plain textbook loop, the size of all stored integers is asserted, imaginary parts are computed only where they are used, and the remark after Lemma 10 is checked with fractions.
+- 12:51 Independent tests repeated with the new bound: largest local maximum 12.750598, no violation over rank-three matrices, invariances hold.
+- 12:54 Final run of the checker on one core: all claims, controls and the remark pass in 201 s. Updated the README, proof, sources and result file. No competing answer in the public issues.
