@@ -1,0 +1,11 @@
+kernel cells [43804, 14143, 81532, 9819, 9819] eps 7.415e-09 eta ['5.70e-09', '1.47e-05', '4.67e-05'] sup rel ['6.1e-06', '3.5e-02', '1.5e-02']
+observed error / allowance: {'p': 0.127, 'J1': 0.078, 'J2': 0.022, 'J3': 0.121, "J1''": 0.016, 'fit': 0.015, 'exp': 0.016, 'cos': 0.123, 'tanh': 0.051}
+50-digit residual minima ['2.63e-03', '1.10e-11', '1.20e-17']
+CLAIM 1: PASS  kernel fits: eps < 7.6e-9 on [0,4e5], L1 errors < 5.8e-9, 1.6e-5, 5e-5 on [0,3.3e4], positive kernels, enclosure functions agree with 50 digits  [8 s]
+CLAIM 2: PASS  Delta < 0 on (0,32]: 141 steps on [1/4,32], and (L/2)exp(3 pi^2 H/32) < 0.81 at L = 1/4  [8 s]
+CLAIM 3: PASS  Delta < -0.0012 on [32,85.2] (28 cells), Delta > 0.0012 on [87.1,30000] (132 cells), Delta > 0.11 on [1000,30000]  [27 s]
+CLAIM 4: PASS  0.08 < L dDelta/dL < 0.17 on [85.2,87.1], Delta(86.133) < -4.0e-07 < 0 < 4.5e-06 < Delta(86.140)  [27 s]
+CLAIM 5: PASS  tail constants of Lemma 9: Delta > 0.1 for all L >= 30000 (margin 0.1056, supersolution slack 0.074)  [27 s]
+CLAIM 6: PASS  six negative controls rejected, direct enclosures at 15 random lengths lie in the cell bounds  [27 s]
+The PASS lines test the numerical hypotheses of proof.md. The lemmas themselves are proved there.
+ALL PASS

@@ -1,0 +1,17 @@
+# Log
+
+- 2026-12-28 07:09 UTC. Read the problem and its public thread. No answer posted.
+- 2026-12-28 07:10 UTC. Read the proposers' analysis. Uniqueness is left open there.
+- 2026-12-28 07:12 UTC. High-order collocation reproduces the seven tabulated lengths. A scan of 220 lengths from 0.05 to 8000 shows one sign change, near 86.13. Values above 3700 are noisy.
+- 2026-12-28 07:14 UTC. Hardy inequality for the flight kernel plus an explicit half-line profile. With explicit trials the estimated lower bound for the difference is positive at each tested length from 130 to 3000, and negative at 100 and 115. The quadrature is not certified.
+- 2026-12-28 07:14 UTC. Three literature searches. No earlier result on this comparison found.
+- 2026-12-28 07:21 UTC. Wider literature search (papers, citing papers, theses, public issues, GitHub, Zenodo). No earlier proof of uniqueness found. One thesis on steady Knudsen flow could not be downloaded.
+- 2026-12-28 07:21 UTC. Start of the main session. Public issue search: no issue on this problem.
+- 2026-12-28 07:30 UTC (approximate). Change of route. The planned 10^4 monotone steps are replaced by exponential fits of the kernels, for which both problems have closed residuals, and by analyticity in log L.
+- 2026-12-28 07:36 UTC. Fit with 75 exponentials fixed. First fits with equally spaced exponents reached only 1e-5, a finer spacing for large exponents gave 6e-9.
+- 2026-12-28 07:41 UTC. All ranges close: steps on (0,32], cells on [32,85.2] and [87.1,30000], derivative on the window, tail from 30000. A pointwise test with a constant right side was too weak above L = 3000. A constant shift of the trial repaired it. A tail start at 10000 fails, because the second-order loss is then larger than the limit.
+- 2026-12-28 07:45 UTC. Self-check of all constants. One missing term (the tail of the fit beyond 400000, about 4e-11) was added to the upper bound of the steady energy. Independent tests agree: collocation, Monte Carlo, complex lengths, tail identities.
+- 2026-12-28 07:46 UTC. Final run of the checker, all claims pass. Public issue search repeated: none. The proposers' repository still has one commit.
+- 2026-12-28 07:47 UTC. Citation search and four web searches repeated. No earlier proof found.
+- 2026-12-28 08:07 UTC. Revision after the report. No result changed. (1) The README and the result now say at the start that the checker uses double precision with derived allowances, not interval arithmetic. (2) Lemmas 2 and 3 of proof.md are numbered in their order of appearance. (3) The description of arXiv:2103.11923 is corrected. It gives a representation formula for eigenfunctions and is not used in the proof. (4) Explicit allowances were added for the positivity of the fitted tail at 400000, for the rounded constant shift in the escape test, for the remainder of the exponential series and for the stored value of pi. (5) A cell is now accepted only if its error is at most 0.4 times the central value. This gives 132 cells in place of 130 on [87.1,30000], and the bound 0.11 on [1000,30000]. Before, the last cell had the bound 0.0247. (6) The proof that the decay rate is the root of the eigenvalue equation (Lemma 2(i)) is written out in full.
+- 2026-12-28 08:07 UTC. Checker rerun, exit 0, all six claims pass in about 27 seconds. The new allowances agree with 50-digit values. The comparison with the 167 collocation lengths was repeated with the revised checker, none is off. Public issue search repeated: none.
