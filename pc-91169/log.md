@@ -1,0 +1,25 @@
+# Log
+
+- 2026-12-27 15:22 UTC. Read the statement and the review thread. No earlier answer was found in the public issue search.
+- 2026-12-27 15:26 UTC. Opened the main sources and ran the literature searches. No uniform-in-friction bias bound for compactly supported friction was found.
+- 2026-12-27 15:29 UTC. First two-particle scan in one dimension. The box L=1.8 was a mistake, since the cutoff exceeds L/2 and the potential has a kink. Those runs are discarded.
+- 2026-12-27 15:32 UTC. Checked the modified energy formula for 25 particles in three dimensions. The residual scales as the fifth power of the step.
+- 2026-12-27 15:32 UTC. The first perturbation solver applied the friction operator to the source by mistake. Fixed and rerun.
+- 2026-12-27 15:34 UTC. Valid scans with L=2.1 and L=2.5. The bias divided by the squared step stays between 0.08 and 2.8 for friction from 1 to 1e9.
+- 2026-12-27 15:34 UTC. The collision process without parameters forgets large initial momenta in a time of about 1 to 2 (40 runs per case).
+- 2026-12-28 06:25 UTC. Second literature search (papers, citing papers, public issue search, theses, GitHub, Zenodo, personal pages). No friction-uniform bias bound for pairwise friction and no three-dimensional DPD ergodicity proof was found. The closest result for the gap inequality is arXiv:2209.09340, Theorem 1.15, for a single thermalisation operator.
+- 2026-12-28 06:30 to 07:10 UTC. Wrote the proof. The first idea for the dissipation estimate fails for high Hermite modes. It was replaced by a comparison with an auxiliary chain of friction one.
+- 2026-12-28 07:10 UTC. First tests of the lemmas. Three tests failed because of errors in the test code (a weak negative control, a transposed transform, a wrong maximum). Fixed, and the lemmas were not changed.
+- 2026-12-28 07:14 UTC. The first solver for the three-particle model was too slow. Replaced by exact shifts.
+- 2026-12-28 07:17 UTC. First full run of the checker. Claim 1 failed with a quotient of 1.104 against a guessed bound of 1 in the model with L=2.4.
+- 2026-12-28 07:30 UTC. Grid study up to 96 by 96 points. The failure was a grid error independent of the step. Two estimators agree on fine grids, and the quotient is about 1.0 for both steps. The test was rewritten with finer grids, both estimators and a growth criterion.
+- 2026-12-28 07:33 UTC. Full run of the checker. All six claims pass in 129 seconds. Second full reading of the proof. One sentence was added at (14).
+- 2026-12-28 07:35 UTC. Simulation of the stated system, 12 parameter pairs. Second order for large friction. The step 0.04 is outside the asymptotic range. The decay at friction 1 was unclear.
+- 2026-12-28 07:43 UTC. Longer runs at friction 1. The bias divided by the squared step is constant within the errors for the steps 0.014, 0.01 and 0.005. A first order law is excluded by these data.
+- 2026-12-28 07:43 UTC. Repeated the literature search, the citing papers and the public issue search. No answer to the question was found. Wrote the final files.
+- 2026-12-28 08:00 UTC. A referee report on these files listed six minor points and no fatal one. The public issue search was repeated. No answer to the question was found.
+- 2026-12-28 08:06 UTC. The report was right that the test for claim 1 was not converged at friction 1. The cause is the Hermite order 10. Higher orders up to 40 and a new direct simulation agree, and the old value 0.210 at the step 0.1 should be about 0.34. The other frictions change by at most 0.06.
+- 2026-12-28 08:13 UTC. Lemma 17 now has a full proof, with the weights of the paths, the gathering, and the moment bound for the derivatives written out. The weight in (19) is explained in more detail. Lemma 13 is stated for every step size, because its proof uses no smallness.
+- 2026-12-28 08:14 UTC. The checker uses Hermite order 24 or 16 at friction 1, compares with the direct simulation, and has a new negative control for order 10. A new test simulates the last two blocks of the construction in Lemma 17 for the stated system.
+- 2026-12-28 08:18 UTC. Full run of the checker. All six claims pass in 237 seconds, exit code 0.
+- 2026-12-28 08:19 UTC. The README states the accuracy of the test at friction 1 and the number of runs per step in the simulations. No claim was changed.

@@ -1,0 +1,4 @@
+dt=0.025   gamma=1e+09    bias=+5.7946e-04 bias/dt^2=+0.9271 |f|/M=0.084 direct/dt^2=+1.0338 info=0 25.6s
+dt=0.025   gamma=100      bias=+2.3837e-04 bias/dt^2=+0.3814 |f|/M=0.065 direct/dt^2=+0.4546 info=0 25.5s
+dt=0.025   gamma=10       bias=+1.4682e-04 bias/dt^2=+0.2349 |f|/M=0.047 direct/dt^2=+0.2442 info=0 12.9s
+dt=0.025   gamma=1        bias=-1.2211e-04 bias/dt^2=-0.1954 |f|/M=0.287 direct/dt^2=+1.8557 info=15 161.7s

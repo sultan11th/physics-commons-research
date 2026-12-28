@@ -1,0 +1,12 @@
+dt=0.005  gamma=1        steps=15048000 mean|F|^2=72991.4 bias=-160.592 +- 56.108 bias/(dt^2 mean|F|^2)=-88.006 +- 30.748
+dt=0.005  gamma=1        steps=15056000 mean|F|^2=73070.7 bias=-145.902 +- 56.788 bias/(dt^2 mean|F|^2)=-79.869 +- 31.086
+dt=0.005  gamma=1        steps=15076000 mean|F|^2=73044.1 bias=-82.923 +- 56.866 bias/(dt^2 mean|F|^2)=-45.410 +- 31.141
+dt=0.005  gamma=1        steps=15092000 mean|F|^2=72844.0 bias=-234.037 +- 57.747 bias/(dt^2 mean|F|^2)=-128.514 +- 31.710
+dt=0.005  gamma=1        steps=15092000 mean|F|^2=73045.7 bias=-104.505 +- 58.090 bias/(dt^2 mean|F|^2)=-57.227 +- 31.810
+dt=0.005  gamma=1        steps=15108000 mean|F|^2=72911.4 bias=-164.500 +- 57.186 bias/(dt^2 mean|F|^2)=-90.246 +- 31.373
+dt=0.005  gamma=1        steps=15108000 mean|F|^2=72979.4 bias=-110.313 +- 56.875 bias/(dt^2 mean|F|^2)=-60.463 +- 31.173
+dt=0.01   gamma=1        steps=14622000 mean|F|^2=72561.4 bias=-627.491 +- 40.620 bias/(dt^2 mean|F|^2)=-86.477 +- 5.598
+dt=0.01   gamma=1        steps=14642000 mean|F|^2=72526.9 bias=-634.861 +- 41.103 bias/(dt^2 mean|F|^2)=-87.535 +- 5.667
+dt=0.01   gamma=1        steps=14662000 mean|F|^2=72453.2 bias=-709.182 +- 40.332 bias/(dt^2 mean|F|^2)=-97.881 +- 5.567
+dt=0.014  gamma=1        steps=14389956 mean|F|^2=71938.7 bias=-1306.741 +- 34.148 bias/(dt^2 mean|F|^2)=-92.677 +- 2.422
+dt=0.014  gamma=1        steps=14417088 mean|F|^2=71921.3 bias=-1308.976 +- 34.060 bias/(dt^2 mean|F|^2)=-92.858 +- 2.416
