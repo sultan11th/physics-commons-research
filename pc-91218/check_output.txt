@@ -1,0 +1,26 @@
+Certificate check for: inf over qutrit POVM quadruples of eta_g = c = (3+sqrt5)/8 = 0.65450849...
+   block A: role parent, amplitude type 1, 49 generators, Gram matrix of size 39
+   block B: role parent, amplitude type 1, 46 generators, Gram matrix of size 36
+   block C: role parent, amplitude type 2, 110 generators, Gram matrix of size 82
+   block D: role residual, amplitude type 1, 49 generators, Gram matrix of size 44
+   block E: role residual, amplitude type 2, 111 generators, Gram matrix of size 98
+   block A: positive definite True, smallest eigenvalue after diagonal scaling about 2.0e-07
+   block B: positive definite True, smallest eigenvalue after diagonal scaling about 7.0e-07
+   block C: positive definite True, smallest eigenvalue after diagonal scaling about 9.3e-10
+   block D: positive definite True, smallest eigenvalue after diagonal scaling about 1.4e-07
+   block E: positive definite True, smallest eigenvalue after diagonal scaling about 3.9e-08
+CLAIM 1: PASS  the five Gram matrices over Q(sqrt5) are positive definite (integer arithmetic with outward rounding)  [0s]
+   15690 determinant relations generated [2s]
+   elimination for identity M: 508 pivots [4s]
+   elimination for identity N: 153 pivots [4s]
+   products collected: 1083 and 281 normal forms [6s]
+CLAIM 2: PASS  identity N: parent average - I/81 = 0 modulo the rules, exactly in Q(sqrt5), 184 coordinates  [6s]
+CLAIM 3: PASS  identity M: parent average - c Q_1/27 - sum of squares = 0 modulo the rules, exactly in Q(sqrt5), 721 coordinates  [7s]
+   characteristic polynomials of the 81 selected sums (coefficients: count): (1, -4, 4, 0): 9, (1, -4, 4, -1): 72
+CLAIM 4: PASS  for the four bases 72 selected sums have polynomial (x-1)(x^2-3x+1) and 9 have x(x-2)^2, exactly (largest root L=(3+sqrt5)/2)  [7s]
+   37 quadruples, among them the two orientations of the four bases.  Raw values: error of sum G 4.5e-12, smallest marginal residual 8.1e-13, smallest eigenvalue of a G_j/weight -1.3e-17
+CLAIM 5: PASS  floating-point test (not a proof) of the parent on 37 quadruples: |sum G - I| < 1e-9, min eig(marginal - cE)/tr E > -1e-9, G_j > -1e-9  [49s]
+   negative controls, each must be rejected: c+1e-6 rejected, one coefficient changed rejected, no determinant relations rejected, damaged Gram matrix rejected, rescaled block rejected
+CLAIM 6: PASS  all negative controls are rejected  [50s]
+Claims 1 to 4 are the exact inputs of the written proof (proof.md).  Claims 5 and 6 are tests.
+RESULT: ALL CLAIMS PASS

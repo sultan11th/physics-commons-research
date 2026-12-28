@@ -1,0 +1,9 @@
+top strings 864 of 972
+w55 blocks 30 size 1394 vars 58670 65s
+eqs 823 rank 822 eig gap 4.8e-07 1.4e-18 inconsistent rhs 1.2e-12
+   eig range 0.9999999999859219 0
+   eig range 0.9999999999999537 0
+rows 822 used 821 dropped rhs 0
+end 21 p 0.0026375749 d 0.0026375504 gap 2.4e-08 rp 4.2e-13 rd 6.1e-18
+max t primal 3.601e-06 dual 3.626e-06
+w55 t 3.60e-06 112s

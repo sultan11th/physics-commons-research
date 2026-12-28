@@ -1,0 +1,6 @@
+## True
+   eig range 4.921641474026352e-07 0
+   eig range 0.9999999999922935 0
+rows 823 used 822 dropped rhs 0
+end 26 p -0.6545083897 d -0.6545085387 gap 1.5e-07 rp 1.4e-11 rd 1.4e-14
+ETA primal 0.65450839 dual 0.65450854 gap to c -4.16e-08 blocks 98 3683 101s

@@ -1,0 +1,37 @@
+# Log (UTC)
+
+- 2026-12-27 20:02. Read the problem, the proposal thread and the public issue list. No earlier answer found.
+- 2026-12-27 20:03. Minimised the robustness over random quadruples with a barrier solver. All completed runs ended at (3+sqrt5)/8.
+- 2026-12-27 20:05. Parent linear in each projector: best value 0.63946. Dead end for the sharp bound.
+- 2026-12-27 20:07. Universal parent on finite Clifford-closed vector sets (21 and 57 vectors): optimum equals (3+sqrt5)/8 numerically.
+- 2026-12-27 20:12. First level 3 and level 4 runs failed for numerical reasons (bad start, slow setup). Fixed.
+- 2026-12-27 20:14. Level 3 generators compatible with equality all vanish at the bases. Level 3 cannot attain the bound. Level 4 can on sampled quadruples.
+- 2026-12-27 20:16. Searched for newer work. None found that settles the question.
+- 2026-12-27 20:22. Fresh test of the level 4 parents: violations up to 2.4e-3 when two settings nearly coincide. That family was missing.
+- 2026-12-27 20:27. Level 4 again with that family, four seeds: the optimum stays at (3+sqrt5)/8 to 1e-9. Numerical evidence only.
+- 2026-12-27 20:28. Recheck with new seeds: violations up to 5.4e-4 remain. No saved parent is valid for all quadruples yet.
+- 2026-12-28 06:23 UTC: prior-work search finished. Papers, citing papers, public issues, theses, GitHub, Zenodo and personal pages searched. No public proof or counterexample found. The Geneva thesis of S. Designolle could not be opened (site returned 503).
+- 2026-12-28 06:23. New session. Plan: one universal parent as a sum of squares in four rank-one projectors, with marginal conditions modulo the POVM relations.
+- 2026-12-28 06:29. Degree 2 in each projector: numerical optimum 0.651337. Below c, so a dead end at this degree.
+- 2026-12-28 06:30. A parent of degree 2 does reach c at the four bases themselves.
+- 2026-12-28 06:31. Relaxation on 12 and 21 vectors without a degree limit: optimum c to 1e-7. So a higher degree can work.
+- 2026-12-28 06:38. Degree 3 in one place: 0.653228.
+- 2026-12-28 06:44. Degree 4 in one place: 0.653796.
+- 2026-12-28 06:48. Degree 3 in two places: 0.654128.
+- 2026-12-28 06:54. Two families of amplitudes matter. Rewrote them as graphs. The first version gave 0.653666, because one family was incomplete.
+- 2026-12-28 07:00. Second version: 0.654397. The family was still incomplete.
+- 2026-12-28 07:07. All amplitudes with at most three factors per place: primal 0.65450839, dual 0.65450854. This is c up to the solver accuracy.
+- 2026-12-28 07:12. At eta = c the program is strictly feasible after restriction to the face given by the four bases.
+- 2026-12-28 07:16. Smaller edge budgets fail.
+- 2026-12-28 07:21. Five blocks of total size 299 are enough.
+- 2026-12-28 07:29. Exact relations, exact ranges over Q(sqrt5) and exact tensors are ready. 558 independent equations.
+- 2026-12-28 07:30. Exact solution found by a p-adic method.
+- 2026-12-28 07:34. The self-contained check passes all six claims in 50 s. All five Gram matrices are positive definite.
+- 2026-12-28 07:37. Prior-work search repeated (public issues, citing papers, web, theses, personal pages, Zenodo). Nothing public gives the result.
+- 2026-12-28 07:38. The Geneva thesis page again returned 503.
+- 2026-12-28 07:41. Wording of the claim lines tightened and certificate input tests added. The check passes with exit code 0.
+- 2026-12-28 07:43. Check repeated after all files were written: all claims pass, exit code 0.
+- 2026-12-28 07:44. Independent cross-check of the positivity step with mpmath: all 10690 stored entries lie inside their integer enclosures, and a 60-digit Cholesky factorisation succeeds for all five matrices.
+- 2026-12-28 07:44. Last searches for a thesis, personal pages, Zenodo records and a more general theorem. Nothing gives the result. Public issue search: no issue on this problem.
+- 2026-12-28 08:07. Revision after an independent review, which found no fatal problem. The previous bound is now called the previous proved lower bound. The numerical values of arXiv:2509.10381, Table 1b, and the transfer of the value 0.64656 to fixed dimension are now stated. Approximate times in this log were replaced by the recorded times of the output files and commands. Public issues in the source list are marked as compared only. No change to the theorem, the certificate or the program.
+- 2026-12-28 08:07. Check run again: all six claims pass, exit code 0. Public issue search repeated.
