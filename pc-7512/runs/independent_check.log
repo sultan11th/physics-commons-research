@@ -1,0 +1,8 @@
+5 (I) True (II) failures/min dF [(False, '0.03242')]
+9 (I) True (II) failures/min dF [(False, '0.02074')]
+23 (I) True (II) failures/min dF [(False, '0.01125')]
+48 (I) True (II) failures/min dF [(False, '0.00753')]
+72 (I) True (II) failures/min dF [(False, '0.008039')]
+73 (I) True (II) failures/min dF [(False, '0.003786'), (False, '0.006496')]
+74 (I) True (II) failures/min dF [(False, '0.00149'), (False, '0.006423')]
+75 (I) False (II) failures/min dF [(False, '0.0004273'), (False, '0.006937')]
