@@ -1,0 +1,33 @@
+CLAIM 1: PASS exact reduction to f''+Qf=0, four symbolic identities [True, True, True, True], altered potential rejected: True
+   n=  1000, largest value over 8 energies, times n^0.2: residual/norm 1.701, |norm ratio-1| 0.339, |u_0-1| 0.373; wrong coefficient, residual 0.692
+   n=  8000, largest value over 8 energies, times n^0.2: residual/norm 1.260, |norm ratio-1| 0.187, |u_0-1| 0.087; wrong coefficient, residual 0.701
+   n= 64000, largest value over 8 energies, times n^0.2: residual/norm 0.880, |norm ratio-1| 0.116, |u_0-1| 0.101; wrong coefficient, residual 0.759
+   n=512000, largest value over 8 energies, times n^0.2: residual/norm 0.876, |norm ratio-1| 0.104, |u_0-1| 0.026; wrong coefficient, residual 0.992
+CLAIM 2: PASS numerical test of the glued modes: the three errors times n^0.2 do not increase from n=1000 to 512000, |E|<3.5; coefficient wrong by 10 percent fails this test: True
+   n=  1000 |E|<4: max location error 5.51e-03, max relative weight error 6.20e-03; missing weight 1.1e-06; scaled p error 4.12e-02
+   n=  4000 |E|<4: max location error 1.50e-03, max relative weight error 1.70e-03; missing weight 1.1e-06; scaled p error 1.50e-02
+   n= 16000 |E|<4: max location error 3.80e-04, max relative weight error 4.26e-04; missing weight 6.0e-07; scaled p error 1.04e-02
+   n= 64000 |E|<4: max location error 9.85e-05, max relative weight error 1.11e-04; missing weight 1.0e-06; scaled p error 3.19e-03
+   scaled p error of the rule with log(4n): 1.17 1.31 2.13 1.77
+CLAIM 3: PASS numerical test of the explicit spectral measure against exact spectra: all errors decrease and fall at least like n^-0.1; rule with log(4n) rejected: True
+   interval enclosures: eps_1 [0.921173, 0.921174] eps_2 [2.165822, 2.165823] K_1 [0.0399468, 0.0399469] K_2 [0.0021808, 0.0021809]
+   log n=100 phase 0.30: m^(1/6)*sup error 2.388 (at most 3.736), mean square 4.5544 (limit 5.4881, allowed distance 1.5168), relative distance from two orders 0.0660 (allowed 0.4642)
+   log n=100 phase 1.57: m^(1/6)*sup error 0.856 (at most 1.326), mean square 0.4096 (limit 0.3154, allowed distance 1.5168), relative distance from two orders 0.2341 (allowed 0.4642)
+   log n=100 phase 2.50: m^(1/6)*sup error 1.960 (at most 2.996), mean square 3.3809 (limit 3.7337, allowed distance 1.5168), relative distance from two orders 0.0890 (allowed 0.4642)
+   log n=100 phase 4.00: m^(1/6)*sup error 1.844 (at most 2.524), mean square 2.3195 (limit 2.4752, allowed distance 1.5168), relative distance from two orders 0.1054 (allowed 0.4642)
+   log n=1000 phase 0.30: m^(1/6)*sup error 3.219 (at most 3.509), mean square 5.4832 (limit 5.4881, allowed distance 0.7041), relative distance from two orders 0.0211 (allowed 0.3162)
+   log n=1000 phase 1.57: m^(1/6)*sup error 0.853 (at most 1.099), mean square 0.3827 (limit 0.3154, allowed distance 0.7041), relative distance from two orders 0.0763 (allowed 0.3162)
+   log n=1000 phase 2.50: m^(1/6)*sup error 2.535 (at most 2.769), mean square 3.6982 (limit 3.7337, allowed distance 0.7041), relative distance from two orders 0.0244 (allowed 0.3162)
+   log n=1000 phase 4.00: m^(1/6)*sup error 1.972 (at most 2.298), mean square 2.4714 (limit 2.4752, allowed distance 0.7041), relative distance from two orders 0.0298 (allowed 0.3162)
+   log n=10000 phase 0.30: m^(1/6)*sup error 3.200 (at most 3.355), mean square 5.5125 (limit 5.4881, allowed distance 0.3268), relative distance from two orders 0.0064 (allowed 0.2154)
+   log n=10000 phase 1.57: m^(1/6)*sup error 0.820 (at most 0.945), mean square 0.3676 (limit 0.3154, allowed distance 0.3268), relative distance from two orders 0.0247 (allowed 0.2154)
+   log n=10000 phase 2.50: m^(1/6)*sup error 2.485 (at most 2.615), mean square 3.7826 (limit 3.7337, allowed distance 0.3268), relative distance from two orders 0.0078 (allowed 0.2154)
+   log n=10000 phase 4.00: m^(1/6)*sup error 1.931 (at most 2.143), mean square 2.5292 (limit 2.4752, allowed distance 0.3268), relative distance from two orders 0.0095 (allowed 0.2154)
+   log n=100000 phase 0.30: m^(1/6)*sup error 3.164 (at most 3.249), mean square 5.5013 (limit 5.4881, allowed distance 0.1517), relative distance from two orders 0.0020 (allowed 0.1468)
+   log n=100000 phase 1.57: m^(1/6)*sup error 0.760 (at most 0.840), mean square 0.3403 (limit 0.3154, allowed distance 0.1517), relative distance from two orders 0.0081 (allowed 0.1468)
+   log n=100000 phase 2.50: m^(1/6)*sup error 2.452 (at most 2.509), mean square 3.7530 (limit 3.7337, allowed distance 0.1517), relative distance from two orders 0.0025 (allowed 0.1468)
+   log n=100000 phase 4.00: m^(1/6)*sup error 1.889 (at most 2.038), mean square 2.4968 (limit 2.4752, allowed distance 0.1517), relative distance from two orders 0.0030 (allowed 0.1468)
+CLAIM 4: PASS numerical test on the explicit measure: m^(1/6)*sup error on [-2,1] stays below the two-order bound computed from (6.6), log n = 1e2 to 1e5; centre with b+0.1 rejected: True
+CLAIM 5: PASS constants of Theorem C proved by interval arithmetic: True; numerical test of the two-order formula and of the mean-square law; doubled limit rejected: True
+python 3.12.9 numpy 2.3.4 sympy 1.14.0 mpmath 1.4.1
+ALL PASS
