@@ -1,0 +1,23 @@
+# Log
+
+- 2026-12-28 07:01 UTC. Read the problem. No earlier solution was listed.
+- 2026-12-28 07:09 UTC. Reduced the question to one inequality: the half-Laplacian of the distance function decreases in |x| and in |y| on every ellipse. A first scan showed false violations caused by a step that was too small. The corrected grid scan for a from 1.001 to 100 found none.
+- 2026-12-28 07:09 UTC. Obstacle solver for a = 1.1, 1.3, 1.6, 2, 3. A first run was wrong on the axis y = 0 because of rounding in the distance. After the fix all gaps were ordered and no slope excess was found.
+- 2026-12-28 07:12 UTC. A random scan gave false violations at the ridge ends from unresolved normals. With all normals resolved, 19,139 points gave no violation. This is floating point evidence and not a proof.
+- 2026-12-28 07:13 UTC. Wrote the plan.
+- 2026-12-28 07:21 UTC. Prior-work search in papers, citing papers, public issues, theses, GitHub and Zenodo. No proof or disproof of return on ellipses was found, and nothing on the monotonicity of the half-Laplacian of the distance function. The reduction to that monotonicity is already in the proposers' note. Two citing-paper lookups failed and were replaced by web searches.
+- 2026-12-28 07:48 UTC. Found the main idea: extend each component of the gradient of the distance to three dimensions by rotation about the long axis and compare it with the harmonic extension. The y direction and all a with a^2 <= 1.94 follow by hand. For larger a a correction factor and a bound on the spheroid are needed. A floating point prototype of that bound closes on the whole parameter range.
+- 2026-12-28 07:51 UTC. Dead ends on the way: a linear programming search for comparison functions was first badly scaled and gave wrong bounds. A single correction factor valid in the whole quarter space exists only up to about a^2 = 2.2 in the numerical search. This is why long ellipses are compared inside the half spheroid.
+- 2026-12-28 07:52 UTC. Wrote the checker claim by claim. Bugs found and fixed: a wrong root bracket in the closest point cross-check (Claims 1, 2 and 5), and a wrong bracket for arccos 0.79 (Claim 4).
+- 2026-12-28 07:55 UTC. A first version of Claim 5 failed with P/(S f) = 1.0206 at one point. An independent polar integration gave 0.9694 there. The cause was unresolved quadrature close to the plane. The quadrature was replaced by the polar one, with a step halving test. Added a guard that compares the cell bounds of Claim 3 with the true gradient at random points.
+- 2026-12-28 07:58 UTC. Full run: all six claims pass in 86 seconds. Repeated the search for prior work (public issue search, citing papers, web searches, the proposers' repository). Nothing gives the result.
+- 2026-12-28 08:03 UTC. Wrote the proof and the report, recomputed the stored constants with 50 digits, made the pass conditions test the printed bounds, and ran the checker again. All claims pass.
+- 2026-12-28 08:23 UTC. Revision after an independent review, which found no error that changes a claim. Changes:
+  - Corner lemma: checked with 0.0051 in place of 0.005, so that it overlaps the boxes of Claim 3. Before, a sliver of width about 1e-19 between the decimal 0.005 and its double precision value was formally uncovered. The new bounds are 0.6110, 0.0571 and 0.0781, with a total below 0.747 (before 0.745).
+  - Lemma 7(c): the passage from ordered functions, known almost everywhere, to the gradient bound is written out with difference quotients.
+  - Notation: the letters h, d and eta now have one meaning each in the proof. The constants of the correction factor are gamma and theta, the scaled coordinate is zeta, and the applied field has its own symbol. The printed polynomials were compared with those in the checker by a symbolic computation and agree.
+  - Claim 3: boxes are still refined to 0.995, and the pass limit is 0.999, so that another math library cannot cause a false failure.
+  - Theorem 1 is described as "does not increase", which is what is proved.
+  - Checker: new tests of the interval operations and of the cell mass enclosures against 50 digit values without tolerance. With the outward rounding switched off these tests report failures, as they should.
+  - The proposers' repository and the public issue search were checked again at 08:19 UTC. Nothing new.
+  - Full run of the checker: all six claims pass, exit code 0.
