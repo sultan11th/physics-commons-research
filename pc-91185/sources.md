@@ -1,0 +1,22 @@
+# Sources opened
+
+- Proposal text and the note at https://github.com/DelicateNorman/kepler-spin-ceiling/tree/ab3c15f35ad5712dc7c3f76b855c37fcd82edeb6 (proof.md, parts of Sections 1, 4, 8 to 12, 20 and 21). Upper bound, fixed-range lower bound, first-order integral.
+- https://arxiv.org/abs/1908.04612 Section II (first part). Continuous spin equation, chaotic regime at high eccentricity.
+- https://arxiv.org/abs/2505.03028 abstract and selected lines. Dirac pulse map, no formal induction for arbitrarily many passages.
+- https://arxiv.org/abs/1304.8017 Section 4, Theorem 2. Small twist theorem.
+- https://arxiv.org/abs/2104.11338 abstract only.
+- https://arxiv.org/abs/1201.5152 abstract only. Exponentially small splitting beyond first order.
+- https://arxiv.org/abs/1204.2784 abstract only. Splitting in resonances, first order can fail.
+- https://arxiv.org/abs/1207.6531 Sections 2.2 and 3, Theorems 2.1, 2.2 and 3.2. Exponentially small difference of parabolic manifolds by generating functions, for all mass ratios.
+- https://arxiv.org/abs/2612.23487 abstract and Theorem 1.6. First harmonic of the energy difference between parabolic half-orbits.
+- https://arxiv.org/abs/1501.01214 Theorems 1 and 8. Angular momentum drift with exponentially small Melnikov potential.
+- https://arxiv.org/abs/1405.3788 Section 2, Eqs. (12) and (13). Heuristic chaos border of the Kepler map.
+- https://arxiv.org/abs/2309.00684 Section 3.2 and Appendix A.4. Last invariant curve for nearly parabolic orbits, numerical.
+- https://www.quantware.ups-tlse.fr/dima/myrefs/my244.pdf (arXiv:1705.02845) Eq. (11) region. Chaos border around a rotating body.
+- https://arxiv.org/abs/2007.11487 and https://arxiv.org/abs/2104.11338, passages on the lack of a fixed upper bound for spin.
+- https://arxiv.org/abs/2611.40132, https://arxiv.org/abs/2302.06973, https://arxiv.org/abs/2512.02133, https://arxiv.org/abs/1312.7095, https://arxiv.org/abs/2204.01854 abstracts only.
+- https://www.ugr.es/~ecuadif/files/thesisMisquero.pdf Section 3.2. Linear instability of a periodic solution at high eccentricity.
+- https://arxiv.org/abs/1304.8017 Section 4, Theorem 2, read again for the exact hypotheses of the small twist theorem used in Section 7 of the proof.
+- https://github.com/DelicateNorman/kepler-spin-ceiling commit list (one commit). Checked for later results.
+- Citation lists of arXiv:1908.04612, arXiv:2505.03028 and arXiv:1207.6531, searched by keyword. No result on this limit.
+- Web searches on 2026-12-27 for the claim, for theses, personal pages and Zenodo records, and for the general theorem. No result on this limit.

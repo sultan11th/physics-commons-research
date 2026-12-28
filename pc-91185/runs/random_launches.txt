@@ -1,0 +1,8 @@
+e=0.97 P=1209.2 nodes 200: highest spin after launch, 30, 300, 3000 revolutions: 0.221 2.848 3.953 4.424 | log P/b = 3.764, heuristic 5.323
+e=0.97 P=1209.2 nodes 300: highest spin after launch, 20, 200, 2000 revolutions: 0.221 2.681 3.727 4.372 | log P/b = 3.764, heuristic 5.323
+e=0.997 P=38238.2 nodes 260: highest spin after launch, 20, 200, 2000 revolutions: 0.218 2.827 3.698 4.434 | log P/b = 5.596, heuristic 7.470
+e=0.999 P=198691.8 nodes 260: highest spin after launch, 20, 200, 2000 revolutions: 0.218 2.667 3.602 4.305 | log P/b = 6.470, heuristic 8.460
+e=0.99 P=6283.2 nodes 220: highest spin after launch, 25, 250, 2500 revolutions: 0.219 2.705 3.916 4.510 | log P/b = 4.638, heuristic 6.363
+e=0.99 P=6283.2 nodes 340: highest spin after launch, 15, 150, 1500 revolutions: 0.219 2.581 3.647 4.288 | log P/b = 4.638, heuristic 6.363
+e=0.9 P=198.7 nodes 160: highest spin after launch, 30, 300, 3000 revolutions: 0.229 2.767 3.865 4.307 | log P/b = 2.806, heuristic 4.132
+e=0.9 P=198.7 nodes 240: highest spin after launch, 30, 300, 3000 revolutions: 0.229 2.869 3.697 4.330 | log P/b = 2.806, heuristic 4.132

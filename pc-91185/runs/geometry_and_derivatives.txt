@@ -1,0 +1,11 @@
+e=1-0.01: Lemma 3.1 level curves ok, |sigma_e-sigma|/(1-e)=0.427, largest ratios to (3.2): 10.52 76.16 1.63 6.39
+e=1-0.001: Lemma 3.1 level curves ok, |sigma_e-sigma|/(1-e)=0.425, largest ratios to (3.2): 10.33 74.69 1.62 6.39
+e=1-0.0001: Lemma 3.1 level curves ok, |sigma_e-sigma|/(1-e)=0.424, largest ratios to (3.2): 10.30 74.51 1.61 6.38
+e=1-1e-05: Lemma 3.1 level curves ok, |sigma_e-sigma|/(1-e)=0.424, largest ratios to (3.2): 10.30 74.52 1.61 6.39
+e=1-1e-06: Lemma 3.1 level curves ok, |sigma_e-sigma|/(1-e)=0.424, largest ratios to (3.2): 10.30 74.53 1.61 6.27
+w=0.3 e=0.94 T=20: 0.278 0.008 0.0006 | distance to e=0.994: w 5.68e-05, dw/domega 1.87e-04
+w=0.3 e=0.97 T=20: 0.264 0.007 0.0008 | distance to e=0.994: w 2.26e-05, dw/domega 7.65e-05
+w=0.3 e=0.988 T=20: 0.256 0.006 0.0006 | distance to e=0.994: w 5.30e-06, dw/domega 1.76e-05
+w=1 e=0.94 T=20: 0.278 0.002 0.0001 | distance to e=0.994: w 1.69e-05, dw/domega 1.77e-05
+w=1 e=0.97 T=20: 0.264 0.002 0.0000 | distance to e=0.994: w 6.73e-06, dw/domega 6.79e-06
+w=1 e=0.988 T=20: 0.256 0.002 0.0000 | distance to e=0.994: w 1.58e-06, dw/domega 1.59e-06

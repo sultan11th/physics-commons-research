@@ -1,0 +1,5 @@
+e=0.97 P=1209.2 w0=3.00 max gain 6.77095e-02, sine coefficient of the gain -7.12178e-02, first-order value -7.08863e-02, circles on rising piece 18.77 P*slope in [0.985,0.994]
+e=0.98 P=2221.4 w0=3.50 max gain 3.45183e-02, sine coefficient of the gain -3.54378e-02, first-order value -3.53649e-02, circles on rising piece 17.12 P*slope in [0.985,0.993]
+e=0.98 P=2221.4 w0=4.00 max gain 1.66734e-02, sine coefficient of the gain -1.68905e-02, first-order value -1.68724e-02, circles on rising piece 8.30 P*slope in [0.969,0.986]
+e=0.99 P=6283.2 w0=3.00 max gain 6.91059e-02, sine coefficient of the gain -7.27788e-02, first-order value -7.24326e-02, circles on rising piece 98.26 P*slope in [0.997,0.999]
+e=0.99 P=6283.2 w0=4.00 max gain 1.69864e-02, sine coefficient of the gain -1.72165e-02, first-order value -1.71978e-02, circles on rising piece 23.37 P*slope in [0.989,0.995]

@@ -1,0 +1,30 @@
+enclosure tests against mpmath and random points: ok
+  existence, lines 0<=s<=sigma-3/8 at w=8: worst loss/width 0.8742, real line with weight 1: 0.8656
+  2|r_1|/|D_1|: worst 0.7773 on 8<=w<=400, 0.0139 for all w>=400
+  y in [0.2,0.3], 13 boxes, 50 steps: kick >= 1.255e-01
+  y in [0.3,0.5], 25 boxes, 56 steps: kick >= 2.242e-01
+  y in [0.5,1], 63 boxes, 67 steps: kick >= 3.851e-01
+  y in [1,2], 125 boxes, 87 steps: kick >= 2.525e-01
+  y in [2,2.5], 63 boxes, 97 steps: kick >= 1.400e-01
+  y in [2.5,3], 63 boxes, 107 steps: kick >= 7.222e-02
+  y in [3,3.5], 63 boxes, 118 steps: kick >= 3.527e-02
+  y in [3.5,4], 63 boxes, 129 steps: kick >= 1.628e-02
+  y in [4,4.5], 63 boxes, 140 steps: kick >= 6.920e-03
+  y in [4.5,5], 63 boxes, 152 steps: kick >= 2.463e-03
+  y in [5,5.5], 66 boxes, 163 steps: kick >= 4.888e-04
+  y in [5.5,6], 99 boxes, 174 steps: kick >= 2.068e-04
+  y in [6,6.5], 149 boxes, 186 steps: kick >= 8.659e-05
+  y in [6.5,7], 225 boxes, 197 steps: kick >= 3.289e-05
+  y in [7,7.5], 343 boxes, 209 steps: kick >= 1.273e-05
+  y in [7.5,8], 523 boxes, 220 steps: kick >= 3.983e-06
+  y in [8,8.01], 11 boxes, 221 steps: kick >= 5.514e-06
+  incoming spins covered: [0.18097, 8.00995]
+  outgoing spin from rest at orientation -0.0873: >= 0.217509
+  nonlinear kick / first-order kick at the incoming spin, periapsis spin 5, 6, 7, 8: [0.9967, 0.9980], [0.9978, 1.0023], [0.9890, 1.0060], [0.9755, 1.0460]
+negative controls: Section 8 with the line sigma-2/w is rejected: True, mirrored orientation is rejected: True
+CLAIM 1: PASS  finite inputs of the limit theorem hold: Claims 3, 4, 5, overlap of the spin ranges, 1/b=3/(4 sqrt2) (the theorem itself is proved in proof.md, not here)
+CLAIM 2: PASS  consistency check only: rigorous kicks at four spins agree with the kick law (the law itself is proved in proof.md, not here)
+CLAIM 3: PASS  for every w>=8 the parabolic encounter raises the spin of some orbit of incoming spin w
+CLAIM 4: PASS  for every incoming spin in [0.181, 8.0099] the parabolic encounter raises the spin of some orbit
+CLAIM 5: PASS  a parabolic launch from rest at periapsis leaves with spin at least 0.2175
+time 80 s
