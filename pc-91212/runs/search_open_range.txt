@@ -1,0 +1,10 @@
+seed 101: models 600, searches 6000, largest difference to the formula 8.882e-16, formula reached to 1e-7 in 574
+seed 102: models 600, searches 6000, largest difference to the formula 1.027e-15, formula reached to 1e-7 in 567
+seed 103: models 600, searches 6000, largest difference to the formula 1.110e-15, formula reached to 1e-7 in 579
+seed 104: models 600, searches 6000, largest difference to the formula 1.443e-15, formula reached to 1e-7 in 566
+seed 105: models 600, searches 6000, largest difference to the formula 1.554e-15, formula reached to 1e-7 in 579
+seed 106: models 600, searches 6000, largest difference to the formula 1.554e-15, formula reached to 1e-7 in 577
+seed 107: models 600, searches 6000, largest difference to the formula 8.216e-15, formula reached to 1e-7 in 568
+seed 108: models 600, searches 6000, largest difference to the formula 8.882e-16, formula reached to 1e-7 in 571
+seed 109: models 600, searches 6000, largest difference to the formula 1.554e-15, formula reached to 1e-7 in 573
+seed 110: models 600, searches 6000, largest difference to the formula 8.882e-16, formula reached to 1e-7 in 572
