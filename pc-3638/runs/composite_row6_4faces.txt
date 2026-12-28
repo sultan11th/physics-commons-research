@@ -1,0 +1,20 @@
+row 6 faces 4 words 9
+sign gauge 1 word (1, 2, 1, 3) starts 34 nontrivial solutions 0 distinct 0
+sign gauge 0 word (1, 2, 1, 3) starts 32 nontrivial solutions 0 distinct 0
+sign gauge 1 word (1, 2, 3, 2) starts 40 nontrivial solutions 2 distinct 2
+sign gauge 0 word (1, 2, 3, 2) starts 39 nontrivial solutions 0 distinct 0
+sign gauge 1 word (1, 3, 2, 1) starts 48 nontrivial solutions 6 distinct 6
+sign gauge 0 word (1, 3, 2, 1) starts 45 nontrivial solutions 0 distinct 0
+sign gauge 1 word (1, 3, 2, 3) starts 40 nontrivial solutions 2 distinct 2
+sign gauge 0 word (1, 3, 2, 3) starts 33 nontrivial solutions 0 distinct 0
+sign gauge 1 word (2, 1, 2, 3) starts 40 nontrivial solutions 0 distinct 0
+sign gauge 0 word (2, 1, 2, 3) starts 35 nontrivial solutions 0 distinct 0
+sign gauge 1 word (2, 1, 3, 2) starts 49 nontrivial solutions 6 distinct 6
+sign gauge 0 word (2, 1, 3, 2) starts 45 nontrivial solutions 0 distinct 0
+sign gauge 1 word (2, 3, 2, 1) starts 41 nontrivial solutions 0 distinct 0
+sign gauge 0 word (2, 3, 2, 1) starts 37 nontrivial solutions 0 distinct 0
+sign gauge 1 word (3, 2, 1, 2) starts 50 nontrivial solutions 3 distinct 3
+sign gauge 0 word (3, 2, 1, 2) starts 40 nontrivial solutions 0 distinct 0
+sign gauge 1 word (3, 2, 1, 3) starts 51 nontrivial solutions 10 distinct 10
+sign gauge 0 word (3, 2, 1, 3) starts 41 nontrivial solutions 0 distinct 0
+distinct nontrivial operators over all words (gauge, singular value ratio, test commutator): 29 [(1, 0.0013, 0.1026), (1, 0.0024, 0.2494), (1, 0.0026, 0.1023), (1, 0.0027, 0.253), (1, 0.0031, 0.2281), (1, 0.0034, 0.102)]

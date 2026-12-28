@@ -1,0 +1,11 @@
+N 18 dim 5778 range 6 independent densities 77
+  golden           charges of range at most 6 including the identity: 5
+  PXP              charges of range at most 6 including the identity: 2
+  c=0 generic      charges of range at most 6 including the identity: 2
+  c!=0             charges of range at most 6 including the identity: 2
+  d!=0             charges of range at most 6 including the identity: 2
+  d=0,e!=0         charges of range at most 6 including the identity: 2
+  hop+flip c=0     charges of range at most 6 including the identity: 2
+  hop+flip c!=0    charges of range at most 6 including the identity: 2
+  hop, c!=0        charges of range at most 6 including the identity: 3
+  row 5            charges of range at most 6 including the identity: 4

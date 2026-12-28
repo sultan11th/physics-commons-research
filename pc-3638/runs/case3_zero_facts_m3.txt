@@ -1,0 +1,13 @@
+range 14 round 0 targets 98 open 4 equations 227
+range 14 round 1 targets 98 open 4 equations 436
+range 14 round 2 targets 98 open 0 equations 997
+range 17 round 0 targets 160 open 117 equations 418
+range 17 round 1 targets 160 open 69 equations 1587
+range 17 round 2 targets 160 open 0 equations 9640
+range 14 round 0 targets 88 open 4 equations 205
+range 14 round 1 targets 88 open 4 equations 393
+range 14 round 2 targets 88 open 0 equations 921
+range 17 round 0 targets 148 open 105 equations 392
+range 17 round 1 targets 148 open 59 equations 1468
+range 17 round 2 targets 148 open 0 equations 8407
+[] 145.21371698379517

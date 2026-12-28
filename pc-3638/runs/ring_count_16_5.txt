@@ -1,0 +1,11 @@
+N 16 dim 2207 range 5 independent densities 30
+  golden           charges of range at most 5 including the identity: 4
+  PXP              charges of range at most 5 including the identity: 2
+  c=0 generic      charges of range at most 5 including the identity: 2
+  c!=0             charges of range at most 5 including the identity: 2
+  d!=0             charges of range at most 5 including the identity: 2
+  d=0,e!=0         charges of range at most 5 including the identity: 2
+  hop+flip c=0     charges of range at most 5 including the identity: 2
+  hop+flip c!=0    charges of range at most 5 including the identity: 2
+  hop, c!=0        charges of range at most 5 including the identity: 3
+  row 5            charges of range at most 5 including the identity: 3
