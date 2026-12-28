@@ -1,0 +1,45 @@
+    cubic ball a=s=1.5 eta=.05   N=  257  ||G||=    62.3032 ||A^-1||=    61.9962  C(theta)=5.825e+06
+    cubic ball a=s=1.5 eta=.05   N=  925  ||G||=    68.7109 ||A^-1||=    68.8588  C(theta)=5.825e+06
+    cubic ball a=s=1.5 eta=.05   N= 2109  ||G||=    72.5306 ||A^-1||=    72.5318  C(theta)=5.825e+06
+    cubic ball a=2.5 s=1 eta=.5  N=  925  ||G||=     3.3158 ||A^-1||=     3.3158  C(theta)=1.044e+04
+    nested shells                N=  189  ||G||=    46.4195 ||A^-1||=    46.3962  C(theta)=5.825e+06
+    random dilution              N=  462  ||G||=    58.6945 ||A^-1||=    58.6980  C(theta)=5.825e+06
+    dyadic clusters              N=  396  ||G||=    45.0555 ||A^-1||=    44.0298  C(theta)=5.825e+06
+    square sheet, eta=.01        N=  400  ||G||=   224.8468 ||A^-1||=   224.8435  C(theta)=6.663e+07
+    chain, s in {.2,3}           N=  400  ||G||=    32.9949 ||A^-1||=    32.7364  C(theta)=1.704e+14
+    random mixed 0               N=  300  ||G||=   104.7487 ||A^-1||=   104.7405  C(theta)=2.442e+10
+    random mixed 1               N=  300  ||G||=    75.7655 ||A^-1||=    75.7268  C(theta)=2.650e+10
+    random mixed 2               N=  300  ||G||=    75.7326 ||A^-1||=    75.7171  C(theta)=2.560e+10
+    eta from .1 to 1e6           N=  300  ||G||=     5.0810 ||A^-1||=     4.8248  C(theta)=2.848e+07
+    tiny eta 1e-4                N=  123  ||G||= 11029.4448 ||A^-1||= 11052.9650  C(theta)=1.432e+11
+    two far atoms                N=    2  ||G||=     1.5058 ||A^-1||=     1.5058  C(theta)=1.745e+05
+    two close atoms              N=    2  ||G||=     9.9995 ||A^-1||=     9.9995  C(theta)=7.423e+13
+    1500 random instances with extreme parameters: max ||G||/C(theta) = 1.5e-03
+    constant of the Remark (sup V in place of Lemma 1), stricter test: max ratio 2.5e-03
+CLAIM 1: PASS  TEST of the theorem (proof in proof.md): ||G|| <= C(theta) in all families and random instances, ratios at most 0.0004 (families) and 0.002 (random). (PAP)G = P and G1 = 0 hold.
+    negative control, bound 2/eta_min instead of C(theta): violated, as it must be
+CLAIM 6: PASS  TEST of the corollaries: ||A^-1|| <= C(theta) in all families, G with M far atoms tends to A^-1 (errors 6.4e-03, 1.9e-03, 4.8e-04). The pair formula holds and eta*||G|| reaches 1.000000.
+    L/m                    in [9.68163922365, 9.68163922365]
+    tau^2                  in [0.144068440976, 0.144068440976]
+    denominator of p       in [0.77516569274, 0.77516569274]
+    p                      in [1.29004677241, 1.29004677241]
+    delta                  in [0.885689663515, 0.885689663515]
+    small                  in [0.00159187863481, 0.00159187863481]
+    sqrt(E)/(F sqrt(W))    in [2.42078371217, 2.42078371217]
+    1+3mu^2 sigma^2        in [1.00191306196, 1.00191306196]
+    final                  in [537.728554993, 537.728554993]
+    3 exp(0.3)             in [4.04957642273, 4.04957642273]
+    negative controls: c = 1/2 fails, c = 1/5 fails
+CLAIM 2: PASS  RIGOROUS (interval arithmetic): all scalar inequalities of Section 7, L <= 9.7 m, tau^2 <= 0.1441, denominator of p >= 0.77, p <= 1.2901, delta <= 0.89, small <= 0.002, ratio <= 2.43, final factor <= 540, 3exp(0.3) <= 4.05.
+CLAIM 3: PASS  TEST of Lemma 1: V <= 4.05 (smax/smin)^3/(eta_min rho^3) on 60 lattices, max ratio 0.548.
+    negative control, decaying weight instead of zero flux: int V Gamma = int s fails, as it must
+CLAIM 4: PASS  symbolic identities for v and s (exact). TEST of the weight lemma on 9 radial cases in R^3: |int V Gamma/int s - 1| <= 1e-11, Gamma >= v, |grad Gamma|/(m Gamma) <= 1.35 <= 9.7.
+    weighted Poincare lemma by quadrature, 200 cases: largest left/right ratios 0.9884 and 0.5489
+    torus N= 40 kappa=0.1  identity 1.2e-16  flux identity 3.3e-16  L=0.327  gradient lemma True  lemma ratios 0.439 0.132 on 40 atoms  sqrt(E/W)/F=0.725  control 3.4e-04
+    torus N= 40 kappa=0.001  identity 4.1e-16  flux identity 0.0e+00  L=0.005  gradient lemma True  lemma ratios 0.807 0.145 on 40 atoms  sqrt(E/W)/F=0.683  control 3.4e-06
+    torus N=  8 kappa=proof  identity 6.5e-16  flux identity 0.0e+00  L=0.000  gradient lemma True  lemma ratios 0.740 0.163 on 8 atoms  sqrt(E/W)/F=0.804  control 6.9e-08
+    torus N= 40 kappa=proof  identity 3.5e-16  flux identity 0.0e+00  L=0.000  gradient lemma True  lemma ratios 0.786 0.125 on 40 atoms  sqrt(E/W)/F=0.715  control 2.4e-08
+    torus N= 90 kappa=proof  identity 1.2e-16  flux identity 1.1e-16  L=0.000  gradient lemma True  lemma ratios 0.771 0.161 on 90 atoms  sqrt(E/W)/F=0.634  control 2.0e-08
+    negative control, identity with 1.01 V (kappa = 0.1): fails, as it must
+CLAIM 5: PASS  TEST of the weighted energy identity, the gradient lemma and the weighted Poincare lemma (periodic analogue in 3D, and Gauss-Hermite quadrature).
+ALL CLAIMS PASS
