@@ -1,0 +1,5 @@
+r=20 K=1 t=0 N=81 beta=0.0125 rho/beta=2.0013 pos=True logconc=True spread=7.3549 argmin=0 bound=45.06 rate/2L=0.93140 thm/2L=0.7416 sec=0.0
+r=500 K=25 t=0 N=2049 beta=0.0125 rho/beta=0.6326 pos=True logconc=True spread=12.0518 argmin=0 bound=71.03 rate/2L=0.97249 thm/2L=0.9619 sec=17.0
+r=500 K=51 t=0 N=2101 beta=0.0255 rho/beta=0.6010 pos=True logconc=True spread=8.5138 argmin=0 bound=55.15 rate/2L=0.94837 thm/2L=0.9380 sec=17.5
+r=600 K=31 t=0 N=2461 beta=0.0129 rho/beta=0.6198 pos=True logconc=True spread=11.9629 argmin=0 bound=70.71 rate/2L=0.97215 thm/2L=0.9632 sec=32.6
+r=600 K=61 t=1 N=2522 beta=0.0254 rho/beta=0.5952 pos=True logconc=True spread=8.6708 argmin=0 bound=55.77 rate/2L=0.94910 thm/2L=0.9399 sec=34.4
