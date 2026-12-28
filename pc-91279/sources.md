@@ -1,0 +1,21 @@
+# Sources opened
+
+- https://github.com/DelicateNorman/bipolar-airy-return (commit 76c68ed9, proof.md). Took the exact question, the fixed-return limit, the iterated Airy limit and the sufficient spectral test, which the text says is not established.
+- https://arxiv.org/abs/2205.09384 (Section II.1, equation 2). Took the two-beam Hamiltonian.
+- https://arxiv.org/abs/2112.12686 (abstract and a word search). Context for the two-beam model.
+- https://arxiv.org/abs/2312.16212 (abstract). Echo crossing times, a different observable.
+- https://arxiv.org/abs/0903.3113 (abstract and conclusion). Singular quantization and pulses in the Jaynes-Cummings model. The conclusion lists the long time behavior as unsolved.
+- https://arxiv.org/abs/1607.05419 (Section 4, Conjecture 4.8). Conjectured focus-focus quantization rule for Toeplitz operators.
+- https://arxiv.org/abs/1309.5322 (abstract and Section 1.1). Quantization rule at hyperbolic points for Toeplitz operators in one degree of freedom.
+- https://arxiv.org/abs/math/9810137 (abstract and headings). Focus-focus quantization rules for pseudodifferential operators.
+- https://arxiv.org/abs/2104.06704 (word search only). Inverse spectral problem for quantum semitoric systems.
+- https://arxiv.org/abs/2610.39387 (equations 9 to 13, supplement sections C.7 and C.9). Took the packet formula for repeated passages in the trilinear model. The general passage formula is postulated there and checked numerically.
+- https://arxiv.org/abs/1007.3660 (Section 1.2, Theorem 3.4, parts of Sections 4 and 6). Took the logarithmic period and the revival time near a hyperbolic point of a one-dimensional Schrodinger operator.
+- https://arxiv.org/abs/1812.09237 (equations 11 and 12). Took the level spacing of order 1/log N near a separatrix.
+- https://arxiv.org/abs/2603.25601 (Section 9). Review of quantization rules, including singular cases.
+- https://arxiv.org/abs/1302.2260 (abstract). Inverse result that assumes the focus-focus quantization rules.
+- https://zenodo.org/records/24061224 (description only). Numerical returns in a tilted two-beam model, no theorem.
+- https://dlmf.nist.gov/12.2 (equations 12.2.2 and 12.2.19). Took the parabolic cylinder equation and the connection formula. The formula was checked numerically with mpmath.
+- https://dlmf.nist.gov/12.5 (equation 12.5.1). Took the integral representation of U(a,z).
+- https://arxiv.org/abs/1804.03737 (word search, the problem on Bohr-Sommerfeld rules for focus-focus singularities). Took the fact that this rule is listed there as an open problem for Berezin-Toeplitz quantization.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/11265 (live text on 2026-12-28 at 08:15 UTC). Took the statement of the question and compared it with the version answered here.
