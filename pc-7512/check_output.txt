@@ -1,0 +1,31 @@
+recursions for h_d done, 8 s
+  d=5 {'I0': 0.73117, 'x0': -0.22204, 'I_hi': True, 'I_lo': True, 'eta*d': 0.045434, 'F*d': 0.0317, 'okI': True, 'okII': True}
+  d=6 {'I0': 0.70308, 'x0': -0.22132, 'I_hi': True, 'I_lo': True, 'eta*d': 0.047654, 'F*d': 0.027524, 'okI': True, 'okII': True}
+  d=7 {'I0': 0.68301, 'x0': -0.22089, 'I_hi': True, 'I_lo': True, 'eta*d': 0.049251, 'F*d': 0.0246, 'okI': True, 'okII': True}
+  d=8 {'I0': 0.66793, 'x0': -0.22061, 'I_hi': True, 'I_lo': True, 'eta*d': 0.050366, 'F*d': 0.022529, 'okI': True, 'okII': True}
+  d=16 {'I0': 0.61478, 'x0': -0.21994, 'I_hi': True, 'I_lo': True, 'eta*d': 0.056093, 'F*d': 0.013734, 'okI': True, 'okII': True}
+  d=24 {'I0': 0.59686, 'x0': -0.21981, 'I_hi': True, 'I_lo': True, 'eta*d': 0.058236, 'F*d': 0.010665, 'okI': True, 'okII': True}
+  d=32 {'I0': 0.58784, 'x0': -0.21977, 'I_hi': True, 'I_lo': True, 'eta*d': 0.059383, 'F*d': 0.0090736, 'okI': True, 'okII': True}
+  d=40 {'I0': 0.58242, 'x0': -0.21975, 'I_hi': True, 'I_lo': True, 'eta*d': 0.060096, 'F*d': 0.0081005, 'okI': True, 'okII': True}
+  d=48 {'I0': 0.5788, 'x0': -0.21974, 'I_hi': True, 'I_lo': True, 'eta*d': 0.060572, 'F*d': 0.0074537, 'okI': True, 'okII': True}
+  d=56 {'I0': 0.5762, 'x0': -0.21973, 'I_hi': True, 'I_lo': True, 'eta*d': 0.060921, 'F*d': 0.0069831, 'okI': True, 'okII': True}
+  d=64 {'I0': 0.57426, 'x0': -0.21973, 'I_hi': True, 'I_lo': True, 'eta*d': 0.061194, 'F*d': 0.0066202, 'okI': True, 'okII': True}
+  d=72 {'I0': 0.57274, 'x0': -0.21972, 'I_hi': True, 'I_lo': True, 'eta*d': 0.061411, 'F*d': 0.0063332, 'okI': True, 'okII': True}
+  d=73 {'I0': 0.57257, 'x0': -0.21972, 'I_hi': True, 'I_lo': True, 'eta*d': 0.061436, 'F*d': 0.0037519, 'okI': True, 'okII': True}
+  d=74 {'I0': 0.57241, 'x0': -0.21972, 'I_hi': True, 'I_lo': True, 'eta*d': 0.061459, 'F*d': 0.001473, 'okI': True, 'okII': True}
+  4.87079048 < S_5 < 4.87079049, 5.30106146 < S_6 < 5.30106147, 5.69608754 < S_7 < 5.69608755, 6.06381250 < S_8 < 6.06381251, 6.73677219 < S_10 < 6.73677220, 9.39281373 < S_20 < 9.39281374, 17.85763662 < S_74 < 17.85763663
+CLAIM 1: PASS  omega_d = 2 S_d^d/V_0 = ((d-1)^2/d)(Gamma((d-1)/2)/Gamma(d/2))^2 exactly for 5 <= d <= 400, printed values of S_d
+CLAIM 2: PASS  conditions (I0) and (I) hold for 5 <= d <= 74
+CLAIM 3: PASS  condition (II) holds for 5 <= d <= 74 (with claim 2 and proof.md: C_d = S_d)
+  uniform part: {'U1': 1.975, 'U1x': 0.1907, 'U1s': 1.513e-16, 'U0': 0.1108, 'U2c': 0.4989, 'eta*d': 0.6028, 'F1*d': 0.0889, 'F2': 0.2969}
+CLAIM 4: PASS  uniform conditions (U0)-(U2) for all d >= 75 on 0 <= z <= 40, and the constant 0.2662 < 0.27 (with proof.md: C_d >= (1-0.27/d^3) S_d)
+  jets d=5: error 2.6e-14, |R|/bound 0.8004, min(Phi+eta) 1.41e-02
+  jets d=6: error 2.6e-14, |R|/bound 0.8808, min(Phi+eta) 1.21e-02
+  jets d=7: error 1.3e-14, |R|/bound 0.8677, min(Phi+eta) 1.03e-02
+  jets d=8: error 3.7e-14, |R|/bound 0.8973, min(Phi+eta) 9.14e-03
+  jets d=9: error 1.8e-14, |R|/bound 0.9049, min(Phi+eta) 8.78e-03
+CLAIM 5: PASS  random jet test of Lemma 3 (gradient of P, divergence of B) and of Phi >= -eta with explicit Clifford matrices (floating point)
+  enclosure tests: 0 failures, h and G against quadrature: 0 failures
+  negative controls: d=75 condition (I) fails, d=8 without the new field j fails
+CLAIM 6: PASS  enclosures contain the 50 digit values, and the two wrong inputs are rejected
+time 66 s

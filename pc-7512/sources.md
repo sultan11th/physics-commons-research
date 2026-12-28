@@ -1,0 +1,11 @@
+# Sources opened
+- https://arxiv.org/abs/2611.37607 : sharp constant for d = 2, 3, 4, the statement that d >= 5 is left open. Read and used: Proposition 2.2, Lemmas 2.3, 2.5, 2.6, 4.2 to 4.7, Proposition 4.6, Lemma 5.2, Remark 5.8, Proposition 6.1 (all stated for d >= 3).
+- https://arxiv.org/abs/2201.03610 : the inequality (8) and the sentence that its optimal constant is an open problem.
+- https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/911-dirac-radial-bounds-stability/aim911.pdf : radial two-channel bound and nonnegative second variation, statements only.
+- https://clopen.solutions/OP-01341/ : status page, partial resolutions only.
+- https://arxiv.org/abs/2508.09047 : abstract, introduction, (1.15) and Theorem 1.5. The Killing spinor family is not optimal. The best constant of this inequality is called an open problem.
+- https://arxiv.org/abs/2610.15787 : abstract, Sections 1 and 4 in part. The scalar profile has a smaller quotient than the Killing family. Constant spinors give the upper bound. The exact constant is not determined.
+- https://arxiv.org/abs/2609.34958 : abstract. Sharp criterion for zero modes in terms of dA, a different inequality.
+- https://arxiv.org/abs/2611.16355 : introduction in part. Energy gaps for the single critical Dirac equation, a different variational problem.
+- https://arxiv.org/abs/2611.38828 : abstract. Blow-up for the spinorial Yamabe equation, a different problem.
+- https://arxiv.org/abs/2607.23827 : abstract. Sharp curl-Sobolev inequality, a different operator.
