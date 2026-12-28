@@ -1,0 +1,11 @@
+B 2.15 d 2.6e-05 min density 0.3675 mass seen 0.80546
+B 2.3 d 0.000216 min density 0.4676 mass seen 1.01064
+B 2.6 d 0.002056 min density 0.4761 mass seen 0.99927
+B 3.5 d 0.02859 min density 0.5239 mass seen 0.99992
+B 6.0 d 0.20601 min density 0.6233 mass seen 0.99987
+B 15.0 d 0.790946 min density 0.6211 mass seen 0.99985
+B 80.0 d 4.437961 min density 0.5686 mass seen 0.99986
+B 900.0 d 50.000477 min density 0.553 mass seen 0.99984
+B 2.15 110-digit ray test done, mass 1.00014 min density 0.45622
+B 2.0005 110-digit ray test done, mass 1.0002 min density 0.45018
+failures: 0

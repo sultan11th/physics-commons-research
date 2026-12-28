@@ -1,0 +1,66 @@
+Inequality (3.6), python3 -I src/lower_bound_test.py curve.json TAU2 N 1 DELTA
+tau2=0.25 N=2 n=2.0 delta=0.1: left -6.582001 right -8.098808 difference 1.516806 per N^2 0.3792 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=1 n=1.0 delta=0.1: left -1.169764 right -2.466728 difference 1.296964 per N^2 1.2970 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=2 n=2.0 delta=0.1: left -9.152646 right -15.622402 difference 6.469756 per N^2 1.6174 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=3 n=3.0 delta=0.1: left -23.325698 right -38.533879 difference 15.208181 per N^2 1.6898 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=4.0 N=2 n=2.0 delta=0.1: left -12.781412 right -39.996205 difference 27.214793 per N^2 6.8037 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=4.0 N=3 n=3.0 delta=0.1: left -32.372567 right -95.298092 difference 62.925525 per N^2 6.9917 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=0.25 N=2 n=2.0 delta=0.001: left -6.582001 right -7.009006 difference 0.427005 per N^2 0.1068 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=1 n=1.0 delta=0.001: left -1.169764 right -1.425279 difference 0.255515 per N^2 0.2555 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=2 n=2.0 delta=0.001: left -9.152646 right -9.858160 difference 0.705514 per N^2 0.1764 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=1.0 N=3 n=3.0 delta=0.001: left -23.325698 right -24.626248 difference 1.300551 per N^2 0.1445 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=4.0 N=2 n=2.0 delta=0.001: left -12.781412 right -14.320900 difference 1.539488 per N^2 0.3849 | mass 1.000000..1.000000 norm 1.00000  ok
+tau2=4.0 N=3 n=3.0 delta=0.001: left -32.372567 right -35.573469 difference 3.200902 per N^2 0.3557 | mass 1.000000..1.000000 norm 1.00000  ok
+Constant J of Proposition 3.3 at cut-off delta (same program, LEAD)
+tau2=0.25
+delta 1e-05 E -1.496831 rho u2 0.136419 rho3 0.673076 J -2.186833 mass 1.000071
+delta 3e-05 E -1.505697 rho u2 0.134566 rho3 0.672649 J -2.193495 mass 1.000096
+delta 0.0001 E -1.520777 rho u2 0.131294 rho3 0.672469 J -2.205155 mass 1.000037
+delta 0.0003 E -1.542552 rho u2 0.126308 rho3 0.673259 J -2.222593 mass 0.99999
+delta 0.001 E -1.580388 rho u2 0.117036 rho3 0.676895 J -2.254148 mass 0.999999
+delta 0.003 E -1.634241 rho u2 0.103069 rho3 0.686239 J -2.301719 mass 1.000001
+log Z_n(0)/n^2 (src/log_z.py)
+8 -1.776897687
+12 -1.860895573
+16 -1.911514684
+20 -1.946151183
+24 -1.971657972
+28 -1.991377095
+34 -2.013946658
+40 -2.031012557
+tau2=1
+delta 1e-05 E -1.483522 rho u2 1.543981 rho3 0.352496 J -3.029183 mass 1.000064
+delta 3e-05 E -1.499491 rho u2 1.523355 rho3 0.353277 J -3.042566 mass 0.999915
+delta 0.0001 E -1.527695 rho u2 1.483726 rho3 0.355432 J -3.06795 mass 0.999999
+delta 0.0003 E -1.567201 rho u2 1.4199 rho3 0.359987 J -3.106486 mass 1.000002
+delta 0.001 E -1.633598 rho u2 1.296788 rho3 0.37115 J -3.178829 mass 1.0
+delta 0.003 E -1.724547 rho u2 1.108693 rho3 0.393335 J -3.295741 mass 1.0
+log Z_n(0)/n^2 (src/log_z.py)
+8 -2.561373758
+12 -2.660644884
+16 -2.718859658
+20 -2.75804019
+24 -2.786570704
+28 -2.808446854
+34 -2.833297792
+40 -2.851959096
+tau2=4
+delta 1e-05 E -1.496566 rho u2 14.284732 rho3 0.141387 J -4.249944 mass 1.000061
+delta 3e-05 E -1.524978 rho u2 14.013757 rho3 0.14258 J -4.277118 mass 0.999984
+delta 0.0001 E -1.573182 rho u2 13.466625 rho3 0.145461 J -4.329032 mass 1.000002
+delta 0.0003 E -1.63963 rho u2 12.563017 rho3 0.151118 J -4.413454 mass 1.0
+delta 0.001 E -1.747503 rho u2 10.842866 rho3 0.164537 J -4.590398 mass 1.0
+delta 0.003 E -1.886474 rho u2 8.399832 rho3 0.191065 J -4.925783 mass 1.0
+log Z_n(0)/n^2 (src/log_z.py)
+8 -3.687982718
+12 -3.811364766
+16 -3.881611995
+20 -3.92800446
+24 -3.961339746
+28 -3.986646304
+34 -4.015128
+40 -4.03632995
+Extrapolation (src/fit_leading.py)
+tau2=0.25 J at delta=0 from three fits [-2.1753 -2.1751 -2.1748]  limit of log Z_n/n^2 -2.1762  largest difference 0.0014
+tau2=1 J at delta=0 from three fits [-3.0066 -3.0071 -3.0089]  limit of log Z_n/n^2 -3.0061  largest difference 0.0028
+tau2=4 J at delta=0 from three fits [-4.2094 -4.2038 -4.2071]  limit of log Z_n/n^2 -4.2049  largest difference 0.0045

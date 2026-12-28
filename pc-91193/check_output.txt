@@ -1,0 +1,48 @@
+    ok  relation has exactly one real root A(y) for every 0<y<1
+    ok  A(y) > B = y+1/y (so a<b) and the denominator is not zero
+    ok  x(b)=1 (sign) 
+    ok  x^2-1 has a zero of order >=3 at q=b
+    ok  x(1/q)-x(q) = kappa q(q^2-1)(q^4+Aq^2+1)/((q^2-y)^2(q^2-1/y)^2)
+    ok  negative control: perturbed relation is rejected
+CLAIM 1: PASS  explicit curve: unique branch, triple contact at the limb, reciprocal difference factorised (exact)  [3s]
+    ok  kappa<0, hence Im x>0 on |q|=1, Im q>0
+    ok  Im x<0 on |q|=b, Im q>0 (all Bernstein coefficients)
+    ok  Im x>0 on |q|=1/b, Im q>0 (all Bernstein coefficients)
+    ok  coefficient of the double pole of x at q=1/b is positive
+    ok  negative control: the opposite sign on |q|=b is rejected
+CLAIM 2: PASS  sign conditions on three circles for all 0<y<1 (exact resultants and Sturm counts)  [5s]
+    ok  primitive of x(1/q)dx: rational part and one logarithm (polynomial identity)
+    ok  T=tau^2 formula agrees with the logarithm coefficient
+    ok  T>0 for all 0<y<1, and the denominator in the T formula is positive
+    ok  closed form of the algebraic part of D
+    ok  dT/dB has no zero for B>2
+    ok  negative control: changed logarithm coefficient is rejected
+    ok  negative control: changed algebraic part is rejected
+CLAIM 3: PASS  closed form of D(tau), and T is a monotone positive function of the parameter (exact)  [12s]
+    ok  at B=2 the relation is 20(A-6)(A+2)^2
+    ok  D -> arcosh(3)=log(3+sqrt8) and T -> 0 as B->2
+    ok  T ~ (sqrt2/160)(B-2)^(7/2), D-log(3+sqrt8) ~ (7 sqrt2/40)(B-2)
+    ok  T/B -> 1/36 and A/B -> 3 as B->infinity
+    ok  T = B/36 + O(1/B)
+    ok  D - 2 log tau -> log 108 - 1
+    ok  next term (4/27)/tau^2
+CLAIM 4: PASS  both ends: D->log(3+sqrt8) with a tau^(4/7) law, and D=2log(tau)+log108-1+(4/27)/tau^2+... (exact series)  [19s]
+    ok  A increases with B
+    ok  D(1/2) in [2.835828818008, 2.835828818009]
+    ok  D(1) in [3.828443764346, 3.828443764347]
+    ok  negative control: the interval [3.828443764347, 3.828443764348] is rejected
+    ok  D(2) in [5.105373831240, 5.105373831241]
+CLAIM 5: PASS  values of D at tau = 1/2, 1, 2 (interval arithmetic)  [23s]
+    ok  tau=1/2: finite rates 2.953989 (n=10) .. 2.866262 (n=40), fit in 1/n gives 2.835828818009, D=2.835828818008, difference below 1e-11
+    ok  tau=1/2: boundary density has mass 1.0, formula (6.1) by quadrature on the curve gives 2.835828818008, both within 1e-10
+    ok  tau=1/2: minima decrease with the degree at fixed width
+    ok  tau=1: finite rates 3.985215 (n=10) .. 3.868574 (n=40), fit in 1/n gives 3.82844376435, D=3.828443764347, difference below 1e-11
+    ok  tau=1: boundary density has mass 1.0, formula (6.1) by quadrature on the curve gives 3.828443764347, both within 1e-10
+    ok  tau=1: minima decrease with the degree at fixed width
+    ok  negative control: D(1)+1e-9 is rejected by the two tests
+    ok  tau=2: finite rates 5.297434 (n=10) .. 5.154318 (n=40), fit in 1/n gives 5.105373831244, D=5.10537383124, difference below 1e-11
+    ok  tau=2: boundary density has mass 1.0, formula (6.1) by quadrature on the curve gives 5.10537383124, both within 1e-10
+    ok  tau=2: minima decrease with the degree at fixed width
+    ok  physical minimum at L=32, tau=1, inclination pi/3: rate 3.5200058, inside the published interval [3.51979, 3.52001]
+CLAIM 6: PASS  numerical consistency of the limit theorem with finite minima (the theorem itself is proved in proof.md)  [58s]
+ALL CLAIMS PASS [58s]
