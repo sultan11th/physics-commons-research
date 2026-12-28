@@ -1,0 +1,143 @@
+
+Claim 1: clock form and duality (proof for all N in proof.md, tested here for N=3,4)
+  [ok] claim 1: path operator and clock operator, L=6, all 125 levels, max difference 2.8e-14
+  [ok] claim 1: sector (Q,D) = sector (D,Q), all levels, max difference 5.3e-14
+  [ok] claim 1: negative control: (Q,D) = (-D,-Q) is false, difference 3.182
+  spectra N=6,7,8 recomputed, 38 s
+
+Claim 2: boson towers, every level with N(E-Emin) < 5, all 25 (Q,D) sectors and all momenta
+  [ok] claim 2: stored N=9, 10 tables against blocks recomputed here, max difference 8.5e-09
+  [ok] claim 2: N=7 (recomputed): 61 levels matched one to one, rms 0.124, max 0.362
+  [ok] claim 2: N=8 (recomputed): 57 levels matched one to one, rms 0.100, max 0.389
+  [ok] claim 2: N=9 (table): 56 levels matched one to one, rms 0.087, max 0.372
+  [ok] claim 2: N=11 (table, not used in the fit): 53 levels matched one to one, rms 0.025, max 0.075
+  [ok] claim 2: N=11, wider window 6.5: 98 levels matched one to one, rms 0.094, max 0.451
+  [ok] claim 2: N=10 (table): 50 levels matched one to one, rms 0.024, max 0.096
+  [ok] claim 2: N=10, wider window 6.5: 92 levels matched one to one, rms 0.109, max 0.442
+  [ok] claim 2: negative control: twist sign reversed, max deviation 99.0
+
+Claim 3: central charge and offset from a joint fit, N=6..40
+    N>=6 W=2.5: 89 levels, c 0.9995, rho 0.19805, vR 0.9990, vL 0.4624, rms 0.0027. With c=8/7 fixed: rms 0.0182
+    N>=7 W=2.5: 77 levels, c 0.9989, rho 0.19804, vR 0.9990, vL 0.4624, rms 0.0021. With c=8/7 fixed: rms 0.0164
+    N>=8 W=2.5: 67 levels, c 0.9973, rho 0.19804, vR 0.9992, vL 0.4625, rms 0.0019. With c=8/7 fixed: rms 0.0156
+    N>=8 W=3.5: 86 levels, c 1.0015, rho 0.19805, vR 0.9991, vL 0.4608, rms 0.0111. With c=8/7 fixed: rms 0.0176
+    N>=9 W=3: 61 levels, c 1.0033, rho 0.19806, vR 0.9988, vL 0.4605, rms 0.0056. With c=8/7 fixed: rms 0.0154
+    N>=10 W=3: 48 levels, c 1.0035, rho 0.19806, vR 0.9990, vL 0.4610, rms 0.0032. With c=8/7 fixed: rms 0.0147
+  [ok] claim 3: c between 0.997 and 1.004 in the six fits with terms of order N^-3
+    8 parameters, no N^-3 terms, N>=15: 35 levels, c 0.9856, rho 0.19795, vR 0.9978, vL 0.4659, rms 0.0066. With c=8/7 fixed: rms 0.0285
+    8 parameters, no N^-3 terms, N>=20: 29 levels, c 0.9919, rho 0.19800, vR 0.9977, vL 0.4651, rms 0.0045. With c=8/7 fixed: rms 0.0262
+    8 parameters, no N^-3 terms, N>=15 and minima of N=10,11: 65 levels, c 0.9900, rho 0.19798, vR 0.9955, vL 0.4685, rms 0.0119. With c=8/7 fixed: rms 0.0349
+    8 parameters, no N^-3 terms, N>=15 and minima of N=8..11: 95 levels, c 0.9859, rho 0.19799, vR 0.9906, vL 0.4704, rms 0.0169. With c=8/7 fixed: rms 0.0389
+  [ok] claim 3: c between 0.985 and 0.992 in the four fits without such terms
+  [ok] claim 3: c between 0.98 and 1.01 in all ten fits (0.9856 to 1.0035)
+  [ok] claim 3: c=8/7 raises the rms of the 8-parameter fits by factors 4.3 5.9 2.9 2.3
+  [ok] claim 3: rho between 0.1979 and 0.1982 in all ten fits, so not 1/5
+  [ok] claim 3: negative control: c=8/7 raises the rms by factors 6.8 7.9 8.1 1.6 2.7 4.7
+    N=7 ratios, expected 0.4: right 0.407 left 0.375 around (2,2), right 0.416 left 0.382 around (2,1)
+    N=8 ratios, expected 0.4: right 0.408 left 0.381 around (2,2), right 0.413 left 0.386 around (2,1)
+    N=9 ratios, expected 0.4: right 0.407 left 0.385 around (2,2), right 0.410 left 0.389 around (2,1)
+    N=10 ratios, expected 0.4: right 0.406 left 0.388 around (2,2), right 0.408 left 0.392 around (2,1)
+    N=11 ratios, expected 0.4: right 0.405 left 0.390 around (2,2), right 0.407 left 0.393 around (2,1)
+  [ok] claim 3: radius from ratios of level differences without a fit: all in [0.37,0.42], at N=11 within 0.011 of 0.4
+    Casimir product c(vR+vL) with free radius: 1.4599 1.4542 1.4644
+    spacings with |j|<7, N>=6: 47 right-moving, vR 0.9825, 74 left-moving, vL 0.4546
+    spacings with |j|<4, N>=6: 47 right-moving, vR 0.9825, 66 left-moving, vL 0.4576
+    spacings with |j|<3, N>=6: 44 right-moving, vR 0.9871, 57 left-moving, vL 0.4670
+    spacings with |j|<2, N>=6: 36 right-moving, vR 0.9927, 38 left-moving, vL 0.4597
+    spacings with |j|<3, N>=7: 36 right-moving, vR 0.9911, 46 left-moving, vL 0.4745
+  [ok] claim 3: velocities from spacings alone: vR in [0.96,1.02], vL in [0.44,0.49], as the self-dual radius requires
+  [ok] claim 3: c without any assumption on the radius: 0.992 to 1.019, in [0.95,1.05]
+    half-ring entropy at q=d=N/5: 10:1.58252 15:1.72035 20:1.81968 25:1.89378 30:1.95498 35:2.00508 40:2.05114
+  [ok] claim 3: entropy slope for N>=10 gives c_S = 1.013, in [0.96, 1.06]
+
+Claim 4: parameters frozen from N<=10 predict N=15..40
+    N=15 Q=0 D=0 label (0,5) E 6.910482 predicted 6.909897 N*diff +0.0088
+    N=15 Q=1 D=0 label (1,5) E 6.824786 predicted 6.824690 N*diff +0.0014
+    N=15 Q=2 D=0 label (2,5) E 6.787091 predicted 6.787016 N*diff +0.0011
+    N=15 Q=3 D=0 label (3,5) E 6.800433 predicted 6.800385 N*diff +0.0007
+    N=15 Q=3 D=3 label (3,3) E 6.667318 predicted 6.667509 N*diff -0.0029
+    N=15 Q=4 D=0 label (4,5) E 6.867935 predicted 6.867897 N*diff +0.0006
+    N=20 Q=0 D=0 label (5,5) E 8.971054 predicted 8.971347 N*diff -0.0059
+    N=20 Q=1 D=0 label (6,5) E 9.057938 predicted 9.058092 N*diff -0.0031
+    N=20 Q=2 D=0 label (2,5) E 8.979378 predicted 8.979679 N*diff -0.0060
+    N=20 Q=3 D=0 label (3,5) E 8.933994 predicted 8.934269 N*diff -0.0055
+    N=20 Q=4 D=0 label (4,5) E 8.930461 predicted 8.930754 N*diff -0.0059
+    N=20 Q=4 D=4 label (4,4) E 8.904731 predicted 8.905030 N*diff -0.0060
+    N=25 Q=0 D=0 label (5,5) E 11.139573 predicted 11.139955 N*diff -0.0096
+    N=30 Q=0 D=0 label (5,5) E 13.410569 predicted 13.410946 N*diff -0.0113
+    N=30 Q=1 D=0 label (6,5) E 13.385860 predicted 13.386317 N*diff -0.0137
+    N=30 Q=1 D=1 label (6,6) E 13.373097 predicted 13.373590 N*diff -0.0148
+    N=30 Q=2 D=0 label (7,5) E 13.392579 predicted 13.393057 N*diff -0.0143
+    N=30 Q=3 D=0 label (8,5) E 13.431909 predicted 13.432307 N*diff -0.0119
+    N=30 Q=4 D=0 label (4,5) E 13.465465 predicted 13.465751 N*diff -0.0086
+    N=35 Q=2 D=2 label (7,7) E 15.605906 predicted 15.606489 N*diff -0.0204
+    N=40 Q=0 D=0 label (5,10) E 17.931819 predicted 17.932427 N*diff -0.0243
+    N=40 Q=1 D=0 label (6,10) E 17.896750 predicted 17.897351 N*diff -0.0240
+    N=40 Q=2 D=0 label (7,10) E 17.882576 predicted 17.883178 N*diff -0.0241
+    N=40 Q=3 D=0 label (8,10) E 17.889867 predicted 17.890473 N*diff -0.0242
+    N=40 Q=3 D=3 label (8,8) E 17.838269 predicted 17.838929 N*diff -0.0264
+    N=40 Q=4 D=0 label (9,10) E 17.919185 predicted 17.919777 N*diff -0.0237
+  [ok] claim 4: 35 sector minima, max N|E-predicted| = 0.0264 <= 0.04
+    N=15 Q=0: momentum 15.0000, predicted 0 mod 15
+    N=15 Q=1: momentum 1.0000, predicted 1 mod 15
+    N=15 Q=2: momentum 2.0000, predicted 2 mod 15
+    N=15 Q=3: momentum 3.0000, predicted 3 mod 15
+    N=15 Q=4: momentum 3.9918, predicted 4 mod 15
+    N=20 Q=0: momentum 5.0000, predicted 5 mod 20
+    N=20 Q=1: momentum 6.0000, predicted 6 mod 20
+    N=20 Q=2: momentum 2.0000, predicted 2 mod 20
+    N=20 Q=3: momentum 3.0000, predicted 3 mod 20
+    N=20 Q=4: momentum 4.0000, predicted 4 mod 20
+    N=25 Q=0: momentum 5.0000, predicted 5 mod 25
+    N=30 Q=0: momentum 4.9998, predicted 5 mod 30
+    N=30 Q=1: momentum 5.9998, predicted 6 mod 30
+    N=30 Q=2: momentum 6.9998, predicted 7 mod 30
+    N=30 Q=3: momentum 7.9998, predicted 8 mod 30
+    N=30 Q=4: momentum 3.9998, predicted 4 mod 30
+    N=40 Q=0: momentum 9.9992, predicted 10 mod 40
+    N=40 Q=1: momentum 11.9991, predicted 12 mod 40
+    N=40 Q=2: momentum 13.9991, predicted 14 mod 40
+    N=40 Q=3: momentum 16.0000, predicted 16 mod 40
+    N=40 Q=4: momentum 17.9996, predicted 18 mod 40
+  [ok] claim 4: 32 lattice momenta equal qd/5 mod N, all with |<T>| > 0.995, max deviation 0.0082
+  [ok] claim 4: N=15 Q=4 metastable run: energy 6.875894, momentum 0.0019, the formula has the level (4,0) at 6.875828, momentum 0
+    states contracted here (states/):
+    N=20 Q=4 D=0: energy 8.930469, table 8.930461, predicted 8.930754, N*(state-predicted) -0.0057, momentum 4.0000, |<T>| 1.00000
+    N=40 Q=0 D=0: energy 17.932003, table 17.931819, predicted 17.932427, N*(state-predicted) -0.0170, momentum 10.0000, |<T>| 0.99996
+    N=40 Q=1 D=0: energy 17.896932, table 17.896750, predicted 17.897351, N*(state-predicted) -0.0168, momentum 12.0000, |<T>| 0.99996
+    N=40 Q=2 D=0: energy 17.882765, table 17.882576, predicted 17.883178, N*(state-predicted) -0.0165, momentum 14.0000, |<T>| 0.99996
+    N=40 Q=3 D=0: energy 17.890064, table 17.889867, predicted 17.890473, N*(state-predicted) -0.0164, momentum 16.0000, |<T>| 0.99996
+    N=40 Q=4 D=0: energy 17.919411, table 17.919185, predicted 17.919777, N*(state-predicted) -0.0146, momentum 17.9995, |<T>| 0.99990
+  [ok] claim 4: six stored states: momenta qd/5 mod N within 0.0005, N*energy within 0.0091 of the table and within 0.0170 of the prediction
+  [ok] claim 4: the five D=0 residuals at N=40 are one common shift of e_inf by -1.51e-05, spread in N*E 0.0006
+  [ok] claim 4: negative control: N=20 state, other coefficients, energy 9.9972
+
+Claim 5: parafermion test
+  [ok] claim 5: control table N=6 agrees with the recomputed levels inside the window
+  [ok] claim 5: control, -(P1+gamma P2+P3) at N=6: 70 levels with x<1.3 match the parafermion sectors, no free parameter, rms 0.052, max 0.127
+  [ok] claim 5: control table N=7 agrees with the recomputed levels inside the window
+  [ok] claim 5: control, -(P1+gamma P2+P3) at N=7: 66 levels with x<1.3 match the parafermion sectors, no free parameter, rms 0.044, max 0.116
+  [ok] claim 5: control, -(P1+gamma P2+P3) at N=8: 66 levels with x<1.3 match the parafermion sectors, no free parameter, rms 0.041, max 0.107
+  [ok] claim 5: D=0 sector gaps, control N=8: mismatch 0.024
+  [ok] claim 5: D=0 sector gaps, printed chain: mismatch N=10:0.464 N=15:0.399 N=20:0.527 N=30:0.428 N=40:0.369
+  [ok] claim 5: boson limit, 500 offsets and vL/vR from 0.1 to 1: mismatch at least 0.282 on the grid
+
+Claim 6: the operator behind Fig. 21
+  [ok] claim 6: -(P1+gamma P2+P3) and the centred form agree at N=5, all 3125 levels, max difference 4.1e-13
+  [ok] claim 6: P1-(2+sqrt5)P2+P3 has the same N=5 spectrum up to a constant, spread 3.1e-13
+  [ok] claim 6: Fourier coefficients have the ferromagnetic Fateev-Zamolodchikov ratio and sign, error 2.2e-16
+    L=20 entropy 1.5632 figure 1.5631
+    L=40 entropy 1.8274 figure 1.8222
+    L=20 log gap -1.3424 figure -1.3410
+    L=30 log gap -1.7608 figure -1.7620
+    L=40 log gap -2.0556 figure -2.0650
+  [ok] claim 6: figure markers reproduced, max difference 0.0094 (reading error about 0.002)
+  [ok] claim 6: negative control: printed operator at L=20 has log gap -3.780, figure -1.341
+
+CLAIM 1: PASS  clock form and exact duality (checked at N=3,4, proved for all N in proof.md)
+CLAIM 2: PASS  c=1 boson towers matched level by level, N=7..11
+CLAIM 3: PASS  c in [0.98,1.01] in ten fits, rho in [0.1979,0.1982], c=8/7 disfavoured
+CLAIM 4: PASS  frozen parameters predict the energies read from files for N=15..40, six of these states (N=20 and 40) contracted here
+CLAIM 5: PASS  parafermion spectrum fails for the printed chain and holds for the control
+CLAIM 6: PASS  supporting remark: -(P1+gamma P2+P3) reproduces our reading of the Fig. 21 markers within 0.01, the printed operator does not
+time 91 s

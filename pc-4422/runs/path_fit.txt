@@ -1,0 +1,10 @@
+c0 0.001 vR 0.863 vL 0.863 rho 2.5000 corr [0. 0. 0.] n 21 miss 0 extra 0 max 0.004
+c0.3 0.005 vR 0.770 vL 0.671 rho 2.7121 corr [ 0.8  -2.71  1.04] n 30 miss 0 extra 0 max 0.011
+c0.6 0.026 vR 0.922 vL 0.540 rho 2.9439 corr [0.96 0.02 2.61] n 32 miss 0 extra 0 max 0.058
+c0.1 0.004 vR 0.801 vL 0.794 rho 2.5621 corr [0.27 0.02 0.36] n 28 miss 0 extra 0 max 0.008
+c0.4 0.031 vR 0.805 vL 0.609 rho 2.7936 corr [  1.1  -22.48   1.78] n 33 miss 0 extra 0 max 0.072
+c0.7 0.014 vR 0.961 vL 0.517 rho 3.0127 corr [0.67 0.   3.18] n 34 miss 0 extra 0 max 0.042
+c0.2 0.003 vR 0.766 vL 0.726 rho 2.6339 corr [ 0.56 -0.14  0.71] n 24 miss 0 extra 0 max 0.006
+c0.5 0.033 vR 0.855 vL 0.567 rho 2.8688 corr [ 0.74 -1.41  1.65] n 30 miss 0 extra 0 max 0.072
+c0.8 0.026 vR 0.988 vL 0.503 rho 3.0764 corr [ 0.02 -0.02  3.33] n 36 miss 0 extra 0 max 0.125
+c0.9 0.020 vR 0.992 vL 0.492 rho 3.1382 corr [-0.44  0.95  3.71] n 36 miss 0 extra 0 max 0.044
