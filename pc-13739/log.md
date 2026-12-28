@@ -1,0 +1,35 @@
+# Log
+
+## 2026-12-25 07:39 UTC: feasibility study
+- Read the problem entry. The public issue search lists no earlier solution.
+- Found the conjecture in version 3 of the source paper. Version 2 does not contain it.
+- On-site gauge-invariant noise conserves all edge irrep labels. Checked on a tetrahedron with S3. It cannot reach the target state.
+- The product state of trivial irreps is invariant under every pure flux ribbon. Exact equality with the target is impossible on the sphere.
+- Dead end: unbraided ribbons on 3 or 4 plaquettes leave a large commutant.
+- All braided transposition ribbons for S3 leave 24, 56, 128 states for 4, 5, 6 plaquettes. The distance to the target is 0.156, 0.087, 0.038.
+- Ribbons confined to windows of 3 or 4 plaquettes also give one large block.
+- Open: a proof at every system size.
+- 2026-12-28 06:27 UTC: prior-work search. Single-edge no-go is already public (issue 8186). No proof or counterexample found for multi-edge ribbon noise of one flux species. Loop-model evidence in arXiv:2409.12230 for S3 at maximal single-edge noise must be discussed.
+- 2026-12-28 06:27 UTC: start of the main session. Read the problem, the prior-work search and issue 8186.
+- 2026-12-28 06:44 UTC: found the sweep condition for S3 with windows of 4 plaquettes. Controls (3-cycles, single classes of D4) fail as expected. Dead end: ribbons without winding do not satisfy it. D5 and A4 do not satisfy it with 3 active sites.
+- 2026-12-28 06:53 UTC: found the general proof with one-sided ribbons, left multiplications and the trace vector.
+- 2026-12-28 07:00 UTC: a first simulation was wrong. A truncated exponential was not unitary, and it disagreed with an exact iteration. Fixed, results discarded and repeated with a norm check. A second fix added the phase needed for classes that are not closed under inverses.
+- 2026-12-28 07:05 UTC: checker written. One lattice test compared based holonomies instead of flux classes. Corrected. All five claims pass.
+- 2026-12-28 07:05 UTC: repeated the search (three web searches, citing papers of 2506.04221 and 2409.12230, public issues). No earlier answer for ribbon noise. Found arXiv:2501.18079 for the counting of classes.
+- 2026-12-28 07:08 UTC: proof and report written.
+- 2026-12-28 07:13 UTC: reread the proof line by line. Added the hypothesis of a simple plaquette boundary in Theorem B and corrected a remark for Abelian groups. Added Proposition A' (one-sided ribbons of large fixed range are close to the target but never exact) with an exact test. Checker rerun, all five claims pass.
+- 2026-12-28 07:13 UTC: final search (public issues, papers and issues citing the source paper and arXiv:2612.10362, web searches for theses, web pages and Zenodo records). Nothing gives this result.
+- 2026-12-28 07:30 UTC: revision after an independent review. The review found no error in the proofs. It found that the headline claimed more than is proved for local noise. Changes:
+  - Title, answer and result now say that strictly local noise is settled for $S_3$ only. For other groups the sufficiency needs ribbons of unbounded length.
+  - The word for noise with decaying rates is removed. The rates do not matter in the limit, and long ribbons are not local.
+  - The order of limits and the open one-round case are part of the answer.
+  - Theorem C: added the step that compares coordinates with different omitted sites, and all hypotheses in the README.
+  - Added the table of the 17 ribbons and Lemma 7, with a test in every window on cube surfaces with 6 and 24 plaquettes.
+  - Added a family of spheres with square plaquettes and a closed path at every even scale.
+  - Added the remark on total charges trivial on the centre, with arXiv:0810.0032.
+- 2026-12-28 07:59 UTC: second revision after an independent review. The review found no error and asked for small additions. Changes:
+  - Stated from which size the bound of Theorem C is below 1 (N = 13), with an exact test in the checker.
+  - New program src/small_sizes.py. It computes the limit state for N = 5 and 6. The distance to the target is about 0.0873 and 0.0384. A first version with an iterative solver was too slow and was discarded. The final version uses a block decomposition and checks its own result.
+  - Stated that the proof needs the six winding ribbons. Without them the computed distance is about 0.0873 and 0.0528. A proof without them is open.
+  - Corrected two sentences that said that winding ribbons are needed for exact convergence. Proposition A' excludes only one-sided ribbons.
+  - Explained when one round at rate 1/2 agrees with the infinite-time limit, and that the noise acts only on the edges crossed by the closed path.

@@ -1,0 +1,60 @@
+Checking claim 1
+  Theorem A instance S3, n=3: trace identities 2e-15 2e-15, commutation with P_I 6e-15, reduced distance 0.2469 <= 7.0711: True
+  Theorem A instance D5, n=2: trace identities 3e-15 3e-15, commutation with P_I 9e-15, reduced distance 0.8800 <= 18.0000: True
+  Theorem A instance A4, n=2: trace identities 6e-15 6e-15, commutation with P_I 6e-15, reduced distance 0.7500 <= 22.0000: True
+  local values of rho_e within 2|G|2^-(r-d) of the normalized trace (S3, r=9, exact): True
+  Proposition A' (S3, range 2, exact): X commutes with all ribbons of length <= 2 and not with length 3, weight 4/216 in v, 1/216 in the trace state: True
+  negative control, 3-cycles: commutator with P_I = 0.031 (must be nonzero)
+Checking claim 2
+  S3       |C|=3 generates, |C|=2 stuck in 3/6
+  D4       |C|=2 stuck in 4/8, |C|=2 stuck in 4/8, |C|=2 stuck in 4/8, |C|=1 stuck in 2/8
+  Q8       |C|=2 stuck in 4/8, |C|=1 stuck in 2/8, |C|=2 stuck in 4/8, |C|=2 stuck in 4/8
+  A4       |C|=4 generates, |C|=4 generates, |C|=3 stuck in 4/12
+  D6       |C|=3 stuck in 6/12, |C|=3 stuck in 6/12, |C|=2 stuck in 6/12, |C|=2 stuck in 3/12, |C|=1 stuck in 2/12
+  SL(2,3)  |C|=4 generates, |C|=4 generates, |C|=1 stuck in 2/24, |C|=4 generates, |C|=4 generates, |C|=6 stuck in 8/24
+  S4       |C|=6 generates, |C|=8 stuck in 12/24, |C|=3 stuck in 4/24, |C|=6 generates
+Checking claim 3
+  S3       order  6, nontrivial flux species  2, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  D4       order  8, nontrivial flux species  4, least number needed 2, max(1,d(G/[G,G])) = 2: True
+  Q8       order  8, nontrivial flux species  4, least number needed 2, max(1,d(G/[G,G])) = 2: True
+  D5       order 10, nontrivial flux species  3, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  D6       order 12, nontrivial flux species  5, least number needed 2, max(1,d(G/[G,G])) = 2: True
+  A4       order 12, nontrivial flux species  3, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  F20      order 20, nontrivial flux species  4, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  SL(2,3)  order 24, nontrivial flux species  6, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  S4       order 24, nontrivial flux species  4, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  A5       order 60, nontrivial flux species  4, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  S3xS3    order 36, nontrivial flux species  8, least number needed 2, max(1,d(G/[G,G])) = 2: True
+  S3xZ3    order 18, nontrivial flux species  8, least number needed 1, max(1,d(G/[G,G])) = 1: True
+  D4xZ2    order 16, nontrivial flux species  9, least number needed 3, max(1,d(G/[G,G])) = 3: True
+  A4xZ2    order 24, nontrivial flux species  7, least number needed 1, max(1,d(G/[G,G])) = 1: True
+Checking claim 4
+  good basis: 96 + 120 = 216, orthogonal                     True
+  good graded by the product                                 True
+  good conjugation invariant                                 True
+  sweep condition, total flux 0                              True
+  sweep condition, total flux 1                              True
+  sweep condition, total flux 3                              True
+  good meets H_3 in the line of psi                          True
+  weight of the flux-free state in good is 2/9               True
+  neighbouring blocks connected                              True
+  joint kernel of three ribbons on H_3 is the line of psi    True
+  orbits on three sites                                      True
+  complement W invariant under all ribbons (exact rational)      True
+  (7/9)^m+6(5/9)^m < 0.019, 0.00026, 7e-8 for N = 50, 100, 200: True
+  the bound is above 1 for N = 5, ..., 12 and below 1 from N = 13 on: True
+  negative control, one basis vector replaced by a point mass: accepted = False
+Checking claim 5
+  spiral, 5x5 plaquettes on a 9x9 torus: tree True, loop basis True, 60 random ribbons act as y_l -> h y_l, stay near their path, make one pair: True
+  row by row, 5x4 plaquettes on a 9x9 torus: tree True, loop basis True, 60 random ribbons act as y_l -> h y_l, stay near their path, make one pair: True
+  17 ribbons as words in the crossing holonomies: 17 distinct, 11 cross no edge twice, 6 wind and cross one edge twice
+  they are the 17 rows of the table in proof.md: True
+  cube surface with N=6 plaquettes, closed path through all: two trees True, all 6 windows x 17 ribbons agree with the braided form, use edges of 4 plaquettes, are gauge invariant, make one pair: True (control without transport fails in 53 of 102)
+  cube surface with N=24 plaquettes, closed path through all: two trees True, all 24 windows x 17 ribbons agree with the braided form, use edges of 4 plaquettes, are gauge invariant, make one pair: True (control without transport fails in 289 of 408)
+
+CLAIM 1: PASS  Theorem A, one-sided noise of a normally generating set of species is close to rho_e in the bulk, with an error that vanishes only for unbounded ribbon length (written proof, identities tested on instances)
+CLAIM 2: PASS  Theorem B, species with a proper normal closure never give rho_e (written proof, exact check for 7 groups)
+CLAIM 3: PASS  Theorem B, least number of species = max(1, d(G/[G,G])), fewer than all (written proof, exact check for 14 groups)
+CLAIM 4: PASS  Theorem C, S3 transposition ribbons in windows of 4 plaquettes: exact certificate for the finite conditions of the proof
+CLAIM 5: PASS  one-sided ribbons of Theorem A and the 17 local ribbons of Theorem C have the stated lattice form and create one pair of the species (random exact tests)
+time 5 s
