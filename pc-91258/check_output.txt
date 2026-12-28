@@ -1,0 +1,16 @@
+numpy 2.3.4 python 3.12.9
+CLAIM 1: PASS  r''=b d at minima and r''=-a d at maxima solve both degenerate second order conditions, and b d < b(a^2-b^2)/a^2 (exact, 66 rational parameter pairs, general identity in proof.md)
+CLAIM 2: PASS  T<0 on the face w=0.54 for all c, kappa in [0,1], X in [-1,1] with kappa X<=0.8 (18796 certificate boxes checked, 2 s)
+CLAIM 3: PASS  region F: every plus contact violates the minus bound at a later ellipse point (40 cells, 259408 certificate boxes checked, 19 s)
+CLAIM 4: PASS  region K: the two step inequalities hold (99 cells, 76956 certificate boxes checked, 26 s). Regions F, K, C cover all (m0,kappa): yes (exact)
+CLAIM 5: PASS  region C, sin(m0)^2+2(1-kappa)<=1/16: the rescaled two step inequalities hold, field zero included (4364 certificate boxes checked, 2 s)
+CLAIM 6: PASS  audit at 50 digits against the definition of the action: 5044 enclosures correct, contacts tested (F,K,C)=(61, 61, 60), face formula errors 0 []
+NEGATIVE CONTROL: correctly rejected: ellipse comparison with the later point moved back to the contact point
+NEGATIVE CONTROL: correctly rejected: two step test with the angle theta twenty to thirty times too small
+NEGATIVE CONTROL: correctly rejected: contact range w<0.45 instead of w<0.54
+NEGATIVE CONTROL: correctly rejected: corner cover with theta=1.5 r instead of 0.4 r
+NEGATIVE CONTROL: correctly rejected: certificate that declares an undivided cell of region F accepted
+NEGATIVE CONTROL: correctly rejected: certificate with the angles theta of region K divided by 20
+What rests on proof.md: the reduction to these inequalities (Lemmas 1 to 10) and the theorem itself.
+total time 76 s with 1 process(es)
+ALL CLAIMS PASS

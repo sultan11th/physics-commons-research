@@ -1,0 +1,31 @@
+ok       parameters in chart A (11 identities, 20 points) 
+ok       parameters in chart B (11 identities, 20 points) 
+ok       parameters in chart P (11 identities, 20 points) 
+ok       parameters in chart C (11 identities, 20 points) 
+ok       Lemma 5 against prep and phi (7 identities, 20 points) 
+ok       Lemma 5: D^2=G^2-e^2 and y^2 (2 identities, 20 points) 
+rejected WRONG: T with +2Q  
+ok       Lemma 7: T/c on the face against phiW (5 identities, 20 points) 
+rejected WRONG: T/c with T  
+ok       condition 1: determinant (1 identities, 5 points) 
+ok       condition 1 against the program (6 identities, 5 points) 
+ok       condition 1: Lemma 8 relations (8 identities, 5 points) 
+rejected WRONG: omega with 1-d+kappa eta K  
+ok       condition 2: A.B/K and determinant (2 identities, 5 points) 
+ok       condition 2 against the program (6 identities, 5 points) 
+ok       condition 2: Lemma 8 relations (8 identities, 5 points) 
+ok       Section 6: conjugate vector and |A'|^2 (2 identities, 20 points) 
+ok       Section 6: sigma' and e' (3 identities, 20 points) 
+ok       Section 6: A'.B and A'xB (2 identities, 20 points) 
+ok       Section 6: Dbar and Gbar (2 identities, 20 points) 
+rejected WRONG: h1 with +X kappa h  
+ok       Section 6: gamma and Dbar-k (2 identities, 20 points) 
+ok       Section 6: two forms of Rbar (1 identities, 20 points) 
+ok       Section 6: g', nbar, L, sin^2 m' (4 identities, 20 points) 
+ok       Section 6: main terms (1 identities, 20 points) 
+ok       Section 6: identity (8) (1 identities, 20 points) 
+rejected WRONG: Rbar without the factor 1+k  
+ok       Section 6 against ellipse (5 identities, 10 points) 
+ok       Section 6: side conditions are (sin^2 m'-x'^2)/(Kc), (sin^2 m'-y^2)/(Kc) (2 identities, 10 points) 
+rejected WRONG: ellipse with 1/(1-s_n)  
+114 identities checked in F_p, 0 unexpected results
