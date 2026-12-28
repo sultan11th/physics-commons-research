@@ -1,0 +1,61 @@
+--- claim2
+   [ok] pi enclosure 
+   [ok] L enclosure 2.0274<L<2.0275 
+   [ok] sqrt3<1.7321 
+   [ok] ball packing: 25*(pi/6)*0.8603^3 > L^3, so some pair is closer than 0.8603 
+   [ok] b(0.8603)>0.057 
+   [ok] L/2>1.01 
+   [ok] gathering distance sqrt3 L/(2m)<0.8780 for m=2..25 
+   [ok] jump constant 4pi/3+4pi^(3/2)<27 
+   [ok] climb constants: 5.1<=6, 6<=900, 24*6=144<300 
+   [ok] negative control: 0.85 is not certified by the volume bound 
+   [ok] random gathering tests max m*dist=1.7333
+CLAIM 2: PASS  every configuration has a pair with b>0.057, and groups can be gathered within distance 0.8780 of a target
+   (0.0 s)
+--- claim3
+   [ok] identity (a) for theta, 50 digits max defect 9.07e-49
+   [ok] (theta-h^3 w)/h^4 converges as h->0 ratios 1.00021, 1.00011
+   [ok] w_m is odd in v_m 
+   [ok] negative control: with w/2 in place of w the quotient does not converge ratio 3.00725
+   [ok] sup |b^(k)|/sqrt(b) finite and vanishing at the cutoff, k=1,2,3 (grid) 6.222 329.5 4.839e+4
+CLAIM 3: PASS  theta = h^3 w + O(h^4) with w_m odd in v_m, tested for N=25, d=3 with 50 digits
+   (2.5 s)
+--- claim4
+   [ok] I-A^T A and I-A A^T >= c sum(I-A_m), c=1/(300(1+sqrt300)^2), 300-pair sweeps, 8 configurations smallest eigenvalue -5.6e-16, best observed c 0.020 against proved 9.9e-06
+   [ok] Lemma 6 norm bound, 6 random cases max log(norm)-bound = -0.398, best ratio 0.51
+   [ok] oscillator identity N+1/2-x^2/4=-(a-a*)^2/4, exact 
+   [ok] Lemma 5(c) pointwise inequality on a grid 77511 points
+   [ok] negative control: the constant 2 in place of c fails 
+CLAIM 4: PASS  dissipation of the 300-pair sweep controls each pair, and the exponential weights are bounded as stated
+   (2.7 s)
+--- claim5
+   [ok] explicit comparison bound for |(I-OV)^-1| 30 cases, max observed/bound = 0.011
+   [ok] |(I-OV)^-1|/min(n^2,gamma n) is bounded range 2.09e-03..1.28e+00
+   [ok] 1-e^(-s)<=1-e^(-gs)<=g(1-e^(-s)) for g>=1 (grid) 
+   [ok] h^6 M/min(1,kappa)=h^4 exactly 
+   [ok] negative control: with an undamped invariant mode I-OV is singular 
+CLAIM 5: PASS  gap at friction one implies the resolvent bound for every friction >=1 (finite-dimensional form with explicit constants)
+   (0.0 s)
+--- claim6
+   [ok] total jump rate <= 27 p1 min(1,hb(Lambda0+|v|)) max ratio 5.54
+   [ok] rate >= (pi/6) p1 min(1,hb|v|) for |v|>=Lambda0 min ratio 0.524
+   [ok] expected energy gain of the jumps <= C h b max ratio 10.08 (in units p1 h b)
+   [ok] covering constant c4>0.005 min 0.00766, volume fraction 0.00785
+   [ok] number of climbs <=24 (greedy slow climbs, 400 starts) largest number seen 23
+   [ok] negative control: with growth factor 1.01 more than 24 levels are possible 
+   [ok] Lemma 17, stated system: |Psi-id|/tau and |(DPsi-I)e|/tau do not grow when tau is halved, tau=1/40,1/80,1/160 3.48, 25.20 | 2.34, 12.42 | 1.55, 7.24
+CLAIM 6: PASS  constants of the jump kernel, covering constant, number of climbs, final map of the minorization (numerical tests)
+   (7.4 s)
+--- claim1
+   [ok] model L=2.1, a=2.0, gamma from 1 to 1e+09: two estimators of bias/dt^2 agree within 0.2, solver converged max difference 0.062
+   [ok]    max over gamma of |bias|/dt^2 grows by less than 1.25 per halving, dt=(0.1, 0.05, 0.025) 0.385, 0.417, 0.378 (attained at gamma=1e9)
+   [ok]    max over gamma of |f|/M grows by less than 1.25 per halving 0.527, 0.544, 0.549
+   [ok] model L=2.4, a=4.0, gamma from 10 to 1e+09: two estimators of bias/dt^2 agree within 0.2, solver converged max difference 0.107
+   [ok]    max over gamma of |bias|/dt^2 grows by less than 1.25 per halving, dt=(0.05, 0.025) 0.983, 1.034 (attained at gamma=1e9)
+   [ok]    max over gamma of |f|/M grows by less than 1.25 per halving 0.085, 0.084
+   [ok] gamma=1: bias/dt^2 agrees with the stored direct simulation within 0.08 (truncation error of the grid) dt=0.1: +0.301 against +0.3419 +- 0.0028, dt=0.05: -0.219 against -0.1899 +- 0.0161, dt=0.025: -0.288, not simulated
+   [ok] negative control: Hermite order 10 at gamma=1, dt=0.1 is rejected by the same comparison +0.210
+   [ok] negative control: the same test rejects bias/dt^3 and |f|*dt at gamma=1e9 (growth per halving above 1.25) 1.52, 2.10, 2.00, 1.97
+CLAIM 1: PASS  numerical consistency test on two three-particle models in d=1, evidence only. The theorem for N=25, d=3 rests on the written proof
+   (223.9 s)
+ALL CLAIMS PASS (237 s)

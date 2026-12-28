@@ -1,0 +1,24 @@
+# Sources opened
+
+- https://arxiv.org/abs/2611.00330 (Section 2). States that extending the Shardlow and Yan ergodicity result to higher dimensions is highly nontrivial.
+- https://arxiv.org/abs/2005.05260 (introduction and the ABOBA error analysis). Formal expansion only. The first-order correction of ABOBA vanishes.
+- https://arxiv.org/abs/1308.5814 (abstract, headings and Section 2 passages found by search). Error expansions for constant friction, and hypocoercivity uniform for large friction.
+- https://arxiv.org/abs/2107.14542 (abstract). Minorization and drift conditions uniform in the step size.
+- https://arxiv.org/abs/2410.08846 (abstract). Velocity jump Langevin process, ergodicity and second-order accuracy on the torus.
+- https://arxiv.org/abs/2602.16924 (abstract). Overdamped limits with position-dependent coefficients by L2 hypocoercivity.
+- https://arxiv.org/abs/2605.24070 (abstract). Error analysis for a kinetic Langevin splitting with log-concave targets.
+- https://arxiv.org/abs/2209.09340 (Sections 1.2 to 1.7, Theorems 1.15 and 1.18). Spectral gap for linear kinetic equations whose thermalisation vanishes on part of the domain, under a geometric control condition.
+- https://arxiv.org/abs/2612.10950 (abstract and main contributions). Second-order bias uniform in a memory parameter at fixed effective friction, convex potentials.
+- https://arxiv.org/abs/1612.04154 (Section 3.4). Second-order bias for energy-conserving DPD under assumed ergodicity.
+- https://arxiv.org/abs/1405.4839 (search passages). States that DPD ergodicity is known only in one dimension at high density.
+- https://arxiv.org/abs/2503.18633 (search passages). Repeats the same statement on ergodicity in 2025.
+- https://arxiv.org/abs/2208.00447 and https://arxiv.org/abs/2110.03222 (abstracts). Uniform accuracy for multiscale and penalized stochastic equations.
+- https://arxiv.org/abs/2302.10684 (theorem list). Contraction rates for kinetic Langevin schemes, constant friction.
+- https://eprints.maths.manchester.ac.uk/462/ (abstract only). Shardlow and Yan 2006, geometric ergodicity in one dimension at high density.
+- https://www.mdpi.com/1099-4300/19/12/647 (introduction and Theorem 3). Ergodicity of Langevin dynamics with variable coefficients.
+- https://era.ed.ac.uk/items/829a303a-6883-40b8-a7e0-d98d7e0ccb88 (keyword search of the full text). Thesis of X. Shang, no ergodicity proof for DPD beyond the citation of Shardlow and Yan.
+- https://arxiv.org/abs/2005.05260 (opened again: introduction, Section 2, error analysis with Eqs. (45) to (47), conclusions). The formal first correction of ABOBA is zero. The remark that only first order is expected concerns the velocity Verlet method. The paper reports second order for ABOBA in its tests.
+- https://arxiv.org/abs/1308.5814 (opened again: Section 2, Theorems 2.16 and 2.21). The constants a priori depend on the friction.
+- https://arxiv.org/abs/2611.00330 (opened again). Quote on the extension to higher dimensions.
+- https://arxiv.org/abs/1607.08510 (search passages). States second order for symmetric splittings of pairwise thermostats, without a bound uniform in the friction.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/10320. The statement of the problem.
