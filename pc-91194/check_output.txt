@@ -1,0 +1,9 @@
+CLAIM 1: PASS  the exact identities behind the reduction to the planar system hold at 260 random rational states (the limit argument itself is proved in proof.md, Sections 1 to 3)
+CLAIM 2: PASS  412 parameter boxes cover 2 < kappa <= 5.45663658 and each one is certified to reach p = 0
+CLAIM 3: PASS  101 parameter boxes cover 5.45663678 <= kappa <= 64 and each one is certified to enter the growth region (kappa >= 64 is Lemma 8 of proof.md)
+   window at q = 17/2, rounded outward: a in [31.704, 31.735], x in [2.180, 2.243], ratio in [-0.487, -0.442], 1081 steps
+CLAIM 4: PASS  for any two parameters in the window the ratio (a2-a1)/(x2-x1) at q = 17/2 lies in (-0.49, -0.44), x2 > x1, and a > 31.7
+CLAIM 5: PASS  the polynomial inequalities of the tail and growth lemmas hold for every q in their ranges (exact arithmetic)
+CLAIM 6: PASS  kappa = 5.45663667718 is certified to lose contact and kappa = 5.45663667720 to grow, both inside the window of claim 4
+NEGATIVE CONTROLS: PASS  dropped torque term True, wrong labels and a box across the threshold True (ZG?), list with a gap True, window stopped at q = 4 True, growth inequality from q = 15 True, zero trap with negative a True (True = rejected)
+ALL CHECKS PASS

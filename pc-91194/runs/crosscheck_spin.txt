@@ -1,0 +1,10 @@
+spin 1e+06 kappa 3.00 vector Z at s=3.1616   reduced Z at s=3.1618
+spin 1e+06 kappa 5.00 vector Z at s=5.6858   reduced Z at s=5.6861
+spin 1e+06 kappa 5.40 vector Z at s=7.3089   reduced Z at s=7.3110
+spin 1e+06 kappa 5.52 vector G at s=11.7439   reduced G at s=15.1394  (G events differ: q=15 against region entry)
+spin 1e+06 kappa 7.00 vector G at s=9.8815   reduced G at s=13.4071  (G events differ: q=15 against region entry)
+spin 1e+08 kappa 3.00 vector Z at s=3.1618   reduced Z at s=3.1618
+spin 1e+08 kappa 5.00 vector Z at s=5.6861   reduced Z at s=5.6861
+spin 1e+08 kappa 5.40 vector Z at s=7.3109   reduced Z at s=7.3110
+spin 1e+08 kappa 5.52 vector G at s=11.7424   reduced G at s=15.1394  (G events differ: q=15 against region entry)
+spin 1e+08 kappa 7.00 vector G at s=9.8809   reduced G at s=13.4071  (G events differ: q=15 against region entry)

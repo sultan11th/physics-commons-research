@@ -1,0 +1,4 @@
+operations: 6401 tests, 0 failures
+ratio at 17/2: -0.463340539717 a: 31.731981 x: 2.1841956
+ratio at 17/2: -0.463483056884 a: 31.718005 x: 2.2143787
+trajectory enclosures: 108 tests, 0 failures
