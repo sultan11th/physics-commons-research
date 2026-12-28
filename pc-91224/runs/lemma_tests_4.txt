@@ -1,0 +1,2 @@
+{'gauge': 1.53e-10, 'firstrow': 1.37e-10, 'norms': 4.73e-14, 'w1': 8.88e-16, 'w2': 1.78e-15, 'shift': 4.44e-16, 'mass': 0.0, 'area': 0.0}
+reference: sign changes of phi 3 at [0.357, 1.482, 1.84]

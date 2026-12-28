@@ -1,0 +1,24 @@
+# Log
+
+- 2026-12-27 19:52 UTC. Read the problem and the proposal. No earlier solution is listed.
+- 2026-12-27 19:58 UTC. Reproduced the reference time in floating point. Direct multistart at T=2.392, 2.38 and 2.3 found no faster control.
+- 2026-12-27 19:59 UTC. Dead end. Barrier budget plus endpoint moments seemed to close the gap, but only with penalty rates frozen on the reference state. Worst-case state dependence breaks it.
+- 2026-12-27 20:01 UTC. Barrier pruning of sampled Pontryagin extremals works. Of 3,000,000 random costates, 26 survive to t=1.5 and none to the end. This is sampling, not a proof.
+- 2026-12-27 20:01 UTC. Wrote the plan.
+- 2026-12-27 22:36 UTC. Finished the prior-work search. No public proof or counterexample for the full question was found. The certificate in Zenodo record 25132934 covers only the palindromic family. One related thesis (K. Lutz, 2026) could not be opened.
+- 2026-12-27 22:59 UTC. Route 1, a forward tree over costates and times with barrier pruning (work since 22:41). It needs an estimated 1e6 to 1e7 nodes, too many for a fast check, and a few nodes split without end. Set aside.
+- 2026-12-27 23:04 UTC. Route 2, a tree over switch times. Clusters of zeros of the switching function need a separate treatment. Set aside.
+- 2026-12-27 23:12 UTC. Main route found: equal-mass rearrangement on three stages, exact gauge transformation, barrier, and three forced zeros of the switching function.
+- 2026-12-27 23:34 UTC. First version of the checker and of the certificate. One test failed (change from one to two stages at t=1.14).
+- 2026-12-27 23:40 UTC. Audit of the checker, line by line. Corrected: the exclusion of an interval of beta now uses the same constants at both ends, the ratio of the weights at a change of stages includes the ratio of the levels, small rounding gaps at cell ends and knots are covered. Changed the threshold at t=1.14. All parts pass.
+- 2026-12-27 23:44 UTC. Independent multistart search, 480 starts, nothing shorter than the reference.
+- 2026-12-27 23:48 UTC. First complete run of the checker passed. Small additions to the checker, second complete run started.
+- 2026-12-27 23:50 UTC. Numerical tests of the hand-proved lemmas agree to rounding error. Repeated the prior-work search, nothing found.
+- 2026-12-27 23:52 UTC. Second complete run of the final checker: all six claims pass, exit code 0, 257 s on one core.
+- 2026-12-27 23:53 UTC. Last public issue search: no other submission on this problem.
+- 2026-12-28 00:10 UTC. Read the report. No error in the proof was found. Seven minor points.
+- 2026-12-28 00:12 UTC. Checker changed. (1) Sine and cosine are now computed by the program with a proved error bound, and no other library function is used in the proof part. (2) A constant c that is not positive is rejected explicitly. (3) Decimal thresholds are tested with slack on the safe side. (4) Time cells are treated in batches, with the same boxes and tests.
+- 2026-12-28 00:12 UTC. Reran the certificate builder in a separate folder. Because of the new sine routine the stored numbers changed by at most 7.3e-12. The new file replaces the old one.
+- 2026-12-28 00:14 UTC. Complete run of the revised checker: all six claims pass, exit code 0, 71 s on one core (before: 257 s).
+- 2026-12-28 00:14 UTC. Texts updated: arithmetic assumptions in the README, rational instead of integer matrices, a bracket instead of a truncated value for the time in the title, description of the random-control test. Public issue search and the proposers' repository: nothing new.
+- 2026-12-28 00:15 UTC. Second run of the builder gives the shipped certificate exactly.

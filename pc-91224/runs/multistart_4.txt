@@ -1,0 +1,1 @@
+seed 4 starts 60 recoveries 24 smallest T ['2.3928978463 (residual 5e-14)', '2.3928978463 (residual 1e-14)'] below T*-1e-8: 0

@@ -1,0 +1,23 @@
+CLAIM 1: PASS exact barrier certificate: 288 of 288 matrices positive definite, endpoint gap positive (with section 3 this gives T_min > 2.392) [0 s]
+  constants of the sine routine, gluing conditions of the 539 time cells: True
+  start: beta at t=D is below 2.1e-05: True
+  lower bounds of V on 39 reference times (3969 cells): True
+  beta never reaches the level (4421 cells): True
+  switch times stay in the boxes (18381 cells): True
+  change from 1 to 2 stages at t=1.1400: beta0 0.0066, shift <= 0.000836, new beta <= 0.008107 < 0.0100: True
+  level lowered to 0.0050 at t=1.6021: True
+  change from 2 to 3 stages at t=1.7450: beta0 0.0035, shift <= 0.001193, new beta <= 0.004399 < 0.0060: True
+  at t=1.9 beta < 0.00040 and z in [0.35646, 0.35841] x [1.48085, 1.48503] x [1.83678, 1.84410]: True
+CLAIM 2: PASS interval sweep: hypotheses of the confinement theorem (section 6) hold on all time cells [26 s]
+  192 cells, omega <= 0.01001, |phi| > 0.003 off the switches, |phi'| > 0.4 near them (found 0.0034, 0.470): True
+CLAIM 3: PASS intervals: the switching function has its three forced zeros and no other one (hypotheses of section 8) [27 s]
+  V(2.392) > 0 outside the final box [0.35685, 0.35786] x [1.48168, 1.48391] x [1.83859, 1.84166] (2806 cells): True
+  preconditioned interval Jacobian |1-CJ| <= 0.275 < 0.5: True
+  reference solution exists in the box and within 1e-11 of the values of the question, T* in [2.39289784625628, 2.39289784625629]: True
+CLAIM 4: PASS intervals: one recovery with three switches in the box, and it is the reference [30 s]
+  ball arithmetic contains 50 digit mpmath values, sine and cosine errors at most 0.66 EPS (proved 2, allowed 8): True
+  266 random controls with separate integration, smallest relative excess over the lower bound 0.008, largest gain 3.783: True
+CLAIM 5: PASS tests (not part of the proof): arithmetic against mpmath, rearrangement bound against random controls [68 s]
+  rejected: damaged barrier True, level too low True, box with the reference declared empty True, zero windows too wide True, box too large for uniqueness True, broken gluing True
+CLAIM 6: PASS negative controls: six wrong inputs are rejected [71 s]
+ALL CLAIMS PASS

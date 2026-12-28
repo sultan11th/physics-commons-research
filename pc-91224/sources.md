@@ -1,0 +1,13 @@
+# Sources opened
+
+- Y. Sagi, O. Firstenberg, N. Davidson, G. Raz, Motional refocusing for trap-off Rydberg gates, https://arxiv.org/abs/2608.04812 . Read: abstract, end of Sec. VI, Appendix C around (C18) to (C30). Taken: the model, the reference sequence, the statement that the global multimode problem is open.
+- Two-mode recovery after a Rydberg gate, analysis attached to proposal 10960, https://github.com/DelicateNorman/two-mode-rydberg-recovery/blob/b60e8f3fe46ac13c51d76e0be7fa30ce46dd6915/proof.md . Read: sections 3 to 9 and 11 to 18. Taken: the lower bound 2.392, the two-pulse theorem, the isolation estimate.
+- barrier.json in the same repository and version. Taken: the certificate matrices, used as data in floating-point probes. The certificate was rechecked in exact rational arithmetic (claim 1) and is reused unchanged.
+- Y. Sagi, O. Firstenberg, N. Davidson, G. Raz, code and data for the refocusing paper, https://zenodo.org/records/25132934 . Read: the multimode certificate and multistart scripts with their output. Taken: the certificate covers only the palindromic family, and the longer searches are numerical evidence.
+- K. H. Hoffmann, B. Andresen, P. Salamon, Optimal control of a collection of parametric oscillators, Phys. Rev. E 87, 062106 (2013), https://www.fys.ku.dk/~andresen/BAhome/ownpapers/optcontrol-CLmultipleosc.pdf . Read: Secs. I and IV. Taken: the oscillators there share one frequency.
+- Time-Optimal Control Problem of Two Non-Synchronous Oscillators, Mathematics 10, 3552 (2022), https://www.mdpi.com/2227-7390/10/19/3552 . Read: abstract, Secs. 1 and 2. Taken: the common control there is an additive force, not a stiffness.
+- Three-dimensional squeezing of optically levitated nanospheres, https://arxiv.org/abs/2601.22283 . Read: abstract and the protocol section in part. Taken: no multimode minimum-time theorem seen.
+- Minimum-Time Frictionless Atom Cooling in Harmonic Traps, https://arxiv.org/abs/1012.3646 . Read: abstract and headings. Taken: the optimal synthesis is for one oscillator.
+- Fast expansions and compressions of trapped-ion chains, https://arxiv.org/abs/1502.00998 . Read: abstract and headings. Taken: inverse engineering for several modes.
+- Public issue 10960 (the proposal) and its comment thread, https://github.com/OpenRSI-Foundation/physics-commons/issues/10960 . Read: statement and comments. Taken: the exact question.
+- Last search, 2026-12-27: the commit list of the proposers' repository (one commit, nothing newer), the arXiv page of 2608.04812 (only version 1), papers and public issues that cite 2608.04812 (none), a Zenodo query, and three web searches (exact claim, thesis, personal pages). No proof or counterexample was found.
