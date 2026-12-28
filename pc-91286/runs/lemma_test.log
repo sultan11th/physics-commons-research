@@ -1,0 +1,5 @@
+words 250 skipped 0
+largest (left - right), Lemma 4: -2.67e-23, Lemma 5 (words with zeros): -3.47e-02, allowed rounding 1e-10
+cross-check with a grid on 218 words, largest difference 1.1e-11
+equality case of Lemma 4, largest error 5.4e-16
+PASS

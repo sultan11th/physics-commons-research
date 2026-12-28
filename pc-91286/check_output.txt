@@ -1,0 +1,16 @@
+  negative control rejected as it should be: constant above 9.932883
+  negative control rejected as it should be: exclusion of a design with coefficient about 10.49, above the constant (the estimate gives nothing there)
+CLAIM 1: PASS  5 explicit designs with J/log N below the constant have N G_N > 10^6 at an explicit N. Constants: 8.490187 < 1/log(9/8) < 8.490188, new constant in (9.932882, 9.932883), gap in (1.442695, 1.442696). The limit argument for all designs rests on proof.md
+  negative control rejected as it should be: T = T_U T_V without the interference factor (fails at 559 of 565 cuts)
+CLAIM 2: PASS  exact on 117 samples and 565 cuts, against the transfer matrices of the statement
+  negative control rejected as it should be: the mode L vanishes too (it does not in 120 of 120 words)
+CLAIM 3: PASS  exact on 120 words: mean 1, modes 1..L-1 zero, polynomials zero-free on the closed disk
+  negative control rejected as it should be: doubled correction factor (the quotient is no longer a polynomial)
+  negative control rejected as it should be: closed form of the integral with half the constant (outside the enclosure in 12 of 12 cases)
+CLAIM 4: PASS  exact polynomial division for 130 pairs (s, L): degree at most L-1 and the stated mean. The closed forms of the two integrals lie within 0.01 of rigorous step sums in 20 cases. The general statement rests on proof.md
+  negative control rejected as it should be: E T > 1/2 for all words (fails at 945 of 1449 cuts)
+  negative control rejected as it should be: mean of 1/|1+2z|^2 by the step-down recursion (zero inside the disk)
+CLAIM 5: PASS  exact mean transmission of 150 words with up to 46 changes against the bound at 1449 cuts, smallest ratio about 5.239 (display only)
+  negative control rejected as it should be: jump norm squared equal to 3 for ratio 2
+CLAIM 6: PASS  constants for 7 ratios, and 4 explicit designs below the constant (ratios 3, 3/2, 10, 1/2) have N G_N > 10^6 at an explicit N. Claims 2, 3 and 5 were run for ratios 2, 3, 3/2, 10, 1/2. The limit argument for all designs rests on proof.md
+ALL CLAIMS PASS
