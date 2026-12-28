@@ -1,0 +1,37 @@
+   [ok] Bell vectors f_0..f_3 orthonormal, so (1 x U)|Phi> = cos r f_0 + sin r sum n_j f_j
+   [ok] one-pair state equals (1-lam) u u^T + lam/4 in that basis, 20 random channels, error 5.0e-16
+   [ok] block structure and closed forms of A, B_i: 1024 exact polynomial identities in (c,s,r,lam)
+   [ok] negative control: a wrong closed form for b2 is detected
+CLAIM 1: PASS  structure of A and B_i for every isotropic prior and noise level
+   [ok] icosahedron means of n, n n, n n n, n n n n equal the sphere means, exact in Q(sqrt5)
+   [ok] averaged spin-2 part of the seed is the projector P_q, exact
+   [ok] five sector projectors are orthogonal and sum to 1, exact
+   [ok] all blocks of the sum of the 25 elements: P_s, (gamma/5)P_q, P_o, P_v and zero cross blocks, exact, so the sum is 1 for all c, alpha, gamma, signs
+   [ok] negative control: replacing one vertex by a copy of another breaks the sum
+   [ok] negative control: a corrupted weight breaks the moment identities
+CLAIM 2: PASS  the covariant measurement has 25 outcomes and is normalized
+   [ok] spin projectors in R^3 x R^16 are exact, with ranks 2j+1, and diagonalize L.S
+   [ok] Lemma 4, items 1 to 5: images of Z lie in the stated eigenspaces with the stated norms, exact and free of the data
+   [ok] Lemma 4, scalars: eigenvalue table of M, p+w=3Q/10, and the five contributions add to g(mu), symbolic
+   [ok] L.S has eigenvalues 1,-1,-2 on spin 1 and 2,-1,-3 on spin 2, exact annihilating polynomials
+   [ok] 10 random exact instances (noise, prior, mu, with both ends mu=0 and mu=3A_s): constraints, S>=0, Tr Y=-g(mu)
+   [ok] negative controls: Y raised by 1e-6, or the antisymmetric multiplier dropped on spin 0, makes S indefinite
+CLAIM 3: PASS  dual point feasible for every mu in [0,3A_s], value (1/3)E|theta|^2 - g(mu)
+   [ok] cases met: priors {'mu=3As': 5, 'interior': 8}, artificial covariant data {'mu=0': 3, 'interior': 3, 'mu=3As': 3}
+   [ok] random isotropic priors with 1 to 3 shells, noise .001 to .99, and artificial covariant data for the case mu=0
+   [ok] measurement risk minus dual value <= 4.8e-50, completeness error <= 5.3e-51 (50 digits)
+   [ok] estimates stay inside the support radius, leftover weights are nonnegative
+   [ok] negative control: a shifted mu gives a strictly smaller dual value
+CLAIM 4: PASS  R_phys = R_NH = (1/3)E|theta|^2 - min g for isotropic priors, all cases
+   [ok] pi enclosed to 90 digits
+   [ok] closed forms of the four radial moments agree with quadrature to 45 digits
+   [ok] stationary point is interior: mu = 0.1747769506922043, 3A_s = 0.294982047885
+   [ok] rational mu lies in (0, 3A_s)
+   [ok] S>=0 at the exact data: all eigenvalues of M in Lemma 4 have certified signs (intervals), with the identities of claim 3
+   [ok] certified: 0.104764107695067939126725015935 <= R_NH <= R_phys <= that + 1e-30, certified width 1.2e-71
+   [ok] 0.10476410769506 < R_NH <= R_phys < 0.10476410769507
+   [ok] estimate radii 0.2813781345 and 0.1205952214 are below pi/4
+   [ok] slack S at the stated data rounded to 40 digits: S>=0 and Tr Y=-g(mu) exactly, least eigenvalue -2e-17 in floats (exact value 0)
+   [ok] negative control: without the antisymmetric multiplier on spin 0 the least eigenvalue is -1.3e-03
+   [ok] 25 outcomes in the qubit basis: risk 0.1047641076950677, completeness 7e-16, least eigenvalues -1e-16 (measurement), -4e-16 (moment block)
+CLAIM 5: PASS  stated experiment: R_phys = R_NH, value enclosed

@@ -1,0 +1,6 @@
+stated ball pi/4 lam 0.50 ratio-1 at the ends (3.766,-0.568) swap-even gain: cutting planes 0.0172419903, closed form 0.0172425216, difference 5.31e-07, worst constraint violation -5.5e-08, rounds 59
+ball pi/2 lam 0.10 ratio-1 at the ends (1.860,-0.089) swap-even gain: cutting planes 0.0765388187, closed form 0.0765396215, difference 8.03e-07, worst constraint violation -7.2e-08, rounds 59
+shell .25pi lam 0.50 ratio-1 at the ends (3.082,-0.471) swap-even gain: cutting planes 0.0363892532, closed form 0.0363893841, difference 1.31e-07, worst constraint violation -7.8e-08, rounds 59
+shell .45pi lam 0.20 ratio-1 at the ends (9.940,0.376) swap-even gain: cutting planes 0.0426642960, closed form 0.0426646868, difference 3.91e-07, worst constraint violation -5.9e-08, rounds 59
+shell .45pi lam 0.50 ratio-1 at the ends (6.012,0.232) swap-even gain: cutting planes 0.0146372041, closed form 0.0146373368, difference 1.33e-07, worst constraint violation -7.6e-08, rounds 59
+ball .6pi lam 0.20 ratio-1 at the ends (27.731,3.757) swap-even gain: cutting planes 0.0026236821, closed form 0.0026239063, difference 2.24e-07, worst constraint violation -9.0e-08, rounds 59

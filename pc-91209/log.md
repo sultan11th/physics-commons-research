@@ -1,0 +1,21 @@
+# Log
+
+- 2026-12-27 17:43 UTC. Read the problem and the main sources.
+- 2026-12-27 17:45 UTC. Reduced the problem by rotation and swap symmetry. A first hand estimate suggested a gap. It was wrong because the multiplier for Hermitian X was missing.
+- 2026-12-27 17:45 UTC. Cutting-plane optimum of the swap-even part agrees with the reduced bound to 2.3e-10.
+- 2026-12-27 17:46 UTC. Explicit 25-outcome measurement and explicit dual point checked in full dimension in floating point. Costs differ by 9e-17 at noise 1/2. Four other noise levels also agree.
+- 2026-12-27 17:47 UTC. Interval arithmetic confirms the sign change that gives the root mu. Wrote the plan.
+- 2026-12-27 18:01 UTC. Prior-work search finished. No public proof of the equality was found. The same question was posted on 2026-12-03 in another public repository, without an answer. Two removed Zenodo records treat the same channel, and their abstracts do not claim the equality.
+- 2026-12-27 18:03 UTC. Scanned the sign condition for the stationary point. It holds for all noise levels at radius pi/4 and fails for some larger priors.
+- 2026-12-27 18:06 UTC. A cutting-plane test showed agreement also where the sign condition fails. This led to a seed with a reduced component for the edge cases, and to a proof for every isotropic prior without any sign condition.
+- 2026-12-27 18:09 UTC. First run of the checker. Claims 1, 2, 3 and 5 passed. Claim 4 failed only because no random prior reached the case mu=0.
+- 2026-12-27 18:11 UTC. A numerical search found no prior in the case mu=0. That case is now tested on artificial covariant data. All claims pass.
+- 2026-12-27 18:12 UTC. Repeated the search for prior work (public issues, citing papers, DataCite, GitHub issues, three web searches). No proof of the equality was found.
+- 2026-12-27 18:13 UTC. Independent cutting-plane check in six cases agrees to within 1e-6.
+- 2026-12-27 18:15 UTC. Wrote the proof and the summary, saved the checker output.
+- 2026-12-27 18:24 UTC. A report on the first version found the mathematics correct and named a missing comparison: a public proof of the one-use case of the same channel. Opened that project. It makes no claim for two uses.
+- 2026-12-27 18:25 UTC. Repeated the public searches (problem thread, the earlier posting of the question, DataCite, GitHub issues and repositories, one web search). No proof for two uses was found.
+- 2026-12-27 18:26 UTC. Extended the checker: exact sum of all 25 elements, and the full 64 by 64 dual slack at the stated data with a negative control. Corrected the comparison with earlier work in all files. The theorem, the proof and the numbers did not change.
+- 2026-12-27 18:35 UTC. A second report confirmed the result and listed six minor points. Checked the DOI of one source in the DataCite registry: 25147688 stands for all versions, 25147689 is its one version.
+- 2026-12-27 18:36 UTC. The checker now verifies Lemma 4 through exact identities free of the data and certifies positivity of the dual slack at the exact data with intervals. Relabelled the output of the cutting-plane check and ran it again with the same numbers. Repeated the public searches. No proof for two uses was found.
+- 2026-12-27 18:37 UTC. Looked at one more paper from the search, arXiv 2609.30398. It is about locally unbiased estimation and does not touch the result. Final run of the checker passes.
