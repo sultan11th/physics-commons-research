@@ -1,0 +1,8 @@
+L=40 kkt=1.67e-13 energy=6.48 mass=28.1 weighted=9.64 outer=0.742 inner=0.752 bump=3.04 lo=0.509 hi=1.34 gaps=9
+L=80 kkt=1.96e-13 energy=6.47 mass=28 weighted=8.84 outer=0.847 inner=1.04 bump=5.78 lo=0.58 hi=1.39 gaps=14
+L=81 kkt=1.88e-13 energy=6.45 mass=27.9 weighted=9.95 outer=0.798 inner=0.899 bump=3.5 lo=0.604 hi=1.35 gaps=15
+L=160 kkt=2.99e-13 energy=6.46 mass=27.9 weighted=8.79 outer=0.853 inner=1.58 bump=7.41 lo=0.591 hi=1.37 gaps=21
+L=161 kkt=2.12e-13 energy=6.45 mass=27.9 weighted=9.47 outer=0.832 inner=0.874 bump=5.6 lo=0.623 hi=1.4 gaps=25
+L=240 kkt=2.27e-13 energy=6.45 mass=27.9 weighted=9.59 outer=0.839 inner=1 bump=4.75 lo=0.667 hi=1.29 gaps=14
+L=241 kkt=2.59e-13 energy=6.45 mass=27.9 weighted=9.04 outer=0.846 inner=1.23 bump=5.24 lo=0.597 hi=1.38 gaps=23
+L=320 kkt=9.19e-09 energy=6.45 mass=27.9 weighted=9.63 outer=0.84 inner=1.33 bump=5.92 lo=0.655 hi=1.3 gaps=17

@@ -1,0 +1,25 @@
+CLAIM 1: PASS | exact: all 13 exponent conditions behind Theorem A hold at g=9/10. Controls g=4/5, 1, 2/3 fail [1, 2, 2] conditions. The theorem itself is proved in proof.md
+  grid minimizer L=7.5 h=0.05: kkt=1.28e-13 energy=7.16 mass=30.2 weighted=6.16 outer=1.11 inner=0.832 bump=2.59 lo=0 hi=1.72 gaps=2
+  grid minimizer L=20 h=0.1: kkt=1.49e-13 energy=6.64 mass=28.2 weighted=7.81 outer=0.958 inner=0.926 bump=4.76 lo=0.526 hi=1.53 gaps=6
+  grid minimizer L=40 h=0.1: kkt=1.67e-13 energy=6.48 mass=28.1 weighted=9.64 outer=0.742 inner=0.752 bump=3.04 lo=0.509 hi=1.34 gaps=9
+  grid minimizer L=41 h=0.1: kkt=1.68e-13 energy=6.51 mass=28.2 weighted=8.59 outer=0.872 inner=0.998 bump=4.53 lo=0.54 hi=1.49 gaps=14
+  grid minimizer L=40 h=0.05: kkt=4.85e-09 energy=6.48 mass=27.9 weighted=9.64 outer=0.744 inner=0.758 bump=3.04 lo=0.509 hi=1.37 gaps=9
+  grid minimizer L=80 h=0.1: kkt=1.96e-13 energy=6.47 mass=28 weighted=8.84 outer=0.847 inner=1.04 bump=5.78 lo=0.58 hi=1.39 gaps=14
+  grid minimizer L=81 h=0.1: kkt=1.88e-13 energy=6.45 mass=27.9 weighted=9.95 outer=0.798 inner=0.899 bump=3.5 lo=0.604 hi=1.35 gaps=15
+  grid minimizer L=120 h=0.1: kkt=2.02e-13 energy=6.45 mass=27.9 weighted=10 outer=0.813 inner=0.942 bump=3.39 lo=0.642 hi=1.32 gaps=19
+  grid minimizer L=160 h=0.1: kkt=2.99e-13 energy=6.46 mass=27.9 weighted=8.79 outer=0.853 inner=1.58 bump=7.41 lo=0.591 hi=1.37 gaps=21
+  grid minimizer L=27.3 h=0.1 (held out): kkt=1.55e-13 energy=6.55 mass=29.6 weighted=9.32 outer=0.832 inner=0.804 bump=4.32 lo=0.507 hi=1.47 gaps=6
+  grid minimizer L=55.5 h=0.1 (held out): kkt=1.77e-13 energy=6.5 mass=28.1 weighted=8.57 outer=0.844 inner=1.07 bump=6.43 lo=0.491 hi=1.45 gaps=11
+  grid minimizer L=66.7 h=0.1 (held out): kkt=2.58e-13 energy=6.46 mass=28 weighted=9.79 outer=0.782 inner=0.844 bump=3.31 lo=0.582 hi=1.36 gaps=12
+  grid minimizer L=101.3 h=0.1 (held out): kkt=1.96e-13 energy=6.46 mass=28 weighted=9.23 outer=0.843 inner=0.956 bump=4.48 lo=0.542 hi=1.43 gaps=19
+  grid minimizer L=133.1 h=0.1 (held out): kkt=3.79e-09 energy=6.46 mass=28.3 weighted=8.79 outer=0.846 inner=1.15 bump=6.81 lo=0.506 hi=1.4 gaps=19
+  grid minimizer L=187.7 h=0.1 (held out): kkt=3.42e-13 energy=6.45 mass=27.9 weighted=9.56 outer=0.842 inner=1.15 bump=4.25 lo=0.624 hi=1.38 gaps=15
+  controls: flat L=20 weighted=2.4 kkt=0.589 flat L=160 weighted=16.7 kkt=1.08 | wave L=160 outer=1.64 bump=4.17
+  note: gaps = grid count of gaps of width >= 1/2. It still grows up to L=160, and lo/hi (least and largest mass of a width 2 annulus over that of w, L/4<=R<=3L/4) are far from 1. These runs do not reach the asymptotic regime and do not confirm Theorems A and B.
+CLAIM 2: PASS | numerical test, not a proof (a weak one): pairings of nu-w with bumps of width 2, over R times the wave bound, stay <= 10 (max 7.41) for 7.5<=L<=187.7 (held-out L: max 6.81). Control: two trial weights violate the optimality condition. Theorem B is proved in proof.md
+CLAIM 3: PASS | numerical test, not a proof: weighted energy/L <= 12 (max 10.03, held-out L: max 9.79), and for L>=20 it varies by a factor 1.28 only, (energy+pressure)/L by 1.030. Control: for the uniform weight it grows by a factor 7.0. Proposition 9 is proved in proof.md
+CLAIM 4: PASS | numerical test, not a proof: waves n=1..8 over their bounds <= 1.2 outside (max 1.11) and <= 2 inside (max 1.58), held-out L: 0.85 and 1.15. Control: full wave gives 1.64. Lemma 12 is proved in proof.md
+  symbol remainder/(A^2 l^3 |theta|^3) for k=0..7: 153.6 20.4 2.9 3.0 2.9 3.0 3.0 2.9 | without the subtraction: 2252 1046 446 451 443 431 460 463
+CLAIM 5: PASS | exact: double commutator identity on integer matrices, the Hessian formula (6.1), and the vanishing of the symbol remainder to fourth order. Numerical test: third order bound of the symbol remainder, uniform in k. Control: the bound fails without the subtraction. Lemma 8 is proved in proof.md
+CLAIM 6: PASS | numerical test, not a proof: |K*w-lambda|(1+d)^3 <= 4 for 0<=d<40, L=50..400 (max 3.72). Control: exponent 1/3 in place of 1/6 gives 2.7e+04. Lemma 4 is proved in proof.md
+all passed: True

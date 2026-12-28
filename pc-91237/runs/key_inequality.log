@@ -1,0 +1,20 @@
+L=20 minimizer: lhs/L=0.153 diff/L=-7.801
+  kind 0 min diff/L=0.233 max lhs/L=16.32
+  kind 1 min diff/L=0.611 max lhs/L=43.23
+  kind 2 min diff/L=13.176 max lhs/L=521.77
+  kind 3 min diff/L=0.176 max lhs/L=18.93
+L=40 minimizer: lhs/L=0.234 diff/L=-9.493
+  kind 0 min diff/L=0.554 max lhs/L=17.51
+  kind 1 min diff/L=0.752 max lhs/L=201.64
+  kind 2 min diff/L=38.086 max lhs/L=2623.89
+  kind 3 min diff/L=0.779 max lhs/L=59.08
+L=80 minimizer: lhs/L=-0.805 diff/L=-9.801
+  kind 0 min diff/L=0.971 max lhs/L=26.85
+  kind 1 min diff/L=1.122 max lhs/L=991.14
+  kind 2 min diff/L=-3.464 max lhs/L=12249.61
+  kind 3 min diff/L=1.447 max lhs/L=297.65
+L=160 minimizer: lhs/L=-0.884 diff/L=-9.807
+  kind 0 min diff/L=1.354 max lhs/L=28.93
+  kind 1 min diff/L=2.891 max lhs/L=3696.60
+  kind 2 min diff/L=23.421 max lhs/L=52775.93
+  kind 3 min diff/L=2.005 max lhs/L=1337.13
