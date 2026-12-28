@@ -1,0 +1,14 @@
+# Sources opened
+- M. Cacciari, A thrust to trust minimum thrust, https://arxiv.org/abs/2512.04244 . Definition (Eqs. 1 and 2), numerical value for six particles (Table 1), the phrase "very likely" (Section 4), the five-particle value (Appendix B).
+- X. Zhang and Z. Cui, supporting note, https://github.com/DelicateNorman/six-particle-thrust/tree/af5d04f96c2cd295b5939070a7e439cbee1b8de0 . Candidate value, local certificate, statement that global optimality is open.
+- Large Signed Sums and the Polarization Constant of Convex Bodies, https://arxiv.org/abs/2502.13752 . Abstract only. Related work on signed sums and circumradii of Minkowski sums.
+- A. Joos and Z. Langi, Isoperimetric problems for zonotopes, https://arxiv.org/abs/2206.03204 . Theorem 5 solves the same extremal problem for d+1 vectors with sum zero, which covers four particles in three dimensions. Section 5 lists open problems.
+- Z. Langi, dissertation, https://real-d.mtak.hu/1729/7/langi.zsolt_176_24_doktori_mu.pdf . Sections 8.2.2 and 8.4. Same theorem for d+1 generators, no case with six generators.
+- Unbalancing unit vectors, https://arxiv.org/abs/2609.31389 . Theorem 1 (lower bound for signed sums of unit vectors) and the conjecture for six unit vectors in three dimensions, without a closure condition.
+- Large signed sums of unit vectors: the first linearly dependent case, https://arxiv.org/abs/2609.21101 . Introduction only. History of the d+1 case.
+- On the Minimax Spherical Designs, https://arxiv.org/abs/2102.04599 . Four unit vectors in three dimensions solved, five described as difficult.
+- U. G. Aglietti, G. Ferrera, W.-L. Ju and J. Miao, https://arxiv.org/abs/2502.01570 . Table 1, earlier numerical value 0.4629 for six particles.
+- R. Heck, dissertation, https://doi.org/10.14232/phd.13013 . Searched by keyword. Small balanced vector sums, not large ones.
+- Commit list of the supporting note, https://api.github.com/repos/DelicateNorman/six-particle-thrust/commits . Checked on 2026-12-27: still one commit.
+- Proposal issue for this problem (number 10652) and its comments. Statement of the problem and of what counts as an answer.
+- Second look at the public issue list, the proposal thread and the commit list of the supporting note on 2026-12-27 at 13:35 UTC. Nothing new.

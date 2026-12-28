@@ -1,0 +1,29 @@
+# Log
+All times are UTC on 2026-12-27. Up to 13:14 the times were first noted only roughly. They were replaced during the revision by the modification times of the files written in each step.
+- 12:25. Start. Read the statement and the sources.
+- 12:28. Multistart search reproduces 0.5363465574 and finds nothing lower.
+- 12:31. First full branch and bound over direction cells, with convex bounds for the lengths, in floating point.
+- 12:33. Dead end: excluding one labelled image of the optimum left unresolved cells in three of four parts. A tie in z gives a second image.
+- 12:34. With both images excluded the floating-point tree closes outside 0.03 rad of the optimum, with 1.66 million nodes.
+- 12:35. 20,000 soundness tests of the cell bound, no violation.
+- 12:36. Near the optimum the tree closes down to 0.0003 rad but not at 0.0001 rad. The local concavity region was sampled, not proved.
+- 12:51. Prior-work search finished. No public global proof for six particles was found. The closest theorem covers four vectors (arXiv:2206.03204, Theorem 5). The candidate value and its local minimality are already public in the supporting note.
+- 12:52. Start of the main session. Public issue search: nothing on this problem.
+- 12:53. An elementary identity gives a local theorem with free lengths and radius 0.02 rad. It replaces the deep part of the tree near the optimum.
+- 12:57. Dead end: strong branching without a fallback rule splits tiny cells forever. 12:58: a fallback to the largest gap repairs it.
+- 13:01. Moving the split point off the midpoint gives no gain. Midpoints are kept.
+- 13:04. The full tree closed in 145 s on 12 threads, with 490,039 excluded leaves and 149 leaves near the optimum.
+- 13:07. First full check: 5 leaves were not proved by the first schedule of the solver in the checker.
+- 13:08. A slower schedule proves these 5 leaves. It is now a second pass in the checker.
+- 13:09. Soundness test on 500 events: no violation. A smoothed random descent always ended at 0.536465360, above the optimum. The smoothing was the cause.
+- 13:10. Direct starts reach the optimum in 362 of 1,600 runs and nothing lower.
+- 13:12. Full check: all claims pass in 130 s on one core.
+- 13:13. The search program reproduces the certificate on 62 of 62 sampled roots. Repeated public issue search, repository check, citation search and web searches (paper, theses, personal pages, general theorem): no global proof found. The citation lookup for arXiv:2206.03204 failed twice in this session.
+- 13:14. High-precision test of 900 leaf certificates finished. First version of all files.
+- 13:27. A review found no error that affects a claim and listed eight smaller points. Revision started.
+- 13:28. Solved the ten ties by hand. The optimum is now also given as the critical point of an explicit function of two variables. A first search for a polynomial of small degree returned spurious relations, because the default tolerance was too loose.
+- 13:31. With a strict tolerance the search finds no relation of degree up to 20 with coefficients up to 1e12. The same search at degree 30 was stopped by its time limit after finding none for T_* with coefficients up to 1e10.
+- 13:32. Interval class with integer end points written for Claims 1 and 2, tested on 145,089 inclusions against mpmath, no violation. mpmath intervals are kept as a second run.
+- 13:33. Second checker in exact integer arithmetic: all 490,039 leaves proved, all 149 marked leaves in the ball.
+- 13:35. Random thrust test removed from Claim 5, since it proves nothing. Rounding text of Section 5 corrected. Public issue search and repository check repeated: nothing new.
+- 13:36. Final checker run on the revised files: all five claims pass in 129 s on one core, exit code 0. Exact recheck of all leaves passes in 26 s on 8 processes.

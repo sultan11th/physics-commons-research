@@ -1,0 +1,2 @@
+events 250, cells tested 242 (events with L > 3.7: 29), in marked cells 8, violations 0, smallest bound - L 3.06e-03, below 0.01: 8
+events 250, cells tested 245 (events with L > 3.7: 32), in marked cells 5, violations 0, smallest bound - L 2.66e-03, below 0.01: 14

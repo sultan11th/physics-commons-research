@@ -1,0 +1,21 @@
+  [own integer intervals] zero isolated within 1e-80: True, other cuts |P|^2<0.95: True, multipliers>0.08: True, 50 digits of T_*: True, explicit form: True
+  [own integer intervals] local quadratic form positive definite at radius 0.02: True, control (weights zero) fails as it must: True
+  [mpmath intervals] zero isolated within 1e-80: True, other cuts |P|^2<0.95: True, multipliers>0.08: True, 50 digits of T_*: True, explicit form: True
+  [mpmath intervals] local quadratic form positive definite at radius 0.02: True, control (weights zero) fails as it must: True
+CLAIM 1: PASS  the event with ten tied cuts exists, is feasible and has thrust T_*
+CLAIM 2: PASS  no other event with all directions within 0.02 rad of the optimum reaches T_*
+  [0 s]
+  roots 4096, nodes 976280, leaves 490188, of them 149 near the optimum, depth 92, vertex error < 2.0e-14
+  marked leaves lie in the ball: True   control (truncated tree) refused: True   60 random events located: True
+CLAIM 3: PASS  the leaves cover every canonical event, marked leaves lie in the ball of Claim 2
+  [23 s]
+  leaves done 1000, failed 0  [24 s]
+  leaves done 101000, failed 0  [43 s]
+  leaves done 201000, failed 0  [63 s]
+  leaves done 301000, failed 0  [84 s]
+  leaves done 401000, failed 0  [106 s]
+  leaves checked 490039, not proved 0
+  control: 4 cells containing the optimum, excluded by the same test: 0 (must be 0)
+CLAIM 4: PASS  every other leaf satisfies L < 3.7289322 < L_*
+CLAIM 5: PASS  T_6 = T_* = 0.536346557418112632673..., tau_max = 0.463653442581887367326..., unique minimiser
+time 129 s

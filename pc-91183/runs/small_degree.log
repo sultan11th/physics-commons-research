@@ -1,0 +1,4 @@
+degree <= 12 in T, coefficients up to 10^12: None
+degree <= 12 in T^2, coefficients up to 10^12: None
+degree <= 20 in T, coefficients up to 10^12: None
+degree <= 20 in T^2, coefficients up to 10^12: None
