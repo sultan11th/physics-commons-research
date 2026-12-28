@@ -1,0 +1,11 @@
+arithmetic test: PASS
+CLAIM 1: PASS  a priori facts. witness ratio<=0.999760, lower bound for d 0.1305, M<=1.1720, b in [0.1457,3.0545]  (0.3 s)
+CLAIM 2: PASS  every minimizer has (z0,P0/z0,b) in the cube of radius 0.005. 9107 leaves of the certificate, by kind {'0': 2184, '1': 2520, '2': 1942, '3': 1099, '4': 310, '5': 321, '6': 419, 'A': 273, 'I': 39}, 1053312 box steps  (8.8 s)
+CLAIM 3: PASS  residual map injective on the cube, max (Hv)_i/v_i <= 0.8201  (17.2 s)
+CLAIM 4: PASS  shape on the cube. S(0)<=-0.0959, cap surely active up to t=0.6923, afterwards (b^2t^2+z^2)'>=0.1425 and P'<=-0.1160  (17.2 s)
+CLAIM 5: PASS  constants. d_* in [0.249134, 0.249156], b_* in [0.372694, 0.372719], t_* in [0.704858, 0.704934], f_*(1) in [0.159593, 0.159612], D in [0.897304, 0.897356], z0 in [0.266934, 0.266944], P0 in [0.093315, 0.093320]  (40.3 s)
+negative control, flat profile as witness: rejected as it must be
+negative control, cube passed off as an excluded leaf: rejected as it must be
+negative control, truncated tree: rejected as it must be
+negative control, cube without subdivision: rejected as it must be
+CLAIM 6: PASS  all parts together: exactly one minimizer, equal to 1 on [0,t_*] and strictly decreasing after t_*  (43.1 s)

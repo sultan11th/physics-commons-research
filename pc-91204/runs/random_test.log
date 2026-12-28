@@ -1,0 +1,4 @@
+jacobian, seed 1: 2000 random pairs in the cube, max of |J0inv dr - dp|/(H|dp|) = 0.1069 (must be below 1)
+root, seed 1: 3000 random root enclosures tested at 6 points with 50 digits, 0 violations
+starts, seed 1: 60 random starts, final log ratio in [6.52e-05, 6.52e-05], L2 distance to f_* at most 3.59e-04
+starts, seed 2: 60 random starts, final log ratio in [6.52e-05, 6.52e-05], L2 distance to f_* at most 3.59e-04

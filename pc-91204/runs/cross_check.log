@@ -1,0 +1,4 @@
+slice 0 of 4: everything outside the cube excluded, 2673 leaves, 25 inside, 3106128 steps
+slice 1 of 4: everything outside the cube excluded, 2158 leaves, 0 inside, 460784 steps
+slice 2 of 4: everything outside the cube excluded, 2652 leaves, 0 inside, 669744 steps
+slice 3 of 4: everything outside the cube excluded, 1940 leaves, 0 inside, 525056 steps
