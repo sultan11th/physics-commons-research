@@ -1,0 +1,15 @@
+0 E-Eref over rho 7.99614 step 1.0e-02 active 4 0s
+20 E-Eref over rho 5.27877 step 5.6e-04 active 5 7s
+40 E-Eref over rho 5.22026 step 1.5e-06 active 6 14s
+60 E-Eref over rho 5.22023 step 5.3e-07 active 6 20s
+80 E-Eref over rho 5.22023 step 1.9e-07 active 6 27s
+100 E-Eref over rho 5.22023 step 6.5e-08 active 6 34s
+120 E-Eref over rho 5.22023 step 2.3e-08 active 6 40s
+140 E-Eref over rho 5.22023 step 8.1e-09 active 6 47s
+160 E-Eref over rho 5.22023 step 2.8e-09 active 6 53s
+180 E-Eref over rho 5.22023 step 9.9e-10 active 6 60s
+rho 0.0001 N 754 planar reference 15.267897226146376 (E-Eref)/rho 5.2202 excess over J* / sqrt(rho) 10.89 | sampled target E0 15.267896975175608 (E-E0)/rho 5.2227
+closure 1.7191439989779587e-15 min dist/(2rho) 0.999999986651608 crossing gaps/(2rho) [np.float64(0.999999999658226), np.float64(0.9999999996582164)]
+contacts near P0 at y/eps [-1.434 -1.355  1.034  1.113] tilt/eps -1.4005185824622217
+multipliers [(77, 0.4076), (78, 0.8872), (108, 1.0751), (109, 0.2078), (190, 0.0275), (191, 0.0275)]
+lowest eigenvalues of the Lagrangian Hessian (no contact curvature) on the tangent space [0.01529195 0.01603482 0.04504185]

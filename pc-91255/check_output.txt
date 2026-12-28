@@ -1,0 +1,27 @@
+enclosure routine against 50 digit quadrature on 40 random elements: True
+  m   in [0.73118302574104, 0.73118302574105]
+  h   in [0.84362725024964, 0.84362725024965]
+  b   in [2.16795591507530, 2.16795591507531]
+  uR  in [1.367810364257, 1.367810364258]
+  tR  in [1.444812755226, 1.444812755227]
+  xR  in [0.491746029633, 0.491746029634]
+  k   in [0.961629919960, 0.961629919961]
+  f   in [1.325365284325, 1.325365284326]
+  K=k/(2 x_R) in [0.977770, 0.977772] [4 s]
+meshes with 827 and 4131 elements on the half curve [16 s]
+  length L in [16.51830, 16.51831], normalized energy of the target in [252.317, 252.318]
+certificates done [17 s]
+two-sided bound of A done [19 s]
+  identities: energy 7.0e-09, coupling 9.4e-12, model lemma: 968 admissible samples, smallest overlap minus bound 0.113
+  rho 1e-03 crossings 4 determinant 5 strand distance/(2 rho) 1.0124  (E-E0)/rho 5.8472  J* 5.1113  closure 1e-14
+  rho 1e-04 crossings 4 determinant 5 strand distance/(2 rho) 1.0058  (E-E0)/rho 5.3424  J* 5.1113  closure 1e-14
+  rho 1e-05 crossings 4 determinant 5 strand distance/(2 rho) 1.0020  (E-E0)/rho 5.1842  J* 5.1113  closure 4e-15
+  control, opposite tilt: crossings 4 determinant 3
+CLAIM 1: PASS  enclosures of m, h, b, the crossing P_R, k, f, K, L and the target energy, with f > 0 and K > 0 (printed digits tested)
+CLAIM 2: PASS  vertical form >= 0.25 |w|^2 (even part 0.55, odd part 0.25). Controls with the crossing condition removed are rejected: True True
+CLAIM 3: PASS  in-plane form >= 0.15 |phi|^2 (even part 0.65, odd part 0.15). Controls (constant 0.17, closure removed) are rejected: True True
+CLAIM 4: PASS  0.935 <= A <= 0.9368, J* in [5.108, 5.112], L^2 J* in [1393, 1395]. Control A >= 0.9368 is rejected: True
+CLAIM 5: PASS  floating point tests: the energy identity, the coupling identity and the model bound hold on random data, the explicit thick curves have determinant 5 and strand distance at least 2 rho at rho = 1e-3, 1e-4, 1e-5, the energy excess over rho approaches J*, the opposite tilt gives determinant 3
+NOTE: the theorem itself is proved in proof.md. This program does not test it. It certifies the inputs of the proof (claims 1 to 4).
+NOTE: the sign changes prove existence of m, h and P_R in the intervals. Uniqueness is taken from the problem statement and Miura, Proposition 3.2.
+time 21 s
