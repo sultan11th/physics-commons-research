@@ -1,0 +1,27 @@
+# Log
+- 2026-12-27 19:52 UTC. Read the problem and the source paper. Multistart least squares for j = 1 to 4. No zero at j = 4, minimum 0.749481 in 6000 starts.
+- 2026-12-27 19:53 UTC. Exact linear elimination of the symmetric conditions. Rank 7 in 10 invariants.
+- 2026-12-27 19:54 UTC. Sign lemma leaves four families. Two are impossible by hand. The other two fail the antisymmetric conditions (rank 4, floating point so far).
+- 2026-12-27 19:55 UTC. Wrote the plan. Next step: make the last rank check exact.
+- 2026-12-27 20:04 UTC. Prior-work search finished. No public proof or example for j = 4 found in papers, citing papers, theses, public issues, GitHub or Zenodo. Semantic Scholar did not answer (429). Dead end: the first thesis link returned a web page, the repository API gave the PDF.
+- 2026-12-27 20:05 UTC. Second session. Read the plan and the source paper sections again. Public issue search: no issue names this problem.
+- 2026-12-27 20:07 UTC. Replaced the case list of the plan by one argument. The four antisymmetric equations of rows 1 and 3 form a 4x4 system with determinant 448(9c^4 +- 2c^2 s^2 + 9s^4), never zero. Exact.
+- 2026-12-27 20:09 UTC. Dead end: a sum-of-squares relaxation with the monomials u_k conj(u_l) only gives the bound 0 for every spin, also for spin 2.
+- 2026-12-27 20:10 UTC. Dead end: the first version of the larger relaxation stalled, because the penalty update had the wrong direction. Fixed.
+- 2026-12-27 20:11 UTC. With all monomials of absolute degree at most 4 the relaxation gives 0.749481 for spin 4, equal to the smallest value of the direct search. It reproduces spins 2, 5/2 (positive) and 7/2 (zero).
+- 2026-12-27 20:13 UTC. Integer certificate for spin 4, checked exactly, F >= 0.7494. Best imperfect probe of a search: error 0.0061134.
+- 2026-12-27 20:15 UTC. First run of the checker: claim 3 failed because the fixed phase was at the wrong end of the listed point. Corrected the list.
+- 2026-12-27 20:17 UTC. Wrote the proof. Tested the 4x4 system and the inequalities of Theorem 3 on random vectors. Repeated the search for prior work: nothing on spin 4 or higher.
+- 2026-12-27 20:18 UTC. Certificate for spin 9/2, F >= 0.9345.
+- 2026-12-27 20:24 UTC. Certificate for spin 5, F >= 0.52. All claims pass for spins 4, 9/2 and 5. The runs for spins 11/2 and 6 continue.
+- 2026-12-27 20:57 UTC. The runs for spins 11/2 and 6 finished. Exact certificates: F >= 0.48 for spin 11/2 and F >= 0.66 for spin 6. Added to claim 5.
+- 2026-12-27 20:57 UTC. Checker rerun from a clean copy, all claims pass. Final public issue search: no solution posted.
+- 2026-12-27 20:57 UTC. Keyword search of the public issues and of the proposal thread: only the proposal itself, one automatic comment.
+- 2026-12-27 21:12 UTC. Corrections after an internal review, which found no fatal problem.
+  - Gave the full title of arXiv:2611.21188 in the source list and in the result file.
+  - The checker and the proof now use the same case names (s_2 = 0 and s_2 not 0).
+  - The listed points, the constant 0.0024 and the spin-3 controls are now evaluated in interval arithmetic instead of plain 50-digit arithmetic. No printed bound changed.
+  - The test for too many terms in the certificate check now comes before the accumulation.
+  - Search values in the table of Section 5 are called upper values.
+  - Separated the average error from the worst-case error. Three searches for the average error gave the same best value. The new listed probe has average error at most 0.005865.
+  - Checker rerun from a clean copy, exit code 0, all six claims pass.

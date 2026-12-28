@@ -1,0 +1,13 @@
+RESULT d 5 j 2.0 full gamma 1.47321429 dual 1.47321429 pr 3.6e-09 dr 6.1e-09
+RESULT d 6 j 2.5 full gamma 0.64573685 dual 0.64573684 pr 2.9e-10 dr 4.9e-09
+RESULT d 8 j 3.5 full gamma -0.00000003 dual 0.00000000 pr 1.7e-10 dr 5.3e-09
+RESULT d 9 j 4.0 full gamma 0.74948034 dual 0.74948085 pr 1.4e-09 dr 3.7e-09
+RESULT d 9 j 4.0 gauge gamma 0.02737096 dual 0.02737096 pr 1.2e-09 dr 9.3e-09
+RESULT d 5 j 2.0 gauge gamma 1.40611014 dual 1.40611014 pr 2.2e-09 dr 6.5e-09
+RESULT d 7 j 3.0 gauge gamma 0.00000005 dual 0.00000000 pr 2.2e-09 dr 3.3e-09
+RESULT d 8 j 3.5 gauge gamma 0.00000001 dual -0.00000000 pr 3.6e-09 dr 7.6e-09
+gamma 0.7494808470 0.7494808466 pr 1.3e-12 dr 3.0e-12
+RESULT d 10 j 4.5 full gamma 0.93690533 dual 0.93690533 pr 8.9e-12 dr 3.3e-09
+RESULT d 11 j 5.0 full gamma 0.53353615 dual 0.53353767 pr 1.9e-09 dr 9.9e-09
+RESULT d 12 j 5.5 full gamma 0.58157939 dual 0.58157690 pr 2.2e-09 dr 5.3e-09
+RESULT d 13 j 6.0 full gamma 0.82342449 dual 0.82343454 pr 9.6e-09 dr 2.4e-06

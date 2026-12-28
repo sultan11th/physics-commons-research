@@ -1,0 +1,26 @@
+   ok   Lemma 1: eigenvectors of J_x and J_y (integers)
+   ok   Lemma 1: amplitudes r and 8-r equal E+O and E-O for x and y
+   ok   Lemma 2: rows 1 and 3 give X0+X2 = X1+X3 = 4
+   ok   Lemma 2: row 4, x minus y, gives S = -(3 sqrt70/35) P2
+   ok   Lemma 2: row 4, x plus y, gives P0 = sqrt70 (2-X0)/28
+   ok   Lemma 3: determinant 448(9 c1^2 s3^2 + 2 c1 c3 s1 s3 + 9 c3^2 s1^2)
+   ok   Lemma 3: 9A^2 +- 2AB + 9B^2 = 8(A^2+B^2) + (A +- B)^2 > 0
+   ok   Case s_2 not 0: s0 = -3 sqrt70/35 < 0 but row 4 needs s0 > 0
+   ok   Case s_2 = 0 (then X0 = 4): |s0| = 2 but P0^2 = 5/14 < 4. Lemma 4, d_2 = 0 (then X0 = 0): s0 = 0 but P0 = sqrt70/14
+CLAIM 1: PASS  algebra of the written proof that no spin-4 vector is uniform on x, y, z (logic of the cases: proof.md)
+CLAIM 2: PASS  exact sum-of-squares certificate: F >= 0.7494 on the whole spin-4 phase torus (F = 0 is needed)
+   ok   interval functions agree with plain 50-digit arithmetic
+CLAIM 3: PASS  the minimum of F lies in [0.7494, 0.749481] (upper end: interval evaluation at an explicit point)
+   ok   first listed probe: error <= 0.006114 for each axis (interval)
+   ok   second listed probe: error averaged over the axes <= 0.005865 (interval)
+CLAIM 4: PASS  error constant from claim 2 is >= 0.0024, listed probes reach 0.006114 (worst) and 0.005865 (average) (inequality chain: proof.md)
+   ok   spin 9/2: F >= 0.9345
+   ok   spin 5: F >= 0.52
+   ok   spin 11/2: F >= 0.48
+   ok   spin 6: F >= 0.66
+CLAIM 5: PASS  exact certificates exclude perfect protractors for the further spins listed above
+   ok   control: a changed certificate proves nothing
+   ok   control: the published spin-3 protractor has F = 0 (below 1e-40)
+   ok   control: the same vector with one phase moved has F > 0
+   ok   control: a certificate with the wrong scale proves nothing
+CLAIM 6: PASS  negative controls behave as they must
