@@ -1,0 +1,1 @@
+S3 classes [1] sizes [3] n 3 range 3 | |G|P(y=1) 1.402(2e-02) | flux weights/uniform 1.406(3e-02) 0.749(6e-03) 1.174(1e-02)

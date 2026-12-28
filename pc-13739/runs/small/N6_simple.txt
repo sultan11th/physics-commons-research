@@ -1,0 +1,4 @@
+N=6 simple: 36 operators, dim H_N 1393, module of psi_1 has dimension 3, weight of the ground state outside it 0.997942
+  blocks (dimension, multiplicity): number {(761, 1): 1, (13, 1): 24, (3, 1): 48, (1, 1): 176}
+  half trace distance of the limit state to rho_e 0.052765, bound of Theorem C 4.1111
+  checks: commutator 3e-17, projection identity 2e-19, eigenvalue clusters 0e+00 against gaps 4e-07, passed True, 4 s

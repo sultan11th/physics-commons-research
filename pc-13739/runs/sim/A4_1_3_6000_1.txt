@@ -1,0 +1,1 @@
+A4 classes [1] sizes [4] n 3 range 3 | |G|P(y=1) 2.801(2e-02) | flux weights/uniform 2.578(4e-02) 0.638(8e-03) 1.438(2e-02) 0.639(9e-03)

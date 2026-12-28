@@ -1,0 +1,1 @@
+D4 classes [1, 2] sizes [2, 2] n 4 range 4 | |G|P(y=1) 1.203(1e-02) | flux weights/uniform 1.199(2e-02) 0.913(1e-02) 0.966(1e-02) 1.177(1e-02) 0.933(1e-02)
