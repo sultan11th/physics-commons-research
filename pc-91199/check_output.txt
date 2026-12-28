@@ -1,0 +1,20 @@
+    rods 31, free junctions 15, exact balances in both states: True, ratio = 4.505874029930...
+    negative control, one geometry factor changed by one part in a million is rejected: True
+CLAIM 1: PASS  exact 31-rod design, 4.505874 < I_+/I_- < 4.505875, so R_* > 4.505874 > 9/2 (computed)
+    corner tests 7938, failed 0. terminal tests 84, failed 0.
+    pair inequality on 20000 random draws of rods of the class: True
+    negative controls, tampered net rejected: True, false level 4 rejected: True
+CLAIM 2: PASS  potential of level 9/2 for the restricted class, all finite tests exact (computed). That they give I_+ <= (9/2) I_- is Lemma 8
+    diagonal cells have one material class and off-diagonal cells two: True. stretched units agree with physical units: True
+    stars with parallel fluxes replaced exactly: 574
+    random networks solved and reduced exactly: 120 (junctions removed 191, kept in open cells 193)
+    of these, 76 end in the restricted class, largest ratio there 2.3214 (bound 4.5)
+    31-rod design: 0 open-cell junctions removed, currents unchanged, ratio 4.505874, in the restricted class: False
+    negative control, star-mesh applied to a star of two classes changes the currents: True
+CLAIM 3: PASS  two classes per off-diagonal cell (computed). Removal steps exact on random stars and networks (computed). General case is Lemmas 3 to 5
+    kernel algebra: in all six off-diagonal cells the only common solution is M = 0: True
+    random nonzero tight data at a class with two directions: 3149, of which 3149 violate the matrix tests
+    negative control, in a diagonal cell a nonzero M passes (no rigidity there): True
+CLAIM 4: PASS  matrix algebra behind the rigidity lemma (computed in all six cells). The lemma itself is Lemma 6 (written proof)
+CLAIM 5: PASS  both numerical inputs of the theorem hold: class bound 9/2 < ratio of a finite design. Non-attainment, R_m < R_* for all m, is the Theorem (written proof)
+time 4.1 s
