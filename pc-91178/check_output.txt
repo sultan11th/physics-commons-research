@@ -1,0 +1,54 @@
+  A1 corner q=0          slow leaves    1 ok
+  A1 q=0                 slow leaves   46 ok
+  A2 low q=0             slow leaves    7 ok
+  A2 corner q=0          slow leaves    1 ok
+  A2 mid q=0             slow leaves   13 ok
+  A2 high q=0            slow leaves    1 ok
+  A3 corner q=0          slow leaves    1 ok
+  A3 q=0                 slow leaves   12 ok
+  A1 corner q=1/4        slow leaves    1 ok
+  A1 q=1/4               slow leaves   57 ok
+  A2 low q=1/4           slow leaves    9 ok
+  A2 corner q=1/4        slow leaves    1 ok
+  A2 mid q=1/4           slow leaves   17 ok
+  A2 high q=1/4          slow leaves    1 ok
+  A3 corner q=1/4        slow leaves    1 ok
+  A3 q=1/4               slow leaves   12 ok
+  A5                     fast leaves   51 ok
+  B1 corner              slow leaves    1 ok
+  B1                     slow leaves  246 ok
+  B2 low                 slow leaves   33 ok
+  B2 corner              slow leaves    1 ok
+  B2 mid                 slow leaves  124 ok
+  B4                     fast leaves  234 ok
+  B5 b<=4/5              fast leaves   44 ok
+  B5 cone                fast leaves    1 ok
+  B5 b>=4/5              fast leaves   28 ok
+  H A4 final square      fast leaves    1 ok
+  H A5 p>=2q             fast leaves    1 ok
+  H G1 slow A            slow leaves    1 ok
+  H G1 slow B            slow leaves    1 ok
+  H G1 fast A            fast leaves    1 ok
+  H G1 fast B            fast leaves    1 ok
+  H G2 slow A            slow leaves    1 ok
+  H curvature A          slow leaves    1 ok
+  H curvature B          slow leaves    1 ok
+  H Y and alpha0 A       slow leaves    2 ok
+  H Y and alpha0 B       slow leaves    4 ok
+  numeric: least slack over 3.2 million random points: slow 1.39e-06, fast 9.44e-09
+  identities used in the hand steps: True
+  numeric: 3000 random cells, least J - B = 0.0031, least (cost - mean F) = 0.0e+00
+  numeric: section 1 on 200 random generators, largest error in (3) and (4) 9.1e-14
+  exact identities of the upper-bound cell: True
+  numeric: R=2 B=1.088312 cell excess for k=10..10^4: 0.02554 0.00257 0.00026 0.00003, generator minus cell cost at n=48,192: 0.0006 0.00004
+  numeric: R=4 B=1.333333 cell excess for k=10..10^4: 0.08710 0.00885 0.00089 0.00009, generator minus cell cost at n=48,192: 0.0048 0.00030
+  numeric: R=9 B=1.580247 cell excess for k=10..10^4: 0.00317 0.00032 0.00003 0.00000, generator minus cell cost at n=48,192: -0.0012 -0.00008
+  numeric: R=100 B=1.760000 cell excess for k=10..10^4: 0.00002 0.00000 0.00000 0.00000, generator minus cell cost at n=48,192: -0.0041 -0.00026
+  numeric: the test cell of the proposers at R=9 (widths 133, 126, 16, 126, not the best four-state cell): 1.58723725
+  negative control: with the bounds raised by 1/20, 13 slow and 4 fast statements fail. Equality points exact: True
+CLAIM 1: PASS  C(R) = B(R) for every R > 1. Follows from claims 2 to 5 and the written proof (the limits in sections 1, 2, 7, 8, 9 are not machine checked)
+CLAIM 2: PASS  slow-site inequality. Exact certificate, plus a float test
+CLAIM 3: PASS  fast-site inequality. Exact certificate, plus a float test
+CLAIM 4: PASS  reduction and final average. Exact identities, plus float tests. The limits are in the written proof
+CLAIM 5: PASS  upper bound. Exact identities of the cell, plus float tests of cells and generators. The lift is proved in section 9
+time 13 s
