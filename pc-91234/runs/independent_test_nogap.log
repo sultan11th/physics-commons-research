@@ -1,0 +1,6 @@
+B 0.241177732920 S 3.925392804 T 1.982417384 w 0.948883443 S0(a) 5.2e-16 S1(a) -5.7e-16
+mode 0 steps 3600000 largest increase of Phi in one step 1.56e-04
+mode 1 steps 7200000 largest increase of Phi in one step 1.48e-04
+mode 2 steps 10800000 largest increase of Phi in one step 4.00e-05
+mode 3 steps 14400000 largest increase of Phi in one step 1.83e-04
+FAIL largest increase 1.83e-04, tolerance 1e-9 for rounding and table interpolation

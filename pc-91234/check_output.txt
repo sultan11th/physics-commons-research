@@ -1,0 +1,41 @@
+CLAIM 1: PASS  stationary cycle exists: 0.24117773292012 < B* < 0.24117773292013, 3.92539280386 < S < 3.92539280387, 1.98241738417 < T < 1.98241738418, 0.94888344274 < w < 0.94888344275
+    ok   L1 dS1/dt1<0 on strip a
+    ok   L1 signs at strip ends
+    ok   L2 S1<0 on P1 away from Gamma_a
+    ok   L3 leading coefficient
+    ok   L3 S0<0 at LOFF
+    ok   L3 Gamma_b inside strip b
+    ok   L4 z2^2>z1^2 on Gamma_a
+    ok   L4 hhat parabola convex
+    ok   L4 S0(hhat)<0 at LOFF
+    ok   L5 dc/de<0 on Gamma_a
+    ok   L5 sign S0(h') = sign(e-e0) on Gamma_a
+    ok   L6 sin^2 t1>sin^2 t2 on Gamma_b
+    ok   L6 de/dc<0 on Gamma_b
+    ok   L6 sign S1(k') = sign(c-c0) on Gamma_b
+    ok   L7 S1(khat) increasing on P4
+    ok   L8 off flow crosses Gamma_a
+    ok   L8 on flow crosses Gamma_b
+    ok   L8 zone a: |z2|>|z1|
+    ok   L8 zone b: 0<t2<t1
+    ok   L8 zones inside the strips
+CLAIM 2: PASS  local potential along the candidate cycle: all inequalities of Lemmas 4 to 7 hold (interval arithmetic)
+    ok   OFF lateral 0 lower bound of W-V: 5.13e-03 on 33016 boxes
+    ok   ON lateral 0 lower bound of W-V: 1.19e-04 on 51392 boxes
+    ok   OFF lateral 1 lower bound of W-V: 1.40e-04 on 30688 boxes
+    ok   ON lateral 1 lower bound of W-V: 3.13e-03 on 52072 boxes
+    ok   Gamma_a unshared lower bound of W-V: 3.14e-03 on 1911 boxes
+    ok   Gamma_b unshared lower bound of W-V: 1.63e-04 on 11097 boxes
+    ok   slab ranges 
+CLAIM 3: PASS  the spline W lies strictly above the local potential on the unshared boundary of the tube (Lemma 8)
+    cells examined 476708, W is a strict subsolution on 379050, tube cells 9279, uncovered 0, levels 5
+CLAIM 4: PASS  every cell of the torus is covered (Lemma 9) and sup Vbar - inf Vbar < 0.585. With claims 1 to 3 and the written proof: log R <= B T + 0.585 for every admissible control
+CLAIM 5: PASS  the two generators u=1, u=1/4 span the full six dimensional Lie algebra (exact arithmetic, rank 6). With the written proof: T(R) <= (log R)/B + constant
+    rejected B lowered by 0.0002
+    rejected W raised by 0.002
+    rejected W lowered by 0.002
+    rejected one coefficient changed by 0.02
+CLAIM 6: PASS  negative controls: four wrong inputs are rejected
+    sanity test in floating point (no proof): 20000 random words, largest weighted rate 0.241177191, largest smaller rate 0.241166033
+time 52 s
+ALL PASS

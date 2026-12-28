@@ -1,0 +1,22 @@
+sin 3006 points, violations 0 largest width 1.2e-12
+cos 3006 points, violations 0 largest width 1.3e-12
+log 3007 points, violations 0 largest width 4.5e-13
+atan 3008 points, violations 0 largest width 3.1e-15
+arccot 3008 points, violations 0 largest width 5.3e-15
+add 3000 points, violations 0 largest width 9.5e-07
+sub 3000 points, violations 0 largest width 4.8e-07
+mul 3000 points, violations 0 largest width 1.3e+02
+div 3000 points, violations 0 largest width 7.7e+02
+sq 3000 points, violations 0 largest width 1.0e+03
+sin wide 3000 points, violations 0 largest width 1.0e+00
+cos wide 3000 points, violations 0 largest width 1.0e+00
+atan wide 3000 points, violations 0 largest width 9.2e-01
+sq wide 3000 points, violations 0 largest width 1.4e+01
+constants enclosed True
+W derivative (0, 0) 62 points, violations 0 largest width 6.8e-15
+W derivative (1, 0) 62 points, violations 0 largest width 1.2e-14
+W derivative (0, 1) 62 points, violations 0 largest width 5.0e-15
+W derivative (2, 0) 62 points, violations 0 largest width 1.4e-13
+W derivative (1, 1) 62 points, violations 0 largest width 1.0e-13
+W derivative (0, 2) 62 points, violations 0 largest width 4.6e-14
+PASS
