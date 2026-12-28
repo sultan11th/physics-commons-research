@@ -1,0 +1,7 @@
+ok   Gauss rule n=24 node error 2.7e-20, max weight error/bound 0.001, sum of weights-2 -4.3e-19
+ok   Gauss rule n=40 node error 3.2e-20, max weight error/bound 0.001, sum of weights-2 -1.1e-19
+ok   Gauss rule n=206 node error 2.7e-20, max weight error/bound 0.000, sum of weights-2 0.0e+00
+ok   Gauss rule n=1500 node error 2.4e-20, max weight error/bound 0.000, sum of weights-2 0.0e+00
+ok   Gauss rule n=6006 node error 2.5e-20, max weight error/bound 0.000, sum of weights-2 0.0e+00
+failures 0
+exit 0

@@ -1,0 +1,15 @@
+ok   interval class, 4000 random cases 
+ok   H norm upper bounds max true/bound 0.999999999999752, excess 2.8e-13
+ok   H inner products max error/allowance 1.83e-03
+ok   enclosures of r_l on cells 
+ok   bounds of P_l and its first two derivatives on [-T,T] 
+ok   c_l(3) P_l(t0)^2<=1 max for l>=1 0.6587
+ok   Kershaw c_l(3) 
+ok   Kershaw c_l(5/2) 1.516398 1.267988
+ok   norm of eps_l, formula (4.1) 
+ok   KW<=6.3 on [0,1/2] max 2.186, KW(0)/2=0.9909
+ok   Hoelder constant 30 largest quotient found 1.942
+ok   contour bound of K eps_x and K eps 0.806 0.417
+Cauchy: Laplacian 26.6, gradient of Laplacian of eps 170.3
+failures 0
+exit 0

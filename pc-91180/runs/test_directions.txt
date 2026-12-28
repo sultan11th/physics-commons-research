@@ -1,0 +1,17 @@
+  [11.8s] P_N system solved, 5390 exponents
+  [16.6s] norms and residuals
+  [17.0s] k-hat
+ok   section 3, K=800 tau=3e-01 largest direct value -1.7201e-03, bound -1.7194e-03
+ok   section 3, K=800 tau=3e+00 largest direct value -1.1138e-03, bound -1.1134e-03
+ok   section 3, K=1200 tau=1e-03 largest direct value -2.4667e-05, bound -2.4628e-05
+ok   section 3, K=1200 tau=1e-04 largest direct value -2.5858e-06, bound -2.5613e-06
+ok   section 3, K=3090 tau=1e-05 largest direct value -2.8110e-07, bound -2.1804e-07
+ok   section 6, Psi'' on cells largest excess -5.12e-03
+ok   section 6, lower bound of r_l on |t-tc|<=.03 largest excess -7.95e-07
+ok   section 6, slopes of w r_l and r_l largest excess -5.10e-07
+ok   section 6, Psi on the other cells largest excess -4.48e-06
+ok   section 6, W largest direct value -0.014703, bound -0.014555
+ok   section 6, bracket of (6.2) for all q0 in the enclosure largest excess -8.90e-04
+ok   section 4.4 (d), weighted supremum of g direct/bound 0.8411
+failures 0
+exit 0

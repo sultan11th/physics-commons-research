@@ -1,0 +1,20 @@
+  [9.6s] local constants {'q2': 0.00783, 'g': 0.02096, 'w2': 0.00576, 't': 0.01465, 'c1': 1.40286, 'C': 0.37519, 'd2': 0.00799, 'gpsi': 0.64486, 'cq': 0.43767, 'L1d': 0.06118, 'L1w': 0.10061, 'L1F': 0.36938, 'gmin': 0.04013, 'N1': 1.47654, 'a': 0.15, 'Q': 0.00907}
+CLAIM 1: PASS  local forward layer: q2+g+w2+t-gmin <= 0.00908, gmin >= 0.04012
+  [36.0s] P_N system solved, 9328 exponents
+  [113.8s] norms and residuals
+  [117.7s] k-hat
+  [152.1s] a posteriori constants: Z 6.26e-07, Y 0.417, G 0.0346, d 0.000226, kappa 0.566
+  [152.5s] F(trial) in [0.01525806160993, 0.01525806162721], surface term error 1.1e-12, norm errors 1.1e-12 and 2.0e-12, gap 8.3e-13
+  [152.8s] localisation: slope 1.7e-08, curvature/2 0.0086 (near), 0.0072 (|t-tc|<.0299), far part -5.8e-06, residual correction 7.4e-07
+CLAIM 2: PASS  J(delta_tc) >= 0.0152580616090 > J0, max J(delta_t) <= 0.0152580616273 < J1, curvature >= 0.0172, |t0-tc| <= 1.09e-5 near tc
+  [161.9s] large forward part, K=5900: [7.0e-07,3.0e-06] -0.0040
+  [165.5s] large forward part, K=3600: [3.0e-06,1.2e-05] -0.0117
+  [166.9s] large forward part, K=2000: [1.2e-05,6.0e-05] -0.0211
+  [168.4s] large forward part, K=1200: [6.0e-05,4.0e-04] -0.0199, [4.0e-04,3.0e-03] -0.0183, [3.0e-03,2.0e-02] -0.0158
+  [170.3s] large forward part, K=800: [2.0e-02,8.0e-02] -0.0123, [8.0e-02,2.0e-01] -0.0080, [2.0e-01,4.0e-01] -0.0051, [4.0e-01,8.0e-01] -0.0027, [8.0e-01,1.5e+00] -0.0019, [1.5e+00,6.0e+00] -0.0019, [6.0e+00,inf] -0.0021
+CLAIM 3: PASS  forward part tau in [7e-07,inf]: (F-J0)/min(tau,1) <= -0.00190
+  [181.5s] small forward part: W <= -0.01447, 301 tau cells, 1406 far cells
+CLAIM 4: PASS  forward part 0<tau<=7e-07: near t0 (F-J*)/tau <= -0.00126, away from t0 F-J* <= -4.15e-6, tau=0 away from t0 <= -4.32e-6
+CLAIM 5: PASS  inf over all laws = min over point masses, min in [0.7042258149, 0.7042258155], minimiser t0 with |t0-(-0.3823895894)| <= 1.12e-05
+CLAIM 6: PASS  negative controls rejected: large-tau test used at tau=1e-9 gives 3.19e+04 > 0, small-tau test without the gain gmin gives 0.0146 > 0
+  [192.9s] done

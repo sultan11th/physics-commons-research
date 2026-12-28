@@ -1,0 +1,6 @@
+ok   Lemma 1, relative error of the identity 4.4e-15
+ok   Lemma 2, relative error of the identity 8.6e-15
+ok   Lemma 3, <A h,R h> 1.9e-16
+ok   (6.2) before the estimates of its terms: largest (left-right)/(|left|+|right|) 0.00e+00, must be <= 0. Smallest relative slack 2.4e-01
+failures 0
+exit 0

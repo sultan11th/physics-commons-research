@@ -1,0 +1,11 @@
+ok   surface term error bound max error/bound 0.430
+ok   two sided H norms with coefficient errors max violation 0.0e+00
+ok   half range integral of kappa_0 W in [0.99086, 0.99086]
+ok   size at mu=0 against the envelope <=1.09 1.0854
+ok   sup of (1-mu^2)P_l^2/lambda on |mu|<=.42 is at most (1/(1-mu^2)) 0.5000
+ok   (1-mu^2)(P_l^2+(1-mu^2)P_l^2/lambda)<=1 0.5000
+ok   1-P_l at negative t, odd l beyond K, small angles min 1.511
+ok   Lemma 11, stored exponentials max error/bound 0.059, Y 205
+ok   4.4 (g), contour bounds |K eps_x| 0.561 (1.4), |K eps| 0.287 (1), |grad K eps| 0.137 (4)
+failures 0
+exit 0

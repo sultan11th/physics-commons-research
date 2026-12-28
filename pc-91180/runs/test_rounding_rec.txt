@@ -1,0 +1,5 @@
+ok   Lemma 8, double precision recurrence max error/bound 0.031
+ok   Lemma 8, extended precision recurrence max error/bound 0.442
+ok   Lemma for R_l, recurrence against 50 digits max error/bound 0.070
+failures 0
+exit 0

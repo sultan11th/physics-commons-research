@@ -1,0 +1,15 @@
+# Sources opened
+
+- https://github.com/DelicateNorman/milne-cone-minimum (commit 921ebfa5df1339f0e2cdf67702a99e911a3bc441). Read sections 3, 4, 5 and 8 to 17 of proof.md. Relied on its sections 3 to 5 for existence and identification of the transport solution, section 9 for the variational bounds and section 10 for the mixture bound. Took the two variational bounds, the bound for mixtures, the certified interval for the minimum and the even trial table.
+- https://arxiv.org/abs/cond-mat/9608093 (Amic, Luck, Nieuwenhuizen). Looked up the very forward value 0.71821164 and the remark on a minimum 0.7092 in one family of phase functions.
+- https://arxiv.org/abs/1905.07825 (d'Eon, McCormick). Looked up the isotropic value 0.7104460896.
+- https://www.mathnet.ru/eng/zvmmf7200 (Kuz'mina and Maslennikov, 1968, in Russian). Read the introduction and the statements of Theorems 1 to 4. They concern continuity of the roots of the characteristic equation in the scattering law. No extremal statement on the extrapolation length was seen.
+- https://www.mathnet.ru/eng/tm2923 (Maslennikov, The Milne problem with anisotropic scattering, 1968, in Russian). Read part of the introduction, the contents and the references, and searched the text by keyword. No bound on the extrapolation length over scattering laws was seen.
+- https://doi.org/10.1117/12.280301 (Aronson, Diffusion boundary conditions for photon waves, 1997, author copy). Tables 1 and 2 give 0.710 for isotropic and linear scattering and 0.712 and 0.714 for Henyey-Greenstein scattering with g = 0.6 and 0.9, without absorption and with matched index.
+- https://arxiv.org/abs/2608.28940 (first-return statistics of a Henyey-Greenstein random walk). Read the abstract and section headings. It does not treat the extrapolation length over scattering laws.
+- https://arxiv.org/abs/cond-mat/9608093, section 5 read again. It suggests 0.718211 as an upper bound from numerical data and gives no lower bound over all laws.
+- https://arxiv.org/abs/1010.5821 (Frank and Lieb, A new, rearrangement-free proof of the sharp Hardy-Littlewood-Sobolev inequality). Theorem 2.2 (sharp inequality on the sphere) and Corollary 4.3 (eigenvalues). Used in section 4.4 (a).
+- https://arxiv.org/abs/1803.00336 (A new and sharper bound for Legendre expansion of differentiable functions). Lemma 2.1 states the sharp Bernstein inequality for Legendre polynomials with constant sqrt(2/pi)(n+1/2)^(-1/2). It cites Antonov and Holsevnikov and Lorch, which were not opened.
+- https://arxiv.org/abs/0904.1049 (Bounds for the ratio of two gamma functions, survey). Inequality (2.14), Kershaw's second double inequality. Used in section 4.4 (a).
+- https://eudml.org/doc/170324 (Ehlich and Zeller, Schwankung von Polynomen zwischen Gitterpunkten). Seen only as a record in a web search. The factor is proved in proof.md, so nothing depends on it.
+- https://arxiv.org/abs/2603.10147 (Bridge scaling in conditioned Henyey-Greenstein random walks). Read the abstract. It treats one family of laws by simulation and no extremal problem over laws.

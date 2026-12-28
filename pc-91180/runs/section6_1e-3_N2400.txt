@@ -1,0 +1,8 @@
+S 0.00841944, row 1 of M u: 7.4e-10
+ok  1-s=1e-06  gain = 0.04441 (certified >= .0400)  W=-0.01615  direct (F-J*)/tau = -0.01568  leading bound = -0.01253
+ok  1-s=1e-05  gain = 0.04320 (certified >= .0400)  W=-0.01603  direct (F-J*)/tau = -0.01606  leading bound = -0.01240
+ok  1-s=3e-05  gain = 0.04245 (certified >= .0400)  W=-0.01589  direct (F-J*)/tau = -0.01678  leading bound = -0.01227
+ok  1-s=1e-04  gain = 0.04301 (certified >= .0400)  W=-0.01565  direct (F-J*)/tau = -0.01848  leading bound = -0.01202
+ok  1-s=3e-04  gain = 0.04420 (certified >= .0400)  W=-0.01527  direct (F-J*)/tau = -0.02077  leading bound = -0.01164
+ok  1-s=9e-04  gain = 0.04421 (certified >= .0400)  W=-0.01466  direct (F-J*)/tau = -0.02286  leading bound = -0.01103
+exit 0
