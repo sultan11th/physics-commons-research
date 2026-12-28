@@ -1,0 +1,25 @@
+python 3.12.9 numpy 2.3.4 mpmath 1.4.1
+   enclosure functions against 60 digit arithmetic: 0 violations  [1 s]
+   Krawczyk test holds with radius 1.0e-7  [1 s]
+   r* in [0.000493360699966073657959794058794716133691463364,  [1 s]
+         0.000493360699966073657959794058794716133691463364]  [1 s]
+      X      0.147569229869852689361616356201
+      Z      0.0656135899384101766308351487309
+      rho    1.42829727561189335902141854469
+      kappa  8.81273392174810513559759788854
+      P      0.950973393476493620515179154034
+      la_1   0.221258397674605465883916048994
+      la_2   0.493600854836792915805814994737
+CLAIM 1: PASS  the optimality system has exactly one solution in the box, r* = 0.000493360699966073657959794058794716...
+   limit shape: edges, signs, interior margin True. Exact rational design: radius r*-1e-30 True, radius r*+1e-30 False  [1 s]
+CLAIM 2: PASS  every r < r* is feasible
+   chain pattern, proved by hand in Lemma 5. Checked here: the number S(1,0,-8,-8) = -8/3, and by sampling only: largest (c+d)/a in 6124 random shapes 0.1228 < 1/8  [1 s]
+CLAIM 3: PASS  the number in Lemma 5 is negative and samples agree with its inequality (proof by hand): no chain pattern 0->1->2->3 at density cap 1000
+   cover: 836897 boxes, leaves {5: 94173, 6: 177762, 7: 45500, 8: 100978, 9: 36}, failures 0  [8 s]
+   negative control: same certificate at 0.99 r*, 6162 sampled leaves fail  [9 s]
+CLAIM 4: PASS  no shape outside the small cube tolerates radius 0.00049336069996607 < r*
+   concavity on 243 of 243 sub-boxes, optimum inside the cube True. Negative control with wrong slopes: 0  [9 s]
+CLAIM 5: PASS  inside the cube the bound is strictly concave with maximum 0 at the optimum, so r* fails there too
+   sampling only, not part of the proof: 169179 of 200000 random designs have a positive radius, the largest is 0.000493360602  [9 s]
+CLAIM 6: PASS  claims 1 to 5 hold and r* < 1/2000, so B(1000) = r*, not attained, and r = 1/2000 is not feasible
+total time 9 s

@@ -1,0 +1,3 @@
+leaves: 116262 sampled values, 0 above the certified bound, largest S -2.71e-08, leaf volume / root volume 1.000000000000000
+shapes: 2939 random shapes, 2939 inside the root box, largest error of the chart formulas 1.2e-09
+PASS
