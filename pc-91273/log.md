@@ -1,0 +1,23 @@
+# Log (UTC)
+
+- 2026-12-28 11:05. Read the statement and the review thread. No earlier solution is listed.
+- 2026-12-28 11:07. Read the proposer's analysis, sections 4 to 12 and 21 to 24.
+- 2026-12-28 11:08. Ran a numerical probe of the bilinear form. Its worst cancellation found decays exponentially in the degree, like the plain product. The remainder estimate held on 300 random pairs.
+- 2026-12-28 11:08. Two web searches found no stronger public result.
+- 2026-12-28 11:09. Wrote down a proof outline for the affirmative answer, based on common record points on a complex ray at a scale of slow growth. Constants are not yet written, so nothing is claimed as proved.
+- 2026-12-28 11:17. Finished the prior-work search (papers, citing papers, public issues, theses, repositories, Zenodo, web pages). No public proof or refutation of the log L / L upper bound was found. Some services did not answer (one Zenodo query, two citation lists), and thesis full texts were not opened.
+- 2026-12-28 11:21. Fixed the full argument in logarithmic coordinates, with all sums and constants explicit (window length 12, growth factor 1 + 1e-7, record exponent 20, radius 1/200).
+- 2026-12-28 11:23. First run of the checker, all constants hold. Regrouped it into independent sections.
+- 2026-12-28 11:24. Exploratory end-to-end test with separate code. The largest d L / log L seen was below 0.87.
+- 2026-12-28 11:26. Wrote the full proof. Line-by-line review found one rounded gradient constant (1.4e-4) too weak for the next line. Replaced it by 1.31e-4 in the text and the checker.
+- 2026-12-28 11:28. The two independent computations of the intensity series agree to more than 120 digits. Repeated the search for prior work (public issues, the review thread, the proposers' repository, citation lists, four web searches including theses and personal pages). Nothing states or proves the upper bound. A Vienna thesis on phase retrieval stability appeared as a search hit and was not opened.
+- 2026-12-28 11:28. Wrote README and result.json. Replaced the intensity routine of the checker by the closed moment formula and compared it with the previous version in exact arithmetic.
+- 2026-12-28 11:29. Final single-core run of the checker, all six claims and all controls pass, exit code 0. Final public issue search found no solution of this question.
+- 2026-12-28 11:42. Received a referee report on the finished text. No fatal point, seven minor ones. The public issue search, the thread of issue 11110 and the proposers' repository were checked again. No new result.
+- 2026-12-28 11:44. Changes made after the report.
+  - Checker. The Chebyshev norm test now compares with the lower endpoint of the interval. An empty test on real spectra was replaced by a test of the inequality in Lemma 9 on pairs with equal first-scattering magnitude. The sampled data step was replaced by a certified inequality for all L >= 1e9.
+  - Thresholds. The report asked for a warning that the thresholds are huge, with a rough estimate of e^120 for N_0. Keeping every term shows that this estimate is too pessimistic. The constant 2e9 holds for every N >= 2, and Theorem 1 holds for all L >= 2. Sections 3, 7 and 8 were rewritten without asymptotic terms. The text now says that the bound is below the trivial value only for L above about 2.86e12.
+  - Phase comparison. The lower bound for the complex field is now proved in the text. The field error bound used is 4*2^N/N!. The report suggested 2*2^N/N!, which the coefficient bound alone does not give.
+  - The open statement of the source is quoted, the step for the even part in Lemma 9 is written with its factor 2/3, the values behind the tight constants are listed, and readers are pointed to Lemmas 6 and 7.
+  - Final single-core run. All six claims and all controls pass, exit code 0.
+- 2026-12-28 11:45. Added a missing empty field to result.json.
