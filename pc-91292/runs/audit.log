@@ -1,0 +1,16 @@
+V chain 0.250: 0.5648780  certificate v: 0.5648784  difference -3.9e-07 (count cutoff 1500, leading tail term added, truncation error below 1e-6)
+V chain 0.300: 0.5601651  certificate v: 0.5601654  difference -3.1e-07 (count cutoff 1500, leading tail term added, truncation error below 1e-6)
+V chain 0.350: 0.5587511  certificate v: 0.5587513  difference -2.5e-07 (count cutoff 1500, leading tail term added, truncation error below 1e-6)
+V chain 0.400: 0.5602401  certificate v: 0.5602403  difference -2.1e-07 (count cutoff 1500, leading tail term added, truncation error below 1e-6)
+V chain 0.450: 0.5642403  certificate v: 0.5642405  difference -1.8e-07 (count cutoff 1500, leading tail term added, truncation error below 1e-6)
+outer residual, minimum over 1200 random points: 0.563263 (must be > 0.561)
+central |eps|,|eps_t|,|eps_tt| over claimed bounds, largest ratio 0.705 (must be < 1)
+table error / majorant = 2.9 U (allowed 2000 U in total)
+generating function check -3.497202527569243e-15
+t 0.25: sup ratios q1 3.495 <= 10.260, q2 24.400 <= 154.347, pi W 2.728 <= 4.431, simulated V 0.5651 +- 0.0017
+   E erf 0.6321205588, 1-exp(-1/(4t)) 0.6321205588
+t 0.35: sup ratios q1 2.627 <= 7.002, q2 12.514 <= 71.842, pi W 2.706 <= 4.045, simulated V 0.5602 +- 0.0016
+   E erf 0.5104583404, 1-exp(-1/(4t)) 0.5104583404
+t 0.45: sup ratios q1 2.139 <= 5.328, q2 7.812 <= 40.967, pi W 2.700 <= 3.831, simulated V 0.5642 +- 0.0016
+   E erf 0.4262465793, 1-exp(-1/(4t)) 0.4262465793
+small t residual by quadrature, minimum 0.57055 (must be > 0.561)
