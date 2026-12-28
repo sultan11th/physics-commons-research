@@ -1,0 +1,16 @@
+- 2026-12-28T11:36:38Z Read the problem statement. Derived a candidate proof of Yes. Started numerical probe.
+- 2026-12-28T11:37:34Z Probe 1 done. Checked the general approximation question in arXiv 2104.12733.
+- 2026-12-28T11:39:14Z Boundary gradient structure confirmed on two random saturated points. Non-affine profile in the covariant kinetic matrix is not C^1.
+- 2026-12-28T11:39:14Z Dead end: the first cutoff test used exponent 1.2, which is not a C^1 function. Exponent 1.7 gives the expected decay.
+- 2026-12-28T11:39:14Z Decision: attempt a full proof of Yes. Two web searches found no earlier answer.
+- 2026-12-28T11:49:27Z Prior-work search done. No public answer found for the boundary case. The interior case is already in the proposal. Thesis search was partly unavailable.
+- 2026-12-28T11:53:13Z Re-derived the whole argument by hand. Found simpler invariants L and A. Started the checker.
+- 2026-12-28T12:03:35Z Checker with six claims finished. Generator list agrees with the character count in degrees 1 to 6.
+- 2026-12-28T12:03:35Z Dead end: a least-squares fit as illustration in claim 6 overfitted at high degree (largest error 11.8 at degree 8). Replaced by explicit Chebyshev approximants, whose error falls.
+- 2026-12-28T12:03:35Z Independent finite-difference test on a non-polynomial invariant, from the raw formulas of the problem: the boundary gradient has the form of Theorem B.
+- 2026-12-28T12:03:35Z Repeated the search for prior work (public issues, papers, theses, personal pages, Zenodo). Nothing found that answers the question.
+- 2026-12-28T12:03:35Z Full proof written and checked line by line. Theorem A (answer Yes), Theorem B (boundary jets), explicit dictionary with D = 1305.
+- 2026-12-28T12:04:42Z Last public issue search: nothing on this problem. Negative control of claim 3 now computed from the function itself. Deliverables final.
+- 2026-12-28T12:14:37Z Revision after the independent report, which found no gap in the proof. Lemma 10 now names the classical polynomial theorem of Weyl and says that only D = 1305 depends on it. The 261 tested features are explained as 257 generators and 4 extra features.
+- 2026-12-28T12:14:37Z Checked the section number of the quote from arXiv 2104.12733: it is Section 7, Discussion. Stated that the open status rests on the proposal and on our search. Marked the claim 6 numbers as sampled values.
+- 2026-12-28T12:14:37Z Reran the checker after the wording changes: all six claims pass. Public issue search: nothing on this problem.

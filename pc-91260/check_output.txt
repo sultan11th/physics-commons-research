@@ -1,0 +1,17 @@
+   257 generators before time reversal, 1301 after it, D = 1305
+   negative control: sum Tr X^+X changes under the gauge group, as it must
+CLAIM 1: PASS - the listed features are G_tot-invariant (exact test at random rational points and group elements)
+   dimensions of the invariants of degree 1..6 by characters: [2, 8, 16, 44, 85, 196]
+   ranks of the products of the listed generators:            [2, 8, 16, 44, 85, 196]
+   negative control: without m.s only 7 of 8 quadratic invariants are reached
+CLAIM 2: PASS - the listed generators span all K_cpt-invariants of W up to degree 6 (ranks modulo a prime, all degrees by proof.md and Weyl's classical theorem)
+   261 features (257 generators and 1/n, A, |grad n|^2, G), 10 exact boundary points, all gradients have the form of Theorem B
+   negative controls: tau_22^2 is rejected, det*Tr(T^2), which is not C^1, fails the affine test
+CLAIM 3: PASS - boundary values and gradients of the 257 generators and the 4 extra features have the form of Theorem B (exact, general case by proof.md)
+   20 exact boundary points. Negative control: dropping the correction |x0|^2 b/N breaks the match
+CLAIM 4: PASS - det, Tr S and G realize every boundary jet of Theorem B (exact test of the formulas)
+   200 exact random slices: gauge move, omega formula, realizable segment, length bound
+CLAIM 5: PASS - slice, segment and omega estimates of the cutoff lemma (exact test on random slices, general case by proof.md)
+   degree of the explicit polynomial and largest C^1 error on 4000 points: 12: 1.048, 28: 0.216, 80: 0.111, 240: 0.061, 800: 0.035
+   sup |D(R chi)| for cutoff 1e-1, 1e-2, 1e-3, 1e-4: 0.5434, 0.0351, 0.0045, 0.0004
+CLAIM 6: PASS - numerical illustration of the density theorem only. The theorem itself (answer YES) is proved in proof.md
