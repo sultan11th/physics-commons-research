@@ -1,0 +1,6 @@
+2 smaller hitting sets: 0 hitting sets 1 rank defect {np.int64(0)} solutions 1 [[np.float64(0.5), np.float64(0.5), np.float64(0.5)]]
+3 smaller hitting sets: 0 hitting sets 3 rank defect {np.int64(0)} solutions 3 [[np.float64(0.0), np.float64(0.0), np.float64(0.5), np.float64(0.5), np.float64(0.5), np.float64(0.5)], [np.float64(0.0)
+4 smaller hitting sets: 0 hitting sets 10 rank defect {np.int64(0)} solutions 10 [[np.float64(-0.5), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.5), np.float64(0.5), np.float64(0.5
+5 smaller hitting sets: 0 hitting sets 15 rank defect {np.int64(0)} solutions 15 [[np.float64(-1.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0
+n=5 best r 1.3333333333333328 [ 0.3333  0.3333  0.6667 -0.3333  0.3333 -0.      0.3333 -0.      0.3333
+  0.6667  1.3333]

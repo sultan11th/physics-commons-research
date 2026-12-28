@@ -1,0 +1,45 @@
+claim 1
+  n=3: 0 forbidden triples, no family above 3: True, families of size 3: 1, all are star families: True
+  n=4: 1 forbidden triples, no family above 6: True, families of size 6: 3, all are star families: True
+  n=5: 10 forbidden triples, no family above 11: True, families of size 11: 10, all are star families: True
+  n=6: 65 forbidden triples, no family above 20: True, families of size 20: 15, all are star families: True
+  n=4: 60 random maximal families, largest 6, bound 6, attained 60 times
+  n=5: 500 random maximal families, largest 11, bound 11, attained 433 times
+  n=6: 1000 random maximal families, largest 20, bound 20, attained 436 times
+  n=7: 500 random maximal families, largest 37, bound 37, attained 174 times
+  n=8: 150 random maximal families, largest 70, bound 70, attained 56 times
+  control: each star family is valid and every extra cut breaks it, n=4..8
+CLAIM 1: PASS  set theorem: exhaustive for n=3..6 vertices, induction step tested for n=4..8 (all n: proof.md)
+claim 2
+  star of Abiuso et al., N=2..13, g_1 = [3, 6, 11, 20, 37, 70, 135, 264, 521, 1034, 2059, 4108]
+  N=2: all 2197 integer Hamiltonians with coefficients -6..6, 1956 with one ground state, max g_1 = 3
+  N=3: all 117649 integer Hamiltonians with coefficients -3..3, 91592 with one ground state, max g_1 = 6
+  N=4: all 9765625 integer Hamiltonians with coefficients -2..2, 6690208 with one ground state, max g_1 = 11, max window count = 11, maximisers by gap {4: 160, 8: 160}
+  controls: four ground states allow g_1=12 > 11 at N=4: True. A three-spin term allows 7 > 6 at N=3: True. Bound minus 1 fails: True
+CLAIM 2: PASS  g_1 <= 2^(N-1)+N-1: exhaustive small boxes for N=2,3,4, attained by the star for N=2..13 (all N: proof.md)
+claim 3
+  N=2: 5589 random Hamiltonians with one ground state, largest number of states in the window 3, bound 3, attained 3763 times, window holds more than one level 3062 times, g_1 = bound 802 times and always a star
+  N=3: 8646 random Hamiltonians with one ground state, largest number of states in the window 6, bound 6, attained 2719 times, window holds more than one level 6179 times, g_1 = bound 377 times and always a star
+  N=4: 8635 random Hamiltonians with one ground state, largest number of states in the window 11, bound 11, attained 1670 times, window holds more than one level 6115 times, g_1 = bound 350 times and always a star
+  N=5: 5769 random Hamiltonians with one ground state, largest number of states in the window 20, bound 20, attained 754 times, window holds more than one level 4126 times, g_1 = bound 250 times and always a star
+  N=6: 3832 random Hamiltonians with one ground state, largest number of states in the window 37, bound 37, attained 290 times, window holds more than one level 2763 times, g_1 = bound 127 times and always a star
+  N=7: 1923 random Hamiltonians with one ground state, largest number of states in the window 70, bound 70, attained 145 times, window holds more than one level 1375 times, g_1 = bound 80 times and always a star
+  N=8: 768 random Hamiltonians with one ground state, largest number of states in the window 135, bound 135, attained 46 times, window holds more than one level 520 times, g_1 = bound 36 times and always a star
+  control: with the end point E_0+4/3 gap included the count is bound+1 for N=3..12, excess = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+CLAIM 3: PASS  window of width 4/3 gap: random tests N=2..8, constant 4/3 sharp for N=3..12 (all N: proof.md)
+claim 4
+  N=2: 4 maximising Hamiltonians at fixed gap (formula 4), each checked by enumeration
+  N=3: 24 maximising Hamiltonians at fixed gap (formula 24), each checked by enumeration
+  N=4: 160 maximising Hamiltonians at fixed gap (formula 160), each checked by enumeration
+  N=5: 480 maximising Hamiltonians at fixed gap (formula 480), each checked by enumeration
+  N=6: 1344 maximising Hamiltonians at fixed gap (formula 1344), each checked by enumeration
+  two-centre star, N=3..11, g_1 = [6, 11, 20, 37, 70, 135, 264, 521, 1034]
+  its whole spectrum equals that of the star of Abiuso et al. and the formula in proof.md, N=3..11
+  control: a star with a wrong central field stays below the bound: True
+CLAIM 4: PASS  maximisers: list and count checked for N=2..6, equal spectra for N=3..11 (completeness for all N: proof.md)
+claim 5
+  1632 pairs (Hamiltonian, temperature with T <= gap/2) satisfy the bound, interval arithmetic, enclosures agree with 50 digit sums
+  star at gap/T = 60: the ratio is within 1e-6 of 2^(N-1)+N-1 for N=2..7
+  control: the bound with 2^(N-1)+N-2 as leading term fails for the star: True
+CLAIM 5: PASS  Fisher information bound for T <= gap/2: interval tests N=2..7 (all N: proof.md)
+ALL CLAIMS PASS

@@ -1,0 +1,5 @@
+n 4 bound 6 max 6 attained 300 largest other 0 k histogram {2: 300}
+n 5 bound 11 max 11 attained 1268 largest other 10 k histogram {2: 1500}
+n 6 bound 20 max 20 attained 508 largest other 18 k histogram {2: 1456, 3: 44}
+n 7 bound 37 max 37 attained 209 largest other 35 k histogram {2: 800}
+n 8 bound 70 max 70 attained 50 largest other 68 k histogram {2: 200}
