@@ -1,0 +1,12 @@
+G(w0) (3.6093031e-12 - 1.2703816e-12j) G' (0.6281819313 - 0.009685768526j) G'' (-0.25558394 - 0.096888202j)
+max |G''| sampled on the circle 0.296052
+winding number 1.0
+Psi(0.7) 0.6618758086
+Section 10 remainder 0.2730757399
+violations of the factor in (N4): 0
+max of the convolution constant: 1.517106786434368
+p 2.5 max |R| leading terms 0.078815
+p 3.0 max |R| leading terms 0.017602
+p 3.7 max |R| leading terms 0.0013571
+p 5.0 max |R| leading terms 4.2318e-6
+p 8.0 max |R| leading terms 2.8809e-13

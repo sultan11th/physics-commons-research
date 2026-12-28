@@ -1,0 +1,9 @@
+x= 6  Lemma 3(ii): needed C0 <= 0.009 (max Y 0.15)   (9): needed C <= 0.626   control 0.2
+x= 8  Lemma 3(ii): needed C0 <= 0.010 (max Y 0.11)   (9): needed C <= 0.659   control 0.4
+x=10  Lemma 3(ii): needed C0 <= 0.012 (max Y 0.14)   (9): needed C <= 0.713   control 1.0
+x=12  Lemma 3(ii): needed C0 <= 0.004 (max Y 0.14)   (9): needed C <= 0.734   control 2.2
+x=14  Lemma 3(ii): needed C0 <= 0.013 (max Y 0.16)   (9): needed C <= 0.736   control 5.0
+x=17  Lemma 3(ii): needed C0 <= 0.020 (max Y 0.10)   (9): needed C <= 0.743   control 16.2
+x=20  Lemma 3(ii): needed C0 <= 0.002 (max Y 0.16)   (9): needed C <= 0.745   control 35.5
+growth of the control from x=6 to x=20: 178 (p^14 = 292)
+bounded constants, control grows as it must

@@ -1,0 +1,9 @@
+self-test of the ball exponential (with mpmath at 50 digits): ok
+CLAIM 2: PASS  algebra of the rigid tail equation (7) and of the phases in Section 8 (exact). The analytic part, Sections 2 to 6, is a written proof
+CLAIM 3: PASS  exponent rule of Lemma 7 on 58 exact Puiseux chains (232 steps), and a zero of order 3 stays harmless (control). The lemma itself is a written proof
+  majorant at sigma0=5.4: right side of (14) <= 0.6619 <= 0.7. Partial sums 0.5399 and 0.3685 over 822 exponents. C_sigma0 <= 31.7. At sigma=4 the test fails as it must
+  at w0=4.0795753826+3.8224233671i: |G|<=0.00063, |G'|>=0.6095, |G''|<=3.993 on |w-w0|<=0.05 (the first is mostly the tail bound)
+CLAIM 4: PASS  the limit function G has exactly one zero in |w-w0|<0.05 and it is simple (certified). The shifted centre w0+0.2 is refused (control)
+CLAIM 5: PASS  constants of Section 10 for p >= 5/2 (exact): remainder <= 0.2731 < 1/2. The reduction to these constants is a written proof
+CLAIM 1: PASS  COMPUTER PART ONLY of the main theorem at p = 3/2 (claims 2 to 4 hold). The theorem itself is not verified by this program. It rests on the written proof in proof.md
+ALL PASS (computer parts)

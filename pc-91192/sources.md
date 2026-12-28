@@ -1,0 +1,16 @@
+# Sources
+- https://github.com/DelicateNorman/hertz-tail-phase (commit f6008b3f32be5f59e973b34666c17717d9202f7b), proof.md sections 5 to 10 and 19. Taken: existence and regularity of the periodic function L, the refined tail asymptotics, the exploratory numbers at exponent 3/2.
+- https://arxiv.org/abs/0808.3059v3 Section III.3, Eqs. (20) to (27). Taken: the heuristic shift relation for the tail and its constant-coefficient solution.
+- https://arxiv.org/abs/1105.3364v1 abstract and keyword passages. Taken: existence of bell-shaped waves.
+- https://arxiv.org/abs/0704.3952 Theorem 2.4. Taken: for polynomial Poincaré equations the periodic function is constant only for maps conjugate to a power or a Chebyshev polynomial.
+- https://arxiv.org/abs/1206.1468 Theorem 1.3. Taken: a nonconstant analytic periodic amplitude for quadratic maps, as a related result.
+- https://arxiv.org/abs/1209.0043 Eqs. (13) and (14). Taken: the same shift relation for a discrete Burgers front, solved there with a constant coefficient.
+- https://arxiv.org/abs/1612.03977 Eq. (20). Taken: the short upper bound that gives double-exponential decay.
+- https://arxiv.org/abs/1911.06018 Section 2.4. Taken: general decay estimates for nonlinear convolution equations, with no tail coefficient.
+- https://arxiv.org/abs/2004.00829 introduction and Main Result 2. Taken: uniqueness is known there for bilinear laws only.
+- https://arxiv.org/abs/2504.12171 numerical section. Taken: fast decay of a semi-discrete Burgers wave is observed, not proved.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/6072 Taken: two-sided tail bounds for dimer chains with different constants.
+- https://doi.org/10.1090/S0002-9939-05-07851-2 abstract only, the full text was not reachable (two attempts, access refused). Taken: double-exponential decay is proved there.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/10723 the proposal and its one automatic comment. Taken: the exact statement of the question.
+- https://api.datacite.org record of doi 10.5281/zenodo.25210665 (Z. He, tails of the double-update travelling wave), abstract only, the full text was removed from Zenodo. A different equation with base 2. Nothing taken.
+- https://arxiv.org/abs/2512.05913 passages on double exponential tails. A different wave equation, tail conjectured only. Nothing taken.

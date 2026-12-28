@@ -1,0 +1,13 @@
+iterations 74 last change 5.8548721426632255e-12 amplitude defect -7.771561172376096e-16
+h coefficients [1.0, -7.2, 9.541, -4.271, -13.342, -71.319]
+c 6.696271180921689
+x=3.9993 W=18.7717100917 W-pred=-7.14e-10 last term 1.0e-13
+x=4.4738 W=25.1496114346 W-pred=2.54e-10 last term 7.1e-15
+x=4.9993 W=34.0150612873 W-pred=-7.02e-10 last term 3.6e-16
+x=5.4218 W=42.8037787650 W-pred=2.98e-10 last term 3.3e-17
+x=5.8147 W=52.5665838317 W-pred=-1.09e-09 last term 3.5e-18
+x=6.1853 W=63.4249795151 W-pred=1.44e-10 last term 4.3e-19
+x=6.4738 W=73.1504684701 W-pred=1.42e-14 last term 8.3e-20
+x=6.8147 W=86.2852756078 W-pred=-1.64e-09 last term 1.2e-20
+x=7.1853 W=102.8862759245 W-pred=4.33e-10 last term 1.5e-21
+n=30 modulation peak to trough on [6,7]: 1.388e-10
