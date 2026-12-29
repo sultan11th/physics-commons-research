@@ -1,0 +1,11 @@
+  N=2: delta3/b^3 <= 167.6, eta_3 <= 0.000927, a <= 0.001031, M11 <= 0.0535, M12 <= 0.0486, M21 <= 0.1136, hh <= 1.7822, hv <= 0.4576, vv <= 0.0676 + 4.1165
+  N=3: delta3/b^3 <= 239.6, eta_3 <= 0.001325, a <= 0.001463, M11 <= 0.0797, M12 <= 0.0698, M21 <= 0.2056, hh <= 3.2178, hv <= 0.4544, vv <= 0.0376 + 4.0946
+  N>=4: delta3/b^3 <= 242.6, eta_3 <= 0.001342, a <= 0.001474, M11 <= 0.0800, M12 <= 0.0702, M21 <= 0.2055, hh <= 3.2248, hv <= 0.3651, vv <= 0.0248 + 4.0817
+CLAIM 1: PASS  constant chain for c=1/400: horizontal pairs, prefactor/N^2 <= 1.7823 (N=2), 3.2179 (N=3), 3.2249 (N>=4), all <= 4
+CLAIM 2: PASS  constant chain for c=1/400: one vertical plaquette <= 0.4577 N^2, two vertical plaquettes <= 0.0677 N^2 + 4.1166
+CLAIM 3: PASS  exact test on random examples, N=2..6: Delta U = -(N-1/N)U, gradient pairing, Delta H = G - scalar (all N: written proof), wrong coefficient rejected: True
+CLAIM 4: PASS  test on examples (general case: written proof): ring geometry j<=30 exact, 1500 random clusters: enclosed/(2(L-1)^2) max 0.443, 141 hull overlaps all with an enclosed vertex
+CLAIM 5: PASS  SU(2) consistency (floating point): cube oscillation/bound max 0.0010, tower |Cov|2^(d/2)/N^2 max 3.4e-05
+CLAIM 6: PASS  window in the variable N^2|beta|: N^(3/2)/400 >= 0.00707 for all N>=2, above 1/250, which is above every explicit earlier value in the README table
+NEGATIVE CONTROL: chain with c=1/300 at N=3 is rejected
+ALL PASS
