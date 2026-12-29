@@ -1,0 +1,18 @@
+# Sources opened
+
+- M. Dall'Arno, F. Buscemi, M. Ozawa, arXiv:1402.0602, https://arxiv.org/abs/1402.0602. Concluding section read. It gives the numerical minimum of about 3.433 bits for the 16 covariant SICs in dimension 4, without proof, and says that tightness of the bound is not clear for d >= 4.
+- A. Szymusiak, arXiv:1405.0052, https://arxiv.org/abs/1405.0052. Closing remarks read. Dimension 3 is solved. Numerical calculations in dimensions four to six break the pattern.
+- A. Szymusiak, W. Slomczynski, arXiv:1512.01735, https://arxiv.org/abs/1512.01735. One passage of the text read. The bound is reached for the Hoggar SIC in dimension 8, and numerical results suggest that it is not reached in dimensions 4 and 5.
+- A. Szymusiak, arXiv:1701.01139, https://arxiv.org/abs/1701.01139. Introduction read in part. It lists the measurements whose minimum entropy is known. Dimension 4 is not in the list.
+- W. Slomczynski, A. Szymusiak, arXiv:1402.0375, https://arxiv.org/abs/1402.0375. Part of the introduction read. It describes where the interpolation method works.
+- W. Slomczynski, A. Szczepanek, arXiv:1612.03363, https://arxiv.org/abs/1612.03363. One passage read. The general entropy bound for SICs is known to be reached in dimensions 2, 3 and 8.
+- arXiv:2611.00599, https://arxiv.org/abs/2611.00599. Appendix I.2 read. It uses interval branch and bound over pure states in dimension 3 for a different quantity.
+- arXiv:2612.00039, https://arxiv.org/abs/2612.00039. Abstract and list of contributions read. It treats entropy sums for bases in dimension 4, not SICs.
+- X. Li, Uniqueness of the complex SIC in dimension four, https://doi.org/10.5281/zenodo.25644914 and https://github.com/motives3/sic4-lean. Abstract and part of the README read. It claims that all SICs in dimension 4 are unitarily equivalent. The proof was not checked here.
+- A. Szymusiak, PhD thesis, Jagiellonian University, 2015, https://ruj.uj.edu.pl/xmlui/handle/item/278050. Only the catalogue record was read. The text is restricted and was not read.
+- D. M. Appleby, SIC-POVMs and the extended Clifford group, arXiv:quant-ph/0412001, https://arxiv.org/abs/quant-ph/0412001. Passage on dimension 4 read. The extended Clifford orbit of one fiducial vector gives 16 SICs, and the paper quotes Renes, Blume-Kohout, Scott and Caves for the count of 16. Used only in Remark 1 of the proof.
+- A. J. Scott, M. Grassl, SIC-POVMs: A new computer study, arXiv:0910.5784, https://arxiv.org/abs/0910.5784. One passage on completeness of the list of covariant SICs read. The authors are confident, on the basis of an exhaustive computer search, that the list is complete up to dimension 50.
+- Physics Commons proposal 12129 by Huai-Ming Yu. Problem statement, threshold, approximate minimizer and known bounds.
+- A. Szymusiak, poster "Pure states of minimum and maximum uncertainty for SIC-POVMs", QIP 2015. Only a search summary was seen, not the poster. According to it the poster treats dimension 3.
+- A. Szymusiak, seminar slides "Informational power of the Hoggar SIC-POVM", 19 October 2015, https://chaos.if.uj.edu.pl/ZOA/files/semianria/chaos/2015_10_19.pdf. All slides read. Slide 8 says that the upper bound is satisfied for d = 2, 3 and that "Some preliminary numerical calculations in dimensions 4 to 6 indicate that it is not always the case." This is indirect evidence that the unread thesis of the same year has no proof in dimension 4.
+- https://github.com/hmyuuu/OP/tree/909837534de4d946543c57dd95e68f827d298a53/problems/staged-op-0063-4d-sic-informational-power (H.-M. Yu, solution of the proposer). README and proof read on 29 December 2026, after this work was finished, for the comparison only.

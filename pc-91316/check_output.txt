@@ -1,0 +1,18 @@
+CLAIM 1: PASS  exact arithmetic: SIC, sum v v^* = 4N I, 96 monomial symmetries, domain reduction, pair AB = iBA acting transitively [0 s]
+CLAIM 2: PASS  local lemma: growth constant 0.07 for trace distance <= 0.0121, tangential gradient <= 8e-46 [0 s]
+CLAIM 3: PASS  cover: 718624 cells by the bound (0 fail), 4586 local (0 fail), 6058 outside (0 fail), 60 random cells: 50 digit pivot above the certified one by at most 3.84e-13, width of ln on [1e-22,1] <= 7.89e-14 [31 s]
+CLAIM 4: PASS  H_min in [2.3795273174310818072234514437266795, 2.3795273174310818072234514437266796] > 2.3795273174, W in [0.3930614048086994304454770421060267, 0.3930614048086994304454770421060268] nats, [0.5670677394823600228749348487479335, 0.5670677394823600228749348487479336] bits (with Theorem 1 of proof.md) [31 s]
+CLAIM 5: PASS  48 minimising rays, squared trace distance between two of them >= 0.23, H >= H_min + T^2/20 (with Theorem 1 of proof.md) [31 s]
+CLAIM 6: PASS  state with (H - H_min)/T^2 <= 0.0616506 < 0.0617, so 1/20 cannot be replaced by 0.0617 [31 s]
+CONTROL: PASS  rejected: one changed sign in the SIC
+CONTROL: PASS  rejected: cells with H_min raised to 2.3796
+CONTROL: PASS  rejected: multipliers set to zero
+CONTROL: PASS  rejected: tree with a split removed
+CONTROL: PASS  rejected: signed codes with a cell marked -1
+CONTROL: PASS  rejected: a cell with the unknown code 4
+CONTROL: PASS  rejected: a multiplier that is not a number
+CONTROL: PASS  rejected: a cell that is too large
+CONTROL: PASS  rejected: the claim H_min >= 2.37952731744
+CONTROL: PASS  rejected: a local growth constant of 0.2
+SAMPLE: PASS  20000 random states in cells, smallest H - H_min - T^2/20 = 1.15e-05
+RESULT: ALL CLAIMS PASS [33 s]
