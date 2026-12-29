@@ -2356,7 +2356,7 @@ Done.
 
 ## USER  2026-12-25T22:41:23
 
-[Instruction text removed. It asks to fix every problem in the review report, rerun the checker and update the files.]
+[Instruction text removed. It asks to continue the work, because the session was cut off before it finished.]
 
 ### TOOL CALL Bash  2026-12-25T22:42:23
 
