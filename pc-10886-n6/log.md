@@ -1,0 +1,23 @@
+# Log (UTC)
+
+- 2026-12-29 01:18. Session start. Read the plan, the problem and the public issues. No issue gives a bound on G or Q.
+- 2026-12-29 01:30. The functionals of an earlier probe were not available. All functionals were fitted again. Moved the whole computation to the rho frame, where the energy cutoff can be as low as 22.
+- 2026-12-29 01:45. Linear programs show that the lower bound on Q needs no gap assumption at Delta_sigma near 0.518. The plan for all configurations was changed to that stronger form.
+- 2026-12-29 02:04. The rigorous checker works. Point functionals for the square and the tetrahedron pass. Started the fit of the cells.
+- 2026-12-29 02:10. Dead end: a universal bound up to Delta_sigma = 1. The upper bound on G(1/2) without a gap, which the cut of the target needs, does not exist near Delta_sigma = 1 (see arXiv:2107.01215, Section 5.1), and the intervals of Delta_sigma would be very narrow. Range limited to 0.5405.
+- 2026-12-29 02:20. Vectorised checker, 0.4 s per cell. Functionals with 36 components for the two special points. Attempt with 45 components failed for the lower bound at the square (linear program not accurate enough).
+- 2026-12-29 02:34. All intervals of Delta_sigma and the rectangle R are covered.
+- 2026-12-29 02:35. Read the checker line by line. Three allowances made stricter: the second derivative of the Wick sum over the interval of Delta_sigma, powers in remainder bounds, and an explicit test r < R in the cut.
+- 2026-12-29 02:38. Repeated the public issue search and the citation search. Nothing new on G or Q in the issues. Found and read arXiv:2012.10454, Zenodo 25496546 and two papers on hexagonmath.org.
+- 2026-12-29 02:40. Full check passes (238 s). Independent cross-check of this first version (without the two intervals next to 1/2) with 2340 random samples: no violation. This run is superseded by the saved run with 2400 samples, see 03:33. Enclosures compared with mpmath at 50 digits: all hold.
+- 2026-12-29 02:41. Linear programs show that the bound without assumptions rises towards 1 at Delta_sigma = 1/2. Started two more intervals there. First targets 0.99 and 0.97 were too close to the optimum for cells of useful size. Lowered to 0.98 and 0.95.
+- 2026-12-29 03:02. Several fits near 1/2 stopped with numerical errors of the simplex solver. Changed to the interior-point solver, a smaller bound on the coefficients and a denser grid. Then nearly all cells passed at the first attempt.
+- 2026-12-29 03:12. Second search for prior work: papers citing arXiv:2012.10454, theses, general web search. Nothing stronger found.
+- 2026-12-29 03:24. The two intervals next to 1/2 are covered (42 and 39 cells).
+- 2026-12-29 03:28. Final full check passes: five claims, five negative controls, 218 s on one core.
+- 2026-12-29 03:28. The first repetition of the independent cross-check stopped twice at its own accuracy test for the Pade approximant at the tetrahedron (difference 2e-12, limit 1e-12). No bound was violated. Raised the order of the approximants and repeated all runs.
+- 2026-12-29 03:30. Repeated the public issue search. No new issue on G or Q.
+- 2026-12-29 03:33. Clean repetition of the independent cross-check on the final certificates: 2400 random samples, no violation. An earlier repetition was discarded because two sets of runs had written to the same log files. Final documents written.
+- 2026-12-29 03:53. Corrections after a review of the text and the program. (1) The comparison with arXiv:2107.01215 now names its eq. (1.3) and (1.4), which are the uncertified form of claims 2 to 5. (2) Remark 3 of the proof: 2 - 4^(-0.518) is 1.5123, not 1.5124. The bound 0.607 was right. (3) The entry of 02:40 now says which run its sample count belongs to. (4) The program had a wrong comment on where cos is monotone. It now rejects cells that do not lie in 0 <= phi <= 101/64. No stored cell is affected. (5) The text on large N now says that the bound needs the dimension of the vector, which is not certified. (6) The first sentence of the result says that no target of N6 is touched.
+- 2026-12-29 03:53. Repeated the public issue search. No new issue on G or Q.
+- 2026-12-29 03:57. Full check of the corrected program: ALL CLAIMS PASS, five claims and five negative controls, same output as before apart from the timings. The certificates did not change, so the saved cross-check with 2400 samples still applies. Also corrected: the comparison with arXiv:2012.10454 holds at the square, not near coinciding points. All documents updated.

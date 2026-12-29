@@ -1,0 +1,26 @@
+self test: free-scalar block sum error 8.9e-16, crossing error 3.4e-11
+square: 1.7680141 < G < 1.7692560, 0.7107299 < Q < 0.7112466
+CLAIM 1: PASS  square, island R: 1.76801 < G < 1.76926 and 0.71072 < Q < 0.71126   [24 s]
+tetrahedron: 2.0473004 < G < 2.0491122
+CLAIM 2: PASS  regular tetrahedron, island R: 2.04730 < G < 2.04912 and 0.68243 < Q < 0.68304   [45 s]
+  Delta_sigma in [0.51811, 0.51820] (island R): Q > 0.682 on 21 cells, r small gives Q > 0.7156, G(1/2) < 1.76927: ok   [70 s]
+  Delta_sigma in [0.5, 0.50002]: Q > 0.98 on 42 cells, r small gives Q > 0.9928, G(1/2) < 2.55876: ok   [101 s]
+  Delta_sigma in [0.50002, 0.5002]: Q > 0.95 on 39 cells, r small gives Q > 0.9754, G(1/2) < 2.55876: ok   [131 s]
+  Delta_sigma in [0.5, 0.501]: Q > 0.86 on 15 cells, r small gives Q > 0.8973, G(1/2) < 2.55876: ok   [146 s]
+  Delta_sigma in [0.501, 0.502]: Q > 0.80 on 15 cells, r small gives Q > 0.8393, G(1/2) < 2.55876: ok   [166 s]
+  Delta_sigma in [0.502, 0.505]: Q > 0.75 on 14 cells, r small gives Q > 0.8397, G(1/2) < 2.61556: ok   [181 s]
+  Delta_sigma in [0.505, 0.51]: Q > 0.70 on 14 cells, r small gives Q > 0.8413, G(1/2) < 2.70797: ok   [195 s]
+  Delta_sigma in [0.51, 0.515]: Q > 0.68 on 12 cells, r small gives Q > 0.6942, G(1/2) < 2.79831: ok   [213 s]
+  Delta_sigma in [0.515, 0.5182]: Q > 0.68 on 19 cells, r small gives Q > 0.6964, G(1/2) < 2.85236: ok   [232 s]
+  Delta_sigma in [0.5182, 0.5205]: Q > 0.675 on 14 cells, r small gives Q > 0.6979, G(1/2) < 2.88440: ok   [248 s]
+  Delta_sigma in [0.5182, 0.53]: Q > 0.65 on 12 cells, r small gives Q > 0.6975, G(1/2) < 2.90546: ok   [263 s]
+  Delta_sigma in [0.53, 0.5405]: Q > 0.65 on 12 cells, r small gives Q > 0.7022, G(1/2) < 3.05685: ok   [282 s]
+CLAIM 3: PASS  island R: Q > 0.682 for all configurations, so the minimum of Q is in (0.682, 0.68304)
+CLAIM 4: PASS  no spectrum assumption, all configurations: Q > 0.68 for Delta_sigma in [1/2, 0.5182], Q > 0.675 for Delta_sigma in [1/2, 0.5205], Q > 0.65 for Delta_sigma in [1/2, 0.5405]
+CLAIM 5: PASS  no spectrum assumption, all configurations: Q > 0.98 for Delta_sigma in [1/2, 0.50002], Q > 0.95 for Delta_sigma in [1/2, 0.5002], Q > 0.86 for Delta_sigma in [1/2, 0.501], Q > 0.80 for Delta_sigma in [1/2, 0.502], Q > 0.75 for Delta_sigma in [1/2, 0.505], Q > 0.70 for Delta_sigma in [1/2, 0.51]
+negative control: sign of a cell functional flipped: rejected
+negative control: bound raised by 0.02: rejected
+negative control: one cell removed from a tile: rejected
+negative control: largest coefficient of the square functional changed by 0.1 percent: rejected
+negative control: upper functional offered as a lower one: rejected
+ALL CLAIMS PASS [303 s]
