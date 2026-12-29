@@ -1,0 +1,11 @@
+CONTROLS: spin-3 order-3 state recognised True, its order 4 rejected True, indefinite matrices rejected True
+CLAIM 1: PASS  order 3 is equivalent to T_1=T_2=T_3=0 and to the 4x4 system, purity formula exact
+  quadratic form negative definite: True, identity exact: True, changed multiplier rejected: True
+CLAIM 2: PASS  exact identity: |psi|^8 is a negative definite form modulo T_1,T_2,T_3 (no order-3 state)
+  multipliers positive definite: True, identity exact: True, Psi_- has order 2: True, order 3 rejected: True, value attained: True
+CLAIM 3: PASS  order-2 states satisfy A_3 <= (11623+40 sqrt(42))/11907 < 1, attained by Psi_-
+  multipliers positive definite: True, slack 1.906e-07 > remainder bound 2.265e-30: True, upper value < 0.99808534: True, attained > 0.99808495: True (0.998084955767)
+CLAIM 4: PASS  every state satisfies A_3 < 0.99808534, and some state has A_3 > 0.99808495
+  Eq. (65) state: order 2 True, A_3 = 2347/2352, below the maximum: True. Psi_+: order 2 True, below: True
+CLAIM 5: PASS  the state of Eq. (65) in arXiv:1909.08355 has A_3 = 2347/2352, below the maximum of claim 3
+ALL PASS

@@ -1,0 +1,6 @@
+Psi_-: moment spreads k=1,2,3 ['5.2e-17', '3.6e-15', '2.4e+00'] A_3 0.997919679847, formula 0.997919679847
+Eq. (65): spreads ['1.3e-16', '3.6e-15', '3.5e+00'] A_3 0.997874149660, 2347/2352 = 0.997874149660
+random states: max A_3 0.96982980 | maximised over all states: 0.998084955768 (bound 0.99808534)
+random order-2 states: 240 found, max A_3 0.9965265605 (bound 0.9979196798)
+search for order 3: smallest residual 2.814e+00 in 240 starts
+all statements consistent

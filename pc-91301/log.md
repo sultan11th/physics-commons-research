@@ -1,0 +1,21 @@
+# Log
+
+- 2026-12-28 11:04 UTC. First study of the question. An invariant moment hierarchy excludes spin 9/2 at order 3 with four copies, but not with two or three. Spins 3, 4, 5, 11/2 and 6 are not excluded, as expected. Separate code with transvectants modulo one prime gives the same certificate. The identity is not yet verified over the rationals.
+- 2026-12-28 11:05 UTC. A second prime gives the same rational relations. The abstract of the related Zenodo record 25119300 was read and does not settle spin 9/2. A second record (25147679) could not be opened because the server timed out.
+- 2026-12-28 11:14 UTC. Prior-work search finished. No public proof was found. A 2015 paper conjectures that no state of order 3 exists at spin 9/2, and a web page of one of its authors and a 2020 paper assert it without proof. The related Zenodo full texts are deleted, so only abstracts were read.
+- 2026-12-28 11:35 UTC. Summary of the steps since 11:14 UTC, in order. The times of the single steps were not recorded.
+  - The multipliers of the nonexistence identity were lifted to exact rationals (85 multipliers) and the identity was verified by full expansion.
+  - The same hierarchy was used to bound the third-order measure. For order-2 states its upper bound was larger than the published best value 2347/2352, so that value was in doubt. A search with penalty terms then found that the state called Psi_- reaches the bound. A first search with a standard constrained optimiser had stopped above the minimum and was misleading.
+  - An exact dual certificate over the field with the square root of 42 was found with seven classes of covariants.
+  - For all states the first solver runs stalled and gave values above the true minimum. A better conditioned solver showed that the bound is tight. A rounded rational certificate with twelve classes was made. The first rounding failed because the numerical dual solution was not accurate enough, and a correction in its own metric solved this.
+  - The first run of claim 4 failed because the slack was cut to 12 digits. With 60 digits it passes.
+  - The search for prior work was repeated, including the sharper bounds and the public issue search. No proof and no bound of this kind for spin 9/2 was found.
+  - All five claims pass in the checker, and an independent floating-point test agrees.
+- 2026-12-28 11:38 UTC. The search programs were rerun in a clean folder and gave certificates that pass the checker. The literature on codes in spin representations was searched as well. Its linear programming bound does not exclude spin 9/2. Final check of all files.
+- 2026-12-28 11:51 UTC. Changes after an independent review, which found no fatal problem.
+  - The proof text called Psi_- "the" order-2 state with the largest third-order measure. This read as uniqueness, which is open. The wording is corrected.
+  - The 2015 article with the conjecture was opened directly and is now cited that way.
+  - The paper of Bannai and Tagami (2011) was read. It treats spins 5/2 and 7/2 and does not concern spin 9/2. For the paper of Crann, Pereira and Kribs (2010) and for Zenodo record 25119300 only the abstracts were accessible.
+  - The README and the result file now say that Lemmas 3 and 4 are finished by the program.
+  - No theorem, claim, certificate or program was changed. The checker was run again.
+- 2026-12-29 02:02 UTC. The proposer's repository holds a solution with the same main answer, public since 28 December, 15:04 UTC. Added the comparison to the README, the report and the sources. No claim, number or proof changed.
