@@ -1,0 +1,31 @@
+determinant = R+R- + 4c^2 L+L-: True | cancelled forms: True | wrong identity rejected: True
+region strip tiny     leaves    178  smallest certified value 0.00361  True
+region outer tiny 0   leaves      5  smallest certified value 5.29e-06  True
+region outer tiny 1   leaves      5  smallest certified value 6.71e-05  True
+region outer tiny 2   leaves      5  smallest certified value 3.27e-05  True
+region outer tiny 3   leaves      5  smallest certified value 0.000104  True
+region fold           leaves     14  smallest certified value 4.31e-05  True
+region large m        leaves    189  smallest certified value 7.73e-11  True
+region scaled tiny    leaves      5  smallest certified value 0.000311  True
+region scaled 0       leaves      6  smallest certified value 3.91e-06  True
+region scaled 1       leaves    689  smallest certified value 2.93e-10  True
+region scaled 2       leaves   1304  smallest certified value 9.16e-10  True
+region scaled 3       leaves   7987  smallest certified value 2.53e-10  True
+region scaled 4       leaves  25884  smallest certified value 1.53e-10  True
+region far 0          leaves   5004  smallest certified value 1.4e-06  True
+region far 1          leaves    985  smallest certified value 1.13e-05  True
+region infinity       leaves     34  smallest certified value 0.00627  True
+28 strips: smallest W_bb 0.001956, dark tests nonzero, True
+W(0,d) >= 0.000138, W(0,d)/H >= 7.62e-05 (tiny d), W(test,d) <= -2.49e-07, W(0.15H,d)/H^2 <= -5.23e-06 (tiny d)
+fold: W_b(0,d) <= -0.000812, W_b(end,d) >= 0.0146, W_d >= 4.309e-05 where W_b may vanish
+fold: W(b_c,0.10827090577) <= -5.09e-15, min_b W(b,0.10827090580) >= 4.05e-15 (enclosure width 2.2e-15), W_b at m = 0.03597625: <= -1.97e-10, at m = 0.03597627: >= 2.87e-10
+W(b_c,d) with 100 digits: {'0.10827090577': '-6.1767e-15', '0.10827090580': '5.344e-15'}
+audit against mpmath (50 to 100 digits): 2726 comparisons, 0 failures [], widest point enclosure 1.5e-07
+omitted series terms and first derivatives: 225 values, largest 2e-27 (padding 1e-14). Series against contour formula at x = 4: 1.3e-60
+negative controls (all must be rejected): {'region with zeros': True, 'box dropped inside': True, 'truncated tree': True, 'unknown digit': True, 'negative value past the fold': True, 'convexity in d': True}
+CLAIM 1: PASS  the determinant identity and the cancelled forms hold as polynomial identities
+CLAIM 2: PASS  for 0 < d <= 0.107: W_bb > 0.0019 and both dark tests nonzero on the strip, W > 0 at both ends and outside, W < 0 inside (gives N = 2)
+CLAIM 3: PASS  on [0.107, 0.11] the minimum of W over b increases through zero once, d_* in [0.10827090577, 0.10827090580], double root m in [0.03597625, 0.03597627]
+CLAIM 4: PASS  Z > 0 for d >= 0.11 and all m >= 0, and for d <= 0.11 when m >= 0.0394 or m is right of the strip
+CLAIM 5: PASS  enclosures contain independent high precision values, and all negative controls are rejected
+time 31 s

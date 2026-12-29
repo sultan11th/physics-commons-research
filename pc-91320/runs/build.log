@@ -1,0 +1,72 @@
+strip tiny levels 9 boxes 355 time 0.1
+strip 0 levels 5 boxes 31 time 0.0
+outer 0 levels 9 boxes 27 time 0.1
+strip 1 levels 5 boxes 31 time 0.0
+outer 1 levels 9 boxes 27 time 0.1
+strip 2 levels 5 boxes 31 time 0.0
+outer 2 levels 9 boxes 27 time 0.1
+strip 3 levels 5 boxes 31 time 0.0
+outer 3 levels 9 boxes 25 time 0.1
+strip 4 levels 5 boxes 31 time 0.0
+outer 4 levels 8 boxes 23 time 0.1
+strip 5 levels 5 boxes 31 time 0.0
+outer 5 levels 8 boxes 23 time 0.1
+strip 6 levels 5 boxes 31 time 0.0
+outer 6 levels 8 boxes 23 time 0.1
+strip 7 levels 5 boxes 31 time 0.1
+outer 7 levels 8 boxes 21 time 0.1
+strip 8 levels 5 boxes 31 time 0.0
+outer 8 levels 7 boxes 17 time 0.1
+strip 9 levels 5 boxes 31 time 0.1
+outer 9 levels 7 boxes 17 time 0.1
+strip 10 levels 5 boxes 31 time 0.0
+outer 10 levels 7 boxes 17 time 0.1
+strip 11 levels 5 boxes 31 time 0.1
+outer 11 levels 7 boxes 17 time 0.1
+strip 12 levels 5 boxes 31 time 0.1
+outer 12 levels 7 boxes 17 time 0.1
+strip 13 levels 5 boxes 31 time 0.1
+outer 13 levels 6 boxes 13 time 0.1
+strip 14 levels 5 boxes 31 time 0.1
+outer 14 levels 6 boxes 13 time 0.1
+strip 15 levels 5 boxes 31 time 0.1
+outer 15 levels 6 boxes 13 time 0.1
+strip 16 levels 5 boxes 31 time 0.1
+outer 16 levels 6 boxes 13 time 0.1
+strip 17 levels 5 boxes 31 time 0.1
+outer 17 levels 5 boxes 11 time 0.1
+strip 18 levels 5 boxes 31 time 0.1
+outer 18 levels 5 boxes 11 time 0.1
+strip 19 levels 5 boxes 31 time 0.1
+outer 19 levels 5 boxes 11 time 0.1
+strip 20 levels 6 boxes 63 time 0.1
+outer 20 levels 5 boxes 11 time 0.1
+strip 21 levels 6 boxes 63 time 0.1
+outer 21 levels 5 boxes 11 time 0.1
+strip 22 levels 6 boxes 63 time 0.1
+outer 22 levels 4 boxes 9 time 0.1
+strip 23 levels 7 boxes 127 time 0.1
+outer 23 levels 4 boxes 9 time 0.1
+strip 24 levels 9 boxes 133 time 0.1
+outer 24 levels 4 boxes 9 time 0.1
+strip 25 levels 9 boxes 143 time 0.1
+outer 25 levels 4 boxes 9 time 0.1
+strip 26 levels 7 boxes 37 time 0.1
+outer 26 levels 3 boxes 5 time 0.1
+outer tiny 0 levels 5 boxes 13 time 0.0
+outer tiny 1 levels 5 boxes 13 time 0.0
+outer tiny 2 levels 5 boxes 11 time 0.0
+outer tiny 3 levels 5 boxes 11 time 0.0
+fold levels 9 boxes 27 time 0.2
+large m levels 19 boxes 377 time 0.4
+scaled tiny levels 4 boxes 9 time 0.0
+scaled 0 levels 5 boxes 13 time 0.1
+scaled 1 levels 23 boxes 1435 time 0.6
+scaled 2 levels 16 boxes 2607 time 0.8
+scaled 3 levels 18 boxes 15973 time 2.6
+scaled 4 levels 20 boxes 51767 time 8.2
+far 0 levels 20 boxes 10007 time 11.1
+far 1 levels 15 boxes 1969 time 1.5
+infinity levels 7 boxes 67 time 0.0
+negative 16
+total 31.4

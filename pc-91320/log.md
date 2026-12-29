@@ -1,0 +1,22 @@
+# Log
+
+- 2026-12-28, 15:00 to 15:01 UTC. Read the statement and downloaded the note and the Porter and Evans manuscript.
+- 2026-12-28, 15:01 to 15:02 UTC. Wrote an independent evaluator. It reproduces the fold and the root table. A scan found no further branch. This is numerical evidence only.
+- 2026-12-28, 15:02 to 15:03 UTC. Found numerically that Z/d^6 is convex in m/d at all sampled spacings up to 0.2. One dark test touched zero at tiny spacing, which was a rounding error.
+- 2026-12-28, 15:03 to 15:04 UTC. Ran an interval prototype without outward rounding. All sampled boxes closed. This sizes the work and proves nothing yet.
+- 2026-12-28, 15:05 UTC. Wrote the plan.
+- 2026-12-28, 15:06 to 15:12 UTC. Prior-work search. No source with the global count was found. The closest are the proposers' note and a numerical finite-depth observation by Porter and Evans. Three theses and two closed papers could not be opened.
+- 2026-12-28, 15:12 to 15:25 UTC. Wrote the interval class, the enclosures of the roots and of L_0 to L_4, and the cancelled form of the determinant with derivatives. Agreement with the first evaluator. Then all regions closed in interval arithmetic: small spacing with stretched variables, strip, outer strip, scaled chart up to x = 4, far range with the contour formula, fold interval. A first bound m < 0.0386 for all reflectors was wrong (the zero curve reaches about 0.0393). It was replaced by 0.0394.
+- 2026-12-28, 15:25 UTC. Stored the subdivision trees as a certificate and wrote the replay.
+- 2026-12-28, 15:28 UTC. The sharpened audit reported one mismatch at spacing near 1e-12. The cause was the reference value: the determinant is of size d^6 and 50 digits do not suffice there. With 100 and 150 digits the reference values agree with each other and lie in the enclosures. The audit now uses 100 digits.
+- 2026-12-28, 15:28 UTC. A separate numerical count with other formulas agreed with the theorem at 32 of 32 random spacings.
+- 2026-12-28, 15:28 to 15:30 UTC. Repeated the search for prior work (four web searches, the public issues, the proposers' repository). No answer to the question was found. The repository still has one commit.
+- 2026-12-28, 15:32 UTC. Wrote the proof and the summary files. Final run of the checker: all five claims pass.
+- 2026-12-28, 15:47 to 15:51 UTC. Revision after the report, which found no fatal problem and listed eight minor points.
+  - The checker now rejects a tree with an unknown digit, with a new negative control. It cuts table arguments at zero and stops on any argument outside the proven range.
+  - The bounds for d_*, for its m, and 0.0394 are now tested as exact decimals, not as nearest doubles.
+  - New tests: the omitted series terms and their first derivatives (at most 3e-27, padding 1e-14), the series against the contour formula at x = 4, and the two thin signs at the ends of the d_* interval with 100 digits. The thin values must also exceed the width of their enclosures.
+  - A first attempt at these edits stopped before it wrote anything, because one replacement was ambiguous. It was redone. The certified numbers did not change, and a fresh build gave the same certificate byte for byte.
+  - Two overlapping time ranges in this log were merged.
+  - Tried again to open the unread sources. The thesis of Wilks (Otago 2024) was opened and has nothing on two cracks. The theses of Williams (2006) and Marangos (2022) and two closed papers could still not be opened.
+  - Repeated the public issue search and looked at the proposers' repository. No solution is posted, and the repository still has one commit.
