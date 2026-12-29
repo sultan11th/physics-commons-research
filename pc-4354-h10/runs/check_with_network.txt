@@ -1,0 +1,51 @@
+  smallest amplitude 1e-2: second moment bounded state 2.7625, L3 bound 10.95, linear state 1.661e+01
+  smallest amplitude 1e-4: second moment bounded state 2.7959, L3 bound 11.06, linear state 8.844e+04
+  smallest amplitude 1e-6: second moment bounded state 2.7963, L3 bound 11.06, linear state 8.859e+08
+CLAIM 1: PASS  L1 and L2 hold exactly (rational arithmetic) on a 225-state cluster for 5 random psi and f, a non-symmetric matrix breaks both (negative control), the L3 bound holds numerically as one amplitude goes to 0. The general statements rest on proof.md
+  sha256 of src/run_passAB.cpp, the program of passes A and B: dfb3883e8437078d, found in log.md
+CLAIM 2: PASS  published series: E/N = -0.7601152, var/N = 0.012872 over 64 sweeps, last sweep (the public chains) 0.011574, range 0.0102 to 0.0233
+  own mean energy without outside input -0.760224 +- 0.000161, var/N 0.01552, correlation of the two passes 0.09, acceptance of allowed hops 0.187 and 0.187
+  controls for sign(e), f_1(e), f_4(e) in sigma, diagnostic run diag.txt (1266 chains, 1 own sweeps): -0.58 0.74 0.81
+  controls for sign(e), f_1(e), f_4(e) in sigma, diagnostic run diag2.txt (1266 chains, 3 own sweeps): 0.72 1.87 2.13
+  the same controls in the main run: 2.86 2.86 2.54, pass A 1.95 2.17 2.10, pass B 2.17 1.87 1.51
+  joint deviation, runs weighted by the number of measurements: 2.09 3.32 3.27
+  criteria fixed before the diagnostic runs (limits 3 and 2 sigma): first met, second unresolved. This is reported and is not part of claim 3
+  chain 7254: e in double precision 26.777791, stored 26.783464, difference -5.7e-03, Z difference 9.2e-03
+  chain 7274: e in double precision -12.923701, stored -12.921858, difference -1.8e-03, Z difference 1.2e-03
+  chain 7699: e in double precision -11.177582, stored -11.190835, difference 1.3e-02, Z difference -2.1e-02
+  chain 6996: e in double precision -0.529310, stored -0.528263, difference -1.0e-03, Z difference 1.1e-03
+  chain 7136: e in double precision 2.239771, stored 2.241299, difference -1.5e-03, Z difference 1.8e-03
+  chain 7276: e in double precision 3.270383, stored 3.271675, difference -1.3e-03, Z difference 1.7e-03
+  chain 7416: e in double precision -0.065211, stored -0.060840, difference -4.4e-03, Z difference 4.5e-03
+  chain 7556: e in double precision -1.412995, stored -1.411438, difference -1.6e-03, Z difference 1.7e-03
+  chain 7696: e in double precision -2.454743, stored -2.453684, difference -1.1e-03, Z difference 9.3e-04
+  chain 7836: e in double precision -2.344251, stored -2.343637, difference -6.1e-04, Z difference 5.6e-04
+  chain 7976: e in double precision 0.839089, stored 0.836955, difference 2.1e-03, Z difference -2.2e-03
+  chain 8116: e in double precision -0.423171, stored -0.419060, difference -4.1e-03, Z difference 4.2e-03
+CLAIM 3: PASS  1266 chains, 2 measurements each, 2532 distinct configurations, counts, hops and weights of the stored lines are consistent. Deviations in sigma: own mean energy against published -0.67, second moment 1.27, zero-mean controls of L2 2.54 0.12 -0.39 (limit 4), largest deviation of 12 local energies from their double precision values 0.0133 in units of t (limit 0.05) 
+  primary with the symmetric form of the neighbour term (computed after the run): -0.760626 +- 0.000063, E + 3 sigma = -0.760438
+  drift with own sweeps: diag 1: log|psi| 741.33 +- 0.22, E(psi)/N -0.760011 +- 0.000190, diag2 3: log|psi| 741.47 +- 0.21, E(psi)/N -0.760176 +- 0.000193, pass A 3: log|psi| 741.23 +- 0.23, E(psi)/N -0.760214 +- 0.000232, pass B 4: log|psi| 741.32 +- 0.22, E(psi)/N -0.760234 +- 0.000205
+CLAIM 4: PASS  PRIMARY, with the published mean energy of psi as input: E/N = -0.760602 +- 0.000053 (run 0.000052), E + 3 sigma = -0.760444, target -0.7603 (bound of #9755 from its own samples alone: -0.7603447). Negative control a = +0.03: -0.759126, not below
+CLAIM 5: PASS  SECOND, with the published mean and second moment as input: E/N = -0.760534 +- 0.000036 (run 0.000033), E + 3 sigma = -0.760428, target -0.7604
+  correlation of the run with the outside input, primary: 2 cov at most 6.1 percent of the variance for k = 3 (sd per chain 0.47, sd of the outside variable 2.05), E + 3 sigma then -0.760440. Any correlation (errors added linearly): -0.760415
+  correlation of the run with the outside input, second: 2 cov at most 9.2 percent of the variance for k = 3 (sd per chain 0.29, sd of the outside variable 2.20), E + 3 sigma then -0.760424. Any correlation (errors added linearly): -0.760395
+  bootstrap primary: 99.865 percent quantile -0.760456, share of resamples at or above -0.7603: 0.0e+00
+  bootstrap second: 99.865 percent quantile -0.760421, share of resamples at or above -0.7603: 0.0e+00
+  same state, no outside input: -0.760713 +- 0.000171, E + 3 sigma -0.760202
+  linear state a = -0.03: -0.760543 +- 0.000157 with both controls (E + 3 sigma -0.760073), -0.760871 +- 0.000171 without outside input (E + 3 sigma -0.760358)
+  linear state a = -0.04: -0.760532 +- 0.000276 with both controls (E + 3 sigma -0.759705), -0.760961 +- 0.000200 without outside input (E + 3 sigma -0.760363)
+  gain over psi from this run alone, bounded state: -0.000490 +- 0.000052. Published E(psi) plus gain: -0.760605 +- 0.000053, E + 3 sigma -0.760447
+  gain over psi from this run alone, linear state a = -0.04: -0.000737 +- 0.000180. Published E(psi) plus gain: -0.760852 +- 0.000180, E + 3 sigma -0.760312
+  paired difference, bounded state minus linear state a = -0.04: 0.000247 +- 0.000160
+CLAIM 6: PASS  linear state a = -0.04, the state of #9755 up to the activation: -0.760532 +- 0.000276 here, -0.7607196 +- 0.0001250 there, difference 0.62 sigma (limit 3)
+  activation test (erf against tanh form, 384 chains): infidelity 1.5e-05, energy difference per site 3.0e-06 +- 1.9e-05 (40 chains)
+  chain 6926: log|psi| 729.075898 stored 729.075886, neighbour weight -0.352738 stored -0.352744
+  chain 7137: log|psi| 733.613702 stored 733.613700, neighbour weight -0.201415 stored -0.201423
+  chain 7348: log|psi| 734.083975 stored 734.083989, neighbour weight -0.490132 stored -0.490142
+  chain 7559: log|psi| 735.815090 stored 735.815102, neighbour weight -2.680510 stored -2.680542
+  chain 7770: log|psi| 742.017952 stored 742.017956, neighbour weight -6.775031 stored -6.775087
+  chain 7981: log|psi| 744.964847 stored 744.964860, neighbour weight -0.700570 stored -0.700562
+  6 of the 7780 stored double precision amplitudes re-evaluated, largest deviation 4.0e-10 (limit 1e-7)
+AMPLITUDES: PASS  file hash matches, largest deviation 3.9e-05 (limit 1e-3)
+RESULT: ALL CLAIMS PASS
+exit 0

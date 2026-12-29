@@ -1,0 +1,16 @@
+Sampler test with an artificial wave function (same moves, acceptance, neighbour draw and output code as the main run, Eval replaced)
+Build: make_test.py run.cpp runf.cpp, then g++ -O3 -march=native -fopenmp -DK1. Run: 24 seeds, 8192 chains each, 600 sweeps, one neighbour.
+--- program unchanged
+196608 median e 188.8 sd 68.4
+sign(e-m) z 1.05 (mean 0.805, size of the sum of absolute terms 183.1)
+tanh((e-m)/40) z 0.29 (mean 0.121, size of the sum of absolute terms 133.3)
+soft z 0.09 (mean 2.237, size of the sum of absolute terms 7430.5)
+V z -1.08 (mean -4.554, size of the sum of absolute terms 1401.0)
+1/Z exchange, e soft z -0.38 (mean -0.000, size of the sum of absolute terms 0.4)
+--- negative control: acceptance exponent 1.9 in place of 2, 8 seeds
+65536 median e 194.0 sd 73.7
+sign(e-m) z 3.04 (mean 4.367, size of the sum of absolute terms 199.4)
+tanh((e-m)/40) z 2.06 (mean 1.643, size of the sum of absolute terms 147.9)
+soft z 1.65 (mean 76.965, size of the sum of absolute terms 8310.7)
+V z -3.44 (mean -27.017, size of the sum of absolute terms 1496.6)
+1/Z exchange, e soft z -0.64 (mean -0.002, size of the sum of absolute terms 0.4)
