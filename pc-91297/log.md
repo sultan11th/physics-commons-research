@@ -1,0 +1,16 @@
+# Log
+
+- 2026-12-28 11:26 UTC. Read the problem entry, the comments and the index of related issues. No earlier answer.
+- 2026-12-28 11:28 UTC. Fetched and read the proposer's note and the source that names the limit 0.5.
+- 2026-12-28 11:31 UTC (time of the result files). Tested a polar-part commutator test for N up to 5. It fails alone near two equal collinear nuclei.
+- 2026-12-28 11:32 UTC. The optimised version stayed above the needed threshold in every search for N up to 5.
+- 2026-12-28 11:34 UTC. A one-axis version with classical random signs also stayed above it for N = 3, 4, 5, 6, 8.
+- 2026-12-28 11:35 UTC. Both bounds lie below the exact loss on 37489 random cases. The literature check found no proof of the gap.
+- 2026-12-28 11:37 UTC. Three explicit tests together cover all shapes searched for N = 3 to 6. Two supporting inequalities held on 51510 random cases. Decision to attempt the full question.
+- 2026-12-28 23:17 UTC. Prior-work search finished. No proof of the uniform gap found in papers, theses, public issues, repositories or Zenodo. Part of a supporting inequality (trace norm of the nuclear field) follows from arXiv:2503.03187, Theorem 5.11.
+- 2026-12-28 23:28 UTC (time of the result files). Tried the matrix sign of the full operator sigma.b as a test. It reduces the question to a trace-norm inequality. In the searches its constant 1/2 held and was attained also by two full-rank tensors. A linear program over Pauli channels returned 1/2 on the one shape tried with N = 1 and on three of the four shapes tried with N = 2 (0.64 on the fourth), but only 0.46 to 0.49 on some shapes with N = 3. No proof came out of it. Left aside.
+- 2026-12-28 23:29 UTC (time of the test program). The sign test on one axis alone cannot cover many weak noncommuting nuclei with a nearly planar field. Adding a multiple of the transverse field to the test repairs this.
+- 2026-12-28 23:34 UTC (time of the test program). The hybrid test covers every coupling left open by the moment test. All inequalities held on about 160000 random operator models and 60000 random scalar cases.
+- 2026-12-28 23:36 UTC. Repeated the public issue search, the citation lists and three web searches. No earlier answer.
+- 2026-12-28 23:42 UTC. Wrote the proof and the checker. One polynomial check with a double root first failed because bisection does not end there. It is now checked as an exact square. All five claims pass, all six negative controls are rejected.
+- 2026-12-28 23:54 UTC. Revision after an independent review, which found no fatal problem. Corrected the attribution of the sign-sum lemma (Lemma 1, eq. (6) of arXiv:2610.07526, and Fang and Wang, arXiv:2608.27908) and no longer list it as a contribution. Named the proposers' note under the works built on. Replaced vague times in this log by file times. Corrected an earlier entry that said a linear program proves the case of two nuclei. It was only run on a few shapes. Added a test of the constant along the proof with a negative control, and a proof of the statement in remark 1. The theorem and its constant are unchanged. Public thread and proposers' repository rechecked at 23:52 UTC, no change. The checker passes all five claims.

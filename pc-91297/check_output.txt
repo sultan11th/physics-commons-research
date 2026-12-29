@@ -1,0 +1,39 @@
+  exact operator identities on 172 integer models: True
+  negative control 1 (formula without the commutator term delta) rejected on 139 models: True
+  float test on 6000 random models with 3 directions: min(Phi - lower bound) = 6.47e-07, largest contrast seen 0.3004
+CLAIM 1: PASS  norm identities behind the yield lower bound hold exactly, the bound (3) holds in the float test (proof: section 2)
+  float test of the five structural bounds, smallest slacks: -4.1e-15 4.3e-07 1.9e-01 4.3e-02 2.9e-06
+  negative control 2 (cross coefficient lowered to 1) rejected: True
+CLAIM 2: PASS  exact cost formula of the hybrid test holds on integer models, its bounds hold in the float test (proof: sections 3 and 4)
+  integer weight vectors: min of R-1/2-(1-2r)_+/36 = 0, constants True True True
+  same weights, constant 1/16 that follows from the published Lemma 1, eq. (6) of arXiv:2610.07526: min 0
+  negative control 3 (constant 1/7 in place of 1/36) rejected: True
+CLAIM 3: PASS  R >= 1/2 + (1-2r)_+/36 holds exactly on all integer weights tried, constants of the proof exact (proof: section 5)
+   C1 T at s=0, R=1/2 is at least e/5               True
+   C2 s coefficient in case C                       True
+   C3 c0 <= 4.1 in case C                           True
+   BC (1+e)^2 - 8 g e = (1-3e)^2 as polynomials     True
+   B1 (6-2.49v)^2-(24-16v^2)-1.9 >= 0               True
+   B2 2.49^4 >= 64*0.6, (8-2sqrt2)^2 >= 25.9        True
+   B3 lambda >= 3.96                                True
+   B4 g e/(1+e) >= 0.15                             True
+   B5 monotone in p: 3(1-2e) <= 2(1+e)              True
+   B6 s coefficient in case B                       True
+   B7 c0 <= 6 in case B                             True
+   B8 (8-2sqrt2)/2 <= 2.6, w <= 1.85                True
+   R1 remark 1: s part at R=1/2 is >= 0 up to e=1/3 True
+   R2 remark 1: s-free part (1+e)(-e)+2ge = e(1-3e) True
+   F1 case A constant                               True
+   F2 case C constant: 96(4.1h+3) <= 400(1+h)       True
+   F3 case B constant, h>2                          True
+  negative control 4 (case C stretched to e <= 1/3) rejected: True
+  float test of the assembled margin on 5661 weight vectors: smallest slack 4.67e-02
+  negative control 5 (mu=0, plain sign test) rejected: True
+CLAIM 4: PASS  every polynomial inequality of the cover is proved exactly, the assembled margin passes a float test (proof: section 6)
+  float test of the constant along the proof, smallest certified gap over h/(1+h)^2 (needs 1/400 = 0.0025): case A 0.0634 on 10726 tensor sets, case B 0.3970 on 681 tensor sets, case C 0.0634 on 3593 tensor sets
+  negative control 7 (constant 1/2 in place of 1/400) rejected by the same test: True
+  float test of the true contrast (it stays far from the bound and does not test the constant): smallest (1/2 - contrast - bound) = 0.1995 and 0.1297
+  known weak-coupling example h=1e-8: contrast 0.49994, bound respected: True
+  negative control 6 (a gap of 1/100 independent of h) rejected by this example: True
+CLAIM 5: PASS  1/2 - Delta >= h/(400(1+h)^2) passes all float tests, for all N, k, B_j it rests on the written proof (section 7)
+time 29 s
