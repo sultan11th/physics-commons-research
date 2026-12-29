@@ -1,0 +1,15 @@
+self test of rlog, rexp and the transfer method against 50 digits: errors 1.4e-14, 1.3e-16, 4.4e-16: ok
+CLAIM 1: PASS  finite volume bound of Theorem A(1) tested on 36 small boxes, largest (left side)/(right side) = 0.998181 <= 0.9982 (the general statement rests on the written proof)  [1 s]
+CLAIM 2: PASS  K(beta) > beta_c(2) on [0.4384, beta_c(2)] (9 intervals), K(0.4384) >= 0.4407428, 2K+log tanh K >= 0.000224 there, K(beta_c(2)) >= 0.4429715 with 2K+log tanh K >= 0.00912  [3 s]
+   interval [0.4366, 0.4367]: 48 shapes, torus margin 1.694e-04  [34 s]
+   interval [0.4367, 0.4369]: 48 shapes, torus margin 3.694e-04  [48 s]
+   interval [0.4369, 0.4372]: 31 shapes, torus margin 2.805e-04  [50 s]
+   interval [0.4372, 0.4377]: 30 shapes, torus margin 1.390e-03  [52 s]
+   interval [0.4377, 0.4383]: 4 shapes, torus margin 4.148e-04  [52 s]
+   interval [0.4383, 0.4391]: 4 shapes, torus margin 4.908e-03  [53 s]
+   interval [0.4391, 0.4408]: 1 shapes, torus margin 6.613e-03  [53 s]
+CLAIM 3: PASS  hypothesis (H1) for all beta in [0.4366, 0.4408], 7 intervals, 1460509 nodes, smallest slack 1.08e-09 after subtracting the rounding allowance  [53 s]
+CLAIM 4: PASS  hypothesis (H2), smallest certified second difference 4.869e-07 >= 4.86e-7 (pairs only: direct comparison)  [53 s]
+CLAIM 5: PASS  hypothesis (H3), smallest certified (Z00-Z01-Z10-Z11)/Z00 = 1.694e-04 >= 1.69e-4  [53 s]
+NEGATIVE CONTROLS: PASS patch bound from 0.4383, weights times 1.05, couplings times 1.01 and torus couplings times 0.99 are all rejected
+ALL CLAIMS PASS [56 s]
