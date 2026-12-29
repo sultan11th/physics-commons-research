@@ -1,0 +1,6 @@
+b=0.5 level 0 1x1  W=0.24260 +- 0.00076   lower 0.24250  upper 0.55646  ok
+b=0.5 level 0 2x1  W=0.05864 +- 0.00080   lower 0.05881  upper 0.30964  ok
+b=0.5 level 0 2x2  W=0.00421 +- 0.00080   lower 0.00346  upper 0.09588  ok
+b=0.5 level 1 1x1  W=0.24529 +- 0.00075   lower 0.24250  upper 0.55646  ok
+b=0.5 level 1 2x1  W=0.05969 +- 0.00080   lower 0.05881  upper 0.30964  ok
+b=0.5 level 1 2x2  W=0.00435 +- 0.00079   lower 0.00346  upper 0.09588  ok

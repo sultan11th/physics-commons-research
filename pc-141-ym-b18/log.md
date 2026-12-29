@@ -1,0 +1,24 @@
+# Log (UTC)
+
+Times marked "file" are the modification times of the files that the step wrote.
+
+- 2026-12-29 01:14. Start. Read the plan, the prior-work search and the public posts on the block. No newer post on YM-B18.
+- 2026-12-29 01:15. Literature: abstracts of Froehlich 1979 and of the Z4 and Z2 x Z2 equivalence. The 1981 paper of Lebowitz and Pfister could not be opened (the archive returned 404).
+- 2026-12-29 01:19 (file). Planned route U(1) to Z4 to two Ising models replaced by a sign decomposition of the U(1) heights around 1/2. It is stronger for every b. First float test: 336 seam patterns, 0 violations.
+- 2026-12-29, between 01:19 and 01:25. Constant of the infrared bound: the survey's constant, read in its own normalisation, differed from our derivation by a factor 2. Wrote out the full proof and added a torus test.
+- 2026-12-29 01:25 (file). First full run of the checker: claim 6 failed, because 1.5290/2 was compared with 0.7645 through a rounded interval. Replaced by exact fractions. Added a strip test of the 2D formula. Second run: all claims pass.
+- 2026-12-29 01:27 (file). Proof written. Dead ends beyond b = 1.70: using sites with |h - 1/2| > 1/2 with their worst conditional probability gains almost nothing by a rough estimate. A bound for every b needs control up to the screening length, as in Goepfert and Mack.
+- 2026-12-29 01:29 (file). Monte Carlo on link angles in a free 2x2x2 box: agrees with the dual formula and with both bounds within the statistical error.
+- 2026-12-29 01:30. Repeated the search for prior work (public issue search, citing papers, web, theses, Zenodo). Nothing gives the bound. Wrote the deliverables.
+- 2026-12-29 01:41. Received the report. Main points: the bound on the other side is already Theorem 2 of issue #7343, and the sign decomposition as such is known (arXiv:2101.05139).
+- 2026-12-29 01:42. Public issue search repeated: no newer post on YM-B18. Opened arXiv:2101.05139 and arXiv:1010.0526. Tested the new lemmas in floating point: no violation.
+- 2026-12-29 01:44 (file times 01:44 to 01:45). Changes: the bound on the other side is marked as known with its reference and taken out of the claims. The description of what is new is narrowed. Comparison table with the route through Z4 added, its numbers certified in claim 4. Theorem 1 now says that all three slab sizes must be large enough. Added Lemma 3a (the two definitions of the magnetisation agree), Lemma 7 (the slab tension is the usual interface tension) and Lemma 8 (2D strip tension from duality and the exact correlation length, replaces the quoted Onsager formula). Tests of Lemmas 7 and 8 added to the checker.
+- 2026-12-29 01:45 (file). Corrected one number: the 2D rate is the better one below b = 0.78, not 0.76. Now tested in claim 5.
+- 2026-12-29 01:46. Final run of the checker: all six claims pass, exit code 0. No printed constant of Theorems 1 and 2 changed.
+- 2026-12-29 02:33. Received the second report. No error in the proof or the checker. Two statements about earlier work had to change.
+- 2026-12-29 02:35. Public issue search repeated: no newer post on YM-B18. Opened the MIT SPUR 2024 paper of Rivera Ferraiuoli and Nissim, which our searches had missed, and named it as the closest earlier use of the sign decomposition. Replaced "no earlier explicit bound" by "no earlier bound of comparable size" and gave the claimed constants of arXiv:2611.38488. Rounded the numbers of the Z4 route up. Stated the embedding condition of Theorem 1, completed the convergence step in Lemma 6, and marked Watson's closed form as quoted, with a second form as a check. The introduction of the README now starts with the comparison for every b.
+- 2026-12-29 02:35. Final run of the checker: all six claims pass, exit code 0. No printed bound of ours changed.
+- 2026-12-29 02:51. Received the third report. No error in the proof or the checker, a list of minor points.
+- 2026-12-29 02:54 (file). Changes: Corollary 5 no longer rests on a quoted comparison. Section 7 proves it with the constants n and n beta (new Lemma 9), and claim 6 tests the lemma on random cases with a control that must fail. The number K_1 is now compared with a direct quadrature to 40 digits, and claim 2 prints the margin 5.0e-6 at the end point b = 1.5290 and names Watson's closed form. A first version of this comparison failed because its tolerance 1e-30 was smaller than the width of the enclosure of K_1 (2.5e-30), and it was replaced by a containment test. Removed an unused function. Corrected the running time. Gave times to two earlier entries from file times.
+- 2026-12-29 02:54. Final run of the checker: all six claims pass, exit code 0. No printed bound changed.
+- 2026-12-29 02:54. Public issue search repeated with the block name YM-B18: no newer post than #8703.

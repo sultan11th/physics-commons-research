@@ -1,0 +1,40 @@
+    exact seam inequality: 1276 cases, 0 violations
+    exact comparison with Ising: 30 cases, 0 violations
+    negative control, e^{-2K} lowered by 20 percent: comparison fails in 2 of 2 cases
+    floating point test, U(1) loops in a free 2x2x2 box against the 3x3x2 Ising slab: 189 loops, 0 violations, smallest ratio of exponents 1.0682
+CLAIM 1: PASS  finite tests of W <= (Z+-/Z++)^(|S|/L1L2) at kappa(b) (the inequality itself rests on the written proof)
+    enclosures against 50-digit values, two closed forms of K1 and a direct quadrature agree to 40 digits: True
+    margin kappa(1.5290) - K1 in (5.0e-6, 5.1e-6): True
+    K1 in (0.25273100, 0.25273101): True   zero of kappa(b)-K1 in (1.5290, 1.5291): True
+    b=0.1   kappa=1.49849  tension >= 2.0713 ok
+    b=0.3   kappa=0.95413  tension >= 1.0312 ok
+    b=0.5   kappa=0.70838  tension >= 0.5861 ok
+    b=0.7   kappa=0.55406  tension >= 0.3277 ok
+    b=0.88  kappa=0.45533  tension >= 0.1802 ok
+    b=1.0   kappa=0.40328  tension >= 0.1124 ok
+    b=1.2   kappa=0.33395  tension >= 0.0395 ok
+    b=1.3   kappa=0.30563  tension >= 0.0183 ok
+    b=1.4   kappa=0.28069  tension >= 0.0055 ok
+    b=1.5   kappa=0.25865  tension >= 0.00027 ok
+    negative control, kappa(1.6) > K1: False
+    floating point tests: infrared bound on the 4x4 torus, largest ratio 0.8003 (above 0.5, at most 1). Pair lemma violations: 0
+CLAIM 2: PASS  certified constants of the area law with rate 2(kappa-K1)^2/kappa for b <= 1.5290, K1 < 0.25273101 (K1 by Watson's closed form, a quoted identity)
+    if 0.221654 <= K_c <= 0.221655 the zero of kappa(b)-K_c is in (1.7003, 1.7004): True
+    table with K_c <= 0.221655: 0.1: 2.1759  0.3: 1.1246  0.5: 0.6688  0.7: 0.3988  0.88: 0.2398  1.0: 0.1635  1.2: 0.0755  1.3: 0.0461  1.4: 0.0248  1.5: 0.0105 ok
+CLAIM 3: PASS  range b < 1.7003 and rates with the critical coupling, for K_c in [0.221654, 0.221655] (Monte Carlo value, not proved)
+    Z4 route with K1: range ends in (1.3964, 1.3965), rate at b=1 in (0.0919, 0.0920). Here 1.5290 and 0.1124
+    I1/I0 < tanh(b/2) at 400 points b in [0.02, 8]: True   b=1: 0.1635 against at most 0.1400. Z4 range ends below 1.5229: True
+CLAIM 4: PASS  kappa(b) exceeds the coupling artanh(e^-b) of the Z4 comparison (400 points here, all b > 0 in the proof)
+    the 2D rate is larger than the rate of claim 2 at b=0.77 and smaller at b=0.79: True
+    b=0.1: 2.8970 <= tension <= 2.9970
+    b=0.3: 1.6093 <= tension <= 1.9083
+    b=0.5: 0.9218 <= tension <= 1.4168
+    floating point test of both sides in a free 2x2x2 box: 135 loops, 0 violations
+    floating point test of the bound of Lemma 8 on strips of width 1 to 8: 0 violations, largest gap at width 8 0.1013
+    floating point tests of Lemma 8 (duality and value, largest error 2.7e-15) and of Lemma 7 (0 violations)
+CLAIM 5: PASS  rate 2 kappa - log coth kappa of Theorem 3, positive up to b in (0.9116, 0.9117) (the other side 2 kappa is known, issue #7343)
+    floating point test of Lemma 9 on 3000 random cases with two angles: 0 violations. Control with larger couplings on the other side: 1484 violations
+    floating point test, one U(2) plaquette against 2 W at 2 beta: 0 violations, smallest ratio 1.4348
+    U(2): kappa(2 beta) > K1 at beta = 0.7645, and at beta = 0.5 the rate is at least 0.1124: True
+CLAIM 6: PASS  numbers of the U(n) corollary at b = n beta and tests of Lemma 9 (the reduction to U(1) rests on the written proof)
+ALL CLAIMS PASS
