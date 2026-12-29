@@ -1,0 +1,21 @@
+mpmath 1.4.1 numpy 2.3.4
+enclosure functions contain the 50 digit values: True
+  negative control: with half the constant the sum rule is violated by a factor 1.497
+LEMMA 2 (test passed): written proof in proof.md section 2, numerical test only here: sum rule M=((1+2/b)^L-1)/8, largest tested ratio to the bound 0.748, noise identity error 7.8e-16
+  G_N <= 1.232374 for N<=600, G_inf <= 1.232975, tail G <= 1.279733
+  constants printed in proof.md section 6 (1.2324, 1.2330, 1.2798, 2.4930, 2.8394, 1.76e-4, 1.58e-5) are upper bounds: True
+CLAIM 1: PASS  b>=2.5N, all N>=2: 1-lambda/lambda_0 <= 3/N^2 (constant <= 2.493 for N<=600, <= 2.8393 beyond)
+CLAIM 2: PASS  b>=2.5N, all N>=2: Q_N(b) <= 0.0002 (largest bound 0.000176 for N<=600, 1.573e-5 beyond)
+  negative control: at b=10, N=8 the infrared route gives nothing: True
+  plaquette set for N=8: 12285 = 3*8^4-3, removable one by one: True
+  certified: 1-u <= 0.1216, S >= 0.777, rho >= 0.469 (computed 0.1215242, 0.7770713, 0.4691901)
+  negative controls (sum rule constant doubled, coupling b=8) must fail: True
+  comparison: with the published constant ((1+4/b)^L-1)/8 the same computations do not give claim 3, claim 1 at N=2, b=5, or a 4^3 bound at b=10: True
+CLAIM 3: PASS  Q_8(b) <= 0.8948 < 0.9696 for every b>=10 (bound 0.8947439)
+  N=8, every b>=9.6: 1-u <= 0.1266, Q_N <= 0.9671 ok
+  N=16, every b>=23: 1-u <= 0.0533, Q_N <= 0.9671 ok
+  N=24, every b>=40: 1-u <= 0.0308, Q_N <= 0.9443 ok
+CLAIM 4: PASS  Q_N(b) < 0.9696 for (N=8, b>=9.6), (N=16, b>=23), (N=24, b>=40)
+CLAIM 5: PASS  b=10: 1-lambda_1/lambda_0 <= 0.0679 on 3^3 and <= 0.0891 on 4^3 (bounds 0.06785698, 0.08903915)
+largest Bessel argument used: 476.401, inside the tested range (0, 500]: True
+ALL PASS
