@@ -1,0 +1,28 @@
+   largest relative deviation of the split radial rule from the D-dimensional Gaussian formula: 4.2e-31 (48 cases)
+   negative control, tensor trace without the 2(z-m) term: smallest deviation 0.15
+CLAIM 1: PASS - the source closure rule in sectors m=0..3 gives the D-dimensional Gaussian integral, scalar and traced tensor, at noninteger D (numerical, 30 digits, proof in Lemma 1)
+   line = -(quadratic form)^(-1), gluon and ghost with the same sign rule: 24 of 24 exact
+   three- and four-gluon vertices against -F^2/4: 80 of 80 exact, 29 nonzero
+   ghost loop integrand against log det(-d.D): two legs 2 of 2, three legs 2 of 2 exact
+   negative control, ghost vertex with the wrong sign: three legs 0 of 2 agree (two legs cannot see it: 2 of 2)
+CLAIM 2: PASS - the transcribed source rules (SU(2), exact rationals) equal the Landau-gauge Yang-Mills and ghost Feynman rules with weight exp(-S), including the ghost loop sign
+   massless lines, exact: rainbow, crossed, gluon insertion, three-gluon graph [True, True, True, True], Z2 = 95/(96*e) - 35/(32*e**2)
+   published ghost anomalous dimension reproduced at one and two loops (SU(3): 9/4, 285/16): True
+   source lines C_rho, rainbow: 1/e^2 0.2812500000, 1/e -0.1406250000, expected 0.2812500000, -0.1406250000
+   source lines C_rho, gluon insertion: 1/e^2 0.8125000000, 1/e -0.3333333333, expected 0.8125000000, -0.3333333333
+   negative control, no subdivergence counterterm: 1/e coefficient off by 0.128
+CLAIM 3: PASS - two-loop ghost counterterm: nested graphs with the cut-off source lines have the same MS-bar poles as massless lines, total 95/96 and -35/32 (floating point check of Theorem A at two loops, the all-order statement rests on proof.md)
+   explicit convergence domain (Lemma 4a), exact, all subsets of lines: case M: 144 graphs without scaleless lines, 0 violations, case P: 133 graphs without scaleless lines, 0 violations
+   negative control, graphs with a scaleless line: case M: 456 of 456 violate the strict inequalities, case P: 467 of 467 violate the strict inequalities
+   graph lemma, 80 random graphs with 2 or 3 pinned points, exact: smallest U~ 1.000 (at least 1), forest formula error 0, largest ratio of W values 5.53, violations of L_j<L: 0
+   negative control, 23 graphs with a line of momentum zero: 3 of them violate L_j<L, so excluding them is needed
+   two-loop pinned scalar graph at D=3.4: cut integral grows from 0.0049 to 0.0758, constant term -0.00143470, massless value -0.00143470
+   polarization with cut lines (gluon loop plus ghost loop, the seagull adds a multiple of 1/(rho^2 p^2) and is left out): rho^2 p^2=25: deviation from 97/36 is -0.257386, rho^2 p^2=100: deviation from 97/36 is -0.061097, rho^2 p^2=400: deviation from 97/36 is -0.015069
+   deviation times rho^2 p^2: -6.4347, -6.1097, -6.0275, pole 2.1666666667 (13/6)
+   negative control, projector normalized by 1/3 instead of 1/(D-1): finite part shifts by -1.444444 (-13/9 expected), so the test sees order-e tensor algebra
+   separated points, order g^2 of <A A> at |x|=1: massless value 0.055526, cut minus massless at rho=4,8,16,32: -0.017612, -0.006073, -0.001931, -0.000586, times rho: -0.0704, -0.0486, -0.0309, -0.0187
+   negative control, finite part shifted by 1: difference 0.021208 at rho=32
+CLAIM 4: PASS - tests of Lemmas 3, 4 and 4a and Theorem B: convergence domain and sector factorization on random graphs, constant term of the large cut-off expansion equals the massless value, and the renormalized polarization with cut lines tends to 97/36 with error of order 1/(rho^2 p^2), and the order g^2 correlation at separated points tends to its massless value (floating point, the all-order statement and the C^X and OPE corollary rest on proof.md)
+   lift by D/4 instead of 1: finite one-loop difference -r/2, independent of the scale L. Negative control, lift by (D-2)/2: -r, different
+CLAIM 5: PASS - one-loop example of Theorem C: two D-dimensional lifts of one operator differ by a finite scale-independent multiple (exact, the general statement rests on proof.md)
+ALL CLAIMS PASS, 47 s, Python 3.12.9, numpy 2.3.4, sympy 1.14.0, mpmath 1.4.1
