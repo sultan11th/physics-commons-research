@@ -1,0 +1,6 @@
+limit inequality, worst scaled value 1.0754e-16
+eps 0.05 worst S/(zeta+eps^2+eps u^2) -0.00034628
+eps 0.01 worst S/(zeta+eps^2+eps u^2) -2.6321e-6
+eps 0.001 worst S/(zeta+eps^2+eps u^2) 1.4242e-6
+eps 1.0e-5 worst S/(zeta+eps^2+eps u^2) 0.031119
+loss formula, worst relative error 8.02e-51

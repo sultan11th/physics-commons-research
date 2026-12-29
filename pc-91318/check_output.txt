@@ -1,0 +1,33 @@
+ball arithmetic self-test: True
+  identity loss formula holds
+  identity loss numerator holds
+  identity variance update holds
+  identity landing against -x holds
+  identity landing against x-2/u holds
+  identity drift of x^2 holds
+  identity squared jump holds
+  identity limit cost at landing z=2v-x holds
+  negative control (wrong factor in one identity) rejected: True
+CLAIM 1: PASS  the algebraic identities behind the limit theorem hold exactly (the limit itself is proved in proof.md, Theorem 1)
+  lower barrier -ln(x)/2-1/(8x^4): True  root bound: True  upper barrier +5/(16x^8): True
+  negative control (coefficient 4/16 in place of 5/16) rejected: True
+CLAIM 2: PASS  the polynomial inequalities behind the tail bounds of W for x>=1 hold exactly (the rest of the proof is in proof.md, Lemmas 4 and 5)
+  boxes 264  residual <= 9.034e-21  slope <= 6.205e-16  jump at X 5.466e-19  min second derivative >= -3.774e-07 
+  slack rate c <= 6.210e-16  offset at X <= 1.138e-34  tail gap 2.842e-13  min zhat >= 1.458727
+  W(0) in [0.3794259881068991, 0.3794259881072231] (floats, for display)
+  R    in [0.9569217691219478, 0.9569217691244279] (floats, for display)
+  printed: W(0) in [0.3794259881068, 0.3794259881073], R in [0.95692176912, 0.95692176913]
+  negative controls rejected: broken matching True , disturbed piece True , piece length not dyadic True
+CLAIM 3: PASS  the certificate is a sub- and supersolution up to the stated slack, 0.3794259881068<=W(0)<=0.3794259881073, 0.95692176912<=R<=0.95692176913
+  one-dimensional values with the time proxy 1-exp(-4t) = x^2:
+  eps     J          b          R = J exp(8b)
+  0.05   0.1254765  0.2532159  0.951315
+  0.03   0.1251627  0.2540016  0.954920
+  0.01   0.1250125  0.2543898  0.956740
+  0.003  0.1249956  0.2544337  0.956948
+  0.003  0.1249951  0.2544337  0.956943  (horizon T = 0.25 in place of 1)
+  0.003  0.1249957  0.2544337  0.956948  (horizon T = 2 in place of 1)
+  negative control (half of the offset v-x): R = 1.1780, clearly larger: True
+  both likelihoods, eps=0.03: energy 3.00279 +- 0.00023 against 3.00266, calibration 0.01174 +- 0.01119
+  same paths, loss at the true time: J 0.12524 +- 0.00005 against 0.12516 from the table above (time proxy)
+CLAIM 4: PASS  floating-point test: for the explicit policy J is near 1/8 and R near 0.956922 (table with a time proxy), and a likelihood simulation at eps=0.03 without the proxy agrees in energy and J (the limit is proved in proof.md)

@@ -1,0 +1,17 @@
+# Sources opened
+- https://github.com/DelicateNorman/dolinar-energy-gap/blob/20d7f08311cca2fbfeeb9a9bcd8a829267fb63a4/proof.md : the question, the bounds 0.202 and 1.075, filter identities, energy estimates.
+- https://arxiv.org/abs/2501.16218 (abstract, Section III) : open-loop error exponents under amplitude and average energy constraints. Different regime.
+- https://arxiv.org/abs/1107.5452 (abstract, part of Section V) : Dolinar receiver from multiple copies, constant-envelope variant.
+- https://arxiv.org/abs/2311.02366 (abstract, passages on the prior) : optimal discrimination of two pure states and Dolinar-type detection.
+- https://dspace.mit.edu/handle/1721.1/27472 (S. J. Dolinar, A class of optical receivers using optical feedback, MIT thesis, 1976, pp. 91-93, 182-190, 226-229) : unbounded initial feedback at equal priors, a regular start followed by ideal feedback (eq. 6.24 to 6.26), convergence for bounded feedback (Theorem 3.3). No energy cost or rate.
+- https://arxiv.org/abs/2411.04917 (abstract and section headings) : control of a Poisson intensity with Bayesian learning, viscosity solution of the HJB equation. No asymptotic constant.
+- https://arxiv.org/abs/2605.19602 (passages of Section 5.3.2) : review of the Dolinar receiver. No energy budget seen.
+- https://arxiv.org/abs/2612.01825 (abstract, passages on energy) : receiver with a transmitted local oscillator and a fixed total photon number under phase diffusion. Different question.
+- https://arxiv.org/abs/1404.5033 , https://arxiv.org/abs/1610.07578 , https://arxiv.org/abs/quant-ph/0407205 (abstracts, passages on energy and divergence) : no trade-off between displacement energy and excess error seen.
+- https://hdl.handle.net/1721.1/91123 (H. W. Chung, MIT thesis, 2014) and http://hdl.handle.net/10150/661611 (R. K. Bhadani, Arizona thesis, 2021), text searches only : no displacement energy constraint seen.
+- https://github.com/xiaohuang-6/pc-1425-quantum-controller-dim (README) : controller dimension. Different question.
+- https://arxiv.org/abs/2501.16218 (Section III, read again) : says that the displacement of the Dolinar receiver is infinite at the start for equal priors and discusses its energy.
+- https://arxiv.org/abs/2509.18209 (abstract and headings) : sequential testing for a Wiener process with controlled signal intensity. Different model, no such limit.
+- Repeated search on 2026-12-28 about 15:00 UTC (web, public issues, citing papers of 1107.5452 and 2311.02366, theses, github.io and Zenodo by web search, commits of the proposers' repository) : no source gives the limit. The repository had no new commit.
+- https://arxiv.org/abs/1107.5452 (Section V, read again) : the section treats a receiver with a constant envelope. Its opening paragraph also says that the optimal field is divergent about t=0 for equal priors.
+- Repeated check on 2026-12-28 at 15:19 UTC (public issues, comments on the proposal, commits of the proposers' repository) : nothing new.
