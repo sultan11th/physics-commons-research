@@ -1,0 +1,67 @@
+A. Transfer operator lemmas on an exact finite model (links in the quaternion group inside U(2))
+  [ok] NUMERIC projection commutes with transfer operator  
+  [ok] NUMERIC moment generating bound exp(|v|^2/2b), 18 cases  max log excess -0.965
+  [ok] NUMERIC convexity in time, q0-qs <= s(q0-q1), links and two-link products  max excess 1.3e-15
+  [ok] NUMERIC one-step inequality (3.2) for fixed B, 72 rows  max excess -0.002
+  [ok] NUMERIC four-step inequality with factor 3  max excess -0.000
+  [ok] CONTROL wrong input is rejected: (3.2) with |a|^2 replaced by |a|^2/10  excess 0.605
+  [ok] EXACT   net size, factor 2, and 4 log9 - s^2/8 <= -s^2/16 for s^2 >= 64 log9  
+  [ok] NUMERIC tail bound is empty for beta < 8 log 9 = 17.5778  
+B. Exact local identities on random fields (box -3..3 in Z^4)
+  [ok] NUMERIC strip formula W_e = ordered product of transported faces, 240 edges, N=1,2,3,5  max error 1.8e-14
+  [ok] NUMERIC J(W_e) - eps*(strip sum) has order eps^2  orders [2. 2. 2. 2.]
+  [ok] NUMERIC cube identity -(dPhi) = (eps/2)Q + O(eps^2), U(N) and SU(N)  orders [2.   2.   2.   1.99]
+  [ok] CONTROL wrong input is rejected: cube identity without the commutator term  orders [1.01 1.01 1.   1.01]
+  [ok] EXACT   strip formula of Lemma 4 as an identity in the free group of links, 3100 edges  
+  [ok] EXACT   product of three faces in two ways (Lemma 5) in the free group, 324 cells  
+  [ok] NUMERIC V_{e,B} S = -eps Tr(B D_e), including reversed tree edges  max error 1.9e-09, 20 reversed
+  [ok] NUMERIC derivative of the field (4.9), 315 face-edge pairs  max error 3.3e-09
+  [ok] NUMERIC colour sums (1.4), (6.2), (6.3), commutators and SU(N) versions, N=1..4  max error 1.1e-15
+  [ok] EXACT   SU(N) forms of (6.2) and (6.3) in integer arithmetic, N=2,3,4, 15 cases  
+  [ok] CONTROL wrong input is rejected: SU(N) form of (6.2) with M_2 M_1 in place of M_1 M_2  
+  [ok] CONTROL wrong input is rejected: colour sum with a factor 2  gap 0.11
+  [ok] NUMERIC sin^2 = s - s^2/4, and |theta| <= (pi/2)|1-exp(i theta)|  
+C. Filters, scale pairings and exponents
+  [ok] EXACT   P_r, G_r are polynomials of degree 4r-4, 8r-5 with P_r(0)=1 (r=1,2,4,8)  
+  [ok] NUMERIC six scaled filter norms of Lemma 6 stay bounded, r=1,2,4  r=4: [0.974 0.501 1.    0.86  0.07  0.341]
+  [ok] NUMERIC sum of the scale pairings plus the rest is K(p,p) = 1/2  0.4999998, rest 2.7e-05
+  [ok] EXACT   exponent ledger, 9 inequalities  
+  [ok] CONTROL wrong input is rejected: ledger with R = eps^(-1/3)  
+  [ok] CONTROL wrong input is rejected: ledger with theta = 1/3 (fourth moments only, as for two-point functions)  
+D. The cubic constant
+     K on the six faces, first row: [1/2, t - 1/4, t - 1/4, 1/4 - t, 1/4 - t, 4*t - 1/2]
+  [ok] EXACT   c0(t) = 60*t**2 - 6*t + 3/4 = 60(t-1/20)^2 + 3/5, and K kills the closed combination  
+  [ok] EXACT   (3/4)(3/5)/72 > 1/200  
+  [ok] NUMERIC tail bounds for the Bessel factors on 4000 points, tail beyond s=2000 at most 5.9e-09  
+  [ok] NUMERIC t in [0.14221, 0.14222], c0 in [1.1102, 1.1103], tail included  t in [0.14221868, 0.14221870], c0 in [1.1102571, 1.1102573]
+  [ok] MC      recursion (7.2) against sampled Gaussian matrices, 10 words  largest deviation 1.6 sigma
+  [ok] NUMERIC (1/2) E tr Q^2 = (1-N^-2) c0 from (7.2), torus L=4  c0(L=4) = 1.10246
+E. Free energy constants
+  [ok] NUMERIC int log lambda in [1.99970, 1.99971], limit of kappa_N in [-4.24971, -4.24970]  1.99970764
+     kappa_N: 1: -4.756523, 2: -4.417836, 3: -4.335516, 4: -4.302433, 8: -4.265588, 16: -4.254354, 64: -4.250083, 256: -4.249736, 1024: -4.24971  limit -4.249708
+  [ok] NUMERIC |kappa_N - kappa_inf| N^2/log(2N) <= 3/4 for N up to 1024  
+  [ok] CONTROL wrong input is rejected: kappa_inf with -2 in place of -9/4  
+  [ok] NUMERIC Haar normalisation prod j!/(2pi)^(N/2) from one-face integrals, N=1..4  beta*error/N^2 <= 0.125
+F. Monte Carlo on 4^4 (consistency only). Gaussian values are those of the 4^4 torus without the zero mode
+  [ok] MC      U(1) beta=40 beta(1-u) against 0.2490  0.2482(0.0008) acc 0.76 11s
+  [ok] MC      U(1) beta=40 cubic cell moment / eps against (1-N^-2)c0 = 0.0000  0.0000(0.0000)
+  [ok] MC      U(1) beta=40 N^2 beta^2 Var(Re tr U_p) against 0.1240  0.1227
+  [ok] MC      U(1) beta=40 words ffff,fgfg,fghf,fg|fg,ffgg  0.712/0.744 0.262/0.271 0.032/0.030 0.262/0.271 0.262/0.271
+  [ok] MC      U(2) beta=40 beta(1-u) against 0.2490  0.2505(0.0005) acc 0.61 35s
+  [ok] MC      U(2) beta=40 cubic cell moment / eps against (1-N^-2)c0 = 0.8268  0.8308(0.0041)
+  [ok] CONTROL wrong input is rejected: cubic moment against c0 without 1-N^-2  
+  [ok] MC      U(2) beta=40 N^2 beta^2 Var(Re tr U_p) against 0.1240  0.1258
+  [ok] MC      U(2) beta=40 words ffff,fgfg,fghf,fg|fg,ffgg  0.550/0.558 0.083/0.085 0.039/0.039 0.076/0.076 0.263/0.262
+  [ok] MC      U(3) beta=40 beta(1-u) against 0.2490  0.2497(0.0007) acc 0.48 34s
+  [ok] MC      U(3) beta=40 cubic cell moment / eps against (1-N^-2)c0 = 0.9800  0.9757(0.0058)
+  [ok] MC      U(3) beta=40 N^2 beta^2 Var(Re tr U_p) against 0.1240  0.1250
+  [ok] MC      U(3) beta=40 words ffff,fgfg,fghf,fg|fg,ffgg  0.518/0.524 0.049/0.051 0.040/0.041 0.039/0.040 0.258/0.261
+  [ok] MC      SU(3) beta=40 beta(1-u) against 0.2214  0.2223(0.0007) acc 0.45 31s
+  [ok] MC      SU(3) beta=40 cubic cell moment / eps against (1-N^-2)c0 = 0.9800  0.9784(0.0060)
+
+CLAIM 1: PASS  operator norm tail (4 of 4 ingredient tests, theorem proved in proof.md)
+CLAIM 2: PASS  plaquette and fixed loops, error L^-4 + beta^-3/5, uniform in N (23 of 23 ingredient tests, theorem proved in proof.md)
+CLAIM 3: PASS  all joint moments, error L^-3.9 + beta^-1/2 (odd) or beta^-3/5 (even), uniform in N (27 of 27 ingredient tests, theorem proved in proof.md)
+CLAIM 4: PASS  rate beta^-1/2 attained by three-letter words, c0 = 60t^2-6t+3/4 >= 3/5 (15 of 15 ingredient tests, theorem proved in proof.md)
+CLAIM 5: PASS  free energy with error beta^-3/5, uniform in N (5 of 5 ingredient tests, theorem proved in proof.md)
+CLAIM 6: PASS  SU(N) version (24 of 24 ingredient tests, theorem proved in proof.md)
