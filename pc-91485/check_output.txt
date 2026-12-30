@@ -1,0 +1,28 @@
+Profile (Lemma 9)
+  profile: smallest sampled R*sqrt(q) = 8.046 (needed 5), derivative error 1.6e-29
+  negative control, profile without the 15/sqrt(q) term violates the inequality: True
+Lattice lemmas (Lemmas 3, 4, 5, 10)
+  edge polynomial of Lemma 10(c), exact coefficients: True
+  coarse graining: largest (d_s G - M)/(eta^2 rho) for eta = 0.4, 0.2, 0.1, 0.05: 0.001, 0.001, 0.001, 0.001
+  strip protocol currents, balance and duration bound with C1 = 11: True
+  monotone coupling moves mass to the left only: True
+  amplitude equation, 12 bonds, T = 12.566: arrival probability 1 - 4.8e-10, controls in [0.000, 1.000]
+Packet on the lattice (Corollary 11)
+  formula for the time derivative of the right mass of the packet: True
+  packet on the lattice: smallest margin over all cuts 1.74e-06 (must be positive)
+  negative control, the same packet with cubic ends violates the current bound: True
+Start and cut comparisons (Lemma 14, inequality (6.2))
+  s0=0.1 R0=25 lambda=300: largest sampled log(H/A) -11.77 and log(kappa U/A) -1618.6, smallest sampled log(kappa U/(lambda^4 E)) 1589.9: True
+  s0=0.01 R0=25 lambda=800: largest sampled log(H/A) -11.56 and log(kappa U/A) -2014.8, smallest sampled log(kappa U/(lambda^4 E)) 1982.1: True
+  s0=0.001 R0=25 lambda=2500: largest sampled log(H/A) -12.24 and log(kappa U/A) -2909.5, smallest sampled log(kappa U/(lambda^4 E)) 2927.6: True
+  s0=1e-06 R0=25 lambda=20000: largest sampled log(H/A) -12.08 and log(kappa U/A) -2318.4, smallest sampled log(kappa U/(lambda^4 E)) 2256.9: True
+  negative control, without the delay delta both comparisons fail: True
+Middle phase at the cut (Proposition 13)
+  right cut, lambda=300, 68 cuts, 50 digits: smallest margin/(h^3 kappa U) = 0.06493, smallest current positive: True
+  negative control, second packet too small: the bound fails: True
+CLAIM 1: PROOF ONLY (existence, positivity and formula of the limit are proved in proof.md, not tested. All ingredients tested below passed)
+CLAIM 2: PROOF ONLY (controls in [0,1] and vanishing error are proved in proof.md, not tested. All constructed currents tested were nonnegative)
+CLAIM 3: PASS (profile inequality of Lemma 9(i) on dense grids for seven values of zeta_1)
+CLAIM 4: PASS (edge polynomial (exact), point transfers, exchange, coarse graining (samples))
+CLAIM 5: PASS (start packet dominates and second packet dominates at the cut, four parameter sets (samples))
+CLAIM 6: PASS (lattice current bound for the packet at every cut and for the truncated tail at the cut (samples))

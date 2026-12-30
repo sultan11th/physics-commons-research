@@ -1,0 +1,2 @@
+10b bad 0 min margin/Kh^3 0.0
+10c bad 0 min (ratio-1)*6D^2/h^2 2.9948877163304446

@@ -1,0 +1,20 @@
+# Log
+- 2026-12-30 04:04 UTC. Read the problem and the public issue search. No earlier answer found.
+- 2026-12-30 04:07 UTC. Opened the cited proof. Two web searches found no newer result on the question.
+- 2026-12-30 04:09 UTC. First optimisation run. The undelivered probability was lost to rounding, so it was rewritten.
+- 2026-12-30 04:10 UTC. Runs for n = 8, 16, 32, 64. Exact arrival appears numerically at a delay near 0.88 to 0.90 times the cube root of n. Smoothed paths with n = 32 and 64 satisfy the limiting inequality at smoothing width 0.5.
+- 2026-12-30 04:12 UTC. Edge inequality for power edges holds numerically for exponents 4, 5, 6, 8 and 12. An earlier version of this test had a factor 2 error.
+- 2026-12-30 04:13 UTC. Wrote the plan. The truncation step of the upper bound is not proved yet.
+- 2026-12-30 06:12 UTC. Prior-work search over papers, citing papers, public issues, theses, GitHub and Zenodo. No proof or disproof of the limit found. One recent paper (arXiv 2611.41638) treats the same coupling limit for 3 and 4 sites and is now in the sources. One Zenodo query timed out and was replaced by a similar one.
+- 2026-12-30 06:13 UTC. Opened the remaining code search matches. One public repository has a d/2 + Theta(d^{1/3}) budget law for a related sensing task (approximate contrast, operator-norm limit). It asks about convergence and does not answer it. Added to the sources.
+- 2026-12-30 06:14 UTC. Start of the main session. Public issue search: no answer posted.
+- 2026-12-30 06:38 UTC. Summary of the routes tried for the truncation step since the start of the session. Cutting the smoothed path at a front and returning the mass by a global renormalisation fails where the density has gaps. Filling the gaps by an extra broad density fails because the filler cannot return to the target. Joining a forward and a backward path at half time works only with extra fillers. The solution discards the first and last short pieces of the limit path, replaces them by an explicit self-similar packet, and uses that moving mass to the left is free.
+- 2026-12-30 06:38 UTC. First complete written proof.
+- 2026-12-30 06:42 UTC. The checker found an error in the formula for the time derivative of the right mass of the packet (a factor S to the power 1/3). Corrected in the proof and in the program. The argument is unchanged, since only the sign of the slack matters.
+- 2026-12-30 06:43 UTC. Independent random tests of the lattice lemmas passed. Four fresh web searches (exact claim, thesis, personal pages and Zenodo, general theorem) and citation lists found no earlier answer. The end control section of Haselgrove was read.
+- 2026-12-30 06:44 UTC. Full run of the checker passed. A direct test of the corrected formula was added.
+- 2026-12-30 06:46 UTC. Report files written. Last public issue search before finishing: no answer posted.
+
+- 2026-12-30 07:02 UTC. Revision after an independent review, which found no broken step and listed seven points. (1) Positivity of the limit is now proved (Lemma 8'), so Theorem 2(b) no longer uses the unrefereed lower bound 0.31. (2) The program reports claims 1 and 2 as PROOF ONLY instead of PASS, because it cannot test a limit. (3) Lemma 5 now names the factor e^{2 lambda} in the Taylor remainder, which also covers eta > 2/lambda. (4) A remark says that the constant in Lemma 3 is not sharp and need not be. (5) The log entry with a time range now has a single time, the end of that step. (6) The role of the smoothing is explained, and the README and the result say that L* is not evaluated. (7) The README says that the question is new and rests on the note of its proposers.
+- 2026-12-30 07:02 UTC. New random test of Lemma 5 for large lambda. A first version lost samples to underflow and was replaced by one with scaled kernels. All samples are finite and the ratio stays bounded for each lambda.
+- 2026-12-30 07:02 UTC. Checker rerun: exit code 0, claims 3 to 6 PASS, claims 1 and 2 PROOF ONLY, all four negative controls fire. Public issue search repeated: no answer posted.
