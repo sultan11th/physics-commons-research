@@ -1,0 +1,18 @@
+# Log
+
+- 2026-12-29 20:43 UTC. Read the problem statement. No earlier solution is listed.
+- 2026-12-29 20:48 UTC. Read the research note. Started numerical minimization and trace tests. The per-order rate over C_m eps^m stays close to 1.
+- 2026-12-29 20:50 UTC. Built the two-cone construction with the degree cut. One minimization (eps 0.03, m 22) hit its time limit and gave no value.
+- 2026-12-29 20:52 UTC. Repeated the construction at eps 1e-6 and 1e-4. It agrees with the predicted leading term. The exponent count has no violation for m up to 40.
+- 2026-12-29 20:53 UTC. Dead end noted: real block powers alone do not look sharp near annual phase zero (heuristic). The two-cone route is chosen for the upper bound.
+- 2026-12-29 20:59 UTC. Prior-work search finished. No public proof of the joint upper bound was found in papers, issues, thesis indexes, GitHub or Zenodo. The closest source is the proposers' note. Siciak (1968) on harmonic polynomials could not be opened.
+- 2026-12-29 21:00 UTC. Public issue search: no issue on this problem. Read the note in full, including the lower bound.
+- 2026-12-29 21:04 UTC. Replaced the planned Goursat iteration by an exact contour transform for one null cone. Three formulas for it agree in 60-digit arithmetic.
+- 2026-12-29 21:08 UTC (file time). First full run of the checker. One test failed: a guessed ceiling of 1.2 for the ratio of a constructed polynomial to the fixed-order value. The ratio is 1.94, because the transform costs a factor that grows slower than exponentially. No claim uses that ceiling. The test now asks only for a ratio of at least 1.
+- 2026-12-29 21:11 UTC. Wrote the proof of both bounds. Repeated the public issue search, the citation lists and four web searches (general theorem, Siciak 1968, theses, personal pages and Zenodo). Nothing gives the joint upper bound. The repository of the note still has one commit.
+- 2026-12-29 21:13 UTC. Independent linear program for m up to 6 agrees with the fixed-order value within 7 percent at eps 0.1 and within 0.01 percent at eps 0.0001. Read the proof line by line, rewrote the uniqueness step of Lemma 10, and wrote the final files.
+- 2026-12-29 21:14 UTC. Tightened the wording of what the checker tests, reran it (all six claims pass), and repeated the public issue search (nothing new).
+- 2026-12-29 21:25 UTC. Started the revision after an independent review. It found no error in the proof and listed minor points. Searched again: no public issue on the problem, and the repository of the note still has one commit. A direct request for the thread of the proposal returned 404. Siciak (1968) was tried again and could not be opened (publisher download refused with status 403).
+- 2026-12-29 21:28 UTC. Finite instances: replaced the heuristic rounding allowance by exact rational coefficients, midpoint-radius enclosures of the grid values and an exact final comparison. The four printed bounds did not change. Added controls with a constant smaller by 0.02, which are rejected.
+- 2026-12-29 21:28 UTC. The new test of the enclosures first failed (error up to 11 times the radius). The cause was the reference value: at eps 1e-50 the variable u loses about 50 of 60 digits. With 120 and with 200 reference digits the error stays below 0.05 times the radius on five instances. The test now uses 160 digits.
+- 2026-12-29 21:29 UTC. Proof: added the connected open set on which the series of Section 4, Step 2 equals the transform, and a proof of the derivative bound in Lemma 9. The four regimes of claim 5 are now evaluated in outward-rounded intervals. Updated the README, the result file and the sources. Full run of the checker: all six claims pass in 23 seconds.

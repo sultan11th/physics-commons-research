@@ -1,0 +1,5 @@
+eps 0.1 m 2: min sampled max / eps^m / C_m = pole 0.98509, random sphere points 15.526 33.758 12.287; C_m^(1/m) 0.4899
+eps 0.1 m 3: min sampled max / eps^m / C_m = pole 0.97158, random sphere points 69.421 123.828 55.358; C_m^(1/m) 0.5277
+eps 0.1 m 4: min sampled max / eps^m / C_m = pole 0.95852, random sphere points 140.922 436.788 71.292; C_m^(1/m) 0.5504
+eps 0.1 m 5: min sampled max / eps^m / C_m = pole 0.94901, random sphere points 1114.618 3857.443 360.557; C_m^(1/m) 0.5663
+eps 0.1 m 6: min sampled max / eps^m / C_m = pole 0.93774, random sphere points 1384.407 6055.633 655.043; C_m^(1/m) 0.5785

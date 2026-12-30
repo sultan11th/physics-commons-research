@@ -1,0 +1,43 @@
+Python 3.12.9 numpy 2.3.4 mpmath 1.4.1
+  T by contour, by segment and by harmonic extension of exact Cauchy data: max relative gap 1.81e-35. Im T[mu^m] against g_m O[u^(m-1)], m=1..7: 5.9e-49. Wrong cone gap 1.93
+CLAIM 1: PASS  tested: agreement of three formulas for T to 1e-30 in 60-digit arithmetic at random points, and the polynomial identity for m<=7  [written proof: Lemmas 2 to 4]
+  omega^m identity exact for m<=40. max sum|q|/2^m = 0.2500 (allowed 2). Roots minus ((1+s)/2+eps^(1/4)): max -9.92e-04. Wrong constant fails by 0.050
+CLAIM 2: PASS  tested: exact identity, degree, frequency and coefficient sum for m<=40, and 20000 random perturbed roots  [written proof: Lemmas 5 and 6]
+    |E| on |psi|=1: 0.60060291 <= 0.61  ok
+    1/|S|: 1.9184458 <= 1.93  ok
+    |mu|: 0.89484192 <= 0.9  ok
+    e/sqrt(0.92): 2.8340047 <= 3  ok
+    |rho-1| for |u|<=1/25: 0.040833695 <= 0.05  ok
+    200 e^-6: 0.49575044 <= 0.5  ok
+    coefficient base x+1/(2x), x=(1+sqrt3)/2: 1.7320508 <= 2  ok
+    |w|+|w|^2 terms /eps: 1.5 <= 1.6  ok
+    psi/sqrt(eps): 1.4425685 <= 1.5  ok
+    root perturbation/sqrt(eps): 0.83001536 <= 1  ok
+    prefactor: 1.0 <= 1.001  ok
+    4 m^1.5 (50 e^-12)^m at m=4: 2.8503282e-13 <= 0.01  ok
+    total constant: 830.01 <= 840  ok
+    sampled |1-zeta^2| on the polydisc: [0.6193, 1.7885] inside [0.2685, 1.8]
+    m=4 s=2/5 eps=1e-11 r0=1: certified rate 0.684644, bound (4.6) allows 2.36143, Theorem 1 allows 7.76763, |p-Im T| 3.9e-18 <= 2.6 ok
+    m=8 s=2/5 eps=1e-22 r0=1: certified rate 0.64917, bound (4.6) allows 1.1052, Theorem 1 allows 2.66122, |p-Im T| 1.6e-17 <= 0.042 ok
+    m=10 s=2/5 eps=1e-14 r0=2: certified rate 0.748034, bound (4.6) allows 1.25775, Theorem 1 allows 2.4913, |p-Im T| 7.8e-17 <= 0.0017 ok
+    m=12 s=2/5 eps=1e-32 r0=1: certified rate 0.653497, bound (4.6) allows 0.957831, Theorem 1 allows 1.8044, |p-Im T| 7.2e-19 <= 0.0067 ok
+    m=12 s=1/10 eps=1e-16 r0=2: certified rate 0.670804, bound (4.6) allows 0.937762, Theorem 1 allows 1.66759, |p-Im T| 1.9e-18 <= 0.0067 ok
+    m=12 s=9/10 eps=1e-16 r0=2: certified rate 0.884325, bound (4.6) allows 1.58107, Theorem 1 allows 2.88017, |p-Im T| 2.8e-17 <= 0.0067 ok
+    m=14 s=1 eps=1e-19 r0=2: certified rate 0.905104, bound (4.6) allows 1.57184, Theorem 1 allows 2.6511, |p-Im T| 2.0e-15 <= 0.00027 ok
+    m=16 s=2/5 eps=1e-14 r0=3: certified rate 0.793176, bound (4.6) allows 1.19957, Theorem 1 allows 1.88102, |p-Im T| 1.1e-16 <= 0.0011 ok
+CLAIM 3: PASS  tested: the 13 constants listed above in outward-rounded intervals, and the bounds (4.6) and Theorem 1 on 8 constructed polynomials  [written proof: Theorem 1 for all m>=4, eps<=e^-24, 0<s<=1]
+  identities (5.3), (5.4) exact for p,q<=12 and p,j<=8. Tube test: max -0.097 < 0, enlarged ellipse (control) reaches 0.104 > 0. Certified upper bound over the fixed-m value C_m at m=10, eps=1e-30: 1.94153 (must be at least 1)
+CLAIM 4: PASS  tested: the two exact identities, the tube inclusion on 20000 random points, consistency with the fixed-m value  [written proof: Theorem 2, the lower bound (1+s)/2 along every joint sequence]
+  slow m m=10000 log(1/eps)=100000000: 0.700794891 <= 0.700820
+  balanced m=1000000 log(1/eps)=1000000: 0.700064252 <= 0.700073
+  fast m m=1000000000000 log(1/eps)=100000: 0.700450433 <= 0.700452
+  both large m=1000000000 log(1/eps)=1000000000: 0.700000096 <= 0.700001
+  control: without the removal step the leading pattern has rate 0.9979 > 0.9
+CLAIM 5: PASS  tested: upper bound of Theorem 1 at s=2/5, in outward-rounded intervals, in four regimes of m against log(1/eps)  [written proof: the limit is exactly 7/10 (Theorems 1 and 2)]
+  S_8(1e-22) <= (0.65 eps)^8: rate bound 0.6491698 ok, control (0.63 eps)^8 rejected
+  S_12(1e-32) <= (0.66 eps)^12: rate bound 0.6534973 ok, control (0.64 eps)^12 rejected
+  S_16(1e-40) <= (0.67 eps)^16: rate bound 0.6585254 ok, control (0.65 eps)^16 rejected
+  S_20(1e-50) <= (0.68 eps)^20: rate bound 0.6628332 ok, control (0.66 eps)^20 rejected
+  enclosures against 160-digit values at 60 points (extreme phases included): largest error/radius 0.020 (must be at most 1), largest radius 7.2e-12
+CLAIM 6: PASS  tested: finite instances: exact rational polynomials, enclosed grid maximum, exact comparison with the printed bound  [written proof: the reduction to harmonic polynomials (Lemma 1) and the grid inequality of M. Riesz]
+ALL PASS
