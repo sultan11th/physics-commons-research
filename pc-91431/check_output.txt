@@ -1,0 +1,25 @@
+  interval functions against mpmath with 60 digits: True, largest width 8.1e-34
+  square-wave definition against the Fourier form: largest difference 8.1e-06
+  phase coefficients recovered from a schedule at tau = 40000: largest error 4.3e-13 over 6 frequencies
+  negative control: assuming no correlation at label 1/3 is wrong by 0.200: True
+  label rotation: residual unchanged up to 0.0e+00 at 40 base points, 39 of them with absent labels. Negative control, one common shift fails by 0.66
+CLAIM 1: PASS (tests of ingredients only: model, phase recovery, label rotation. Existence of the limit rests on the written proof, proof.md Sections 1 to 5)
+  tile weights exact for 7 odd integers, largest change 0.2500. Smallest Fejer mean of the multiplier kernel 0.2361
+  negative control: a single tile loses the edge coefficient: True
+  repair function: largest change under one step 1/4, allowed 1/4, 217 words. Negative control, a sharp cut changes by 1: True
+CLAIM 2: PASS (tests of ingredients only: tile weights, multiplier, repair function. The reduction rests on the written proof, proof.md Section 4)
+  kernel identity (5.1) holds at 3 points: True. phi(-i) = 0.591311, support of k on v >= 0 up to 6.1e-05
+  phase-free bound of this smooth profile: 2.4579
+  tau=150.0: spectral mass beyond the window 3.0e-05, smallest scaled density 0.5920, sampled peak 2.1783 <= 2.4579: True
+  tau=237.3: spectral mass beyond the window 4.3e-06, smallest scaled density 0.5917, sampled peak 2.0929 <= 2.4579: True
+  tau=400.0: spectral mass beyond the window 4.3e-07, smallest scaled density 0.5916, sampled peak 2.1610 <= 2.4579: True
+  negative controls: an inner factor makes the density change sign: True. A correction outside (A1) leaves the window (1.8e-01): True
+CLAIM 3: PASS (tests of ingredients only: schedules at three durations. The construction rests on the written proof, proof.md Section 5)
+  certificate: 87 cells, 491 intervals of x, exact max of the constraint about 0.999998, log mean about -0.5252762
+  upper bound for the limit: about 2.152950, tested against 2.153
+  negative control: doubled correction term gives constraint 1.8627, rejected: True
+  printed digits: constraint <= 1, log mean >= -0.525277, value <= 2.152951: True
+CLAIM 4: PASS (rigorous: value of the limit problem < 2.153. With Theorem 1 of proof.md this gives limit < 2.153)
+  closed form about 2.375507 to 2.375508, n p_n decreasing for n < 2001: True
+CLAIM 5: PASS (rigorous: closed form lies in (2.37550, 2.37551), above the bound of claim 4)
+time 9 s

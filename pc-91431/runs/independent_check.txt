@@ -1,0 +1,1 @@
+points 5765 largest sampled sum 0.9997913621533541 log mean -0.5252741325389376 bound from samples 2.1524999803587175 bound with constraint 1 2.152949167036866
