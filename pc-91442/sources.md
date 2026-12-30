@@ -1,0 +1,14 @@
+# Sources opened
+- Proposal issue 14207 on Physics Commons (local copy). Statement, bounds offered for review, source list.
+- https://raw.githubusercontent.com/DelicateNorman/two-band-franck-condon/9647a15b62f591280e8b007a74699f8897bedc38/proof.md . Read Sections 3, 4, 5 and 7 to 10. Taken: reduction to the determinant, general upper bound (n-1)^2, lower bound construction.
+- https://arxiv.org/abs/1906.04475 . Su, Wang, Wen. Read Section 6.2. Taken: dimension of the parabolic global nilpotent cone for GL_r by a deformation complex, and the scaling argument for all fibres.
+- https://arxiv.org/abs/2407.00961 . The Hitchin fibration for symmetric pairs. Read part of the introduction. Taken: results restrict to the regular locus.
+- https://arxiv.org/abs/1506.04703 . Read the introduction. Taken: dimension of affine Springer fibres for the pair (GL_2n, GL_n x GL_n).
+- https://arxiv.org/abs/math/0305141 . Goresky, Kottwitz, MacPherson. Read Sections 3.1, 3.2 and 3.8. Taken: local dimension formula (3.8.1).
+- https://arxiv.org/abs/2010.09900 . Read the introduction. Taken: Theorem 2, finiteness of symmetric presentations in general position.
+- https://arxiv.org/abs/1212.3506 . Read Theorem 1.3 and its proof. Taken: the finiteness wording, whose printed proof treats smooth curves.
+- https://arxiv.org/abs/0906.3012 . Read the end of Section 5. Taken: symmetric representations correspond to self-dual sheaves (Remark 5.5).
+- https://www.math.uni-duesseldorf.de/~piontkow/Selfdual.pdf . Read the introduction. Taken: finite self-dual type criterion.
+- https://www.math.uni-duesseldorf.de/~piontkow/Theta.pdf . Read Proposition 1.3 and the text after it. Taken: infinitely many theta characteristics beyond ADE singularities.
+- https://arxiv.org/abs/2604.01331 . Non-reduced components of global nilpotent cones. Read the abstract. Taken: GL_r only, no symmetric pair.
+- https://knowledge.uchicago.edu/records/ktgty-j9z85 . Thomas Hameister, The Hitchin fibration for symmetric pairs, thesis, University of Chicago, 2024. Read parts of Sections 1.1 and 1.4 and the start of 2.6, and searched the full text for nilpotent cone, dimension and equidimensional. Taken: results restricted to the regular locus, genus at least 2, no bound for a nilpotent fibre. (Two older links to the thesis and a draft no longer give PDF files.)
