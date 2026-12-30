@@ -1,0 +1,25 @@
+part 0: function error at most 3.25e-16, constants True, 7156 groups of random enclosures True
+        F(35 deg) in [6.308769, 6.308779], pattern SS
+        F(40 deg) in [6.395457, 6.395462], pattern SS
+        F(45 deg) in [6.572210, 6.572215], pattern SS
+        F(50 deg) in [6.921736, 6.921741], pattern SS
+        F(55 deg) in [7.806748, 7.806756], pattern SS
+        F(57 deg) in [8.558577, 8.558652], pattern SS
+        F(58 deg) in [8.940128, 8.940133], pattern SL
+        F(59 deg) in [9.312751, 9.312762], pattern aba
+part 1: 240 certified loops, cut-off from 6.2834 (R=30.125) to 9.798996 (R=60), all certified: True  [10s]
+part 2: 2166 boxes, 136 complete words met, all excluded: True  [26s]
+part 2: SL with t >= 60 excluded: True (908 boxes)  [36s]
+part 2: negative controls: cut-off 9.35 refused at R in [32,33]: True (PsA.0SA.0sP,PsT.-1n+A.0n+T.0sP), winner detected at R in [44,45]: True
+CLAIM 1: PASS every loop pattern outside the three chain patterns is longer than a certified loop or has the wrong area, 30 <= R <= 60 (patterns of Lemmas 7 and 9 are excluded in proof.md, library sin, cos, arcsin, arccos assumed accurate to 1e-13)
+part 3: min f_SL on R<=36: 2.938, min g3: 0.0243, bracket at H=63: 0.683, ranges: True  [48s]
+CLAIM 2: PASS inputs of the uniqueness proof: f_SL > 0 for R <= 36, f_aba > 0 at delta = 0, slope bracket > 0 for R >= 36, no wrap-around (uniqueness itself: Lemma 10)
+CLAIM 3: PASS F' = W: derivative identities of Lemma 8 at 60 random points (error 2.8e-29), difference quotients of F against W at 13 radii (error 5.2e-25). The proof is Lemma 8 and Theorem 1
+part 5: computed R1 in (57.083731, 57.083732), R2 in (58.085050, 58.085051)  d1 = 0.6757123385  d2 = 0.6865421828  signs certified: True
+CLAIM 4: PASS transition radii: R1 in (57.083731, 57.083732) and R2 in (58.085050, 58.085051) degrees, d1 in (0.675712, 0.675713) and d2 in (0.686542, 0.686543) (uniqueness of both: Lemma 11)
+part 6: F''(R1-) in [88.1277, 88.1278], difference quotient 88.1278
+part 6: F''(R1+) in [-558.3920, -558.3918], difference quotient -558.391
+part 6: F''(R2-) in [-235.8047, -235.8046], difference quotient -235.805
+part 6: F''(R2+) in [329.0071, 329.0073], difference quotient 329.007
+CLAIM 5: PASS F'' (radians) jumps from (88.12, 88.14) to (-558.40, -558.38) at R1 and from (-235.81, -235.80) to (329.00, 329.01) at R2, so I is not C^2 there
+ALL CLAIMS PASS [50s]
