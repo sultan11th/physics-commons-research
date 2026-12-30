@@ -1,0 +1,6 @@
+N=4 degree=9 inf F_N ~ 0.048447521 (newton 3, nodes 4015)
+N=6 degree=9 inf F_N ~ 0.049429161 (newton 4, nodes 5248)
+N=8 degree=11 inf F_N ~ 0.049830091 (newton 4, nodes 8658)
+N=12 degree=9 inf F_N ~ 0.050196310 (newton 4, nodes 7300)
+N=16 degree=11 inf F_N ~ 0.050376295 (newton 5, nodes 13300)
+N=24 degree=11 inf F_N ~ 0.050565277 (newton 5, nodes 15984)

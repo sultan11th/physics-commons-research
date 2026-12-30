@@ -1,0 +1,21 @@
+dof 28561
+Einf(half)=-0.654466591470 A=0.674427996492 B=-0.021375711350 c=0.3318162571
+delta=0.1 K=1e+04 it=4 N=-1.673567e-04 ratio=-0.162073 minw=0.0e+00
+delta=0.07 K=4.16e+04 it=4 N=-5.547171e-05 ratio=-0.139063 minw=0.0e+00
+delta=0.05 K=1.6e+05 it=4 N=-1.944866e-05 ratio=-0.119593 minw=0.0e+00
+delta=0.035 K=6.66e+05 it=4 N=-6.346839e-06 ratio=-0.101029 minw=0.0e+00
+delta=0.025 K=2.56e+06 it=4 N=-2.184156e-06 ratio=-0.085280 minw=0.0e+00
+delta=0.0175 K=1.07e+07 it=4 N=-6.953563e-07 ratio=-0.070281 minw=0.0e+00
+delta=0.0125 K=4.1e+07 it=4 N=-2.322937e-07 ratio=-0.057590 minw=0.0e+00
+delta=0.00875 K=1.71e+08 it=4 N=-7.095472e-08 ratio=-0.045537 minw=0.0e+00
+delta=0.00625 K=6.55e+08 it=4 N=-2.246437e-08 ratio=-0.035363 minw=0.0e+00
+delta=0.0044 K=2.67e+09 it=4 N=-6.445012e-09 ratio=-0.025867 minw=0.0e+00
+delta=0.003125 K=1.05e+10 it=4 N=-1.760652e-09 ratio=-0.017598 minw=0.0e+00
+fit through the last 4 points: limit 0.05130, slope -0.4725, largest residual 7.6e-17
+fit through the last 5 points: limit 0.05131, slope -0.4726, largest residual 2.3e-08
+fit through the last 6 points: limit 0.05132, slope -0.4727, largest residual 1.3e-07
+fit through the last 7 points: limit 0.05135, slope -0.4730, largest residual 3.6e-07
+fit through the last 8 points: limit 0.05138, slope -0.4734, largest residual 1.1e-06
+fit through the last 9 points: limit 0.05144, slope -0.4739, largest residual 3.2e-06
+fit through the last 10 points: limit 0.05153, slope -0.4748, largest residual 8.3e-06
+fit through the last 11 points: limit 0.05170, slope -0.4761, largest residual 2.0e-05

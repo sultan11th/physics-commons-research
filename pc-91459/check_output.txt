@@ -1,0 +1,27 @@
+   layer: l in [0.6484406276998551, 0.6484406277000503], slice Hardy constant of the trial layer <= 0.410282
+   TEST slice eps=0.0100: minimum (finite differences) -0.000001269 >= bound -0.000001705
+   TEST slice eps=0.0680: minimum (finite differences) -0.000058504 >= bound -0.000079185
+   TEST slice eps=0.1250: minimum (finite differences) -0.000196811 >= bound -0.000268089
+   TEST slice eps=0.3000: minimum (finite differences) -0.001129530 >= bound -0.001559490
+   TEST slice eps=1.0000: minimum (finite differences) -0.013580435 >= bound -0.018096121
+   box N=4: trial value [0.048448305686, 0.048448305692]
+   residual bounds B_p <= 0.027782, B_q <= 0.031636, theta <= 0.429224, nu <= 0.000434, loss <= 0.000632
+   lower bound of the infimum: 0.04781644   (2 s)
+   box N=6: trial value [0.049429428562, 0.049429428576]
+   residual bounds B_p <= 0.028658, B_q <= 0.025815, theta <= 0.426348, nu <= 0.000439, loss <= 0.000498
+   lower bound of the infimum: 0.04893238   (7 s)
+   TEST tip problem: inf F_N at N=4,6,8,12,16: 0.048448 0.049429 0.049830 0.050197 0.050378, fit in N^(-1/2), N^(-2): limit 0.0512, largest residual 4e-06   (21 s)
+   TEST box 6x6: quotient -0.05290 at K=1.6e+05, -0.00216 at K=6.55e+08, fit in delta^(1/3): limit 0.0515, largest residual 1e-06 with 7 points and 4 coefficients   (43 s)
+   TEST box 5x9: quotient -0.11959 at K=1.6e+05, -0.03535 at K=6.55e+08, fit in delta^(1/3): limit 0.0516, largest residual 2e-06 with 7 points and 4 coefficients   (65 s)
+
+CLAIM 1: PASS  Tested here for the limit theorem: its algebraic identities and scalings hold exactly, and in floating point the box quotients extrapolate to 0.0515 and 0.0516, close to the value 0.0512 from the quarter-plane problem alone. The limit and its independence of the box are proved in proof.md, sections 1 to 8, not by this program.
+CLAIM 2: PASS  0.64844062769985 <= l <= 0.64844062770006 (exact trial pair, residual bound of proof.md section 10).
+CLAIM 3: PASS  The bound for the slices above height 6, integrated in interval arithmetic, is at least -0.013928. The slice inequality itself is proved in proof.md section 9 and only tested here in floating point.
+CLAIM 4: PASS  inf F_6 lies in [0.0489, 0.04943] and inf F_4 in [0.0478, 0.04845] (exact polynomials, interval boundary integrals, residual bound of proof.md section 11).
+CLAIM 5: PASS  Xi >= 0.035005, so Xi >= 0.0350 > 0. Interval evaluation from claims 2 to 4. The inequality Xi >= inf F_N - tail(N) is proved in proof.md section 9. The smaller box alone gives Xi >= 0.030745.
+
+NEGATIVE CONTROL: identity with the wrong sign of u v (p^2-q^2) is rejected: ok
+NEGATIVE CONTROL: spoiled layer does not give the enclosure of claim 2: ok
+NEGATIVE CONTROL: tail bound at height 4 exceeds the bound claimed at height 6: ok
+NEGATIVE CONTROL: box pair with a 10 percent error in u-v does not certify 0.0489: ok
+ALL CLAIMS PASS (65 s)
