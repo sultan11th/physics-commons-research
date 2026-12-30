@@ -1,0 +1,18 @@
+arm test on painted sectors vovvov, vovovv, vovvvv, oovvov: [True, False, False, False]
+  pathwise comparison: 150 forest-fire runs, 12111 left limits compared, 0 violations, whole cluster erased at once: True
+  negative control (regrowth ignored): violated in 14 of 20 runs
+CLAIM 1: PASS (finite tests of the comparison Lemma 7 and the exponent arithmetic. The theorem rests on proof.md)
+  duality (T2) on 3000 random sectors: 1697 crossed, 1303 blocked, 0 violations
+  six-arm lemma: 330 crossed rooted clusters, 1044 annuli of width at least 5, 0 violations, thickest annulus 18
+  negative control (centres that are not passage sites): conclusion fails for 68 of 143
+CLAIM 2: PASS (random instances. The lemma rests on proof.md)
+  dyadic inclusions for all i<j<=40: True. Model recursion with exponent 35/12: sup ratio below 2 up to 2^60 and 2^90: True
+  negative control (exponent 1.9, below 2): recursion blows up: True
+CLAIM 3: PASS (inclusions exact, recursion in a model with all constants 1. Theorem 3 rests on proof.md)
+  exact inclusions, every site of every ball, at n=256, 512: 78079 tests, 0 failures. Every crossing has a passage site: True
+  negative control (balls of radius m/2): 768 failures
+CLAIM 4: PASS (geometry of the bound. The probability estimate rests on proof.md)
+  burnt frame: static event NC in 119 of 150 runs with delta=0.10. Runs with NC and a later crossing: 0
+  negative control (delta=1.2, far too large): a crossing appears in 38 of 40 runs. Scale windows disjoint: True
+CLAIM 5: PASS (finite end-to-end runs. The corollary rests on proof.md)
+time below 600 s: True
