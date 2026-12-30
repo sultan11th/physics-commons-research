@@ -1,0 +1,14 @@
+# Log
+
+- 2026-12-29 20:53 UTC. Read the proposal and the linked analysis.
+- 2026-12-29 20:58 UTC. Derived formally a candidate limit 0.0336210 from a slow phase modulation. An explicit sequence gave ratios 1.024, 1.015, 1.008 to it at N = 64, 128, 256 (sampled constraints).
+- 2026-12-29 20:59 to 21:01 UTC. Dead end. Free optimisation on a fixed frequency grid gave ratios below 1, but the constraints failed between grid points. A second version diverged for N of 12 and above.
+- 2026-12-29 21:01 to 21:04 UTC. A trust-region version still leaked between points, by up to 0.0075 in units of 1/N^2 at N = 64. Its ratios are discarded. The explicit sequence gave 1.004 at N = 512.
+- 2026-12-29 21:05 UTC. With every dip refined the free optimum gave ratios 0.9926, 0.9980, 0.9995 at N = 24, 40, 64. Runs at N = 32 and 48 stalled at the starting value.
+- 2026-12-29 21:05 UTC. The lower bound is not proved yet. The rigidity step at the points where the determinant phase is pi is the main gap.
+- 2026-12-29 21:36 UTC. Prior-work search finished. No public source gives the limit. The closest is the proposers' own analysis. The final variational problem is close to the known pinned elastica problem, but the periodic case needs a short extra argument.
+- 2026-12-29 21:40 UTC. The rigidity step is proved. Dividing the reflection entry by one plus the determinant function gives an exact identity (Lemma 6). Its defect is below 1e-28 on random symmetric inner matrices.
+- 2026-12-29 21:42 to 21:46 UTC. Built finite networks. First version of the builder sampled the delay minimum too coarsely and was corrected. The first checker kept too few bits for degree 2N and was corrected. N = 24 and 48 break the upper delay bound and are not used as examples. N = 48 now serves as a negative control. N = 512 was built and not used.
+- 2026-12-29 21:54 UTC. All five claims pass. A direct evaluation of the matrix at N = 64 agrees with the exact checker. Searches repeated, no public answer found, no new commit in the authors' repository.
+- 2026-12-29 21:55 UTC. Full proof written and checked line by line. Deliverables complete.
+- 2026-12-29 22:09 UTC. Revision after an independent report (no fatal problem found, minor points only). Lemma 3 now proves k >= 18/19 directly, because the function kappa is not monotone on [a, A] and the old one-line reason in Proposition 11 was wrong. The conclusion is unchanged. Lemma 9 states the small phase differences for a fixed window. Lemma 2 states the bound for the square of |B|. The delay range printed for N = 64 is labelled as sampled. A table of the proof steps was added. An exact test of the kappa point was added to claim 2. The README says that the values of the search without ansatz are not bounds. All five claims pass. The public record was checked again and is unchanged.

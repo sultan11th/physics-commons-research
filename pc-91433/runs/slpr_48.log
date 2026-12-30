@@ -1,0 +1,6 @@
+src/slp_ref.py:10: RuntimeWarning: divide by zero encountered in divide
+  y=(th[:,None]-nd[None])/2; C=1/np.tan(y); Q=.5*(1+C*C)
+src/slp_ref.py:11: RuntimeWarning: invalid value encountered in matmul
+  return wp,wm,C,Q,C@wp+eta,C@wm-eta,-.5*(Q@(wp+wm))
+start family: D=1.0551*L viol*N^2=9.1e-11 slotviol=0.0e+00
+N=48 fam seed=0 N2D=0.03547 ratio=1.0551 merit_ratio=1.0551 viol*N^2=9.1e-11 slotviol=0.0e+00 lmax=1.102 eta=0.000 it=11 tr=8.4e-07 t=6s

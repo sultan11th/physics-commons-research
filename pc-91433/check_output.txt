@@ -1,0 +1,17 @@
+   mu in [0.72677518072, 0.72677518073]  m in [0.26318897653, 0.26318897654]
+   E* in [0.58812547996, 0.58812547997]  L in [0.03362104563, 0.03362104564]
+CLAIM 1: PASS  the constant L=(1800/31487)E* lies in [0.03362104563, 0.03362104564] (exact rational enclosure)   [6 s]
+CLAIM 2: PASS  chain slope 20/361, cell curvature 207/1000, local cost 45/23, factor 1800/31487, |t_1|^2=0.946607.. (exact)   [6 s]
+   largest defect 1.44e-29 on 3 random networks, spoiled control 0.00223
+CLAIM 3: PASS  the rigidity identity of proof.md Lemma 6 holds on random symmetric inner matrices (30-digit test, the proof is written)   [12 s]
+   direct minimisation from 12 random starts: least value 0.588125480, E* = 0.588125480
+CLAIM 4: PASS  other critical points cost more (exact), a direct minimisation finds E* (numerical, the proof is written)   [12 s]
+   N= 64: N^2 Delta_N <= 0.03464 (0.03463462), over L at most 1.0304, |t_N|^2 < 0.49999991, boxes 446  ok
+   N= 96: N^2 Delta_N <= 0.03433 (0.03432911), over L at most 1.0211, |t_N|^2 < 0.49999991, boxes 704  ok
+   N=128: N^2 Delta_N <= 0.03417 (0.03416756), over L at most 1.0164, |t_N|^2 < 0.49999991, boxes 974  ok
+   N=192: N^2 Delta_N <= 0.03401 (0.03400044), over L at most 1.0116, |t_N|^2 < 0.49999991, boxes 1558  ok
+   N=256: N^2 Delta_N <= 0.03392 (0.03391485), over L at most 1.0089, |t_N|^2 < 0.49999991, boxes 2144  ok
+   direct matrix evaluation at N=64 agrees (double precision): True, SAMPLED delay/N on a grid from 0.9000225 to 1.09179 (not an enclosure, the certified statement is 0.9<=delay/N<=1.1)
+   controls: zero correction rejected True, half correction rejected True, uniform grid has slot energy above 0.9 True, N=48 rejected by the upper delay bound True
+CLAIM 5: PASS  explicit admissible networks with |t_N|^2<=1/2 and the printed bounds on N^2 Delta_N (exact integers)   [26 s]
+ALL CLAIMS PASS
