@@ -1,0 +1,63 @@
+Claim 1. Periodic string, exact eigenvalue a, slope identity, energy identity for a <= 2.
+  [ok] EXACT    with p = Y u the system is u' = b q/Y, q' = -XY u
+  [ok] EXACT    original pair in the clock ds = dt/Y gives d' = -(2K-1)X d + b v, v' = -X d - v
+  [ok] EXACT    phi = (a(1-Y), X-1) solves the system at lambda = a
+  [ok] EXACT    psi = (xi, 1+eta) solves the system at lambda = a, using (6)
+  [ok] EXACT    Wronskian of phi and psi is -a
+  [ok] EXACT    (X-1)^2/Y + a X - a/Y is an exact derivative
+  [ok] EXACT    energy identity for a <= 2
+  [ok] SAMPLED  D(a) = 2 at 6 orbits, error/e^T 7.6e-14
+  [ok] SAMPLED  D'(a) = T'(E)(int 1/Y - T) at 6 orbits, relative error 1.0e-08
+  [ok] SAMPLED  D < 2 at 19 points of (0,a) for each of the 6 orbits (a is the first positive zero)
+CLAIM 1: PASS  identities EXACT. Slope and position of the eigenvalue SAMPLED only. Proof: Lemmas 1, 2, 3, 7, 10
+
+Direct integration of 329 orbits done, 250 of them with a >= 2.
+
+Claim 2. T int 1/Y < 4 sinh^2(T/2) on every orbit.
+  [ok] SAMPLED  largest ratio on the table 0.99997995 (tends to 1 for short periods)
+  [ok] SAMPLED  extreme one-jump profile gives equality at T = 0.01
+  [ok] SAMPLED  extreme one-jump profile gives equality at T = 0.5
+  [ok] SAMPLED  extreme one-jump profile gives equality at T = 2
+  [ok] CONTROL  the same bound with factor 0.9 is rejected
+CLAIM 2: PASS  SAMPLED TEST ONLY, on 329 orbits. The program does not prove the claim for all orbits. Proof: Lemma 4
+
+Claim 3. Bounds of the well function W = h g^2 and of G = sqrt(W).
+  [ok] EXACT    2 g g' = -(g^2/2)(g^2 + 3 delta^2 - 4 delta)
+  [ok] EXACT    d/dg [g^2(3g^2-8g+6)] = 12 g (g-1)^2 and value 1 at g = 1
+  [ok] EXACT    h - [W(1+h-W/2) - h^2/2] = -Z + Z^2/2 for W = 2+h-Z
+  [ok] EXACT    series coefficients (k/2-1)/(2k)! + [k=1]/4 are 0, 0 and positive for k = 3..60
+  [ok] EXACT    bracket 1+2h/3-W/2 at W = 2+h/2 is 5h/12, and 25/192 < 32/225
+  [ok] SAMPLED  all bounds of Lemmas 5 and 6 at 401 points, theta from 1e-6 to 1e4 (failures 0)
+  [ok] SAMPLED  largest sampled G'/sqrt(2) is 0.171666, below 4/15
+  [ok] SAMPLED  equation (9) against numerical differentiation, relative error 3.0e-48
+  [ok] CONTROL  the false bound W <= 2 + 0.9 h is rejected at theta = 50
+CLAIM 3: PASS  algebra EXACT. Inequalities SAMPLED only. Proof: Lemmas 5 and 6
+
+Claim 4. Period bounds and (1+1/a)(T'/T)(1-T^2/(4 sinh^2(T/2))) < 9/10 for a >= 2.
+  [ok] EXACT    pi < 3.1416 from Machin's formula and alternating partial sums, in fractions
+  [ok] EXACT    pi^2 < 9.87 (from pi < 3.1416) and (31/6)*9.87 < 51 < 54
+  [ok] EXACT    case 1 polynomial positive on 0 <= 1/a <= 1/2 (Bernstein, fractions)
+  [ok] EXACT    case 2 polynomial positive on 0 <= E <= 15/8 (Bernstein, fractions)
+  [ok] EXACT    cases 3 and 4: (3/2)(2/15+4/15) = 3/5 and (3/2)(4/15) = 2/5 are below 9/10
+  [ok] EXACT    ratios 1/((2j+5)(2j+6)) of Lemma 8 are at most 1/30 for j = 0..200
+  [ok] CONTROL  the same certificate for the false target 1/2 is rejected
+  [ok] SAMPLED  Lemma 8 at 141 values of T from 1e-4 to 1e3
+  [ok] SAMPLED  period formula (13) against direct integration, relative error 2.2e-12
+  [ok] SAMPLED  largest (T'/T)/bound 0.9812, largest T^2/S 0.999992
+  [ok] SAMPLED  largest value of the product for a >= 2 is 0.3559, below 0.356
+CLAIM 4: PASS  final inequality EXACT. Period bounds SAMPLED only. Proof: Lemmas 7, 8, 9
+
+Claim 5. |tr P - 2 e^{-T}| < (9/10)(1-e^{-T})^2 for every a >= 2, M > 1.
+  [ok] SAMPLED  250 orbits, ratio from -0.0249 (a=3.5, E=2.857e-05) to 0.3314 (a=1e+05, E=0.004)
+  [ok] SAMPLED  all sampled ratios lie in (-0.025, 0.332)
+  [ok] CONTROL  K = 2, a = 20, M = 35 breaks the bound (trace -1.122873)
+CLAIM 5: PASS  SAMPLED TEST ONLY, on 250 orbits. The program does not prove the claim for all a, M. Proof: Sections 2 to 8
+
+Claim 6. |tr P| < 1 + e^{-2T} at K = 1 for every a > 0, M > 1.
+  [ok] SAMPLED  329 orbits, a from 0.05 to 1e5, smallest gap/(1-e^{-T})^2 is 0.6686, above 0.668
+  [ok] SAMPLED  published enclosure (0.22418, 0.22419) at a = 20, M = 35 reproduced: 0.2241831
+  [ok] CONTROL  K = 2, a = 20, M = 35 is unstable: trace -1.122873 in (-1.12288, -1.12287)
+  [ok] CONTROL  K = 0.525, a = 4, M = 12 is unstable: trace 1.402432
+CLAIM 6: PASS  SAMPLED TEST ONLY, on 329 orbits. The program does not prove the claim for all a, M. Proof: Lemma 1 and claim 5
+
+ALL CLAIMS PASS
