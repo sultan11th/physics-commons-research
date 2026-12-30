@@ -1,0 +1,9 @@
+CLAIM 1: PASS  exact identities of the reduction (symbolic): 8 of 8 hold
+  self-test: 0 interval failures against 50-digit values, 0 mismatches of the quadratic forms
+CLAIM 2: PASS  K1 > 0 for th1 <= 1.8 and th1-th >= pi/2, all positions (interval cover, 50 cells)
+CLAIM 3: PASS  K1 <= 0 implies A > L2+G for th1 >= 1.8 and th1-th >= pi/2 (interval cover, cells [11840, 19180])
+CLAIM 4: PASS  Sm+g <= 0 implies A < L2+G for th1 >= 1.8, with th >= 1 if Y >= Y0 and th >= 1.4 if Y < Y0 (interval cover, cells [7256, 3986, 3072, 3082])
+CLAIM 5: PASS  tests from the definitions: 0 violations in 60000 points, min I over 4000 random excursions 2.53e-08 >= -1e-9, the eight closes and costs M to 40 digits
+  negative controls rejected: G removed (violations found) True, M raised by 0.001 (I < 0) True, Y0 = 3.5 (cover not completed) True
+CLAIM 6: PASS  inputs of the theorem m(a) = M(a) for 4/5 < c < 1: claims 1 to 5 pass and the wrong inputs are rejected. The deduction itself and the uniqueness rest on the written proof in proof.md
+time 6.8 s
