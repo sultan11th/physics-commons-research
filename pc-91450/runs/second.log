@@ -1,0 +1,10 @@
+13/8<=x<=32, y-x<=5/2, same sign                           A 43716 B 31703 C 2341 open 0
+13/8<=x<=32, 5/2<=y-x<=12, same sign                       A 18468 B 0 C 0 open 0
+13/8<=x<=32, y-x<=5/2, opposite sign                       A 65462 B 12224 C 74 open 0
+13/8<=x<=32, 5/2<=y-x<=12, opposite sign                   A 18468 B 0 C 0 open 0
+13/8<=x<=32, y-x>=12, both signs                           A 243 B 0 C 0 open 0
+m>=32, h<=5/4, tool C, same sign                           A 0 B 0 C 1280 open 0
+x>=32, 5/2<=y-x<=12, same sign                             A 4864 B 0 C 0 open 0
+0<x<=13/8, larger |y| up to 34 (Lemma 5)                   A 6693 B 0 C 0 open 0
+negative controls: half the bound leaves 369, 16715, 3252 boxes open, slope -0.4 instead of 0 leaves 9525
+SECOND CHECK: PASS

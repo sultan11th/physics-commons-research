@@ -1,0 +1,21 @@
+library: 4400 enclosures compared with 50 digit values, 0 misses
+CLAIM 1: PASS  reduction to two frequencies, proved in Section 2 of proof.md. Tested here: 10 exact arithmetic facts it uses, 0 failures. Floating point illustration: window transform error 5.8e-15, zeros 6.1e-15, T=150, d=2: lower bound 0.1301 <= best tested full fit 0.2261, and no full fit is worse than its two-frequency value 1-F by more than -1.0e-04 (best 1-F 0.2263, limit 0.2246)
+  0<x<=13/8: series cells 126464, min of q^2(2K+yK_y) >= 2.746e-04, tails 1.6e-16 2.1e-15
+  0<x<=13/8, larger |y|: cells 161408, min of (1-F)/x^2-x^2/45 >= 0.0234, beyond 34: 0.1564
+CLAIM 2: PASS  F(x,+-y)<max(G,H)(x) for 0<x<=13/8, y>x (Lemmas 4 and 5)
+  same sign, 13/8<=x<=32: h<=1.25 cells 77760, closed by A 74049, B 31689, C 73877, left 0. 2.5<=y-x<=12 cells 1181952, left 0. y-x>=12 cells 1944, left 0
+  opposite sign, 13/8<=x<=32: h<=1.25 cells 77760, closed by A 77665, B 12226, C 34678, left 0. 2.5<=y-x<=12 cells 1181952, left 0. y-x>=12 cells 1944, left 0
+  same sign, x>=32: h<=1.25 max of m^2 dF/d(h^2) <= -0.2455 on 10240 cells. 2.5<=y-x<=12 cells 38912, left 0. y-x>=12: 2.1818 < 2.4876
+  opposite sign, x>=32: 2.0317 < 2.4876
+CLAIM 3: PASS  F(x,y)<max_{t>=x} max(G,H)(t) for x>=13/8, y>x (Lemmas 6 to 8)
+CLAIM 4: PASS  F(x,-y)<max_{t>=x} max(G,H)(t) for x>=13/8, y>x (Lemmas 6 to 8)
+  3.89721530144 < a < 3.89721530145
+  4.60159163195 < xi < 4.60159163196
+  0.0911216960 < H(xi) < 0.0911216961
+  4.732537699 < b < 4.732537700
+  5.76345919689 < eta < 5.76345919690
+  0.0896433249 < G(eta) < 0.0896433250
+CLAIM 5: PASS  regimes of M: G(d) up to a, H(xi) up to xi, H(d) up to b, then max_{x>=d} G(x) (Theorem 2)
+CLAIM 6: PASS  F<=max(G,H) beyond min(|x|,|y|), equality only if |x|=|y| (claims 2 to 4), with Claim 1 the limit formula for every d>0. Separate floating point quadrature test inside this program on 8000 pairs: largest F-M = -9.3e-07
+NEGATIVE CONTROLS: PASS  M=max G alone is refuted on 2032 cells (floating point excess 0.0015), M=max H alone on 34458 cells, the stated M on 0 cells, halving M leaves 164172 wide cells open
+time 11 s

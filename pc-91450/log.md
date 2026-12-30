@@ -1,0 +1,16 @@
+# Log
+- 2026-12-29 20:40 UTC. Read the statement. No earlier solution was listed.
+- 2026-12-29 20:41 UTC. Floating point scan of the two-variable quotient found no violation of the conjectured maximum.
+- 2026-12-29 20:42 UTC. Three monotonicity and value tests cover all sampled pairs. This is evidence, not a proof. Two web searches found no earlier paper on the extremal problem.
+- 2026-12-29 20:43 UTC. Chose a proof with interval arithmetic, series near zero and explicit tail estimates.
+- 2026-12-29 20:53 UTC: Prior-work search finished. No public proof of the general case was found. The closest source is the proposers' research note, which covers small d, large d and 3.9<=d<=4.6016. The citation service failed for arXiv:1709.00290, so a second service was used (6 citing works, none on the question).
+- 2026-12-29 20:56 UTC. Computed the shape of the maximum in floating point. It has four regimes.
+- 2026-12-29 20:57 UTC. Wrote an interval library and the midpoint form. A first version had a wrong coefficient in one derivative. The comparison with 50 digit values found it, and it was corrected.
+- 2026-12-29 20:59 UTC. First box run: everything closed for x>=2, cells left over near x=1. Extended the exact series zone to x<=13/8. A first choice of zones (x<=7/4, |y|<=5/2) did not close and was replaced.
+- 2026-12-29 21:00 UTC. All zones closed, including the tail as a compact box in the phase and 1/m.
+- 2026-12-29 21:02 UTC. Added the regimes of M(d) and the negative controls. First versions of the survey illustration, of one printed bracket and of the controls tested the wrong thing and were corrected.
+- 2026-12-29 21:03 UTC. Independent 50 digit test on 12000 pairs: no excess.
+- 2026-12-29 21:05 UTC. Wrote the proof and the summary. Repeated the search for earlier results: no public proof of the general case was found.
+- 2026-12-29 21:06 UTC. Recomputed all stored constants with 50 digits and tested the lemmas at the ends of their ranges. All correct. Final run of the checker: all claims pass.
+- 2026-12-29 21:20 UTC. Revision after the report of a reader, who found no error in the result. Changes: the box checks of the checker now stop if a tested bound is not finite. The thresholds 0.0896 and 0.0911 are exact decimals now, not nearest floats. Two comments that did not match the code were corrected. Claim 1 now also tests in fractions the arithmetic facts its written proof uses. The README explains that the 8000 pair and the 12000 pair tests are two different tests.
+- Same time. Added a second implementation of the box checks of Lemmas 5, 7 and 8 in C++ (directed rounding, automatic differentiation, adaptive bisection). It closes every box. Its enclosures agree with 3000 values computed with 50 digits, and wrong bounds leave boxes open. The checker was rerun and all claims pass. No printed number of the result changed. The public issue search and the proposers' repository showed nothing new.
