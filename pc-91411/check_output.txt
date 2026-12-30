@@ -1,0 +1,24 @@
+CLAIM 1: PASS  numerical test: projection formula of Lemma 1 (dev 4.6e-16), flux integral against kernel (dev 2.2e-16). Dropping the half weight at frequency 0 fails (dev 1.6e-03).
+   theta0=1.0472 s=0.1 L=150: kappa=0.252519 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.157 negative modes 9.8e-14
+   theta0=1.0472 s=0.05 L=150: kappa=0.282534 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.110 negative modes 7.7e-14
+   theta0=1.0472 s=0.05 L=400: kappa=0.282534 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.087 negative modes 2.2e-13
+   theta0=1.0472 s=0.025 L=400: kappa=0.290558 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.019 negative modes 2.0e-12
+   theta0=0.7854 s=0.1 L=150: kappa=0.636816 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.014 negative modes 2.5e-13
+   theta0=0.7854 s=0.05 L=150: kappa=0.671675 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=1.435 negative modes 1.5e-13
+   theta0=0.7854 s=0.05 L=400: kappa=0.671675 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.010 negative modes 2.1e-12
+   theta0=0.7854 s=0.025 L=400: kappa=0.680774 sup|m| off I=1.000000000000 e^(kappa L)max_I|phi-m|=0.162 negative modes 7.4e-13
+CLAIM 2: PASS  numerical test of the contraction of Proposition A: analytic, bounded by 1 off I, exponentially close to phi on I. Violated moment condition rejected (negative modes 1.4e-03, sup 1.000).
+   theta0=1.0472 L=32 eta=.3: kappa=0.89980454 U_s=-0.168426 S=-107.0892 (saddle -82.32362) reverse fraction=2.73832e-10 >= Lemma 3 bound=1.15297e-11, -log(reverse fraction)=22.0185, kappa L=28.7937, bound e^(-kappa L) of Proposition B reached
+   theta0=1.0472 L=128 eta=.12: kappa=0.39039376 U_s=-0.0187736 S=-0.7889147 (saddle -0.7528164) reverse fraction=1.10139e-23 >= Lemma 3 bound=-2.73327e-22 (negative, so this row tests only the sign of the flux), -log(reverse fraction)=52.8629, kappa L=49.9704, bound e^(-kappa L) of Proposition B not yet reached at this L
+   theta0=0.7854 L=48 eta=.4: kappa=1.8661935 U_s=-0.292242 S=-7741299.0 (saddle -7129920.0) reverse fraction=1.73065e-32 >= Lemma 3 bound=1.72978e-32, -log(reverse fraction)=73.1342, kappa L=89.5773, bound e^(-kappa L) of Proposition B reached
+CLAIM 3: PASS  high precision test: the explicit trial function has negative flux and obeys Lemma 3. A detuned phase gives reverse fraction -0.000446 (rejected).
+CLAIM 4: PASS  numerical test on random parameters: smallest cos(arg) 8.4e-03 (Lemma 5), 2.5e-03, 5.9e-04, 1.2e-03 (Lemma 7), all positive. A wrong starting point gives a sign change.
+   Lambda(pi/3) in [0.293363129873943264257270076426104141160480133, 0.293363129873943264257270076426104141160480134]
+CLAIM 5: PASS  exact arithmetic: 0.2933631298739432642 < Lambda(pi/3) < 0.2933631298739432643, width < 1e-50 before rounding. Shifted digits rejected.
+   L=16: -log B = 12.0394 +- 0.001 confirmed=True, (-log B)/L = 0.7525
+   L=64: -log B = 28.8638 +- 0.001 confirmed=True, (-log B)/L = 0.4510
+   L=96: -log B = 38.9229 +- 0.001 confirmed=True, (-log B)/L = 0.4054
+   L=128: -log B = 48.8776 +- 0.001 confirmed=True, (-log B)/L = 0.3819
+CLAIM 6: PASS  consistency test of the theorem, not a proof: slopes of -log B are 0.3143 (64 to 96), 0.3111 (96 to 128), decreasing towards Lambda = 0.293363. B(16) matches the proposers' certified value.
+time 21 s
+ALL CLAIMS PASS

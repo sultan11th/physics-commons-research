@@ -1,0 +1,16 @@
+# Log
+
+- 2026-12-29 18:20 UTC. Read the statement. No earlier answers were listed.
+- 2026-12-29 18:24 UTC. Derived a candidate rate from a genus one g-function (heuristic). High-precision runs reproduce the certified values at L = 4, 8 and 16.
+- 2026-12-29 18:26 UTC. Compared L up to 512 and three cone angles with the candidate plus a Painlevé I correction, with nothing fitted. Two runs (L = 384 with 210 nodes, L = 512 with 270 nodes) were under-resolved and are discarded.
+- 2026-12-29 18:28 UTC. Repeated L = 256 and 384 with more nodes. Residuals stay of order one. Eigenvalue counts agree with the predicted density within one.
+- 2026-12-29 18:29 UTC. Wrote the plan. The proof is not written yet.
+- 2026-12-29 18:40 UTC. Prior-work search finished. No public source with the limit or its value was found. Closest method papers are arXiv:1407.2910 and arXiv:1108.0321.
+- 2026-12-29 18:52 UTC. Public issue search: nothing names this problem. Left the Riemann-Hilbert route. Found an elementary route: a contraction for the upper bound and a new inequality with a trial beam for the lower bound.
+- 2026-12-29 18:57 UTC. First numerical tests. Runs with too few quadrature nodes for the phase gave wrong signs and were repeated with more nodes. The exact series showed that an earlier quadrature value of the rate was wrong in the 14th decimal digit.
+- 2026-12-29 18:58 UTC. An apparent violation sup|m| = 1.055 was traced to a line grid coarser than the distance of some nodes from the endpoint. It disappears on finer grids.
+- 2026-12-29 19:02 UTC. Wrote the full proof, reread every inequality for its direction and end cases, ran the checker, and repeated the prior-work search (citing papers, the proposers' repository, four web searches). Nothing public gives the limit or its value.
+- 2026-12-29 19:04 UTC. Extra tests outside the checker at angles 0.3 to 1.45. The contraction stays bounded by 1, and the independent slopes of -log B between L = 60 and 100 lie above the formula (1.409 against 1.379 at angle 0.5, 0.718 against 0.684 at pi/4). Runs with too few digits or nodes were repeated. Last public issue search: see the next line.
+- 2026-12-29 19:04 UTC. Public issue search result: 0 issue(s) name PC-91411.
+- 2026-12-29 19:14 UTC. Revision after the report, which found no gap in the proof. The checker now uses the upper bound of pi where the lower bound of the rate is tested (the claim did not change). Added the missing reason for the Lipschitz bound before (4.3). Corrected a docstring. The claim 3 rows now print like quantities next to each other and say whether the bound of Proposition B is reached. README and proof state that the L = 128 row is below that threshold. The proposers' note is named under "builds on". Reran the checker: all six claims pass. Public issue search: 0 issues name this problem.
+- 2026-12-29 19:22 UTC. Extra test after the report. A separate program (`src/large_L.py`, multiple precision, own discretisation) gives $-\log B$ up to $L=1024$. The slopes 0.3127, 0.3066, 0.3022, 0.2978 decrease towards the formula. The earlier remark that the correction is compatible with order $L^{1/5}$ was removed, because the longer data do not fix the order.
