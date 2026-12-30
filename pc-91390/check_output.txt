@@ -1,0 +1,23 @@
+constant C = -(1-log(2 pi)/2) lies in [-0.08106146679532726, -0.08106146679532725]: True
+enclosure functions against 90 digit values and direct sums: True
+sqrt_1e30  theta_c in [0.06669, 0.08380]  limit value 0.08106147  e*delta(p-)=0.99251  e*delta(p+)=1.0096  ok
+sqrt_1e40  theta_c in [0.07191, 0.07985]  limit value 0.08106147  e*delta(p-)=0.99762  e*delta(p+)=1.0056  ok
+sqrt_1e60  theta_c in [0.07923, 0.08046]  limit value 0.08106147  e*delta(p-)=0.9982  e*delta(p+)=0.99942  ok
+sqrt_1e100 theta_c in [0.07971, 0.08094]  limit value 0.08106147  e*delta(p-)=0.99867  e*delta(p+)=0.99989  ok
+sqrt_1e300 theta_c in [0.08020, 0.08131]  limit value 0.08106147  e*delta(p-)=0.99927  e*delta(p+)=1.0004  ok
+sqrt_1e1000 theta_c in [0.08048, 0.08152]  limit value 0.08106147  e*delta(p-)=0.9994  e*delta(p+)=1.0004  ok
+fifth_1e60 theta_c in [-0.03461, -0.03343]  limit value -0.03051031  e*delta(p-)=0.99597  e*delta(p+)=0.99713  ok
+low_1e200  theta_c in [0.07989, 0.08095]  limit value 0.08106147  e*delta(p-)=0.99884  e*delta(p+)=0.99989  ok
+half_1e40  theta_c in [-0.27915, -0.27063]  limit value -0.2655121  e*delta(p-)=0.99425  e*delta(p+)=1.0027  ok
+half_1e60  theta_c in [-0.26991, -0.26880]  limit value -0.2655121  e*delta(p-)=0.99597  e*delta(p+)=0.99706  ok
+half_1e200 theta_c in [-0.26723, -0.26612]  limit value -0.2655121  e*delta(p-)=0.99838  e*delta(p+)=0.99947  ok
+negative control, exchanged densities rejected: True
+exact lemma checks on Q_4: True (2036 checks), control with unlowered threshold fails: True
+closed sets on Q_8..Q_10: True in 300 nontrivial cases, control with a small gap fails: True
+witness counts on Q_8..Q_10: True in 291 layered and 759 inactive cases
+CLAIM 1: PASS (finite checks only, limit not machine checked)  tested: digits of C, and theta_c is within 0.015, 0.0095, 0.002, 0.0015, 0.001, 0.0009 of -C at m = 1e30, 1e40, 1e60, 1e100, 1e300, 1e1000. The limit m -> infinity is proved in proof.md, Theorem 1.
+CLAIM 2: PASS (finite checks only, limit not machine checked)  tested: theta_c within 0.0013 and 0.0045 of theta* at (n,r) = (1e200,1e60) and (5e60,1e60), and the lemmas on small cubes. The limit is proved in proof.md, Theorem 2.
+CLAIM 3: PASS (finite checks only, limit not machine checked)  tested: e*delta is within 0.02 of 1 at both certified densities in every case. The sharp criterion delta = 1/e in the limit is proved in proof.md, Theorem 3.
+CLAIM 4: PASS (full check, given F1 and F2)  tested: the printed enclosures of theta_c, and D_m < 0, at m = 1e30, 1e40, 1e60, 1e100, 1e300, 1e1000.
+CLAIM 5: PASS (finite checks only, limit not machine checked)  tested: kappa enclosures 1e40: [0.03391, 0.03815], 1e60: [0.03845, 0.03901], 1e200: [0.03971, 0.04027] for r = n/2, limit value in [0.0405307, 0.0405308]. The limit is proved in proof.md, Corollary 4.
+time 43 s

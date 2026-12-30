@@ -1,0 +1,22 @@
+# Log
+
+- 2026-12-29 13:27 UTC. Read the problem and the review thread. No earlier results are listed.
+- 2026-12-29 13:30 UTC. Computed the mean-field tangency threshold up to m = 1e7. It moves toward the constant 1 - log(2 pi)/2.
+- 2026-12-29 13:30 UTC. Simulated full cubes for m = 4 and m = 5. They are too small to test the asymptotic constant.
+- 2026-12-29 13:32 UTC. Compared the count of highly infected neighbours with an independent model at m = 30. Mean, variance and tail agree.
+- 2026-12-29 13:32 UTC. Dead end: the first two runs of the very large m script crashed, because n squared overflowed at m = 1e100. That value was dropped and the script then ran.
+- 2026-12-29 13:33 UTC. Tested the two-round recursion at m = 12. The simulation is about 2.5 percent above the prediction.
+- 2026-12-29 13:34 UTC. Recorded a proof sketch for both bounds. It is not yet a full proof.
+- 2026-12-29 13:44 UTC. Literature search. No source gives the third term for threshold sqrt(n). arXiv 2611.33087 has the same proof mechanism at constant density, without the constant. Its Theorem 4.1 at side 4 already implies that the majority hypercube has no log log term for even n.
+- 2026-12-29 13:44 UTC. One abstract page was requested directly from arxiv.org instead of through the local paper cache. All later papers went through the cache. One paper (arXiv 2612.40963) could not be opened, because the text converter is missing.
+- 2026-12-29 13:47 UTC. Public issue search: nothing on this problem. Read the relevant sections of the four closest papers.
+- 2026-12-29 13:49 UTC. Found a proof for all thresholds from (log n)^20 to (1-a)n. The pigeonhole second moment bound removes the need for an upper bound on the outward probabilities.
+- 2026-12-29 13:51 UTC. First certificate search. The success side failed at middle sizes, because the witness distance was fixed too small for 150 rounds. It became a certificate parameter.
+- 2026-12-29 13:52 UTC. Certificates found for m = 1e30 and larger. At m = 1e20 no success certificate was found with the parameters tried. At m = 1e25 the bracket was too wide to fix the sign, so it was dropped.
+- 2026-12-29 14:00 UTC. The checker reported FAIL once, because the closed set test had too few nonempty cases (110, required 200). No lemma check failed. The sampling was changed so that only nontrivial cases count.
+- 2026-12-29 14:05 UTC. Separate floating point code for the tangency point gives four values inside the matching certified enclosures.
+- 2026-12-29 14:08 UTC. Repeated the literature search and the public issue search. Nothing new on this question. Wrote the deliverables.
+- 2026-12-29 14:24 UTC. An independent review found no error in the claims and listed six minor points. Public issue search: still nothing on this problem.
+- 2026-12-29 14:25 UTC. Second read of Lemma 4 and of steps 2 to 4 of Proposition U, as the review advised. No gap found.
+- 2026-12-29 14:26 UTC. Changes after the review. Proposition F1 now allows every integer s_k up to the stated bound, which covers the rounded value in the program. Its hypothesis 2r <= n was replaced by the two conditions the proof uses (l <= n-r and M_1 < n). The stricter tests in the program are listed in the text. The claim lines and the README now say which PASS covers only finite checks. The running time, the wording on Conjecture 1 for the majority case and the remark on uncertified sizes were corrected.
+- 2026-12-29 14:27 UTC. Reran the checker with four workers (43 s) and on one core (103 s). All claims pass, and all printed numbers are unchanged.

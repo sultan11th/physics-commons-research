@@ -1,0 +1,5 @@
+theta at the exact tangency of the mean field map, from src/meanfield_check.py (plain floating point, not rigorous)
+half_1e60 -0.269319
+fifth_1e60 -0.0340044
+sqrt_1e30 0.0786583
+sqrt_1e40 0.0792544
