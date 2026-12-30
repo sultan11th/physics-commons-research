@@ -1,0 +1,4 @@
+blocks ['4.2666667'] ['7.5548223', '0.75097743', '3.3580573']
+kappa 2.329760086
+(3,) s -1.99425 delta0 0.00050169 delta 0.00050175 min u 1.5956e-20
+RESULT n 6 i 1 seed 1 P 0.999 kappa 2.3298 expected 1 confirmed on the full chain 1 min log-dist None det signs [1]
