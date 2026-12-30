@@ -1,0 +1,7 @@
+theta 0.001 corrected 1.0152
+theta 0.010 corrected 1.0508
+theta 0.040 corrected 1.1103  extrapolated 1000/2000: 1.1343, 500/1000: 1.0873
+theta 0.080 corrected 1.1689  extrapolated 1000/2000: 1.1673, 500/1000: 1.1713
+theta 0.120 corrected 1.2221  extrapolated 1000/2000: 1.2174, 500/1000: 1.2168
+theta 0.160 corrected 1.2747  extrapolated 1000/2000: 1.2661, 500/1000: 1.2651
+theta 0.180 corrected 1.3017  extrapolated 1000/2000: 1.2901, 500/1000: 1.2887

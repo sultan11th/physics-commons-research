@@ -1,0 +1,6 @@
+CLAIM 1: PASS  constants of the theorem: N/6 (upper exponent), N/3 (cost), N/(2 lambda)=b, N/3=(2 sqrt2/3) b^1.5/sqrt n. The limit itself is proved in proof.md
+CLAIM 2: PASS  finite path formula: exact match with the published law for n=3..6, total mass 1 for n<=12, simulation at n=12 (largest deviation 1.14 sigma)
+CLAIM 3: PASS  round counts, the upward chain and the landing bounds on 400 exact random samples
+CLAIM 4: PASS  one step inequalities of the two chains on grids of states, density ratio 1.732 <= 2 on test sizes. For all states, with lambda below a threshold set by delta and eta, they rest on proof.md
+CLAIM 5: PASS  identities of the tilted diffusion (one round per unit, cost (1+e^2)/2), and crossing bounds at three slopes up to 1000 steps
+NEGATIVE CONTROLS (each wrong input must fail): [True, True, True, True, True, True]
