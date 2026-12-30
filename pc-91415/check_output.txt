@@ -1,0 +1,37 @@
+  exact Taylor data of the Jost function on 40 rational contacts: True
+  sum rule on 60 contacts (22 with bound states), largest error of the exact defect formula 1.2e-13
+  rescaling lemma, max |T(k(p))/T'(p) - 1| / h for n = 100, 400, 1600: [3.606 5.024 4.583]
+  negative control (sum rule without the term (a^2-1)/2) rejected: True
+CLAIM 1: PASS Sum rule identities (exact) and the sum rule and rescaling lemma on test contacts. The bound B_* >= sqrt(2 log 2) itself is proved in proof.md, Section 2.
+
+  exact energies M_1..M_4: 1/8, 227/1024, 10193641/33554432, 0.374057
+  the recursion inequality alone gives M_j >= 0.9 at j = 70 and M_j >= 0.99 at j = 788
+  tuned boxes for p_3: 27 sign pairs, total width 0.2624 <= M_3/(1+delta) = 0.2893, max ratio 1.1693 <= K^2 = 1.2186
+  sup_u sqrt(T)|I(u)| for T = 200, 800, 3200: [1.0293 1.0071 1.0009]  tail mass at T = 3200: 5.4e-06
+  negative control (equal boxes, best ratio at width one is 9.35) rejected: True
+CLAIM 2: PASS Exact energies, support and box tuning for small recursion depth, and the quadratic integral bound numerically. The lemma for every delta is proved in proof.md, Section 4.
+
+  stage 1: N = 200, uncovered 0.7364 (limit law exp(-eps k) = 0.7408), compatible fraction / u^r = 1.000
+  stage 2: N = 6000, uncovered 0.5462 (limit law exp(-eps k) = 0.5488), compatible fraction / u^r = 1.000
+  stage 3: N = 200000, uncovered 0.4049 (limit law exp(-eps k) = 0.4066), compatible fraction / u^r = 0.997
+  covered exactly once 0.5138, total arc length 0.6848, waste 0.0897 <= eps/2 * length + 0.01
+  negative control (uniform centres, no stages, waste 0.1889) rejected: True
+CLAIM 3: PASS Three stages of the packing construction follow the limit law within the printed errors. The lemma with waste tending to zero is proved in proof.md, Section 5.
+
+  F = p_2, widths [0.045 0.028 0.118 0.062] ratios kappa [1.3889 1.709  0.0021 0.0039] blocks 2
+  n =   8192: mean error of log(1/T) on the inner part of the main arcs 0.1748, mean log(1/T) off the arcs (0.2 < p < pi - 0.2) 0.0032, S = 0.1129 (limit 0.0933)
+  n =  65536: mean error of log(1/T) on the inner part of the main arcs 0.0544, mean log(1/T) off the arcs (0.2 < p < pi - 0.2) 0.0006, S = 0.1006 (limit 0.0933)
+  n = 524289: mean error of log(1/T) on the inner part of the main arcs 0.0203, mean log(1/T) off the arcs (0.2 < p < pi - 0.2) 0.0001, S = 0.0964 (limit 0.0933)
+  negative control (exponent b^2 kappa) rejected: True
+  crossing equation, relative deviation from exp(pi G^2/beta) at time 4000: 6.5e-04
+CLAIM 4: PASS The transfer law log(1/T) -> 2 b^2 |c_a|^2/w_a on finite contacts with 2 blocks and 8 chirps. The limit theorem is proved in proof.md, Section 6.
+
+  sqrt(2 log 2) in [1.177410022, 1.177410023]: interval check True
+  delta = 0.001: proved lower limit of max S at B = sqrt(2 log 2): 0.566965 (log 2 = 0.693147...)
+  delta = 1.0e-5: proved lower limit of max S at B = sqrt(2 log 2): 0.682083 (log 2 = 0.693147...)
+  delta = 1.0e-7: proved lower limit of max S at B = sqrt(2 log 2): 0.692056 (log 2 = 0.693147...)
+  delta = 1.0e-9: proved lower limit of max S at B = sqrt(2 log 2): 0.693038 (log 2 = 0.693147...)
+  negative control (B = 1.17 meets the sum rule) rejected: True
+CLAIM 5: PASS Enclosure of sqrt(2 log 2), the budget identity and the final error budget. The equality B_* = sqrt(2 log 2), attained, rests on proof.md, Section 7.
+
+ALL CLAIMS PASS (8 s)

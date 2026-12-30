@@ -1,0 +1,4 @@
+4096 inside: median T 0.5050, mean|T-1/2| 0.0180  outside: mean 1-T 0.00173
+32768 inside: median T 0.5015, mean|T-1/2| 0.0053  outside: mean 1-T 0.00039
+262144 inside: median T 0.4993, mean|T-1/2| 0.0023  outside: mean 1-T 0.00004
+smallest slack of the centred sum rule on 200 random contacts: 1.24e-17
