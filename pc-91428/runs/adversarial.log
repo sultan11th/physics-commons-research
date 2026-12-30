@@ -1,0 +1,6 @@
+delta 0.0001 min I 2.27e-11 min active condition 4.64e-12
+delta 0.01 min I 9.69e-14 min active condition 2.46e-13
+delta 0.05 min I 6.57e-14 min active condition 1.02e-14
+delta 0.2 min I 3.95e-15 min active condition -5.55e-17
+delta 0.4 min I 1.69e-14 min active condition 7.44e-15
+delta 0.6 min I 1.61e-14 min active condition -8.88e-16
