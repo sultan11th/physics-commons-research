@@ -1,0 +1,21 @@
+# Log
+- 2026-12-30 11:51 UTC. Read the problem entry, the proposal and its thread. No earlier result on this problem is listed.
+- 2026-12-30 11:54 UTC. Read the four arXiv sources. Found that a local six-arm bound with passage sites (arXiv:2210.05642, Theorem 5.3) may close the gap near the real line.
+- 2026-12-30 11:56 UTC. Simulated a burnt cone arm with sprinkling for n = 16 to 256. The crossing probability given the arm does not grow with n. This supports the key lemma and does not prove it.
+- 2026-12-30 11:57 UTC. Tried to open the 2026 journal correction. It did not load. Wrote the plan. The question looks provable.
+- 2026-12-30 12:06 UTC. Prior-work search over papers, citing papers, public issues, theses, GitHub, Zenodo and personal pages. No proof with recoveries in the half-plane was found. The journal correction was opened through a repository copy and changes only dates.
+- 2026-12-30 12:06 to 12:12 UTC. Reread the sources and worked the argument through. Chose an own defect event that drops a ring of width 2, so that arms need no local change. Reproved the stability theorem for it.
+- 2026-12-30 12:15 UTC. First version of the checker. Dead end: the first tests of the six-arm lemma used annuli that were too thin to test anything. Replaced by sparse crossings away from the two roots. The model constant in the induction test was also too large and was reduced.
+- 2026-12-30 12:18 UTC. Proof written in full. All five checks pass. Rechecked the proof line by line. Made the cut in Lemma 2(c) precise.
+- 2026-12-30 12:20 UTC. Final search for prior work. The journal version was opened through a repository copy. The question is still stated there as a belief. Corrected the proposition numbers cited from arXiv:0711.4948.
+- 2026-12-30 12:21 UTC. Deliverables final. Verdict: candidate, full solution. The public issue search still shows no other result.
+- 2026-12-30 12:35 UTC. Revision after the referee report, which found no fatal gap and seven minor points.
+- Point 1 (six arms at inner radius 1). Theorem 3 and Proposition 4 now use only inner radii at least a universal r_0, so the small-radius fact is not needed. The conventions for arm events are compared in (F2).
+- Point 2 (planar topology). Section 1 now proves the three facts used: regions between crossings, duality in a region, and cutting of crossings. The checker tests the duality fact on 3000 random sectors.
+- Point 3 (role of the checker). The README states at the top that the result rests on the written proof.
+- Point 4 (ball inclusions). The checker now tests every site of every ball, not only the outer ring.
+- Point 5 (all ignition rates). The argument is written out step by step at the end of Section 6.
+- Point 6 (control for the six-arm test). The report asked for no action and none was taken.
+- Point 7 (possible follow-up by other authors). The search was repeated and found nothing new. It should be repeated on the day of release.
+- The README now says that Sections 4 to 6 follow the known proof without regrowth closely.
+- 2026-12-30 12:40 UTC. Checker rerun: exit code 0, all five claims pass. Output saved.
