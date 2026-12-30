@@ -1,0 +1,6 @@
+CLAIM 1: PASS  residue criterion agrees with the definition on 60 nilpotent and 180 other points, exact point counts of the zero fibre: n=2: 249 (p=5), 4393 (p=13), n=3: 18745, n=4: 14663596225, about 2.402*5^14. The bound dim S <= n(n-1)/2+n^2/2 (3, 7.5, 14) itself is Theorem 1  [23s]
+CLAIM 2: PASS  Euler characteristic formula on 1084 graded types n<=12, value n^2/2 reached for even n<=12, ranks of 5 strata with nonconstant filtration agree, residue rank in Section 5(c) at most 2 r_0 for 65 types n<=8  [23s]
+CLAIM 3: PASS  Toeplitz point exact, dimension formula exact, tangent dimension equals N_1 (rank mod 1000003) for 10 weight types. All other weights rest on Lemma 8  [30s]
+CLAIM 4: PASS  real models built from lattices have the prescribed determinant (floating point), rank of the constructed directions as predicted, n=4,s=[2, 1]: rank 2 (Jacobian kernel 4), n=5,s=[3, 1]: rank 4 (Jacobian kernel 10), n=6,s=[2, 2]: rank 6 (Jacobian kernel 14), n=6,s=[2, 1, 1]: rank 4 (Jacobian kernel 6)  [30s]
+CLAIM 5: PASS  n^2/2-(2sqrt2/3)n^1.5-10n <= 2N_1 <= n^2/2 for all n<=3000, max of (n^2/2-2N_1)/n^1.5 over 100<=n<=3000 is below 0.98. For all n the bounds are Theorems 1 and 2  [30s]
+ALL CLAIMS PASS

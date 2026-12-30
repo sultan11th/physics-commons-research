@@ -1,0 +1,10 @@
+p=5 part=0 orbit=1 size=1 count=4665025
+p=5 part=0 orbit=2 size=72 count=780625
+p=5 part=0 orbit=3 size=72 count=780625
+p=5 part=0 orbit=4 size=1440 count=781585
+p=5 part=0 orbit=5 size=14400 count=391073
+p=5 part=0 orbit=6 size=14400 count=391073
+p=5 part=0 orbit=7 size=1440 count=781585
+p=5 part=0 orbit=8 size=720 count=1173185
+p=5 part=0 orbit=9 size=480 count=391585
+TOTAL p=5 part=0/1 nilpotent=33025 orbits=9 isotropic=145 sum=14663596225

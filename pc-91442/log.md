@@ -1,0 +1,19 @@
+# Log
+- 2026-12-29 22:00 UTC. Read the problem, the review thread and the public issue search. No earlier answer.
+- 2026-12-29 22:07 UTC. Read the proposers' note (reduction, general bounds, lower bound construction).
+- 2026-12-29 22:08 UTC. Counted the zero fibre over finite fields for n=2 and n=3. Counts equal the predicted formulas exactly. Tabulated the stratum bound for n up to 14. It never passes n^2/2.
+- 2026-12-29 22:08 UTC. Dead ends or unused routes: a local lattice bound at each singular point (open for ramified points) and a p-adic orbital integral bound (uniform constants missing).
+- 2026-12-29 23:01 UTC. Prior-work search: papers, citing papers, public issues, theses, GitHub, Zenodo and personal pages. No source with the general upper bound. Closest method: arXiv 1906.04475, Section 6. One thesis (Hameister, Chicago) could not be downloaded.
+- 2026-12-29 23:03 UTC. Checked the upper bound argument step by step. It works at a general point of each component of the nilpotent fibre, so no finiteness of strata is needed.
+- 2026-12-29 23:05 UTC. Shortened the lower bound: the local curve is n lines through a point, a Toeplitz matrix gives a solution, and Krull's theorem gives the dimension.
+- 2026-12-29 23:07 UTC. Counted the nilpotent fibre for n=4: 14663596225 over F_5 and 1550713360609 over F_7. Both fit dimension 14, which is the value of the bound.
+- 2026-12-29 23:08 UTC. Repeated the search (public issue search, citing papers, web, theses, personal pages). No source with the general upper bound. One thesis could not be downloaded.
+- 2026-12-29 23:13 UTC. Wrote the proof, the checker and the summary. All claims of the checker pass.
+- 2026-12-29 23:45 UTC. Revision after a report on the first version. The report found no fatal problem and six minor ones.
+  - Added Lemma 10 with proof (the residue criterion behind the point counts) and a test of it against the definition.
+  - Stated that the ranks in claim 4 are ranks of constructed directions, and computed the larger Jacobian kernels 4, 10, 14, 6.
+  - Wrote out why the maps in Lemmas 6 and 8 are semialgebraic and algebraic.
+  - Obtained the Hameister thesis from its current address and read the relevant parts. No bound for a nilpotent fibre found. This replaces the earlier entries that say it could not be downloaded.
+  - The checker now prints the claims in order 1 to 5.
+  - Added an exact test of the residue rank in Section 5(c), read Lemma 5 and Section 5(c) again without finding an error, and stated in the summary that no specialist has refereed the proof.
+  - Reran the checker. All claims pass. Repeated the public issue search. Still no other answer.
