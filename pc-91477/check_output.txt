@@ -1,0 +1,29 @@
+  sampled max/min of P over one real period, (a,lambda):ratio  (2,0.01):9.232079  (1,0.1):1.399719  (1,1):1.088027  (0.5,0.5):1.007524  (0.4,0.1):1.019793  (0.3,0.5):1.000291  (0.25,3):1.000007  (3,5):5.638663
+  smallest separation in units of the summed error estimates 148 (heuristic estimates, not certified bounds)
+  largest relative change of P over the last level 9.0e-03, two integrators for the matrix entries differ by at most 8.2e-08
+  a=2, lambda=0.01: P(log 1500)/P(log 100) = 3.7262, enclosure in the note (3.68, 3.77)
+  negative control (uniform law, constant phase function): separated=False, max/min-1=1.3e-15
+CLAIM 1: PASS  sampled values of P differ at 8 pairs beyond ten times a heuristic error estimate, known ratio reproduced, constant control rejected. All pairs: written proof  [2 s]
+  Lemma 2: largest ratio integral/bound on 300 random cases 0.281 (must be <= 1)
+  sqrt|s| |T_s-Pi| at |s|=50,200,800: [1.93 1.33 1.08]  [0.40 0.20 0.17]  [39.69 22.13 12.98]  [4.50 2.55 1.50]
+  Lemma 1: smallest log(|u|/bound) 0.735 (must be >= 0), determinant identity error 2.3e-16
+CLAIM 2: PASS  sampled inequalities of Lemmas 1 and 2, bounded scaled error of T_s, determinant. Uniform statement: written proof  [4 s]
+  (9) error 2.6e-16, functional equation of g 7.5e-14, (10) error 2.2e-13.  Points 35, with both terms of (10) visible 13, control with det sign reversed 6.6e-02
+CLAIM 3: PASS  identities (9), (10) and the equation of g hold at 35 complex points (dual solution truncated at a finite level)  [6 s]
+  a=0.2 lambda=1: 18 rows, 4<L<=9.48, last log G/(L^2/4h)=0.807, coefficient times 4h: (L+log L)^2 fit 1.002, plain L^2 fit 1.134
+  a=0.25 lambda=0.2: 14 rows, 4<L<=9.48, last log G/(L^2/4h)=1.461, coefficient times 4h: (L+log L)^2 fit 0.997, plain L^2 fit 1.125
+  a=0.3 lambda=0.5: 12 rows, 4<L<=9.48, last log G/(L^2/4h)=1.059, coefficient times 4h: (L+log L)^2 fit 1.067, plain L^2 fit 1.204
+  a=0.4 lambda=1: 9 rows, 4<L<=9.48, last log G/(L^2/4h)=0.824, coefficient times 4h: (L+log L)^2 fit 1.092, plain L^2 fit 1.231
+  a=0.5 lambda=0.5: 8 rows, 4<L<=10.27, last log G/(L^2/4h)=1.101, coefficient times 4h: (L+log L)^2 fit 1.027, plain L^2 fit 1.149
+  a=1 lambda=1: only 4 rows with L>4, not fitted
+  stored rows recomputed, largest difference in log G 3.9e-07
+CLAIM 4: PASS  stored growth data reproduced at sampled rows, corrected fit within 15 percent of 1/(4h) at 5 pairs, 1/(2h) rejected. The limit: written proof  [12 s]
+  a=0.3 lambda=0.5: |p_n| exp(pi^2 n/h), n=1..6: 0.594 0.768 1.12 2.07 1.26 1.14, two-line disagreement n<=4: 7.9e-07
+  a=0.5 lambda=0.5: |p_n| exp(pi^2 n/h), n=1..6: 0.374 0.56 0.719 0.787 0.736 0.6, two-line disagreement n<=4: 1.4e-08
+CLAIM 5: PASS  first harmonics computed on two lines of the strip agree and are nonzero. The upper limit 1/(4h): written proof  [19 s]
+  a=1 lambda=0.1: normalised moments [0.9842 0.9262 0.998  1.1448 1.2558 1.3247], phase values [1.025  0.9462 1.0039 1.1465 1.2571 1.326 ], sqrt(n)*rel.diff [0.18 0.12 0.04 0.01 0.01 0.01]
+  a=0.5 lambda=0.5: normalised moments [0.3483 0.3495 0.3525 0.3558 0.3556 0.3539], phase values [0.3526 0.3506 0.3511 0.3531 0.3524 0.3505], sqrt(n)*rel.diff [0.05 0.02 0.03 0.06 0.09 0.12]
+  a=2 lambda=0.01: normalised moments [10.5229 13.6968 17.4128 21.5492 24.0982 24.6947], phase values [10.572  13.741  17.4548 21.5931 24.1481 24.7555], sqrt(n)*rel.diff [0.02 0.02 0.02 0.02 0.02 0.03]
+  F_+ at complex s, moment series against half-period product: largest relative difference 1.6e-14
+CLAIM 6: PASS  moment recursion agrees with the half-period system and with P(log s_n) up to O(n^-1/2) in the sampled range. Nonconvergence: written proof  [26 s]
+ALL CLAIMS PASS
