@@ -1,0 +1,31 @@
+numpy 2.3.4 sympy 1.14.0 mpmath 1.4.1
+   15 identities reduced to zero symbolically, failures: []. Altered identities accepted: []
+CLAIM 1: PASS - exact identities (2)-(7) and Lemma 3 of proof.md hold symbolically, 3 altered ones are rejected  [1 s]
+   Lemma 4 bounds at 150 random (lambda, y): largest used fraction 0.566. Lemma 5 remainder: largest fraction 0.061 of its bound
+   |M - (1/lambda + 2 - 4 lambda)| <= 3.5733 lambda^2 for lambda from 0.001 to 0.1. Intercepts without the 2 or with +4 lambda rejected: True
+CLAIM 2: PASS - Lemma 4 and the remainder bound of Lemma 5 hold at all sampled points, and M = 1/lambda + 2 - 4 lambda within 4 lambda^2 on the tested values  [3 s]
+   Lemma 7: |g - log z - 2 gamma| uses at most 0.104 of its bound 4/(e z) at 4000 random (z, theta)
+   integral equation: q^2 [c - (q + 2 gamma - pi^2/(6q))] = 0.924, 0.961, 0.985, 0.993, 0.997, 1.000
+   random walk at q = 20: c = 21.085 +- 0.048, predicted 21.072. Without 2 gamma or with an extra 2 log 2 rejected: True
+CLAIM 3: PASS - Lemma 7 at all sampled points, and the planar constant L + 2 gamma - pi^2/(6L) within 1.05/L^2 for L = 10 to 400  [19 s]
+   fresh simulation, m = 1e6: constant 26.39 +- 0.23, predicted 26.04. Smallest y sqrt(m) at a turning point inside: 1.00011
+   negative control with halved scattering: 19.91 +- 0.21, rejected: True
+   stored runs m = 1e+06, step 0.1: 1168325 cycles, constant 26.010 +- 0.050, predicted 26.041, minus prediction -0.030. The elapsed time contributes 0.393
+   stored runs m = 1e+06, step 0.2: 2311561 cycles, constant 25.984 +- 0.035, predicted 26.041, minus prediction -0.056. The elapsed time contributes 0.394
+   stored runs m = 1e+08, step 0.2: 1644023 cycles, constant 34.967 +- 0.059, predicted 34.993, minus prediction -0.026. The elapsed time contributes 0.058
+CLAIM 4: PASS - simulated inner cycles of the full bottle agree with H_m - pi^2/(6 log m) within 4 standard errors and exclude the box constant (sampling test)  [86 s]
+   balance equation solved without expansion: (log m)^2/loglog m times [tau - (H - 2 + (2 - pi^2/6)/log m)] = 2.486, 2.064, 1.814, 1.656, 1.550, 1.475, 1.419, 1.375
+   the constants H_m and H_m - 2 + 2 log 2 are off by more than 1 and rejected: True
+CLAIM 5: PASS - deterministic test: the balance of the outer and planar constants gives H_m - 2 + (2 - pi^2/6)/log m with error at most 2.5 loglog m/(log m)^2 for eight values of log m from 10 to 1280. That this balance gives the lifetime of the full bottle is proved in proof.md, not tested here  [87 s]
+   full bottle, m = 100, from y = 1.00 (mu = 0) to y = 0.2: simulated mean 3.213 +- 0.018, exact 3.219
+   full bottle, m = 100, from y = 0.50 (mu = 0) to y = 0.15: simulated mean 2.400 +- 0.021, exact 2.408
+   full bottle, m = 1000, from y = 1.00 (mu = 0) to y = 0.2: simulated mean 3.277 +- 0.041, exact 3.219
+   renewal sum (1-p) D/p minus Theorem 2 at y = y2, times (log m)^2, for log m = 50, 100, 200, 400: 0.985, 0.993, 0.997, 1.000
+   half the exact passage mean, and a shift by 2 gamma, rejected: True
+CLAIM 6: PASS - the two ingredients of Theorem 2: simulated passage means of the full bottle agree with 2 log(y0/a) within 4 standard errors, with no finite-m allowance, and the renewal sum matches the formula within 1.1/(log m)^2. Theorem 2 itself is proved in proof.md  [121 s]
+ILLUSTRATION (no claim depends on these lines, m is far below the range covered by the proof)
+   m = 1000: simulated lifetime 11.080 +- 0.024, balance 11.203, difference -0.123 (-5.1 standard errors). H - 2 = 11.037, H = 13.037, box 12.424
+   m = 1000: simulated mean from y uniform on (0,1) 10.700 +- 0.019, formula averaged over y 10.799, difference -0.100. Here y2 = 2.8 > 1, so Theorem 2 does not apply
+   m = 10000: simulated lifetime 15.480 +- 0.040, balance 15.460, difference +0.020 (+0.5 standard errors). H - 2 = 15.355, H = 17.355, box 16.741
+   m = 10000: simulated mean from y uniform on (0,1) 15.206 +- 0.033, formula averaged over y 15.176, difference +0.030. Here y2 = 1.8 > 1, so Theorem 2 does not apply
+ALL CLAIMS PASS
