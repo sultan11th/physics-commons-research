@@ -1,0 +1,9 @@
+CLAIM 1: PASS  Hankel form (1.1) and the constant c_n hold exactly for n=1..6 on 18 random rational polynomials. Control with shifted moments fails: True
+CLAIM 2: PASS  k(1) in [0.7927262347097804443, 0.7927262347097804444] and I* = -2F(1) in [0.28812401713852986365, 0.28812401713852986366]. Control with the infinite chain value 0.2568 fails: True
+    enclosures: [0.792726234709780444378942, 0.792726234709780444378943] [0.288124017138529863657876, 0.288124017138529863657877]
+CLAIM 3: PASS  B(1) in [-0.2580748071, -0.2580748069] is negative, T_c in [1.2156411370, 1.2156411371], k(T_c) in [0.8744570070, 0.8744570071], (2/pi)(2E-K) > 0.139 at k(T_c). Control B > 0 at k=0.9: True
+    enclosures: [-0.25807480699509, -0.25807480699508] [1.21564113706244, 1.21564113706245] [0.87445700700889, 0.87445700700890] [0.1399117721, 0.1399117722]
+CLAIM 4: PASS  (floating point test of Lemmas 3, 4, 6) flowed arcs at 3 real and 2 complex times: resolvent error 2.4e-06, energy error 2.4e-06, h(0)-B error 9.1e-06, all < 2e-5. Control with reversed flow has error 5.5e-02 > 1e-3
+CLAIM 5: PASS  (finite size test of the Theorem) n(rate at t=2n minus I*) = -0.1716, -0.2066, -0.2278, -0.2403 for n=8,16,32,64, all in (-0.26,-0.15). Fits I + a/n + b log(n)/n^2 + c/n^2 (assumed form) on n=8,16,32,64 and n=16,32,48,64 give I = 0.2881256 and 0.2881245, within 3e-6 of I*, and predict the published n=256 rate within 3e-6. Control with 0.256805 fails: True. n times mean deviation over the window 0.063, 0.068, 0.071 < 0.3. Complex times: n times deviation 0.102 < 0.3. Largest grid value at t=2n for n=8,16,24: True
+The existence of the limit itself rests on the written proof in proof.md.
+ALL PASS
