@@ -1,0 +1,25 @@
+Closing inequalities of the induction at q = 1e-27 (exact rationals)
+   c^5 = (k r)^3                      True
+   r = 27 boxes of side s             True
+   2.508 bound                        True
+   96/e < 35.33                       True
+   M <= 101                           True
+   3.4 bound                          True
+   R <= 4.2                           True
+   box lemma                          True
+   k^3 = (2^15)^5                     True
+   sum of the four terms <= 2^-15     True
+   final constant                     True
+   terms I1..I4 (rounded up): 1.767e-07, 6.386e-06, 7.455e-09, 1.823e-05   target 2^-15 = 3.0518e-05
+   controls that must be rejected (q=1e-26, r=2430, s=3): [True, True, True]
+CLAIM 1: PASS  exact constants close the induction for every q <= 1e-27 and give P(label dies) <= 1.6e14 q. The argument itself is in proof.md
+CLAIM 2: PASS  order preserved in all 100 ordered local cases, control rule A+A->0 breaks it in 4
+CLAIM 3: PASS  separation identity on 6 sites (max error 3.4e-15, 54 cases), g<=h^2, monotonicity of h and the full step inequality hold numerically. The bound h<=884736 t^(-3/10) rests on proof.md
+   key sums, largest value/bound (Step 1, Step 2, Lemma 8): 0.9451, 1.0000, 0.3283
+   same with the exponent 1/5 in place of 3/10 (control, Steps 1 and 2 must exceed 1): 1.03e+06, 1.05e+06, 0.812
+CLAIM 4: PASS  walk estimates hold on the tested grid, the sums of Steps 1 and 2 and Lemma 8 stay below their bounds, R (l<=60) below 0.0514 <= 4.2, M below 66.66 <= 101. Their proofs are in proof.md
+   ring of 60000, time 3000, q=0.01: dead label fraction 0.0217, divided by q: 2.17
+   ring of 60000, time 3000, q=0.02: dead label fraction 0.0412, divided by q: 2.06
+   ring of 60000, time 3000, q=0.05: dead label fraction 0.1142, divided by q: 2.28
+CLAIM 5: PASS  lower constant (1-1/e)/(2e) = 0.11627 > 0.116, simulated dead fraction is of order q (simulation, not proof)
+ALL PASS

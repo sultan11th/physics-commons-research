@@ -1,0 +1,16 @@
+box T=1 q=0.00: survival frequency 1.000
+box T=1 q=0.05: survival frequency 1.000
+box T=16 q=0.00: survival frequency 1.000
+box T=16 q=0.05: survival frequency 1.000
+box T=64 q=0.00: survival frequency 1.000
+box T=64 q=0.05: survival frequency 1.000
+persistence T=4 q=0.00: h=0.4000, h sqrt(T)=0.800
+persistence T=4 q=0.02: h=0.4000, h sqrt(T)=0.800
+persistence T=25 q=0.00: h=0.1340, h sqrt(T)=0.670
+persistence T=25 q=0.02: h=0.1380, h sqrt(T)=0.690
+persistence T=100 q=0.00: h=0.0947, h sqrt(T)=0.947
+persistence T=100 q=0.02: h=0.0867, h sqrt(T)=0.867
+c 884736.0 terms ['1.7603e-7', '6.38243e-6', '7.45058e-9', '1.82125e-5'] sum 2.4778428e-5 target 3.0517578e-5
+96/e 35.31642635 cosh1-1 0.54308063 M bound 100.064893 3.4 bound 3.346563149 Y term 3.9176981
+max of (16 log B)^.3 (B-1)^-.2: 2.0581813
+2(4.2+101c^2) 1.581170735e+14 alpha 1.9138428e-13
