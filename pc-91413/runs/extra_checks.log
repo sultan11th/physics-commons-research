@@ -1,0 +1,25 @@
+phi bound W 1/50 k 0 rel excess 0.0
+phi bound W 1/50 k 1 rel excess -1.34e-51
+phi bound W 1/50 k 3 rel excess -1.34e-51
+phi bound W 1/50 k 10 rel excess 2.67e-51
+phi bound W 1/50 k 25 rel excess 1.4e-47
+phi bound W 1/20 k 0 rel excess 2.08e-38
+phi bound W 1/20 k 1 rel excess 1.34e-36
+phi bound W 1/20 k 3 rel excess 8.97e-34
+phi bound W 1/20 k 10 rel excess 5.6e-27
+phi bound W 1/20 k 25 rel excess 3.89e-18
+phi bound W 1/10 k 0 rel excess 5.74e-14
+phi bound W 1/10 k 1 rel excess 2.01e-12
+phi bound W 1/10 k 3 rel excess 3.59e-10
+phi bound W 1/10 k 10 rel excess 1.9e-5
+phi bound W 1/10 k 25 rel excess 0.569
+phi bound W 1/8 k 0 rel excess 4.89e-6
+phi bound W 1/8 k 1 rel excess 9.32e-5
+phi bound W 1/8 k 3 rel excess 0.00448
+phi bound W 1/8 k 10 rel excess 2.79
+phi bound W 1/8 k 25 rel excess None
+{'e': '0.157361', 'rho': '0.0288741', 'W': '0.0104036', 'er': '0.0900196'} min monotone 0.84356
+M 2.0 TSg 0.006868411517727 P g 0.006868411517727 rel 0.0
+M 7.0 TSg 0.00200891717729 P g 0.00200891717729 rel 0.0
+M 60.0 TSg 0.000236326657287 P g 0.000236326657287 rel 0.0
+ALL EXTRA CHECKS PASS

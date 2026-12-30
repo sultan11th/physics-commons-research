@@ -1,0 +1,39 @@
+   identity square        True
+   identity vertex        True
+   identity monotone      True
+   identity phase         True
+   identity cubic         True
+   identity scaled cubic  True
+   identity orbit         True
+   identity V series      True
+   control: wrong vertex curve accepted: False
+CLAIM 1: PASS  exact identities of the reduction to parabolas and of the change of variables
+   M0=2, H=1/2500, R=1/20, L=18: C1=True C2=True C3=True C4=True C5=True C6=True C7=True
+   upper bounds: kappa_H<=2.130398, rho<=0.029192, W<=0.020562, W0<=0.043336, e_R<=0.221913, e_rho<=0.108906, Lambda<=0.727317, x<=0.346017
+   printed bounds of proof.md hold: True
+   M0=3/2, H=(1/80)^2, R=1/20, L=40: C1=True C2=True C3=True C4=True C5=True C6=True C7=True
+   M0=11/10, H=(1/400)^2, R=1/25, L=60: C1=True C2=True C3=True C4=True C5=True C6=True C7=True
+   control: H=1/625 accepted: False
+   control: R=1/4 (first part of C6 violated) accepted: False
+CLAIM 2: PASS  conditions (C1)-(C7) hold in rational arithmetic, for all M>=2 with H=1/2500 (also M>=3/2 and M>=11/10)
+   M=2: 0 of 36 coefficients of T(Sg)-tau are nonzero
+   M=5: 0 of 36 coefficients of T(Sg)-tau are nonzero
+   M=10: 0 of 36 coefficients of T(Sg)-tau are nonzero
+   M=5/4: 0 of 36 coefficients of T(Sg)-tau are nonzero
+   control: wrong sign in the recursion gives 25 nonzero coefficients
+   Lemma 6 bound holds for the computed g_m(1), m<=8: True
+   combinatorial inequality in Lemma 6 for all 1<=k<=40, 0<=j<=40, 0<=l<=k: True
+CLAIM 3: PASS  exact series: N=Sg solves the matching equation through weight 10, for M=2, 5, 10, 5/4
+   M=2: total mass-1 = 0.0e+00, largest gap of 54 scaled moments 6.7e-16, min N/sqrt(t) on nodes 1.223
+   M=5: total mass-1 = -2.2e-16, largest gap of 54 scaled moments 6.7e-16, min N/sqrt(t) on nodes 1.583
+   M=10: total mass-1 = 0.0e+00, largest gap of 54 scaled moments 8.9e-16, min N/sqrt(t) on nodes 2.084
+   M=101: total mass-1 = -2.2e-16, largest gap of 54 scaled moments 6.1e-16, min N/sqrt(t) on nodes 6.248
+   control: the mass-2 orbit law used with mass 2.02 gives gap 1.7e-03
+CLAIM 4: PASS  floating-point test in (r,a,phi): 54 scaled mixed moments agree within 1e-11 for M=2, 5, 10, 101
+   s r^3 <= 1331/2000 < 1 on |r-1| <= 1/10, so kappa > 1 and B <= 0 for |r-1| >= 1/50: True
+   B < 0 at 648 exact points with 1/50 <= |r-1| <= 1/10: True
+   quadrature nodes for M=2, 5, 10, 101 lie inside these bounds: True
+   radii in [343/250, 357/250], a^2 <= 1/2500 (mass 1), a^2 <= 51/250000 (mass M>=2)
+   E V^2 = 1/21000, E Q V^2 = 1/15000
+CLAIM 5: PASS  all orbits lie in [1,2]x(0,1/2] with a <= 1/50, E V^2 = 1/21000 > 0 and E QV^2 = 1/15000 < 3/40
+ALL CLAIMS PASS
