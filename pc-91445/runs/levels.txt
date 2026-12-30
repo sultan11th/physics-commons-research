@@ -1,0 +1,24 @@
+three 0.03 330 margin 0.27 carriers 1 rank1 0 south 2
+three 0.03 330 margin 0.45 carriers 1 rank1 0 south 2
+three 0.03 330 margin 0.46 carriers 1 rank1 0 south 2
+three 0.15 330 margin 0.27 carriers 1 rank1 0 south 2
+three 0.15 330 margin 0.45 carriers 1 rank1 0 south 2
+three 0.15 330 margin 0.46 carriers 1 rank1 0 south 2
+plain 0.01 500 s=1.00 area=0.2298 length=3.4155 2S=3.8637
+plain 0.01 500 s=0.70 area=0.1175 length=3.6461 2S=3.8637
+plain 0.01 500 s=0.50 area=0.0612 length=3.7524 2S=3.8637
+plain 0.01 500 s=0.35 area=0.0303 length=3.8091 2S=3.8637
+plain 0.01 500 s=0.25 area=0.0156 length=3.8454 2S=3.8637
+levc 0.01 500 s=1.00 area=0.2300 length=3.4114 2S=3.8637
+levc 0.01 500 s=0.70 area=0.1170 length=3.7789 2S=3.8637
+levc 0.01 500 s=0.50 area=0.0602 length=3.8546 2S=3.8637
+levc 0.01 500 s=0.35 area=0.0297 length=3.8934 2S=3.8637
+levc 0.01 500 s=0.25 area=0.0153 length=3.9223 2S=3.8637
+lev3 0.01 500 s=1.00 area=0.2299 length=3.4131 2S=3.8637
+lev3 0.01 500 s=0.70 area=0.1171 length=3.7452 2S=3.8637
+lev3 0.01 500 s=0.50 area=0.0604 length=3.8522 2S=3.8637
+lev3 0.01 500 s=0.35 area=0.0297 length=3.8859 2S=3.8637
+lev3 0.01 500 s=0.25 area=0.0154 length=3.9174 2S=3.8637
+three 0.03 500 margin 0.27 carriers 1 rank1 0 south 2
+three 0.03 500 margin 0.45 carriers 1 rank1 0 south 2
+three 0.03 500 margin 0.46 carriers 1 rank1 0 south 2

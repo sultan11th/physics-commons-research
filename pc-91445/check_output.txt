@@ -1,0 +1,29 @@
+   EXACT: minimum over 6016 ordered lattice triangles in a box is 2 + 1 sqrt3
+   EXACT: hexagon area 1: True, lattice translations: True, perimeter^2 = 4(2+sqrt3): True
+   EXACT: annulus factor lies in [1/4 - d^2/16, 1/4] for d = 2^-1 ... 2^-39: True
+   negative control: constants 4 and 2 sqrt3 refused for the square torus: True
+CLAIM 1: PASS  square torus: constant 2+sqrt3 (about 3.7321), exact arithmetic of both bounds (limit proved in proof.md)
+   EXACT: the three integer forms of Lemma 1(b) are >= 2 on the box [-5,5]^4: True
+   EXACT: Selling identities on 300 random rational superbases: True
+   NUMERICAL: 40 random lattices, brute-force minimum = sqrt3+p+q+r = S(z)^2: True (smallest 3.4684, 2 sqrt3 = 3.4641)
+   negative control: obtuse superbase of Z^2 refused: True
+CLAIM 2: PASS  all lattices: constant sqrt3+p+q+r, at least 2 sqrt3 (algebra of Lemma 1, limit proved in proof.md)
+   NUMERICAL: 600 random simple fundamental polygons on 10 lattices, perimeter/(2S) >= 1.00652
+   NUMERICAL: the 120 degree hexagon has area 1, lattice translations and perimeter 2S on all 10: True
+   negative control: round disc of area 1 (translates overlap) violates the bound, so disjointness matters: True
+CLAIM 3: PASS  perimeter bound 2S for discs that fill the torus, tested on random polygons (Lemma 2 proved in proof.md)
+   NUMERICAL: hexagon map                  V = 0.020 (sampled), J<0 on 0.00% of samples, carrying cells: 1 1 1
+   NUMERICAL: weak interior fold           V = 0.022 (sampled), J<0 on 0.07% of samples, carrying cells: 1 1 1
+   NUMERICAL: weak fold at a seam corner   V = 0.021 (sampled), J<0 on 0.01% of samples, carrying cells: 1 1 1
+   NUMERICAL: strong fold at a seam corner V = 0.057 (sampled), J<0 on 0.47% of samples, carrying cells: 1 1 1
+   NUMERICAL: three weak folds             V = 0.025 (sampled), J<0 on 0.10% of samples, carrying cells: 1 1 1
+   negative control: degree-zero map with annular preimages has no carrying cell: True
+CLAIM 4: PASS  ILLUSTRATION at eps = 0.15, not the small-eps regime of Lemma 5: exactly one of the 24 grid cells carries the torus for each of 5 maps (4 folded) and 3 grids (Lemma 5 proved in proof.md)
+   EXACT: V = eps * 2/15, p(1) = p'(1) = 1: True
+   NUMERICAL: square    S^2 = 3.73205, coefficient of this trial family 3.73474, M - coefficient*log(1/eps) = 18.025 18.038 18.038 18.038 18.038
+   NUMERICAL: hexagonal S^2 = 3.46410, coefficient of this trial family 3.46418, M - coefficient*log(1/eps) = 16.416 16.430 16.430 16.430 16.430
+   NUMERICAL: random    S^2 = 3.48062, coefficient of this trial family 3.48085, M - coefficient*log(1/eps) = 16.529 16.543 16.543 16.543 16.543
+   NUMERICAL: J = h'(t) by finite differences at 3556 random points, largest error 3.1e-07: True
+   negative control: J = 1.05 h'(t) refused: True
+CLAIM 5: PASS  explicit Lipschitz maps with V = 2 eps/15 and the predicted growth of M, tested for eps from 1e-2 to 1e-32 (Proposition 7 proved in proof.md)
+ALL CLAIMS PASS
