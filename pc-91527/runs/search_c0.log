@@ -1,0 +1,12 @@
+shell 0.000976562..0.00195312 nodes 585 cert 300 husimi 0 evals 1360 depth 14 sampled (f-LB)/LB min 6.31
+shell 0.00195312..0.00390625 nodes 651 cert 333 husimi 0 evals 2848 depth 14 sampled (f-LB)/LB min 20.4
+shell 0.00390625..0.0078125 nodes 639 cert 327 husimi 0 evals 3247 depth 14 sampled (f-LB)/LB min 12.5
+shell 0.0078125..0.015625 nodes 485 cert 250 husimi 0 evals 2754 depth 19 sampled (f-LB)/LB min 7.9
+shell 0.015625..0.03125 nodes 193 cert 104 husimi 0 evals 1174 depth 16 sampled (f-LB)/LB min 778
+shell 0.03125..0.0625 nodes 85 cert 50 husimi 0 evals 396 depth 11 sampled (f-LB)/LB min 22.3
+shell 0.0625..0.125 nodes 61 cert 38 husimi 0 evals 475 depth 6 sampled (f-LB)/LB min 1e+09
+shell 0.125..0.25 nodes 131 cert 73 husimi 0 evals 1044 depth 10 sampled (f-LB)/LB min 637
+shell 0.25..0.5 nodes 215 cert 115 husimi 0 evals 1826 depth 13 sampled (f-LB)/LB min 5.23
+shell 0.5..1 nodes 67 cert 41 husimi 0 evals 560 depth 8 sampled (f-LB)/LB min 1e+09
+shell 1..1.75 nodes 71 cert 42 husimi 1 evals 571 depth 7 sampled (f-LB)/LB min 8.43
+C 0 total nodes 3183 COMPLETE

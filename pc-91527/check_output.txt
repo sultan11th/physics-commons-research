@@ -1,0 +1,7 @@
+CLAIM 1: PASS  W_coh has exactly four zeros, 0.00311284218044 < delta(|3>) < 0.00311284218045  [0 s]
+CLAIM 2: PASS  local box: the matrix of Lemma 4 is positive definite for c = 3/20, printed coefficients lambda_a and shifts confirmed  [0 s]
+CLAIM 3: PASS  c = 0, all of the domain outside the local box: 3183 nodes, 1673 sign-region leaves (0 fail), 1 Husimi leaves (0 fail), smallest certified bound 3.10e-10 > 0  [7 s]
+CLAIM 4: PASS  c = 3/20, same domain: 73373 nodes, 35888 sign-region leaves (0 fail), 881 Husimi leaves (0 fail), smallest certified bound 1.02e-10 > 0  [18 s]
+CLAIM 5: PASS  psi ~ |3> + |1>/1000 has (delta-delta0)/(1-H) < 0.1595, so 3/20 cannot be replaced by 0.1595  [20 s]
+CLAIM 6: PASS  tests: kernel against the definition (difference below 1e-12), sign-region matrices against direct quadrature (below 1e-11), 60 leaf bounds against sampled values, arithmetic, tables. Six wrong inputs rejected (c=0.17, delta0+1%, local c=4/25, false Husimi leaf, reversed region, truncated tree)  [23 s]
+ALL CLAIMS PASS

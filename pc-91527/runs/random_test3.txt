@@ -1,0 +1,6 @@
+delta0 (quadrature) 0.0031132  smallest ratio (delta-delta0)/(1-H): random 0.7613, near coherent 0.7473
+smallest ratio found by minimisation (1-H > 0.003): 0.8408
+psi ~ |3>+0.05|1>: ratio 0.4924
+psi ~ |3>+0.10|1>: ratio 0.7041
+psi ~ |3>+0.30|1>: ratio 0.8159
+psi ~ |3>+1.00|1>: ratio 0.7096
