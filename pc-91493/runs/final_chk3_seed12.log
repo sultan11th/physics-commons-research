@@ -1,0 +1,13 @@
+shapes 6000 lambda>=1: 5
+w 1e-09 S1 excluded 0 y lost 0 proved 0.994 wrong 0 min(rough-true) 7.4e-05
+      S2 usable 0.999 excluded 0 y lost 0 proved 0.997 wrong 0
+w 1e-05 S1 excluded 0 y lost 0 proved 0.994 wrong 0 min(rough-true) 1.3e-04
+      S2 usable 0.999 excluded 0 y lost 0 proved 0.997 wrong 0
+w 0.001 S1 excluded 0 y lost 0 proved 0.986 wrong 0 min(rough-true) 2.2e-03
+      S2 usable 0.999 excluded 0 y lost 0 proved 0.995 wrong 0
+w 0.01 S1 excluded 0 y lost 0 proved 0.923 wrong 0 min(rough-true) 2.2e-02
+      S2 usable 0.965 excluded 0 y lost 0 proved 0.808 wrong 0
+w 0.05 S1 excluded 0 y lost 0 proved 0.077 wrong 0 min(rough-true) 2.6e-01
+      S2 usable 0.600 excluded 0 y lost 0 proved 0.000 wrong 0
+w 0.2 S1 excluded 0 y lost 0 proved 0.000 wrong 0 min(rough-true) 6.3e+00
+      S2 usable 0.000 excluded 0 y lost 0 proved 0.000 wrong 0

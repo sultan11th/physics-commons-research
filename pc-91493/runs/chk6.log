@@ -1,0 +1,4 @@
+A. 1000 exponents, at most 1 trapezoid solution(s) each, left side of (14) at a = 18.768: 0.999993334, largest: 0.999993334, PASS
+B. above the threshold [True, True, True, True, True] below [False, False, False] PASS
+C. normalised diagonals [('0.55936711', '0.46254885'), ('0.46254885', '0.55936711'), ('0.51326377', '0.51326377')] largest relative residual 2.01e-30, PASS
+D. derivative against central quotients, h = 1e-13, 1e-15, 1e-17: errors 6.04e-24, 6.04e-28, 6.04e-32, ratios 10000.0, 10000.0 (10000 expected), PASS

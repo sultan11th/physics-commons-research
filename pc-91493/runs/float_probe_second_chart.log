@@ -1,0 +1,7 @@
+eps[0,0.35] COMPLETE boxes 8007549 excluded 294444 proved 3709331 maxdepth 32 volume_done 1.000000 time 6.8
+eps[0.35,0.6] COMPLETE boxes 17249231 excluded 408313 proved 8216303 maxdepth 33 volume_done 1.000000 time 14.7
+eps[0.6,0.85] COMPLETE boxes 23055767 excluded 430906 proved 11096978 maxdepth 36 volume_done 1.000000 time 19.6
+eps[0.85,0.9] COMPLETE boxes 2275435 excluded 92009 proved 1045709 maxdepth 34 volume_done 1.000000 time 1.9
+eps[0.9,0.95] COMPLETE boxes 395967 excluded 24815 proved 173169 maxdepth 34 volume_done 1.000000 time 0.3
+eps[0.95,0.98] COMPLETE boxes 33315 excluded 3668 proved 12990 maxdepth 32 volume_done 1.000000 time 0.0
+eps[0.98,1] COMPLETE boxes 1375 excluded 353 proved 335 maxdepth 23 volume_done 1.000000 time 0.0

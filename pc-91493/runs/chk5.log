@@ -1,0 +1,23 @@
+M=2 a=18.76  (14) left side 11.584115  lambda_max 0.086203  negative directions 0
+M=2 a=18.768  (14) left side 11.578529  lambda_max 0.086245  negative directions 0
+M=2 a=30  (14) left side 1.899244  lambda_max 0.526518  negative directions 0
+M=10 a=18.76  (14) left side 2.744481  lambda_max 0.363900  negative directions 0
+M=10 a=18.768  (14) left side 2.740829  lambda_max 0.364387  negative directions 0
+M=10 a=30  (14) left side 0.238539  lambda_max 4.192731  negative directions 1
+M=300 a=18.76  (14) left side 1.139870  lambda_max 0.876812  negative directions 0
+M=300 a=18.768  (14) left side 1.138173  lambda_max 0.878126  negative directions 0
+M=300 a=30  (14) left side 0.090464  lambda_max 11.064209  negative directions 1
+M=7922 a=18.76  (14) left side 1.001460  lambda_max 0.998529  negative directions 0
+M=7922 a=18.768  (14) left side 0.999993  lambda_max 1.000007  negative directions 1
+M=7922 a=30  (14) left side 0.081103  lambda_max 12.357146  negative directions 1
+M=100000 a=18.76  (14) left side 1.042687  lambda_max 0.958448  negative directions 0
+M=100000 a=18.768  (14) left side 1.041222  lambda_max 0.959818  negative directions 0
+M=100000 a=30  (14) left side 0.088416  lambda_max 11.349903  negative directions 1
+disagreements: 0
+M=7922 a=12: 1 solutions, (r13,r24) = [(1.19011, 1.19011)]
+M=7922 a=18.7: 1 solutions, (r13,r24) = [(1.25298, 1.25298)]
+M=7922 a=18.76: 1 solutions, (r13,r24) = [(1.25339, 1.25339)]
+M=7922 a=18.77: 3 solutions, (r13,r24) = [(1.25079, 1.25612), (1.25346, 1.25346), (1.25612, 1.25079)]
+M=7922 a=18.8: 3 solutions, (r13,r24) = [(1.24306, 1.26417), (1.25367, 1.25367), (1.26417, 1.24306)]
+M=7922 a=19: 3 solutions, (r13,r24) = [(1.22636, 1.28298), (1.25503, 1.25503), (1.28298, 1.22636)]
+M=7922 a=20: 3 solutions, (r13,r24) = [(1.19556, 1.32383), (1.26155, 1.26155), (1.32383, 1.19556)]
