@@ -1,0 +1,10 @@
+# Sources opened
+
+- Zhang and Cui, faraday-screen-bound, commit edd57a4. https://github.com/DelicateNorman/faraday-screen-bound/tree/edd57a4466b0c93449e92da73ef2e0fa22e9a3fb . Files proof.md (parts of sections 2 and 6), README.md, output.txt. Taken: definitions, known bounds, sixteen certified values of C_n.
+- Christiansen, Simon, Zinchenko, Widom Factors and Szego-Widom Asymptotics, a Review. https://arxiv.org/abs/2112.06450 . Abstract and section headings only. Taken: closest known asymptotic theory. It concerns Chebyshev polynomials.
+- J. J. Fuchs and B. Fuchs, Synthesis of optimal narrow beam low sidelobe linear array with constrained length, PIER B 25, 315-330 (2010). https://doi.org/10.2528/PIERB10070607 . Full text. Taken: Eqs. (3), (15), (18) and section 4, the equivalent array problem and the range of lengths left to numerics.
+- Christiansen, Simon, Zinchenko, Asymptotics of Chebyshev Polynomials, V. Residual Polynomials. https://arxiv.org/abs/2008.09669 . Theorem 1.1 and nearby text. Taken: Szego-Widom asymptotics for residual polynomials, without positivity.
+- Eichinger, Szego-Widom asymptotics of Chebyshev Polynomials on Circular Arcs. https://arxiv.org/abs/1607.07305 . Theorem 1.2 and part of section 2. Taken: the analogous result for integer degree on an arc.
+- J. J. Fuchs, Synthese de diagramme de rayonnement, 2011. https://hal.science/hal-00628722 . Abstract only. Taken: it fixes the number of elements, not the length.
+- M. D. Ramabulana, On Delsarte-type extremal problems for positive definite functions, thesis, Cape Town 2026. http://hdl.handle.net/11427/43653 . Abstract only. Taken: existence results, no asymptotics.
+- Fornaess, Forstneric, Wold, Holomorphic approximation: the legacy of Weierstrass, Runge, Oka-Weil, and Mergelyan. https://arxiv.org/abs/1802.03924 . Section 2 (Theorems 2.4 and 2.5 and the remarks after Theorem 2.4). Taken: Runge's theorem on Riemann surfaces with prescribed poles (Behnke-Stein, Royden) and the Bishop-Mergelyan theorem.

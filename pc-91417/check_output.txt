@@ -1,0 +1,32 @@
+python 3.12.9 numpy 2.3.4 mpmath 1.4.1
+   rho=2/4: computed [1.1929107827472235051258227, 1.1929107827472235051258228], printed [1.19291078274722350512582, 1.19291078274722350512583] True
+   rho=1/4: computed [1.1129671214765538047415485, 1.1129671214765538047415485], printed [1.11296712147655, 1.11296712147656] True
+   rho=3/4: computed [1.167050449494880140480354, 1.167050449494880140480354], printed [1.16705044949488, 1.16705044949489] True
+   304 test arguments of the interval function h agree with mpmath: True
+   second formula (quadrature, not an enclosure): 1.19291078274722350512582  negative control (value above 1.1929107828 rejected): True
+CLAIM 1: PASS  interval enclosure of exp(phi(pi rho/2)) for rho=1/4,1/2,3/4 as printed. That this is the limit is proved in proof.md.  [1s]
+   400 random points: min(A_right-phi)=2.85e-05, min(A_left-phi)=8.01e-02, max second difference of phi=-2.04e-06
+   explicit measure, r=3.5: f(0)=3.91621, sum of costs=3.91814. Charge=0.49954, r mod 1=0.5
+   negative control (defect term with the wrong sign): residual 0.895 instead of 0.00193
+CLAIM 2: PASS  floating point test of signs and structure only (identities to 2e-3 because of finite differences, not a precision check). liminf C >= exp(phi) is proved in proof.md.  [1s]
+   200000 random points: min slack of the Lambda bound -3.56e-15, negative control (a bound that is too strong) slack -6.00
+CLAIM 3: PASS  floating point test of Lemma 8 and exact test of coefficient signs at N=40. limsup C <= exp(phi) is proved in proof.md (Bishop-Mergelyan and Royden theorems cited).  [1s]
+   family: d=9/2 step=1/8, class functions positive on [0,1] (exact): True (smallest Bernstein coefficient 2.9e-05), bound 1.21 certified: True
+   family_small: d=5/2 step=1/4, class functions positive on [0,1] (exact): True (smallest Bernstein coefficient 2.3e-04), bound 1.2455 certified: True
+   small family at N=60: 501 atoms, all weights positive (exact): True, radius 125/2, C(62.5) <= 1.2455
+   negative control (one edge weight made negative) rejected: True
+CLAIM 4: PASS  limsup C_n <= 1.21 from one explicit family of screens (its two hypotheses are checked rigorously, large N rests on Lemma 9 in proof.md, whose threshold is not explicit), and C(62.5) <= 1.2456 from one explicit measure.  [2s]
+   r=3.5: C(r) in [1.23463433, 1.23463434]  dual True primal True
+   r=6.5: C(r) in [1.21594043, 1.21594044]  dual True primal True
+   r=9.5: C(r) in [1.20872992, 1.20872993]  dual True primal True
+   r=10.5: C(r) in [1.20723407, 1.20723408]  dual True primal True
+   r=13.5: C(r) in [1.20406800, 1.20406801]  dual True primal True
+   r=15.5: C(r) in [1.20263469, 1.20263470]  dual True primal True
+   r=6.25: C(r) in [1.13006460, 1.13006461]  dual True primal True
+   r=10.25: C(r) in [1.12352942, 1.12352943]  dual True primal True
+   r=6.75: C(r) in [1.17876758, 1.17876759]  dual True primal True
+   r=10.75: C(r) in [1.17447730, 1.17447731]  dual True primal True
+   20 random cosine sums: range bound accepts max+1e-6 and rejects max-1e-6: True
+   negative control (one atom and one band point moved by 0.01): (False, False)
+CLAIM 5: PASS  two-sided certificates for ten radii (Taylor bounds with remainder). C(9.5) contains the published 1.208729927870391.  [7s]
+ALL PASS

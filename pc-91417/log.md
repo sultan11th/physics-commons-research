@@ -1,0 +1,26 @@
+# Log
+
+- 2026-12-29 18:15 UTC. Read the problem entry, the proposal thread and the public issue search. No earlier answer.
+- 2026-12-29 18:21 UTC. Reduced the limit heuristically to an extremal problem for a multivalued analytic function. Closed form candidate 1.1929107827.
+- 2026-12-29 18:21 UTC. First download hung without a time limit. Repeated with limits. Own linear programs agree with the published C_n at n = 3, 6, 10, 14 to grid accuracy.
+- 2026-12-29 18:22 UTC. Extrapolated published values give 1.192910782 to 1.192910783. Optimality inequalities hold on a grid. No proof yet.
+- 2026-12-29 18:23 UTC. Family of explicit screens. First run had a parity error and gave impossible values below 1. After the fix the bounds are 1.434, 1.274, 1.242, 1.263 and 1.221 (coarse grids, not certified).
+- 2026-12-29 18:24 UTC. Triage finished. The full question looks reachable.
+- 2026-12-29 18:33 UTC. Prior-work search finished. No public source gives the limit or proves convergence. Closest is Fuchs and Fuchs 2010, which leaves these lengths to numerical linear programming.
+- 2026-12-29 18:42 UTC. Found short proofs of the three optimality inequalities. The test function is a Poisson integral of an even monotone datum, so concavity and both pointwise bounds follow. The same argument gives the limit for every fractional part of r.
+- 2026-12-29 18:42 UTC. Linear programs at fractional parts 1/4, 1/2, 3/4 agree with the predicted limits (runs/lp_scan.txt).
+- 2026-12-29 18:45 UTC (latest possible time). Dead end avoided: the bound for log|W| on the right side of the strip is false in the form first planned. Replaced by a bound with arsinh|G| and a second step near the slit.
+- 2026-12-29 18:49 UTC. Tested the charge and cost identities on an explicit measure. Built finite certificates. First printed values for the fractional parts 1/4 and 3/4 were mistyped, and two certificates failed because of rounding. The values were corrected at 18:51 UTC and the certificates polished by Newton's method in 60 digits at 18:52 UTC.
+- 2026-12-29 18:52 UTC. Explicit families of screens: certified bounds 1.2455 and 1.21. A first family failed the exact positivity check. A linear program with a margin and a finer grid repaired it at 18:53 UTC.
+- 2026-12-29 18:59 UTC (latest possible time). Repeated the search for prior work (three web searches, citing papers, public issues). Nothing on the limit.
+- 2026-12-29 18:59 UTC. Full proof written.
+- 2026-12-29 19:00 UTC. Tested the extremal function of Lemma 5 numerically (runs/extremal_test.txt). Its value at 0 agrees with the constant to 8 digits, and the flux condition holds. Own value at r = 9.5 agrees with the published 1.208729927870391.
+- 2026-12-29 19:01 UTC. Final public issue search: no issue names the problem. Deliverables complete.
+- 2026-12-29 19:19 UTC. Revision after an internal review, which found no error in the result. Seven minor points handled.
+  - Claim 4: stated that the threshold of the family with limsup at most 1.21 is not explicit and above N = 3000. New program src/big_n.py counts negative weights (131 at N = 3000, none at N = 10000, 20000, 30000).
+  - Added the certificate for r = 9.5, which was computed earlier but was missing from the folder. It contains the published C_10.
+  - Claim 2 is described as a test of signs and structure with tolerance 2e-3.
+  - proof.md: clashing symbols renamed. The decay of b in Lemma 5, the smoothness at w = i and w = -i, and the convergence of the Green sum in section 4 are now written out.
+  - Time ranges in this log replaced by single times. The first two come from file times. Two entries carry the latest possible time.
+  - verify.py: the printed interval of claim 1 is compared with the inner ends of its enclosures.
+  - Checker rerun: all five claims pass. Public issue search: no issue names the problem.

@@ -1,0 +1,8 @@
+N=12 negative weights 29 of 133, most negative/largest -0.113, both precisions agree: True
+N=60 negative weights 52 of 517, most negative/largest -0.00792, both precisions agree: True
+N=250 negative weights 84 of 2037, most negative/largest -0.00019, both precisions agree: True
+N=1000 negative weights 120 of 8037, most negative/largest -1.18e-7, both precisions agree: True
+N=3000 negative weights 131 of 24037, most negative/largest -5.26e-16, both precisions agree: True
+N=10000 negative weights 0 of 80037, most negative/largest 0.0, both precisions agree: True
+N=20000 negative weights 0 of 160037, most negative/largest 0.0, both precisions agree: True
+N=30000 negative weights 0 of 240037, most negative/largest 0.0, both precisions agree: True
