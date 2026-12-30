@@ -1,0 +1,21 @@
+# Log
+
+- 2026-12-29 18:15 UTC. Read the problem statement and the review thread. No earlier answer is listed.
+- 2026-12-29 18:16 UTC. Random walk on critical chains. No wrong-sign Jacobian at n=4 or n=6. Many at n=8.
+- 2026-12-29 18:17 UTC. Two runs failed for technical reasons (wrong folder, import error). Fixed and rerun.
+- 2026-12-29 18:19 UTC. Exact rational certificates pass for four stiffness orders at n=8. Each has more critical profiles than the predicted count of one. The claim is false.
+- 2026-12-29 18:20 UTC. Near-wall test at n=6, 8 and 10. It supports a splitting mechanism for the extra profiles. The mechanism is not proved.
+- 2026-12-29 18:21 UTC. Two web searches found no earlier count. Triage finished.
+- 2026-12-29 18:28 UTC. Prior-work search over papers, citing papers, public issues, theses, GitHub and Zenodo. No earlier count or refutation found. The proposal's note is the closest source.
+- 2026-12-29 18:29 UTC. Work session started. Public issue search: no issue names the problem.
+- 2026-12-29 18:35 UTC. Expansion near an order whose prefix product is one. Extra critical profiles correspond to subsets of the 2m-th roots of -1. This gives a proof for every m >= 4.
+- 2026-12-29 18:43 UTC. Case n=6. The Jacobian determinant on the manifold of critical chains does not contain the wall factor on random slices over a finite field (runs/det_factor_6_*.log). Searches for singular chains (800 random starts, runs/sing_6_*.log) found none. Searches for positive chains on the wall found only chains whose link tends to zero (500 starts, runs/wallpts_6_*.log). At n=8 the same programs find examples. So n=6 stays undecided. A proof would need the sign of a determinant numerator of degree 24 on slices, in five parameters. Dropped.
+- 2026-12-29 18:51 UTC. Two attempts to follow the branches failed for numerical reasons (stiff equations, too few digits). The scaled equations with 110 digits work. n=12 gives 9 profiles, n=10 gives 4, as predicted.
+- 2026-12-29 18:53 UTC. Certificate with 200-digit centres written. Checker written. All claims pass in 3 seconds.
+- 2026-12-29 18:55 UTC. Repeated search: public issues, proposal thread, the proposer's repository (one commit), citing papers of math/0204155, three web searches. No count and no refutation found.
+- 2026-12-29 18:57 UTC. Proof written. A plain double precision multistart test on random blocks was inconclusive, because it missed solutions that must exist. It was replaced by src/random_blocks.py.
+- 2026-12-29 18:58 UTC. Splitting theorem tested on 12 random pairs of blocks (n=6, 8, 10, both sides of the wall). Every predicted profile was confirmed on the full chain with 110 digits.
+- 2026-12-29 18:59 UTC. Final public issue search: still no issue on this problem. Deliverables complete.
+- 2026-12-29 18:59 UTC. Proposal thread read again.
+- 2026-12-29 19:10 UTC. Revision after a referee report (no fatal problem, eight minor points). Added a second exact proof of claim 2 without sympy. Shortened the regularity step of Lemma B. Said plainly that the exponential bound is useful only for larger m and gave the exact small values. Marked the proposal note as not refereed. Added package versions and the missing authors of arXiv 1912.10403. The checker lines for claims 3 to 5 already say that the theorems rest on the written proof.
+- 2026-12-29 19:09 UTC. Proposal thread (one automatic comment), public issues (none on this problem) and the proposer's repository (one commit, no forks) checked again.

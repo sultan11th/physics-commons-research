@@ -1,0 +1,44 @@
+--- self tests
+pencil determinant, Jacobian columns, splitting identity, interval operations: ok
+--- claim 1: counterexample with n=8
+a = 2, 4, 1/4, 1, 2, 2, 1/4, 1/2  S = [1, 2, 3]  A_4(S) = 1
+  certified det sign +1 det ~ 11.1568 u ~ 9.497855 0.6312406 1.810366 3.119397e-06 6.505423 0.3961982 1.158914
+  certified det sign +1 det ~ 503.308 u ~ 9.843442 0.5467415 1.771843 0.01563168 6.264716 0.3582577 1.199368
+  certified det sign -1 det ~ -2992.57 u ~ 10.16903 0.4363404 1.741664 0.08073916 6.030785 0.3006195 1.240821
+CLAIM 1: PASS  a=(2,4,1/4,1,2,2,1/4,1/2) has at least 3 critical profiles u>0 (Jacobian signs +,+,-), but A_4({1,2,3})=1
+--- claim 2: an admissible order with n=8 and a singular critical profile
+second exact proof without sympy (Bernstein coefficients): True  S = [1, 2, 3]
+segment stays positive and admissible: True  S = [1, 2, 3]  det signs at the ends: [1, -1]
+  sign change between y=0.3783730055 and that value plus 2^-40
+  near it a ~ 0.843291 8.24322 0.213566 1.35658 1.99909 1.9873 0.249967 0.5 | u ~ 12.9727 0.448704 2.21565 0.0369847 6.16871 0.335402 1.21489
+CLAIM 2: PASS  some admissible order with n=8 and S={1,2,3} has a critical profile u>0 with det DF=0 (sign change on an exact rational segment)
+--- claim 3: blocks and splitting (theorem proved in proof.md, ingredients tested here)
+closed-form blocks k=2..10, b=2, 3/2, 5: critical, positive, regular, p_{k-1}(1)>0, inversion and reversal: True
+near wall n=10 i=2: 4 profiles, matched one to one with the 4 subsets of negative sum: True, largest scaled deviation 0.0146
+near wall n=12 i=3: 9 profiles, matched one to one with the 9 subsets of negative sum: True, largest scaled deviation 0.0054
+CLAIM 3: PASS  tested: closed-form blocks exactly for k<=10, and the predicted branch labels on 4+9 certified profiles. The splitting theorem itself rests on proof.md, Theorem 1
+--- claim 4: number of branches (theorem proved in proof.md, combinatorics tested for m<=12)
+  m=2  N(m,i), i=1..m-1: [1]
+  m=3  N(m,i), i=1..m-1: [1, 1]
+  m=4  N(m,i), i=1..m-1: [2, 2, 2]
+  m=5  N(m,i), i=1..m-1: [2, 4, 4, 2]
+  m=6  N(m,i), i=1..m-1: [3, 6, 9, 6, 3]
+  m=7  N(m,i), i=1..m-1: [3, 9, 16, 16, 9, 3]
+  m=8  N(m,i), i=1..m-1: [4, 12, 28, 32, 28, 12, 4]
+  m=9  N(m,i), i=1..m-1: [4, 16, 39, 59, 59, 39, 16, 4]
+  m=10  N(m,i), i=1..m-1: [5, 20, 60, 100, 125, 100, 60, 20, 5]
+  m=11  N(m,i), i=1..m-1: [5, 25, 80, 160, 226, 226, 160, 80, 25, 5]
+  m=12  N(m,i), i=1..m-1: [6, 30, 108, 240, 390, 450, 390, 240, 108, 30, 6]
+CLAIM 4: PASS  tested: N(m,1)=floor(m/2), symmetry and N(m,i)>=C(m-2,i-1)/2 for m<=12. That orders with S empty and at least N(m,i) regular profiles exist for every m>=4 rests on proof.md, Theorem 2
+--- claim 5: singular profiles for every m>=4 (theorem proved in proof.md, end points tested)
+CLAIM 5: PASS  tested: the two orders joined in the proof both have S empty for m<=8. That a singular critical profile exists for every m>=4 rests on proof.md, Theorem 3
+--- claim 6: certified near-wall orders with S empty
+near wall n=10 i=2: a = 1/2, 1/2, 1/2, 198/25, 25/792, 2, 2, 2, 2, 2
+  S = [], A = 1, certified 4 of 4, det signs [-1, -1, -1, -1]
+near wall n=12 i=3: a = 1/2, 1/2, 1/2, 1/2, 1/2, 3996/125, 125/3996, 2, 2, 2, 2, 2
+  S = [], A = 1, certified 9 of 9, det signs [-1, -1, -1, -1, -1, -1, -1, -1, -1]
+CLAIM 6: PASS  n=10: at least 4 regular critical profiles, n=12: at least 9, in explicit orders with S empty and A_m(S)=1
+--- negative controls (each must be rejected)
+moved centre: True  wrong order of a: True  segment leaving the positive chains: True  order on a wall: True
+CONTROLS: PASS
+ALL CLAIMS PASS
