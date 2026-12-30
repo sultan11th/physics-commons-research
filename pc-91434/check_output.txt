@@ -1,0 +1,13 @@
+CLAIM 1: PASS  boundary data: kernels and weights positive, first moment encloses 0 (width < 1e-60) at the four tanks used, w3 = 1.414214, 1.414214, 1.414214, 1.414214. Positive curvature on the whole family: proof.md, Lemma 1
+CLAIM 2: PASS  alpha=3.65e-13: Re K in [-0.00015,-0.00009]  (enclosure [-0.0001425,-0.0000933], cells 1213, e0<=1.02e-07, e1<=3.83e-03)
+CLAIM 3: PASS  alpha=3.75e-13: Re K in [0.0001,0.00016]  (enclosure [0.0001079,0.0001554])
+  Claims 2, 3 and the intermediate value argument of proof.md give a silent tank with alpha strictly between.
+CLAIM 4: PASS  every alpha in [3.65e-13,3.75e-13]: b^3 has fixed points and all are hyperbolic, multiplier of b^3 or of its inverse < 0.001 (computed bound 1.97e-05, cells moved 1912, contracting 13, expanding 13, undecided 0)
+CLAIM 5: PASS  alpha=1e-14: Re K in [-0.0146,-0.01448], Im K in [0.79187,0.79199]  (Re enclosure [-0.0145838,-0.0144870])
+CLAIM 6: PASS  numerical, not part of the proof: original logarithm at alpha=3.6970650525e-13, lambda=3/5, five interior points: max |S v*| = 7.5e-08 < 1e-6, total mass 1.000000000
+CONTROL: PASS  conjugated trial does not certify a negative sign
+CONTROL: PASS  circle (alpha=0, beta=1): K encloses pi/2, width 5e-08, not negative
+CONTROL: PASS  circle fails the hyperbolicity test
+CONTROL: PASS  trial of one tank used on another tank does not certify a negative sign
+CONTROL: PASS  same source, tank enlarged by 1.1: |S v*| >= 0.191, not silent (expected 2 log 1.1 = 0.191)
+ALL PASS

@@ -1,0 +1,12 @@
+# Sources opened
+
+- Dyatlov, Wang, Zworski, Mathematics of internal waves in a 2D aquarium, https://arxiv.org/abs/2112.10191. Definitions 1 and 2 (simplicity, Morse-Smale conditions), formulas (4.11), (4.31) to (4.33) (the operator, equal to ours up to a nonzero constant), and the remark in section 7.3, which calls injectivity of the limiting single layer operator "a curious open problem".
+- Li, https://arxiv.org/abs/2301.12365. Formulas (4.7), (4.8) and the text before Lemma 6.2. It says that injectivity on smooth 1-forms is not known.
+- Jezequel, Wang, https://arxiv.org/abs/2601.07391. Searched for the word injective only. No statement on this question was found.
+- Proposer's note, https://github.com/DelicateNorman/internal-wave-silent-boundary/blob/bc16c546d7fd1934b8463dd36a7e2186d16b57d2/proof.md. Sections 2 to 6, 9, 10, 13 and 14. Reduction to the sign of Re K, energy bound, error estimate.
+- Li, Microlocal Structures of Internal Waves in a 2D Aquarium, PhD thesis, MIT, May 2026, https://dspace.mit.edu/handle/1721.1/174619. Lemma 2.6.4. Uniqueness on the boundary still uses a support condition on the exterior field.
+- Zoalroshd, On Spectral Properties of Single Layer Potentials, PhD thesis, University of South Florida, 2016, https://digitalcommons.usf.edu/etd/6445. Abstract only. For the ordinary logarithm only one dilation of a planar curve gives a non-injective single layer.
+- Voisin, Boundary integrals for oscillating bodies in stratified fluids, J. Fluid Mech. 2021, https://doi.org/10.1017/jfm.2021.729. Abstract and an automated query of section 6. No statement on a source with zero interior field was found.
+- The proposal of the problem, https://github.com/OpenRSI-Foundation/physics-commons/issues/14158. Statement, normalization of the kernel, accepted form of a disproof, and the numerical search of 360 deformations without a negative sign.
+- Second search on 2026-12-29 after the result was complete: three web searches (injectivity and convex domains, theses, conformal welding and personal pages), the papers citing arXiv 2112.10191 (9, none on this question by keyword), one Zenodo query, the public issues, and the commits of the proposers' repository (one commit). The citation service failed for arXiv 2301.12365. Nothing gives a convex example.
+- Third check on 2026-12-29 at 21:46 UTC: public issues, the thread of proposal #14158 and the commits of the proposers' repository. No new issue on this problem, no new commit (still bc16c546).
