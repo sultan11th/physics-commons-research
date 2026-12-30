@@ -1,0 +1,6 @@
+CLAIM 2: PASS (exact: span and kernel dimensions agree in 6 cases, order rules on 9 random elements. Negative control failed as it must)
+CLAIM 3: PASS (exact: 6000 random rational points satisfy the map identities and inequalities, covariance on 5 polynomials. Negative control failed as it must)
+CLAIM 4: PASS (numerical, 50 digits: kernel, localizer and circle bounds. Test on the cone, order 2, one function of degree 49: fit of degree 12 has error 3.9e-5 on the sample points after smoothing and 0.078 without. The lemmas are proved in proof.md. Negative control failed as it must)
+CLAIM 5: PASS (numerical: sampled off-center kernel decays on the cone in three dimensions at mean rates 0.095, 0.075, 0.054 per unit of M for n=8, 12, 16, and in a one-dimensional model at rates 0.05211, 0.05249. The proposition is proved in proof.md. Negative control failed as it must)
+CLAIM 6: PASS (exact: remainder identity in 5 cases, hidden family has vanishing boost derivatives below order m for m=1,2, order choice. Numerical: gradient ratio of Lemma 14 divided by m is 3.43, 2.84, 2.61, 2.55 for m=1, 2, 4, 8. Negative control failed as it must)
+CLAIM 1: PASS (this line only says that all finite checks above passed. Existence of the limit rests on the written proof)

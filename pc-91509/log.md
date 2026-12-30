@@ -1,0 +1,15 @@
+# Log
+- 2026-12-30 11:51 UTC. Read the problem entry, the review thread and the public issue search. No earlier answer found.
+- 2026-12-30 11:59 UTC. First probe run finished. Two outputs contradicted a known dimension count. Cause: a null-space threshold relative to roundoff.
+- 2026-12-30 12:00 UTC. Probes rerun after the fix. The rank identity holds in all six cases. The affine shift test and the one-dimensional packet test support the proof route.
+- 2026-12-30 12:01 UTC. Wrote the plan: attempt a convergence proof by localization and transfer between orders. The key steps are still sketches.
+- 2026-12-30 12:10 UTC. Prior-work search finished. No public source gives the joint limit. The closest is a limit theorem on the torus by the same proposers. Two thesis queries failed and were replaced by web searches.
+- 2026-12-30 12:27 UTC. Found a circular choice of constants in the first sketch near the plane z=0. Repaired it with exact order preserving maps and a duality argument. Started numerical tests of each lemma.
+- 2026-12-30 12:37 UTC. Wrote the full proof and read it against each lemma's edge cases. No gap found. Started the checker.
+- 2026-12-30 12:40 UTC. Checker passes. Repeated the public issue search, the citation search and three web searches. No earlier answer found. Wrote the report files.
+- 2026-12-30 12:57 UTC. Referee report received, no fatal problem. Started the revision: self-contained finiteness and positivity, two checks on the real cone, more detail in terse steps.
+- 2026-12-30 13:04 UTC. Corrected the time of the entry on the circular choice of constants. It was first an estimate (12:20). It is now the creation time of the test program written in the same step.
+- 2026-12-30 13:04 UTC. Proof revised. Finiteness (Lemma 3), positivity (new Lemma 14) and the equality with lim m A_m (Section 9) are proved in the text, so the theorems of the proposers' note are no longer inputs. Added the smoothing of the weight before the L2 theorem, the computation of (4.1), the total variation convergence in Proposition 12, the cost of the h' coefficient in Lemma 2 and the scan geometry.
+- 2026-12-30 13:04 UTC. Checker extended by tests on the cone in three dimensions. The first version of the transfer test did not decay at n=16. More quadrature nodes and a 50 digit Bessel check changed nothing. Cause: the chosen frequency ball was too large, so the base transform was too small at its edge and the hypothesis of Proposition 10 failed. With a smaller ball the kernel decays. The failing choice is kept as a negative control.
+- 2026-12-30 13:04 UTC. An accuracy guard on the L1 norm of the base measure failed once. The quadrature was refined from 44 to 150 nodes per variable, with the tolerance unchanged. All six lines pass.
+- 2026-12-30 13:05 UTC. Repeated the public issue search and read the proposal thread again. No answer by others was found.
