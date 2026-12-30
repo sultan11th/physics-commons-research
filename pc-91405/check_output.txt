@@ -1,0 +1,7 @@
+CLAIM 1: PASS  constants only: density minimum integrates to 1/6, lower half 1/18, upper half 1/18. The limit theorem itself is proved in proof.md, not by this program.
+CLAIM 2: PASS  ramp criterion = relaxation on all stacks L<=3 (P_1(1/2)=1/2^1, P_2(1/2)=3/2^5, P_3(1/2)=84/2^14) and 840 random stacks 4<=L<=10 (493 with a ramp). Control with reversed stacks: 121 mismatches.
+CLAIM 3: PASS  no ramp on 300 stacks after clearing low marks and forbidden pairs (control: 264 of them had a ramp before the pairs were cleared). Pair count at most 0.30 times its bound in 3 cases.
+CLAIM 4: PASS  30 generated fields, 6024240 points. All speeds attainable, properties (C),(U),(I), caps, and 15475 marked pairs obeyed. Control (one speed too low) rejected: True.
+CLAIM 5: PASS  regularised fields keep (C),(U),(I),(D), bad points within the bound (11178 of 6375093), spread of k at a second mark at most 3. Calibration identity exact on 36 weighted fields (18 with offset loss). Control (not closed) fails: True. Points moved by the regularisation: {'random': 0, 'planted': 2200, 'synthetic': 8978}. Fields with offset loss: {'random': 0, 'planted': 12, 'synthetic': 6}.
+CLAIM 6: PASS  P(no marked pair) <= exp(-mu+Delta/2) on 40 random pair systems, exact enumeration. Control: exp(-mu) alone is violated by a star: True.
+ALL CLAIMS PASS
