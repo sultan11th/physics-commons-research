@@ -1,0 +1,19 @@
+small 0<t<=0.0625 cells 64 visited 318 open 0 lower bound of H/t^4 4.555e-05 smallest p width 6.9e-05
+  exit code 0 of: second small 0.0625 64
+box t in [0.0625,0.066] cells 400 visited 56932 outside 0 H>0 39526 X large 5 open 0 smallest p width 0.00014
+  exit code 0 of: second box 0.0625 0.066 400
+box t in [0.066,0.07] cells 400 visited 52228 outside 0 H>0 36983 X large 8 open 0 smallest p width 0.00014
+  exit code 0 of: second box 0.066 0.07 400
+box t in [0.07,0.075] cells 400 visited 43522 outside 1 H>0 30545 X large 5 open 0 smallest p width 0.00014
+  exit code 0 of: second box 0.07 0.075 400
+box t in [0.075,0.085] cells 400 visited 48396 outside 2 H>0 34031 X large 11 open 0 smallest p width 0.00014
+  exit code 0 of: second box 0.075 0.085 400
+box t in [0.085,0.1] cells 400 visited 37626 outside 0 H>0 26545 X large 15 open 0 smallest p width 0.00014
+  exit code 0 of: second box 0.085 0.1 400
+box t in [0.1,0.15] cells 400 visited 34528 outside 3 H>0 25881 X large 28 open 0 smallest p width 0.00027
+  exit code 0 of: second box 0.1 0.15 400
+box t in [0.15,0.3] cells 400 visited 11460 outside 4 H>0 8589 X large 42 open 0 smallest p width 0.00055
+  exit code 0 of: second box 0.15 0.3 400
+box t in [0.3,1] cells 400 visited 3900 outside 364 H>0 2478 X large 267 open 0 smallest p width 0.0011
+  exit code 0 of: second box 0.3 1.0 400
+SECOND PROGRAM: PASS (9 of 9 slices closed)

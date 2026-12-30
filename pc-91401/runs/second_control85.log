@@ -1,0 +1,2 @@
+box t in [0.15,0.3] cells 200 visited 200001 outside 0 H>0 0 X large 0 open 150191 smallest p width 1
+exit 1

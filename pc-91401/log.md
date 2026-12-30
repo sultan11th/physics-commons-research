@@ -1,0 +1,24 @@
+# Log (UTC)
+
+- 2026-12-29 17:32. Read the problem and its public thread. No earlier answer exists.
+- 2026-12-29 17:35. Read the proposers' note. The question reduces to an inequality in two parameters.
+- 2026-12-29 17:36. Scan of the two-parameter region and direct maximisation. No counterexample at or above the cutoff.
+- 2026-12-29 17:38. Interval box prototype closes amplitudes from 0.1 to 1, still without rigorous quadrature.
+- 2026-12-29 17:39. Quadrature enclosed cell by cell. Amplitudes from 0.05 to 1 close.
+- 2026-12-29 17:41. Dead end: an order 6 Taylor remainder is too coarse near the cutoff. A negative control passed wrongly because of a fixed constant. Constant corrected.
+- 2026-12-29 17:42. The corrected control fails as it should. The main runs still close.
+- 2026-12-29 17:43. An order 10 remainder closes amplitudes from 0 to 0.05. The code is a prototype and is not yet audited.
+- 2026-12-29 17:44. Triage finished.
+- 2026-12-29 17:53. Prior-work search finished. No public proof found for the stated range. The proposers' note already states the stronger two-parameter inequality as a conjecture.
+- 2026-12-29 17:54. Scan of a combined function (threshold condition minus a multiple of the cutoff condition). It is positive at every scanned point with Z<=1.781, so one inequality is enough.
+- 2026-12-29 17:58 (times from here to the next dated entry are bounded by file times). New checker with a midpoint rule and a proved strip error bound. All boxes close in seconds. The margin was raised to t^4/2.
+- 2026-12-29, between 17:58 and 18:05. Audit: the lower bound of Z used cells where V>0 was not certain. Such cells now contribute zero. All boxes still close.
+- 2026-12-29, between 17:58 and 18:05. Second program in C++ with cell-by-cell quadrature. The first runs, which split every box in both directions, timed out for small amplitudes. Splitting along the dominant direction fixed this.
+- 2026-12-29 18:06. The second program closes all 9 slices in about one minute of processor time. Its control with the cutoff 0.85 leaves boxes open, as it should.
+- 2026-12-29, between 18:06 and 18:07. Search for newer work repeated. Nothing found.
+- 2026-12-29 18:07. Random floating-point test of the final inequality with other code: 5650 pairs, no violation.
+- 2026-12-29 18:10. Proof written in full. Public issue search repeated: no other submission. Final run of the checker: all claims pass.
+- 2026-12-29 18:24. Revision after the report. The mathematics is unchanged. The texts now say that H>0 is proved on the region D of proof.md, that some boxes are closed because they contain no point of D, and that the second program proves positivity only and not the constant 0.0414. The sampled minimum is now given as above 2.42.
+- 2026-12-29 18:24. A direct interval test of the final inequality on a grid was added to claim 4. In its first run 5 of 14700 points were undecided and 73 were not evaluated, and claim 4 failed. A 50-digit evaluation of the 5 points shows that the inequality holds there with room. The enclosures with 64 nodes were too wide near the lower edge of the region. These 78 points are now repeated with 1024 nodes, and all are decided.
+- 2026-12-29 18:24. Second program rebuilt and rerun: 9 of 9 slices closed, same log. Search for newer work repeated: nothing new.
+- 2026-12-29 18:25. Checker rerun: all claims pass. All deliverables updated.
