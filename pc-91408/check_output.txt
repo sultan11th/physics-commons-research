@@ -1,0 +1,65 @@
+mpmath 1.4.1 sympy 1.14.0
+
+   [ok] k, n null, k.n=-1, det of t,phi block = -A^2R^2
+   [ok] a = a0 - h|dU|^2
+   [ok] b = a0(1-h^2)/4 - Lap h/2 - dV.dh/2 + h|dU|^2/4 - h dU.dh - h^3|dU|^2/4
+   [ok] c = c0 + dU.dh/2 + h^2|dU|^2/4
+   [ok] S11,S22,S12 = background + tracefree beam terms
+   [ok] no components mixing (t,phi) with (x,y)
+   [ok] dragged background: rho=K-P^2/4, p1=P^2/4, p2=p-P^2/4, p3=p-3P^2/4, T03=j, rest 0
+CLAIM 1: PASS  exact Einstein tensor of the beam ansatz and of the dragged background (symbolic, general functions)
+
+   value for the explicit m: A(1) = 0.31324826, 1/A(1)^2 = 10.191138
+   [ok] plateau: B=2/5-1/(15r), mu/B = (1-B)/(2B)
+   [ok] ln A = ln A(1)+(5/4)ln((6r-1)/5)-(1/2)ln r on the plateau
+   [ok] 3m-r = (1-r)/10 on the plateau, so (A/r)' changes sign only at r=1
+   [ok] r=cosh^2(z)/6 solves dr/dx=r sqrt(B), r(0)=1
+   [ok] m1=541/3000, M=389/600, horizon 2m1<12/25, and r>=5m/2 at the shell start
+   [ok] m' integral agrees numerically
+   [ok] beam disc |x|<=1 lies in 11/20<r<2 : ln(20/11)*sqrt3>1 and ln2/sqrt(11/30)>1
+   [ok] 1/A(1)^2 in [9.789,10.602]
+   [ok] explicit profile lies in that range (floating point)
+CLAIM 2: PASS  background black hole: closed forms and constants of Lemmas 3 and 4
+
+   direct tests: Einstein tensor from the metric, DEC and strong condition on 6 random causal u per point, margins >= the proved ones
+   [ok] interval functions contain 50 digit values at random arguments
+   [ok] a0 in [0.859,1.0125], w<=11/16, |V_x|<=1.2265, |U_xx|<=0.225
+   [ok] sum (3/2)^n/(n n!) <= 5/2, so F(s)<=ln(1/s)+5/2
+   [ok] h|dU|^2 <= 0.0652 <= 0.076 a0
+   [ok] hand estimate for e^-7.5<=s<1: 4b/a0 >= 0.62 (value 0.62698)
+   [ok] same inequality by 3000 interval boxes in s (value 0.788)
+   [ok] core s<=e^-7.5: gain >= 0.04 L^2 > cost (<= 0.0001 L^2)
+   [ok] c+sqrt(ab)-|S| >= 0.0643-0.0274 > 0.036 and c >= 0.08
+   [ok] d=9/10, 60 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 1.0, 0.9993, 0.1127, 0.2254
+   [ok] d=3/10, 150 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 0.9987, 0.8454, 0.1122, 0.2162
+   [ok] d=1e-3, 200 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 0.998, 0.8114, 0.1163, 0.2024
+   [ok] d=1e-30, 300 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 0.9981, 0.8117, 0.116, 0.203
+   [ok] d=exp(-1000), 200 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 0.998, 0.8135, 0.1157, 0.2016
+   [ok] d=exp(-4200), 100 points. Smallest a/a0, 4b/a0, c, c+sqrt(ab)-|S| seen: 0.998, 0.8117, 0.1297, 0.2176
+   [ok] direct test in the shell (4802/10000<r<11/20 and 2<r<2.0985), 90 points
+   [ok] negative controls: beam 25 times too strong FAILS, slope k=0 FAILS, interval bound at eps=1/10 FAILS
+CLAIM 3: PASS  constants of the DEC proof (Lemmas 5 to 7). The direct tests are samples. The statement for all points and all 0<d<1 rests on proof.md
+
+   explicit member: F(d) = ln(1/d) + 0.612647 for small d, so T<L exactly when ln(1/d) > 918.501 (floating point)
+   [ok] E>=1 on (0,7/10]: 21/20 >= 49/51
+   [ok] d=exp(-1000): T/L <= 0.982 < 1
+   [ok] d=exp(-4200): T/L <= 0.497 < 1/2
+   [ok] d=exp(-1000): T/L >= 0.940, so the size is known
+   [ok] T<L for every ln(1/d)>=961, and T>L for every ln(1/d)<=876
+   [ok] explicit threshold between 918 and 919 (floating point)
+   [ok] explicit member: alpha+omega sqrt(C) = 1.039216 > 1, T/L = 0.9622637 (floating point)
+   [ok] negative control: d=1/10 does not violate the bound
+CLAIM 4: PASS  the bound T >= L fails at the unique maximum of Omega_+
+
+   [ok] T/L <= 33/sqrt(ln(1/d)) : 100*10.602 <= 33^2 and 1+ln(7/10)/100>0
+   [ok] sample values of ln(1/d) up to 10^12
+CLAIM 5: PASS  T/L tends to 0 along the family with fixed background, mass and beam strength (the limit rests on proof.md)
+
+   [ok] |S'|<=5 on a fine sample (proved in proof.md)
+   [ok] dragging window: K(1-11/16)-|j|-P^2 > 0.38
+   [ok] Omega_+ inside r<=11/20 is at most 0.93 of its value at the ring
+   [ok] direct test with dragging, 90 points, DEC and strong condition
+   [ok] negative control: dragging 100 times larger FAILS
+CLAIM 6: PASS  the same with a horizon of nonzero angular velocity
+
+ALL CLAIMS PASS
