@@ -1,0 +1,26 @@
+interval self test against 400-bit values, and format of the certificate: ok
+c = -0.000003 e = 0.00001715 signs True  eps <= 9.44e-36  M <= 3.026e+4  error of D <= 5.96e-9  D(nu) = 0.000293698941..  level D > 0.000293
+    direct integration: |mass-1| 1.1e-41  |drag difference| 1.0e-40  |gap at contact ends| 2.0e-17  smallest sampled cavity gap 0.1542
+c = -0.000003 e = 0.0000172  signs True  eps <= 1.08e-35  M <= 2.705e+4  error of D <= 5.78e-9  D(nu) = 0.000221365634..  level D < 0.000222
+    direct integration: |mass-1| 0.0  |drag difference| 2.0e-41  |gap at contact ends| 9.0e-18  smallest sampled cavity gap 0.1541
+c = -0.000003 e = 0.0149     signs True  eps <= 6.44e-36  M <= 1.26e+4  error of D <= 2.92e-9  D(nu) = 0.181150599063..  level D > 0.18115
+    direct integration: |mass-1| 0.0  |drag difference| 4.4e-42  |gap at contact ends| 2.5e-11  smallest sampled cavity gap 0.1402
+c = -0.000003 e = 0.015      signs True  eps <= 3.1e-36  M <= 6198.0  error of D <= 1.43e-9  D(nu) = 0.181146512994..  level D < 0.181147
+    direct integration: |mass-1| 0.0  |drag difference| 4.6e-42  |gap at contact ends| 2.5e-11  smallest sampled cavity gap 0.1401
+c = -0.000003 e = 1.4        signs True  eps <= 6.67e-39  M <= 83.82  error of D <= 1.05e-11  D(nu) = 1.701020145326..  level D > 1.7
+    direct integration: |mass-1| 3.4e-41  |drag difference| 4.2e-41  |gap at contact ends| 4.6e-8  smallest sampled cavity gap 0.02786
+c = 0         e = 0.01495    signs True  eps <= 4.73e-36  M <= 9321.0  error of D <= 2.16e-9  D(nu) = 0.181397112476..  level D > 0.181396
+    direct integration: |mass-1| 2.3e-41  |drag difference| 1.0e-41  |gap at contact ends| 2.5e-11  smallest sampled cavity gap 0.1402
+c = 0         e = 0.01502    signs True  eps <= 3.15e-36  M <= 6297.0  error of D <= 1.45e-9  D(nu) = 0.181394125433..  level D < 0.181395
+    direct integration: |mass-1| 0.0  |drag difference| 9.2e-43  |gap at contact ends| 2.5e-11  smallest sampled cavity gap 0.1401
+c = 0         e = 1.4        signs True  eps <= 6.67e-39  M <= 83.82  error of D <= 1.05e-11  D(nu) = 1.701020672305..  level D > 1.7
+    direct integration: |mass-1| 0.0  |drag difference| 1.1e-43  |gap at contact ends| 4.6e-8  smallest sampled cavity gap 0.02786
+CLAIM 1: PASS  the eight explicit measures satisfy the sign test, and eps of Lemma 6 is at most 1e-34
+CLAIM 2: PASS  the bound of Theorem 1 for |D(true pressure) - D(explicit measure)| is at most 1e-8 for all eight
+CLAIM 3: PASS  c=-3e-6, s=1/2: e1<...<e5, D(e1)>0.000293, D(e2)<0.000222, D(e3)>0.18115, D(e4)<0.181147, D(e5)>1.7
+CLAIM 4: PASS  the levels of claim 3 hold for all beds with |c+3e-6|+|s-1/2| <= 1e-32
+CLAIM 5: PASS  c=0, s=1/2: D(0.01495)>0.181396, D(0.01502)<0.181395, D(1.4)>1.7 (the computed premise of Theorem 3)
+CLAIM 6: PASS  numerical cross-check, not used in the proof: direct integration against 1, b' and G agrees with the states
+negative controls rejected (contact width off by 1e-6 relative, wrong speed, peak and dip levels exchanged): [True, True, True]
+mpmath 1.4.1, python 3.12.9
+ALL PASS

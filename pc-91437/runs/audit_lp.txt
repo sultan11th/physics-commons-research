@@ -1,0 +1,6 @@
+c=-3e-6 e=0.00001715 nodes 480  D range of the discrete problem: 0.00024858328 .. 0.0005091449
+c=-3e-6 e=0.0000172 nodes 480  D range of the discrete problem: -4.1397801e-05 .. 0.0004300056
+c=-3e-6 e=0.015 nodes 520  D range of the discrete problem: 0.18093193 .. 0.18159682
+c=-3e-6 e=1.4 nodes 180  D range of the discrete problem: 1.7008529 .. 1.700853
+c=-3e-6 e=1.4 nodes 280  D range of the discrete problem: 1.7009594 .. 1.7009605
+c=-3e-6 e=1.4 nodes 480  D range of the discrete problem: 1.7010355 .. 1.7010514

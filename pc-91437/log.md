@@ -1,0 +1,23 @@
+# Log (UTC)
+
+- 2026-12-29 21:31. Read the problem statement and the proposer's note. No other results on the problem were listed.
+- 2026-12-29 21:33. Built a semi-analytic contact solver. It agreed with a grid linear program at five test points.
+- 2026-12-29 21:35. Found false solution branches in the first scans (mass condition violated). Those scans were discarded. The solver was corrected and rerun.
+- 2026-12-29 21:36. Corrected scan of 1,920 beds at 3 percent speed steps showed at most two peaks. This scan was too coarse for the effect found later.
+- 2026-12-29 21:40. A small-speed-parameter model of two nearly tied summits showed two dips below the main peak.
+- 2026-12-29 21:44. The full equations confirmed the shallow second dip with an independent long double solver.
+- 2026-12-29 21:50. A probe certificate search by linear programming timed out at the shallow dip. It worked at e = 1.46.
+- 2026-12-29 21:52. Five states on the bed c = -3e-6, s = 1/2 computed with 40-digit arithmetic. The drag values follow the three-peak pattern. This is numerical evidence and not yet a proof.
+- 2026-12-29 21:53. Two web searches found no earlier count of drag peaks for this family.
+- 2026-12-29 22:30. Prior-work search. Schoof (2005, Fig. 5) already shows computed drag curves with several peaks for two harmonics with wavenumber ratio 11 (count read from the figure by eye). No source found treats three peaks for ratio 2 or gives a proof.
+- 2026-12-29 22:30. Public issue search: no result on the problem.
+- 2026-12-29 22:33. Change of method. A stability bound for the drag (Theorem 1) replaces the planned interval Newton step. Only a tiny residual of an explicit measure is needed.
+- 2026-12-29 22:35. States at rounded speeds refined to about 55 digits.
+- 2026-12-29 22:37. First version of the checker. The self test failed. Cause: the exponential of the interval library misses the true value by about 1e-82 in rare cases (at 260 bits, the precision of that version). Replaced by own enclosures. All claims pass after that.
+- 2026-12-29 22:42. Found a proof for all small c < 0 with s near 1/2. Added three states at c = 0. The Newton iteration did not converge there at the speed 0.0149, so 0.01495 and 0.01502 were used.
+- 2026-12-29 22:45. Grid linear programs as an independent audit. A first run gave 1.6957 instead of 1.7010 at e = 1.4. Cause: the fine grid did not cover the wide contacts. With a wider grid, and also with uniform grids, the value converges to 1.7010.
+- 2026-12-29 22:47. Single-core run of the checker: all claims pass. Search for prior work repeated (three standard web searches, one extended search, citing papers of two preprints, public issues). Nothing on the exact question.
+- 2026-12-29 22:52. Proof, README and result file written.
+- 2026-12-29 22:53. Last public issue search: nothing new. Final rerun of the checker.
+- 2026-12-29 23:08. Revision after an internal review. No error in the proof or the checker was found. Changes in the text: (1) Schoof 2005 is quoted in his own words, and counts of maxima in his 2005 and 2023 figures are marked as our reading by eye. (2) The misses of the library exponential were measured again with 400,000 arguments at each precision: at most 3e-73 at 230 bits and 3e-82 at 260 bits. The test program and its output were added. (3) Double entries in the source list were merged, and Lliboutry 1968 no longer carries any statement. (4) Lemma 3 states the exponent range from 1 (included) to 2 (excluded) where the Schwarz formula is used. In verify.py only a header comment changed.
+- 2026-12-29 23:08. Checker rerun on one core (88 seconds) and in parallel. All claims pass and both outputs are identical to the saved file. Public issue search: nothing new.

@@ -1,0 +1,12 @@
+mpmath 1.4.1 seed 1
+230 bits: library misses 17 of 100000, largest relative miss 1.59e-73 at argument -686796845493390643730239/2^82. Own exponential misses 0 of 5000
+260 bits: library misses 13 of 100000, largest relative miss 1.49e-82 at argument -914625733289258183377686/2^87. Own exponential misses 0 of 5000
+mpmath 1.4.1 seed 2
+230 bits: library misses 12 of 100000, largest relative miss 1.31e-73 at argument 973192006037507513182618/2^92. Own exponential misses 0 of 5000
+260 bits: library misses 20 of 100000, largest relative miss 1.78e-82 at argument -1163580956452645869837806/2^76. Own exponential misses 0 of 5000
+mpmath 1.4.1 seed 3
+230 bits: library misses 17 of 100000, largest relative miss 2.79e-73 at argument -1116935500837411359577179/2^79. Own exponential misses 0 of 5000
+260 bits: library misses 15 of 100000, largest relative miss 2.95e-82 at argument -1047203416562447311167679/2^79. Own exponential misses 0 of 5000
+mpmath 1.4.1 seed 4
+230 bits: library misses 14 of 100000, largest relative miss 1.67e-73 at argument -737225058054659307388572/2^80. Own exponential misses 0 of 5000
+260 bits: library misses 18 of 100000, largest relative miss 1.49e-82 at argument -636003593763750905963439/2^84. Own exponential misses 0 of 5000

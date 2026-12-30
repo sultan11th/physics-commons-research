@@ -1,0 +1,6 @@
+Theorem 1 tested on states with one contact width changed by a relative amount rel
+state 4 rel 1/1000 sign True eps 0.5781 bound 45.97 actual 6.069e-5
+state 4 rel 1/1000000 sign True eps 0.0005952 bound 4.644 actual 3.023e-7
+state 2 rel 1/100000000000 sign True eps 1.12e-8 bound 3.492 actual 1.511e-13
+state 0 rel 1/1000000000000 sign True eps 8.786e-10 bound 2.681 actual 5.453e-17
+state 6 rel 1/1000000000 sign True eps 3.895e-9 bound 1.547 actual 6.884e-13
