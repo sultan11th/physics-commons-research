@@ -1,0 +1,11 @@
+# Sources opened
+- Effenberger and Petrosian, https://arxiv.org/abs/1808.07308 (section II). Interpolated escape time with a logarithm of the field convergence.
+- Proposers' note, https://github.com/DelicateNorman/mirror-loss-clock/blob/0b5c5b8a37b3d9e35a95cc71e546f64a139da0c4/proof.md (pages 2 and 19). Lower bound for the full process, constants for two comparison models, and the missing estimate.
+- Qiu Rui, Fast-ion escape from magnetic mirrors with a finite potential barrier, https://www.alphaxiv.org/abs/2612.fast-ion-escape-magnetic-mirrors (sections 1 to 4.3, 6, appendices C.7 and E). Square-well mirror. Far-field intercept q - ln q + 2 gamma for the periodic loss-cone problem and a first-exit law in the transition regime. No lifetime constant and no continuous mirror force. Equation numbers rechecked in the full text: (9a) is the periodic integral equation, the paragraph after it gives delta(q) = -pi^2/(6q) + O(q^-2) and the intercept, and Appendix E.1 derives it.
+- Malyshkin and Kulsrud, https://arxiv.org/abs/astro-ph/0006073 (section 2, appendices A and B). Step mirrors, three limits with a ln m term, and their sum as an interpolation of the trapping time.
+- Vasiliev and Merritt, https://arxiv.org/abs/1301.3150 (equations 42 to 49). Loss-cone boundary condition for stars, alpha(q) close to q for large q.
+- Broggi, https://arxiv.org/abs/2411.04178 (appendix A). Periodic boundary-layer equation and its Bessel series.
+- arXiv 2608.16779 (appendix C). Reset condition at pericentre for the phase-resolved problem.
+- Public write-up linked from issue 11589, https://github.com/TianyuCodings/physics-commons-solutions/blob/0b95bb442fabc3b4d5c89078a2f4b84223b0b3f6/PC-000757/submission/SOLUTION.md (section 1). Same parabolic field, steady injection, a different regime.
+- Strubbe, doctoral thesis, Berkeley, https://escholarship.org/uc/item/7pj5w321 (keyword search only). Series solution of the stellar loss-cone layer.
+- Repeat search on 2026-12-30 (06:29 UTC): public issues, papers citing the two source papers, three web searches (exact claim, general theorem and personal pages, doctoral theses). No proof or disproof for the full parabolic process was found. Search results were read as titles and summaries only.
