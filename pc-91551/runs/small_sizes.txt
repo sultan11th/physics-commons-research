@@ -1,0 +1,6 @@
+1200 1 20 Gamma/A min, median, max: 0.9995 1.0000 1.0000
+18 3 20 Gamma/A min, median, max: 0.8864 0.9814 3.4626
+20 3 10 Gamma/A min, median, max: 0.8168 0.9059 1.0626
+24 2 60 Gamma/A min, median, max: 0.8555 0.9928 3.5446
+300 1 100 Gamma/A min, median, max: 0.9718 1.0000 1.0000
+45 2 12 Gamma/A min, median, max: 0.9590 0.9960 5.7975

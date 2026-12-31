@@ -1,0 +1,21 @@
+# Log
+
+- 2026-12-31 08:54 UTC. Read the problem entry, the proposal and its thread. No earlier answer is listed.
+- 2026-12-31 08:59 UTC. Checked the operator identities on all eigenvectors for up to 7 sites. All hold to rounding. A small-size search found no sign of a counterexample.
+- 2026-12-31 08:59 UTC. Solved the Richardson equations at k = floor(sqrt N) for four sizes. The width follows the pair formula at N = 1e4, 1e5 and 4e5. The iteration did not converge at N = 1e3.
+- 2026-12-31 09:01 UTC. Wrote a proof sketch of the lower bound based on the Gaudin charges. It still has to be written in full and checked.
+- 2026-12-31 09:13 UTC. Finished the prior-work search. No public source gives the lower bound at k = floor(sqrt N). The upper bound is in the proposers' repository. A Cambridge thesis conjectures a Weibull law for a related relaxation rate.
+- 2026-12-31 09:13 UTC. Public issue search: no issue on this problem. Started from the proof sketch.
+- 2026-12-31 09:18 UTC. Reworked the lower bound. All errors in the singlet identity are relative to the pair distance, so no auxiliary cutoff M is needed. The argument then covers all k up to N^c for every c below 4/7.
+- 2026-12-31 09:18 UTC. A first estimate (number of pairs times the largest error) was too weak for pairs that are not in singlets. Replaced by a sum over sites (Lemma 7, last part).
+- 2026-12-31 09:20 UTC. First run of the checker failed in claim 6. The cause was one numerical eigenvector with residual 1.3e-6 for a charge of norm 1.5e4, tested against an absolute tolerance. The residual test is now relative to the norm and is reported separately. No inequality or its tolerance was changed.
+- 2026-12-31 09:21 UTC. Direct diagonalization at small sizes. Ratios scatter around one, as expected far from the limit.
+- 2026-12-31 09:23 UTC. Wrote the full proof with explicit constants. Then checked every estimate, the end cases (bounded k, k = 1, the largest allowed exponent) and the direction of each bound.
+- 2026-12-31 09:25 UTC. Repeated the public issue search and four web searches (exact claim, theses and personal pages, general theorem on rank-one losses). No earlier or competing answer found.
+- 2026-12-31 09:26 UTC. Last look at the public issue list, the proposal page and the proposers' repository. The proposal is the only issue found, and the repository has no newer commit.
+- 2026-12-31 09:41 UTC. An independent review of the files found no gap and eight minor points. All were addressed.
+  - Proof: "for N large" is now stated at the row-sum bound of Lemma 9. An unused hypothesis of Lemma 8 was removed. The cell count in (E1) is now two. Lemma 1 (b) explains why the almost sure limit for one sequence is enough. A remark on single samples was added.
+  - Checker, claim 6: Lemmas 6, 7 and 8 are now tested with the constants as stated and also with the sharper ones inside the proofs. The smallest slack is printed for each lemma without a tolerance. The identity beta^2 = N Gamma is reported separately. The pass condition is now a slack of at least zero. Before, the printed slack was only the tolerance of that identity.
+  - README: a note on single samples, with an example of a close triple. Sources: sorted by how much of each was read.
+  - No statement of a theorem and no claim changed.
+- 2026-12-31 09:41 UTC. Looked again at the public issue list, the proposal page and the proposers' repository. No other issue, no new comment, no newer commit.

@@ -1,0 +1,2 @@
+two separate close pairs, N=9, k=2: Gamma/A = 1.0000
+one close triple,         N=8, k=2: Gamma/A = 7.784e+05
