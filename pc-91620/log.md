@@ -1,0 +1,33 @@
+- 2026-12-31 09:36 UTC. Started. Read the problem statement and its thread.
+- 2026-12-31 09:37 UTC. Opened the source paper. Wrote own monodromy code and scanned the kite chart at 12 eccentricities. No stable point.
+- 2026-12-31 09:38 UTC. Edge scan. At small outer mass fraction delta the growth exponent stays positive and scales at least like sqrt(delta).
+- 2026-12-31 09:40 UTC. Trace and second exterior trace test. The criterion |tr M|>8 or |e2(M)|>28 holds on every grid point with det R>0 for e>=7/8, with margin at least 55 for t<=0.9875. Cone certificates are badly conditioned for t>=0.5.
+- 2026-12-31 09:41 UTC. Two-pole trace identity checked at four points for the full kite system. Edge t->1 has tr M - 8 positive and of order delta for all tested e.
+- 2026-12-31 09:42 UTC. Collision probe. For t<=0.95 the margin grows from 1e9 at 1-e=1e-2 to 7e29 at 1e-6. Two literature searches found no newer result. The plan is written.
+- 2026-12-31 10:22 UTC. Prior-work search done (papers, citing papers, public issues, theses, GitHub, Zenodo). No source closes the interval (7/8, e_H]. Closest is arXiv:2612.05960, Theorem C.
+- 2026-12-31 10:25 UTC. Session started. Rebuilt the reduced equation and the trace formula in own code. Public issue search found no post on this problem.
+- 2026-12-31 11:14 UTC. Growing quadratic forms work on all of the chart with t<=0.86. Started the cover of that part in seven eccentricity rings.
+- 2026-12-31 11:24 UTC. Proof design for t near 1 finished: trace formula, series up to an interior point, then a propagation argument. Plain interval arithmetic was too wide for the series. Taylor models fixed this at 12:19 UTC.
+- 2026-12-31 11:53 UTC. The reduced multipliers agree with those of the 16-dimensional equations up to 2.1e-9 in the tested cases.
+- 2026-12-31 12:00 UTC. Dead end. In the strip 0.86<t<1-l(x) the splitting used by the form degenerates on a curve through about (0.710, 0.881). Boxes there become very small.
+- 2026-12-31 12:22 UTC. Dead end. Enclosures of determinants of the half orbit work at single points but grow too fast on boxes wider than 0.004.
+- 2026-12-31 12:43 UTC. Better generator settings pass at the hardest points of the strip, but only with half width about 0.0002. A full cover would need millions of boxes. Decision for a partial theorem outside an explicit exceptional set.
+- 2026-12-31 13:00 UTC. Edge cover finished with 5062 boxes.
+- 2026-12-31 13:12 UTC. Cover of the main rectangles finished in all seven rings. The rectangle near x=0.67, t=0.92 failed, so the extension block was cut at x=0.65625 and the constants of claim 4 were updated.
+- 2026-12-31 13:12 UTC. Repeated the search for prior work (citing papers, exact claim, theses, personal pages and Zenodo, general theorem). Nothing closes the interval. Found a numerical master thesis from TU Delft.
+- 2026-12-31 13:19 UTC. Random integration test of 300 cases, smallest leading modulus 1526 in the box around the exceptional set.
+- 2026-12-31 13:20 UTC. Added the corollary on the mass ranges. Started the final full check.
+- 2026-12-31 13:22 UTC. Direct sampling of the growth inequality passed at 3600 points. A first version of the flow test over a full orbit was inconclusive, because its smallest eigenvalue was at rounding level. The test on 48 short segments is well conditioned and passed.
+- 2026-12-31 13:23 UTC. Read Section 7.3 of arXiv:2612.05960 again. Its explicit rectangles for all eccentricities have t at most 0.645 and lie inside our main region.
+- 2026-12-31 13:28 UTC. Full check finished. All six claims pass, exit code 0, 512 seconds on one core of a busy server. Stored constants recomputed with 50 digits.
+- 2026-12-31 13:29 UTC. Public issue search found issue #16105, posted at 13:20 UTC. It is a partial result with explicit mass bands. The searches at 13:12 and 13:17 UTC had found nothing.
+- 2026-12-31 13:29 UTC. Read the issue, its README and the theorem of its proof. All its mass bands and shape rectangles lie in the region of our theorem. Its trace bound is a separate quantitative statement. Added the comparison to all deliverables.
+- 2026-12-31 13:41 UTC. Read the report on the result. It found no fatal problem and listed seven minor points.
+- 2026-12-31 13:44 UTC. Checker extended. Claim 1 now tests that each dominant copy alone covers its side of x=1/sqrt(3), with a rational test for the slab around this point. Claim 2 reports the slack of the rounding allowance and bisects a box further if a stored tree is too coarse. Claim 5 now compares the edge series with an independent 50 digit series, and the orbit tables of all seven rings. The earlier version of this test had left out the innermost ring and had used only two rings.
+- 2026-12-31 13:45 UTC. The first version of the series test failed. The only entries outside their bounds were exact zeros of H, where the reference itself has a rounding error of 1e-51. A tolerance of 1e-40 for the reference was added. All other entries had been inside, with the largest ratio of error to bound 0.516.
+- 2026-12-31 13:49 UTC. The slack test showed a leaf that tolerates only 1.008 times the derived allowance. This is valid but thin. The bisection trees of 485 boxes were refined, and now every leaf must pass with ten times the allowance.
+- 2026-12-31 13:50 UTC. Claim 2 passed with a second kernel of the linear algebra library. The further bisection repaired two trees that had been spoiled on purpose.
+- 2026-12-31 13:51 UTC. Started the full check of the new version.
+- 2026-12-31 13:54 UTC. Extended the random test with 200 shapes inside the exceptional set. The smallest leading modulus is about 690. A further single point near e=7/8 gives about 541. The value 1526 quoted before was for a box around the set.
+- 2026-12-31 13:55 UTC. Repeated the public issue search. Still only issue #16105, which has been accepted as a partial result meanwhile. The comparison is unchanged.
+- 2026-12-31 13:59 UTC. Full check of the new version finished. All six claims pass, exit code 0, 526 seconds on one core. All 586813 leaves pass with ten times the derived rounding allowance.
