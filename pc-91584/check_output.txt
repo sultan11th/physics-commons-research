@@ -1,0 +1,28 @@
+  negative control (dimension 4 in the exponent inequalities): rejected as it must be
+  negative control (too many runs, beta = xi/(20 d) in dimension 5): rejected as it must be
+  negative control (grid s_j Z^d instead of (s_j/sqrt d) Z^d in dimension 5): rejected as it must be
+  negative control (speed above 2/sqrt d): rejected as it must be
+CLAIM 1: PASS  limit theorem for every d>=5: the theorem is proved in proof.md. Tested here: the exponent and constant inequalities of the proof (exact, d=5..60) and the first moment in Lemma 7.1 at up to 0.97 of the speed
+  d=5: gamma <= E d_k/k = 40981/50000 <= 0.8197 (exact fraction, k<=6), short-walk estimates gamma=0.654(0.007) kappa=0.417(0.004)
+  d=6: gamma <= E d_k/k = 317665/373248 <= 0.8511 (exact fraction, k<=6), short-walk estimates gamma=0.768(0.003) kappa=0.572(0.003)
+  d=7: gamma <= E d_k/k = 234853/268912 <= 0.8734 (exact fraction, k<=6), short-walk estimates gamma=0.815(0.002) kappa=0.655(0.002)
+  d=5: long walks (runs/walk5.log) gamma=0.652(0.0018) kappa=0.419(0.0045), differences 0.2 and -0.3 combined standard errors, predicted limit about 1.13
+  d=6: long walks (runs/walk6.log) gamma=0.762(0.0017) kappa=0.577(0.0045), differences 1.7 and -1.0 combined standard errors, predicted limit about 1.23
+  d=7: long walks (runs/walk7.log) gamma=0.817(0.0004) kappa=0.663(0.0043), differences -0.7 and -1.7 combined standard errors, predicted limit about 1.33
+  negative control (gamma_5 = 1 against the exact upper bound): rejected as it must be
+CLAIM 2: PASS  gamma_d, kappa_d in (0,1]: positivity is proved in proof.md. Tested here: exact E d_k (k<=6) is subadditive and bounds gamma_d above, and two independent programs agree on both constants for d=5,6,7 within 4 combined standard errors
+  negative control (nearest-neighbour boundary instead of the *-boundary): rejected as it must be
+CLAIM 3: PASS  short open paths (Lemma 6.1): proved in proof.md. Tested here: boundary connectivity for all 28197 *-connected sets of at most 7 sites, and the detour path with its length bound on 396 random samples
+  negative control (no avoidance, sum of |A|): rejected as it must be
+CLAIM 4: PASS  hitting mass of time blocks (Lemmas 5.1 and 11.2): proved in proof.md. Tested here: the identity sum_z P_z(hit A by time i) = a_0+...+a_i, exact, for 12 random sets in Z^5 and i<=4
+  negative control (labels of a path never repeat before erasure): rejected as it must be
+CLAIM 5: PASS  cost along block paths (Lemma 14.1): proved in proof.md. Tested here on 480 random paths in clouds of walks (255 charged blocks): erased path, disjoint strings between the two neighbours, chordless path, strings of runs
+  d=5 u=0.1000: slope*sqrt(u) = 1.248 (standard error 0.010, 24 samples), predicted limit 1.127
+  d=5 u=0.0500: slope*sqrt(u) = 1.202 (standard error 0.010, 24 samples), predicted limit 1.127
+  d=5 u=0.0250: slope*sqrt(u) = 1.185 (standard error 0.012, 24 samples), predicted limit 1.127
+  d=5 u=0.0125: slope*sqrt(u) = 1.155 (standard error 0.015, 24 samples), predicted limit 1.127
+  second program at u=0.2 on a small torus: 1.271 against 1.298 (combined error 0.026)
+  negative control (constant with the speed of one arm without the doubling, gamma sqrt(d/(2 kappa))): rejected as it must be
+  negative control (limit zero, tested as half of the predicted value): rejected as it must be
+CLAIM 6: PASS  numerical illustration only, not part of the proof: simulated slopes in d=5 decrease with u towards the predicted value 1.13 and are within 5 percent of it at u=0.0125
+ALL CLAIMS PASS

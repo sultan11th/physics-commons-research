@@ -1,0 +1,16 @@
+# Log
+- 2026-12-31 09:42 UTC. Read the problem and the sources. No public answer for d >= 5 found. Wrote the plan: a proof with the constant (gamma/2) sqrt(d/kappa).
+- 2026-12-31 09:42 UTC. Small simulations of the walk constants, block contacts and front speed in dimension five. Consistent with the predicted constant, front data noisy.
+- 2026-12-31 09:52 UTC. Prior-work search (papers, citing papers, public issues, theses, GitHub, Zenodo, personal pages). No public result on the limit for d >= 5. Closest: the d=4 theorem in Zenodo 25394496. Added arXiv 2510.14734 as a related source for the capacity constant.
+- 2026-12-31 09:53 to 10:05 UTC. Read the d=4 proof in full and rederived every step for d >= 5. Found that no step fails. The grid with spacing s_j in the last induction has too large covering radius for d >= 5 and was replaced by spacing s_j/sqrt(d). Several estimates became simpler (prefix length, tilted hitting mass, full planar grid).
+- 2026-12-31 10:01 UTC. Simulation in d=5, 24 samples at each of four intensities. Means 1.248, 1.202, 1.185, 1.155, predicted limit 1.13.
+- 2026-12-31 10:09 UTC. Full proof written and read again line by line. Clarified the loop-erasure lemma. Checker written, all claims pass, all negative controls are rejected.
+- 2026-12-31 10:11 UTC. Prior-work search repeated (public issues, citing papers, Zenodo, GitHub, four web searches including theses, personal pages and a general theorem). No public result on the limit for d >= 5. The list of papers citing arXiv 2612.01051 could not be loaded this time.
+- 2026-12-31 10:12 UTC. Deliverables written.
+- 2026-12-31 10:13 UTC. Last public issue search: no submission on this problem. Final checker run: all claims pass.
+- 2026-12-31 10:27 UTC. Revision after an independent review, which found no gap in the proof and listed seven minor points.
+  - Checker: the short-walk estimate of kappa was biased upward by its finite length (0.449 against 0.419 in d=5). Replaced by a combination in which the leading finite-length term cancels (now 0.417). The comparison with the long walks now uses 4 combined standard errors instead of a fixed tolerance. The predicted limits are printed from the long walks only (1.13, 1.23, 1.33), as in the README.
+  - Proof: written out in more detail are Lemma 8.2 (state space, measurability, Poisson mapping, averaging over the entrance law), Lemma 11.1 (groupings, Mecke formula, sum over gaps), Lemma 9.1 (coupling with the residual process), Lemma 13.2 case B (order of integration) and Proposition 15.1. The event of a good start is now defined as a subset of the event that one trajectory visits 0. A constant in Lemma 2.2 was sharpened. The extension of the time constant to all directions is derived in Section 0 and is marked as not needed for the question itself.
+  - Sources: Sznitman, arXiv 0704.2560, Theorem 1.1 opened and compared with the entrance law used. Theorems 1 and 2 of arXiv 2112.13390 read again. Added arXiv 2602.17076.
+  - README: the 2.5 percent gap of the simulation at the smallest intensity is stated, and the steps that deserve a second expert reading are named.
+  - Checker rerun: all claims pass, all negative controls are rejected. Public issue search and Zenodo search repeated: nothing new on the question.

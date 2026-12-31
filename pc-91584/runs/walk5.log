@@ -1,0 +1,4 @@
+d=5 n=1000 gamma=0.6707 se=0.0031 kappa=0.4326 se=0.0018 maxdev=0.0380 contact=0.0000
+d=5 n=4000 gamma=0.6580 se=0.0022 kappa=0.4212 se=0.0017 maxdev=0.0262 contact=0.0000
+d=5 n=16000 gamma=0.6553 se=0.0022 kappa=0.4166 se=0.0028 maxdev=0.0165 contact=0.0000
+d=5 n=64000 gamma=0.6522 se=0.0018 kappa=0.4189 se=0.0045 maxdev=0.0113 contact=0.0000

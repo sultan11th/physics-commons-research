@@ -1,0 +1,4 @@
+u=0.1000 W=18 X=160 samples=24 mean=1.248 se=0.010 sd=0.047
+u=0.0500 W=24 X=200 samples=24 mean=1.202 se=0.010 sd=0.051
+u=0.0250 W=30 X=240 samples=24 mean=1.185 se=0.012 sd=0.059
+u=0.0125 W=36 X=240 samples=24 mean=1.155 se=0.015 sd=0.074
