@@ -1,0 +1,11 @@
+CLAIM 1: PASS  jump table of the four walk types agrees with directly built sign functions, CHSH expression is 2 at all states, zero net of every jump in B'
+CLAIM 2: PASS  interval enclosures of k, mu, mu', their first two derivatives and the end ratios contain the 50 digit values (324 of 324 tests)
+  window 1 of 47: s/c in [0.172785, 0.175616], N=14, 7 sub-windows, 27 s
+  window 11 of 47: s/c in [0.206171, 0.212532], N=13, 5 sub-windows, 196 s
+  window 21 of 47: s/c in [0.289048, 0.3], N=12, 2 sub-windows, 265 s
+  window 31 of 47: s/c in [0.401691, 0.416618], N=11, 2 sub-windows, 294 s
+  window 41 of 47: s/c in [0.615572, 0.659754], N=9, 3 sub-windows, 313 s
+CLAIM 3: PASS  certificate conditions (C1)-(C5) hold for every s/c in [0.173, 1]: 47 windows, 109 sub-windows, largest use of capacity <= 0.9985, every corrected single walk weight >= 0.0001 times its uncorrected value, Neumann constant d <= 5.8e-08
+CLAIM 4: PASS  floating point rebuild at the grid nodes for 9 values of s/c: max |E - sum w f g^T| = 1.5e-11, smallest weight 0.0e+00, |sum of weights - 1| = 2.8e-14
+CLAIM 5: PASS  negative controls rejected: one pair weight changed by 2^-40, certificate used for s/c too small by 30 percent, single walk weights multiplied by 40: [True, True, True]
+time 322 s
