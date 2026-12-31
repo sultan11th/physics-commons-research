@@ -1,0 +1,10 @@
+p=0.75 random POVMs, largest negativity after search: 2.47e-17
+p=0.80 four-outcome POVM: residual 1.8e-17, least eigenvalue -0.0000
+p=0.75 four-outcome POVM: residual 2.5e-16, least eigenvalue -0.0000
+p=0.70 four-outcome POVM: residual 2.7e-16, least eigenvalue -0.0357
+p=0.60 four-outcome POVM: residual 4.5e-16, least eigenvalue -0.1250
+20000 random PTP maps: largest <Phi|w|Phi>/tr(w P2) = 0.6671 (bound 0.75)
+
+real	0m7.740s
+user	0m14.015s
+sys	0m0.032s
