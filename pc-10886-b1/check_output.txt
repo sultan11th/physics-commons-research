@@ -1,0 +1,20 @@
+  exact: 48 deletion steps, three identities each. 60 instances of (K), largest ratio at most 1.0
+  negative control: constant 1.05 is violated (ratio 1.0500 > 1)
+CLAIM 1: PASS (cubic inequality for Ising: identities exact, inequality exact on instances)
+  float test: 105 resolved phi^4 chains (1 to 8 sites), 0 unresolved and not counted, largest ratio 1.000000
+  one site, 30 digits: largest ratio 0.99992971. Block limit error 0.0103 (N=100) to 0.0011 (N=6400)
+  negative control: 1.05 lambda is violated at lambda=0.01, r=1 (ratio 1.04993 > 1)
+CLAIM 2: PASS (cubic inequality for lattice phi^4: tested on chains, block limit of the constant tested)
+  exact: prediction lemma on 60 graphs, largest ratio 0.5823. Plane sums, 48 triples, largest H(0)H(n+m)/(H(n)H(m)) = 1.0011 (allowed 2)
+  negative control: constant 1 in place of 2 is violated (1.0011 > 1)
+CLAIM 3: PASS (q(n+m) <= 2 q(n) q(m): prediction lemma and plane sums exact on instances)
+  exact: A_2=19203, A_3=1728003, constants of the window step, 5824 four-point sets, moment lemma d<=6
+  c_2 >= 3.2e-6, c_3 >= 3.6e-8 (exact comparison). Negative control: distance 3D/5 in place of D/2 fails
+  float test: growth ratio 0.484755 on the chain, 0.6939 on cylinders. Largest 2J(H(0)-H(1)) = 0.6194 and largest J chi/(1+xi)^2 = 0.4376
+  float test of (4.3) on cylinders: smallest (1-a)chi/H(0) = 1.1215 (allowed 1), largest chi/H(0) over its upper bound = 1.0000 (allowed 1)
+CLAIM 4: PASS (main theorem: explicit constants and finite lemmas exact, analytic lemmas tested)
+  float test: field inequality, ratio 0.994395 (chain), 0.999907 (phi^4 site). -h^2 M_hh/M at most 0.8460 (allowed 1.125)
+  float test: comparison of Theorem 5 on 120 Ising cases, largest ratio 0.6704, form of Remark 6.3 0.3928, phi^4 site 0.68607
+  negative control: 1.1 lambda is violated in the field form (1.0999 > 1)
+CLAIM 5: PASS (magnetization comparison: constants exact, inequality tested on examples)
+The theorems rest on the written proofs in proof.md. PASS refers to the checks named in each line.
