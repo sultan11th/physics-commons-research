@@ -1,0 +1,40 @@
+   D_eta by simulation of the definition 0.9500 +- 0.0096, by the resolvent 0.9406
+   Omega=1.0: D=16.47311, best test operator of degree 10 reaches 0.9221 D
+   Omega=0.3: D=702.47802, best test operator of degree 10 reaches 0.3428 D
+   Omega=0.1: D=10719.84819, best test operator of degree 10 reaches 0.0916 D
+   negative control: without the G_a term the 'bound' reaches 2.05 D (must exceed D): True
+CLAIM 1: PASS  variational bound (Prop. 1) and resolvent formula, tested on a period-2 potential  [1 s]
+   level formulas exact on 20 random polynomial operators: True
+   div f1' = -e and the bounds of Lemma 2, exact on random polynomials: True
+   parity-odd part has mean zero in every entry: True. Negative control (no parity projection) fails: True
+CLAIM 2: PASS  level formulas, Gaussian divergence equation and parity cancellation, exact rational arithmetic  [2 s]
+   gap bound certified exactly in 120 configurations, smallest true gap / bound = 3.3353 (must be >= 1)
+   decay of the top state and of the squared reduced resolvent tested in 60 of them (40 digits)
+   negative control: a decay rate three times larger is violated: True
+   two boxes, one high site: max ||P-P'|| / e^(-mu R) = 0.1756 (Lemma 5 gives at most 1)
+   derivative bounds (4.2): ||Z||, ||dP||, ||dZ|| over their bounds at most 0.241, 0.241, 0.014. With one power of the gap less the last one fails: True
+CLAIM 3: PASS  gap (exact Sturm counts) and decay bounds (40 digits) on 120 sampled configurations, derivative bounds (4.2) in floating point  [11 s]
+   bump: max beta = 2.60541 (used 3), max |beta'| = 11.0355 (used 12)
+   analytic bump bounds (intervals): 1/c >= 0.0067, beta <= 2.75, |beta'| <= 11.7: True
+   W=4, l=5.0: largest norm^2 / (M(l)/gamma(l)) = 4.39e-9, ||Phi_t||^2 / bound = 9.05e-12, ||t||^2-1 = 0.000191
+   W=2, l=6.0: largest norm^2 / (M(l)/gamma(l)) = 6.69e-10, ||Phi_t||^2 / bound = 1.43e-16, ||t||^2-1 = 0.000188
+   W=2, l=9.0: largest norm^2 / (M(l)/gamma(l)) = 2.5e-12, ||Phi_t||^2 / bound = 2.17e-22, ||t||^2-1 = 3.15e-11
+   W=1, l=9.0: largest norm^2 / (M(l)/gamma(l)) = 2.5e-12, ||Phi_t||^2 / bound = 8.15e-33, ||t||^2-1 = 2.69e-6
+   W=1, l=14.0: largest norm^2 / (M(l)/gamma(l)) = 2.3e-16, ||Phi_t||^2 / bound = 1.4e-33, ||t||^2-1 = 8.89e-22
+   normalisation of the profiles: largest error 1.36e-10 (allowed 1e-5)
+   negative control: the smaller bound 1/gamma(l-1) for ||Phi_1||^2 fails: True
+CLAIM 4: PASS  flow profiles: divergence identities and norm bounds of Lemma 6 at five parameter pairs (quadrature, not intervals)  [19 s]
+   W=2.0, d=3: gain/Omega from the operator 3.0043, from the end positions 3.0043, lower bound d-1/3 = 2.6667
+   W=3.0, d=4: gain/Omega from the operator 4.0190, from the end positions 4.0190, lower bound d-1/3 = 3.6667
+   W=4.0, d=5: gain/Omega from the operator 4.9875, from the end positions 4.9875, lower bound d-1/3 = 4.6667
+   W=2.0, d=6: gain/Omega from the operator 6.0105, from the end positions 6.0105, lower bound d-1/3 = 5.6667
+   five flow pieces together: level-0 residual equals (6.4) up to 4.6e-11 (allowed: size/100), its size is 5.0e-07 (relative to the flow). Wrong sign gives 1.0e-06
+   commutator identity [H,Z]=dP: relative error 1.6e-10. Largest gain mismatch 1.0e-06. Wrong sign rejected: True
+CLAIM 5: PASS  test operator: [H,Z]=dP, gain = displacement of the top state, level-0 residual (6.4), on small boxes (floating point)  [22 s]
+   W=0.25: B_W > 1 from l = 126 (ln R = 5670.0). ln B_W / ln R at l0*(1,2,4,8,16): 0.00679, 0.589, 0.811, 0.909, 0.955
+   W=1.0: B_W > 1 from l = 55 (ln R = 1182.5). ln B_W / ln R at l0*(1,2,4,8,16): 0.00374, 0.576, 0.804, 0.905, 0.954
+   W=4.0: B_W > 1 from l = 38 (ln R = 608.0). ln B_W / ln R at l0*(1,2,4,8,16): 0.00323, 0.569, 0.8, 0.904, 0.953
+   largest remainder in Q/Omega (table in Lemma 8): Omega^1.84969 up to Omega^(-epsilon)
+   negative control: one single distance gives no growth: True
+CLAIM 6: PASS  arithmetic of the explicit leading bound B_W (50 digits). The limit itself is the written proof  [22 s]
+ALL PASS
