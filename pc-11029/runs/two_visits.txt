@@ -1,0 +1,9 @@
+epoch 0 constant in (3.1) 0.837 depth 10^-2.1
+epoch 1 constant in (3.1) 0.500 depth 10^-3.5
+epoch 2 constant in (3.1) 0.699 depth 10^-7.1
+epoch 3 constant in (3.1) 1.546 depth 10^-22.4
+epoch 4 constant in (3.1) 0.815 depth 10^-46.7
+epoch 5 constant in (3.1) 0.661 depth 10^-127.7
+epoch 6 constant in (3.1) 0.354 depth 10^-135.0
+x0 in epoch 1 {'epoch': 1, 'depth': -3.4704384370228736, 'before': 0.0051176825095297085, 'after': 0.002051919005906233, 'nbr': 0.0, 'rho': 2.1518855523114393, 'Gn': 0.008280893304146166, 'ric': 3.984351350948875e-264, 'pts': 0} G max 127.7065 max |G-G_*| 3.8e-04
+x0 in epoch 5 {'epoch': 5, 'depth': -127.66012803330443, 'before': 0.0001639839796279685, 'after': 0.0028456277657313844, 'nbr': 4.824277745063554e-07, 'rho': 2.350628774971056, 'Gn': 9.561019549870469e-251, 'ric': 0.0, 'pts': 2264} G max 130.8169 max |G-G_*| 2.0e-13

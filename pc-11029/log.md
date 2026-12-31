@@ -1,0 +1,18 @@
+# Log
+- 2026-12-31 12:17 UTC. Read the problem entry. Public issue search shows no earlier issue on it.
+- 2026-12-31 12:20 UTC. Opened the sources. Two published lists of open problems ask this question.
+- 2026-12-31 12:21 UTC. Closed form of the twist potential for Bianchi VIII and IX checked symbolically. The Ernst equation holds exactly.
+- 2026-12-31 12:23 UTC. First integration near the golden Kasner cycle. The last epoch was spoiled by Taylor truncation.
+- 2026-12-31 12:25 UTC. Repeated at order 110. The twist potential at the fixed surface stays far below the Killing norm in all four epochs.
+- 2026-12-31 12:26 UTC. Same result for the cycle with u = 1 + sqrt(2).
+- 2026-12-31 12:27 UTC. Wrote the plan.
+- 2026-12-31 12:27 UTC. Start of the main work. Public issue search: no issue on this problem.
+- 2026-12-31 12:27 to 12:58 UTC. Proof of the seed by nested intervals with the quadratic bound (3.1), slice formula (4.6), limits, explicit limit spike metric. Dead ends: a first form of the limit metric was not Ricci-flat because of a wrong factor in A (corrected, then exact zero). A run with too few digits and a shallow start gave false large constants in (3.1) in the last epochs. A start at 10^-80 with 175 digits removed this.
+- 2026-12-31 12:58 to 13:03 UTC. Proof reread. The error in Theorem 3(b) was corrected from order epsilon to order sqrt(epsilon), and the argument for small walls during the crossing was rewritten. Golden cycle and cycle of 1+sqrt3 tested.
+- 2026-12-31 13:06 UTC. All five claims pass. Proof reread line by line.
+- 2026-12-31 13:10 UTC. Independent test with random seeds, explicit matrices and finite differences agrees with Theorem 3. Prior work searched again (two web searches, papers that cite arXiv:1710.02105, 1807.08628, 1206.0932, 1004.1989): no proof of infinite recurrence found.
+- 2026-12-31 13:19 UTC. Same point followed through both of its returning epochs (1 and 5), spike transition seen in both. A first try with 330 digits had a start at 10^-130, too shallow for a depth of 10^-204 in epoch 5, so its value in (3.1) there was only start error. Repeated with a start at 10^-135 and depth 10^-127.7, where the constant in (3.1) is 0.661.
+- 2026-12-31 13:19 UTC. Final public issue search and final run of the checker.
+- 2026-12-31 13:31 UTC. Work on a review report. It found no fatal problem and seven minor points.
+- 2026-12-31 13:38 UTC. Changes. (1) Proof of Theorem 1(a): the step for the ratio V_a/V_b at t_{n+1} is now written out with the error in terms of the state at t_{n+1}. (2) The spike is identified as a true spike in the terminology of gr-qc/0103102, whose definitions were read again. (3) The README says that the sentence of Berger and Moncrief is correct for their type IX solutions. (4) The ordinary bounces between two spike transitions are stated, with the least period P. (5) "One Killing field" is now "at least one", and what is proved about symmetry is stated. (6) A double entry in the source list was merged, and the overflow warnings of the random-seed test were removed (rejected trial steps, output unchanged). (7) Lemma 6.3 with the full polynomial Q(N) recomputed by a separate exact program in 7 cases, all equal. The runs for one point in two epochs and for the two other cycles were repeated, with identical output.
+- 2026-12-31 13:38 UTC. Checker run again, public issue search repeated.

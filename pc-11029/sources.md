@@ -1,0 +1,21 @@
+# Sources opened
+- https://arxiv.org/abs/gr-qc/0402051 : spike timelines, and the remark that an infinite sequence of recurring spike transitions is suggested numerically.
+- https://arxiv.org/abs/1710.02105 : Section 5.2, the question whether some spikes undergo infinitely many recurring spike transitions.
+- https://arxiv.org/abs/1807.08628 : Section 3.8, the same question.
+- https://arxiv.org/abs/1206.0932 : formal spike chains, Sections 5.2 and 6.
+- https://arxiv.org/abs/1304.6905 : review, Section 5 (passages on recurring spikes).
+- https://arxiv.org/abs/1507.02754 : abstract, exact spike solution from a Kasner seed.
+- https://arxiv.org/abs/2202.02480 : abstract, numerical match of a joint spike transition.
+- https://arxiv.org/abs/1004.1989 : Theorem 4.2, Section 5 and Remark 5.1, Bianchi VIII and IX solutions that follow a periodic Kasner cycle.
+- https://arxiv.org/abs/gr-qc/0001083 : introduction and closing discussion. The same solution generating technique applied to Bianchi IX. Quote: the new solution "bounces only when the seed solution does so". Closest earlier result.
+- https://arxiv.org/abs/gr-qc/9309007 : abstract, Geroch's transformation of the Mixmaster spacetime.
+- https://arxiv.org/abs/2408.12427 : abstract, bounces in Gowdy symmetry.
+- https://arxiv.org/abs/gr-qc/0103102 : abstract, the passages on inversion, and the definitions of false spikes (effect of the parametrization) and true spikes (seen in curvature invariants).
+- https://arxiv.org/abs/0710.0628 : abstract and Section 5.6, explicit spike solution.
+- https://arxiv.org/abs/0904.1546 : abstract, numerical evidence for transient and recurring spikes.
+- https://arxiv.org/abs/1606.07177 : abstract, stiff fluid spike with one Killing field.
+- https://arxiv.org/abs/1606.08058 : abstract, Bianchi VIII and IX attractor and particle horizons.
+- https://arxiv.org/abs/2102.09776 : closing remarks, type VIII NUT seeds named as future work.
+- https://arxiv.org/abs/2102.12028 : abstract, cylindrical spikes from a Jacobs seed, no recurrence.
+- https://arxiv.org/abs/2612.34109 : abstract, Gowdy spacetimes with finitely many bounces.
+- https://www.fuw.edu.pl/~ktwig/Lim-23-04-21.pdf : talk slides of W. C. Lim (text searched for recurrence statements), recurring transient spikes described, no proof of infinite recurrence.

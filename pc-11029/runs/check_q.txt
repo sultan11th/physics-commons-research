@@ -1,0 +1,8 @@
+u=7/5 N=1/10 golden order=0: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 87520672800/15386239549
+u=7/5 N=4/5 golden order=0: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 1212360998400/15386239549
+u=5/3 N=1/2 golden order=0: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 10180696032/282475249
+u=8/5 N=1/5 golden order=1: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 2566477053952/55128166125
+u=13/8 N=9/13 golden order=1: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 1370297008664064/4346598285457
+u=12/5 N=1/17 golden order=0: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 2110356533376000/3094027545628037
+u=17/10 N=25/26 golden order=0: Ricci one-jet zero True, K2=0 True, |dK2/dz|=32 w |Q(N)| True, trK=1+2q True, value 3403560240622080000/119919303201477403
+ALL EXACT

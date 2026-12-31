@@ -1,0 +1,8 @@
+sqrt3 u: [2.7321, 1.7321, 1.366, 2.7321, 1.7321, 1.366, 2.7321, 1.7321]
+epoch 1 constant in (3.1) 0.761 depth 10^-2.2
+epoch 2 constant in (3.1) 0.467 depth 10^-3.7
+epoch 3 constant in (3.1) 0.743 depth 10^-18.3
+epoch 4 constant in (3.1) 1.716 depth 10^-26.8
+epoch 5 constant in (3.1) 0.940 depth 10^-48.2
+epoch 6 constant in (3.1) 0.387 depth 10^-80.0
+epoch 4 {'epoch': 4, 'depth': -26.764470176961833, 'before': 0.0001321040745451696, 'after': 0.0015209389099564152, 'nbr': 3.9038300700955375e-06, 'rho': 1.8847875263624947, 'Gn': 5.324085071680235e-47, 'ric': 0.0, 'pts': 443} G max 67.1498 max |G-G_*| 5.7e-14

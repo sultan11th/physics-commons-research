@@ -1,0 +1,27 @@
+    reduced system, sign lemma, constraint propagation: exact identities True
+    Kasner algebra, bounce at the centre, crossing exponents, golden cycle: exact identities True
+    explicit spike metric: Ricci one-jet zero at the centre, K2_z(N=0) and K1_s(N=0) as stated True
+    random rational state 0: Ricci one-jet of the image is zero and dF=0: True, slice formula exact: True, broken constraint detected: True
+    random rational state 1: Ricci one-jet of the image is zero and dF=0: True, slice formula exact: True, broken constraint detected: True
+    random rational state 2: Ricci one-jet of the image is zero and dF=0: True, slice formula exact: True, broken constraint detected: True
+    random rational state 3: Ricci one-jet of the image is zero and dF=0: True, slice formula exact: True, broken constraint detected: True
+    seed near the cycle 1+sqrt2, sqrt2: 2639 states, constraint residual 8.6e-163
+    epoch 1 (u=sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 0.664, smallest ymax/Lam = 10^-2.2
+    epoch 2 (u=1+sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 0.606, smallest ymax/Lam = 10^-4.3
+    epoch 3 (u=sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 1.565, smallest ymax/Lam = 10^-13.5
+    epoch 4 (u=1+sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 0.755, smallest ymax/Lam = 10^-27.9
+    epoch 5 (u=sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 0.614, smallest ymax/Lam = 10^-76.6
+    epoch 6 (u=1+sqrt2): max |V/Lam-v|/(ymax/Lam)^2 = 0.354, smallest ymax/Lam = 10^-80.0
+CLAIM 1: PASS  reduced seed equations exact, bound (3.1) seen with constant below 2 in epochs 1 to 6, ymax/Lam below 1e-76 in epoch 5 (numerical). All epochs: proof.md, Theorem 1
+CLAIM 2: PASS  image metric Ricci-flat to first order at 4 random rational states, formula (4.6) exact, broken constraint is rejected
+    epoch 5, depth 10^-76.6: centre-p(n-1) up to the crossing 1.3e-04, centre-p(n+1) after it 1.8e-03, neighbour-p(n) 4.2e-07 (1294 states)
+       |omega|/lambda <= 2.30 ymax/Lam, G centre max 129.958, |G-G_*| <= 1.1e-13, G neighbour <= 3.2e-145, |Ricci|/H^2 <= 0.0e+00
+    epoch 3, depth 10^-13.5: centre-p(n-1) up to the crossing 9.5e-05, centre-p(n+1) after it 2.2e-03, neighbour-p(n) 2.0e-06 (135 states)
+       |omega|/lambda <= 1.23 ymax/Lam, G centre max 128.292, |G-G_*| <= 1.8e-13, G neighbour <= 2.2e-18, |Ricci|/H^2 <= 1.1e-189
+    negative control, a point of S_1 followed in epoch 3 (not in its class): distance from p(n-1) up to the crossing 0.32
+    negative control, omega shifted by 0.001 Lam: log10 |omega|/lambda = 8.9 instead of -11.8
+CLAIM 3: PASS  exponent identities exact, transitions of the centre and epochs of the neighbour seen in epochs 3 and 5 (numerical). Infinitely many: proof.md, Theorem 3
+CLAIM 4: PASS  invariants of the spike metric (6.1) exact, G at the centre equals G_* to 1e-9 in epochs 3 and 5 (numerical). Limit and inhomogeneity: proof.md, Theorem 4
+    centre just after bounce n, log10 of N'/Lam and of the Kretschmann scalar K1: n=2: -8.8, 35.2, n=3: -22.4, 91.1, n=4: -53.3, 213.3, n=5: -123.6, 494.7, n=6: -313.3, 1253.3
+CLAIM 5: PASS  Kretschmann scalar of the image grows at the centre after bounces 2 to 6 (numerical). Blow-up on all timelines and spacelike boundary: proof.md, Theorem 5
+    total time 91 s
