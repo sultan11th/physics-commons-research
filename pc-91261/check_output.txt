@@ -1,0 +1,14 @@
+  layer test, relative energy errors for N=8,16,32,64: 3.37e-03 1.70e-03 8.26e-04 3.56e-04
+CLAIM 2: PASS  layer formulas exact in rational arithmetic, layer limit seen in a 2D test
+  derivative at (40,0,0) times r^8 = 99903/3202 = 31.2002
+CLAIM 3: PASS  sign of the first-order force of far tilted layers, exact, so R(1) > 0 by Lemma 4
+  S = 2.5794672  |zeta|^2 = 3/2
+CLAIM 4: PASS  source, S < 2.6, |zeta|^2 = 3/2, comparison constant 7, hyperbolic circles
+  model: S = 2.566 (exact 2.579...), |zeta|^2 = 1.503 (exact 3/2)
+  30 random axial masks, contrasts 1 to 1e6
+  gain formula, relative error 3.2e-10. min of f_cut-f and f: 2.0e-19. max |phi|/f: 4.03 (proved 7)
+  |H + <v,zeta>| 3.2e-13. truncation ratio 0.757, log ratio 0.644, (4.1) ratio 0.128 (all must be <= 1)
+  weighted energy, maximum 6.73. Lemma 10 excess -1.1e-03 (must be <= 0 up to rounding)
+  negative controls: cut on phi>0 lowers the force in 19 cases, constant 1 instead of 7 fails in 30 of 30
+CLAIM 5: PASS  exact gain formula and the inequalities of Lemmas 5 to 10 on random axial masks [numerical test, the proof is written]
+CLAIM 1: PASS  ingredients 2 to 5 of the main theorem pass and the comparison sum of 1/(n log n) exceeds its lower bound [the theorem itself, R_ax < R at arbitrarily large contrasts, is NOT tested here, it rests on proof.md]
