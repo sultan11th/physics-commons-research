@@ -1,0 +1,70 @@
+  exact S3 gauge model: error of sum w O*TO = T is 1.8e-15, with one plaquette dropped (control) 4.0e-01
+  S3 trace inequalities Tr T^M (charge q') <= C^M Tr T^M (charge q): 30 tests with M = 1..9, largest ratio of the two sides (power 1/M) 0.004
+  SU(2) chain b=0.7, M=1: V(1/2) grows by 0.4817 per step, V(3/2)-V(1/2) -> 5.2475, V(5/2)-V(1/2) -> 11.8694, V(1) -> 4.2727, V(2) -> 10.3403
+  SU(2) chain b=0.7, M=2: V(1/2) grows by 0.7547 per step, V(3/2)-V(1/2) -> 5.4624, V(5/2)-V(1/2) -> 12.0943, V(1) -> 4.6954, V(2) -> 10.7712
+  SU(2) chain b=0.7, M=4: V(1/2) grows by 0.8541 per step, V(3/2)-V(1/2) -> 5.5299, V(5/2)-V(1/2) -> 12.1917, V(1) -> 4.7159, V(2) -> 10.7894
+  SU(2) chain b=0.7, M=16: V(1/2) grows by 0.8712 per step, V(3/2)-V(1/2) -> 5.5709, V(5/2)-V(1/2) -> 12.2693, V(1) -> 4.7161, V(2) -> 10.7895
+  SU(2) chain b=0.7, M=infinity: V(1/2) grows by 0.8712 per step, V(3/2)-V(1/2) -> 5.5710, V(5/2)-V(1/2) -> 12.2698, V(1) -> 4.7161, V(2) -> 10.7895
+  between distance 30 and 60 V(3/2)-V(1/2) moves by at most 3.6e-15, on a chain without loops (control) by 97.8
+  SU(2) chain b=1.5, M=1: V(1/2) grows by 0.0853 per step, V(3/2)-V(1/2) -> 2.8833, V(5/2)-V(1/2) -> 7.1389, V(1) -> 1.6072, V(2) -> 5.3361
+  SU(2) chain b=1.5, M=2: V(1/2) grows by 0.2714 per step, V(3/2)-V(1/2) -> 3.5807, V(5/2)-V(1/2) -> 7.9415, V(1) -> 2.9872, V(2) -> 6.9327
+  SU(2) chain b=1.5, M=4: V(1/2) grows by 0.3222 per step, V(3/2)-V(1/2) -> 3.7216, V(5/2)-V(1/2) -> 8.1094, V(1) -> 3.2054, V(2) -> 7.1230
+  SU(2) chain b=1.5, M=16: V(1/2) grows by 0.3257 per step, V(3/2)-V(1/2) -> 3.7355, V(5/2)-V(1/2) -> 8.1366, V(1) -> 3.2234, V(2) -> 7.1333
+  SU(2) chain b=1.5, M=infinity: V(1/2) grows by 0.3257 per step, V(3/2)-V(1/2) -> 3.7355, V(5/2)-V(1/2) -> 8.1366, V(1) -> 3.2234, V(2) -> 7.1333
+  between distance 30 and 60 V(3/2)-V(1/2) moves by at most 4.4e-15, on a chain without loops (control) by 57.9
+  part 1a: ok  operator identity and trace inequality in an exact finite model, bounded differences up to distance 60 in the solvable SU(2) chain of Proposition 2 (floating point, the theorem and the proposition: written proof)
+  small irreps: 25 root systems (A1 A2 A3 A4 A5 A6 A7 A8 B2 B3 B4 B5 C2 C3 C4 C5 D4 D5 D6 D7 E6 E7 E8 F4 G2), 396 differences conjugate to a small one
+  site lemma: 800 random cases in A1 A2 A3 B2 G2 C3 B3 A4 D4
+  negative controls: wrong class allowed 0 of 1025 times, loop flux t = 0 fails 265 times
+  sums of allowed triples: 252 tests
+  part 1b: ok  small irreps, site lemma and sum rule hold in all tested cases (all groups and weights: written proof)
+  weights tested: SU(2) b=1/2 level<=23, SU(2) b=1 level<=23, SU(2) b=2 level<=23, SO(3) b=1/2 level<=40, SO(3) b=1 level<=40, SO(3) b=2 level<=40, SU(3) b=1/2 level<=20, SU(3) b=1 level<=20, SU(3) b=2 level<=20, SU(4) b=1/2 level<=11, SU(4) b=1 level<=11, SU(4) b=2 level<=11, Sp(2) b=1/2 level<=16, Sp(2) b=1 level<=16, Sp(2) b=2 level<=16, G2 b=1/2 level<=26, G2 b=1 level<=26, G2 b=2 level<=26
+  1848 irreps in interval arithmetic, negative control (bound linear in the level) fails at 1102 of them
+  part 1c: ok  a w - a' <= u <= A(w+1) with the constants of Lemma 3 at all tested points (all groups: written proof)
+  448 random labellings on 7 slices (SU(2), SU(3)), stopping radii {1: 174, 2: 129, 3: 78, 4: 45, 5: 16, 6: 5, 8: 1}
+  new labels allowed at all 9837 sites of the cubes, negative control (no loop flux) fails in 191 labellings
+  chain of Proposition 2: 300 random labellings filled, stopping radii {1: 150, 2: 90, 3: 42, 4: 11, 5: 7}, negative control (no loop flux) fails in 271
+  part 1d: ok  filled cubes are allowed, the stopping radius is local, growth and cost inequality hold on all tested labellings (general case: written proof)
+CLAIM 1: PASS  the comparison identity, the site lemma, the weight bounds and the filling hold in all tested cases (Theorem 1 for all groups and slices: written proof)
+  S3, 2 transverse sites, left depth 2, line start vector: the words span 72 of 72 dimensions (exact, modulo a prime)
+  S3, 2 transverse sites, left depth 2, random start vector: the words span 72 of 72 dimensions (exact, modulo a prime)
+  S3, 3 transverse sites, left depth 1, random start vector: the words span 72 of 72 dimensions (exact, modulo a prime)
+  D4, 2 transverse sites, left depth 2, line start vector: the words span 128 of 128 dimensions (exact, modulo a prime)
+  S3, 3 transverse sites, left depth 2, line start vector: the words span 2592 of 2592 dimensions (exact, modulo a prime)
+  S3, 2 transverse sites, left depth 2, line start vector, plaquettes between depth 1 and 2 removed (control): the words span 12 of 72 dimensions (exact, modulo a prime)
+  S3, 3 transverse sites, left depth 2, line start vector, plaquettes between depth 1 and 2 removed (control): the words span 72 of 2592 dimensions (exact, modulo a prime)
+  S3 ladder slice {-1..1}, b=0.4, half width a=1: E(2a)=2.871501 <= Vplain(2a)=2.871501 <= 2E(a)=2.871742
+  S3 ladder slice {-1..1}, b=1.5, half width a=1: E(2a)=0.037746 <= Vplain(2a)=0.037746 <= 2E(a)=0.038736
+  D4 ladder slice {-1..1}, b=0.8, half width a=1: E(2a)=1.597078 <= Vplain(2a)=1.597078 <= 2E(a)=1.607179
+  S3 ladder slice {-2..2}, b=0.8, half width a=1: E(2a)=1.042030 <= Vplain(2a)=1.042030 <= 2E(a)=1.080747
+  S3 ladder slice {-2..2}, b=0.8, half width a=2: E(2a)=2.040595 <= Vplain(2a)=2.040595 <= 2E(a)=2.121555
+  S3 ladder slice {-2..2}, b=1.5, half width a=2: E(2a)=0.057208 <= Vplain(2a)=0.057208 <= 2E(a)=0.058283
+  control, SU(2) chain of Proposition 2, b=0.7: the plain loop of spin 3/2 has 3.3243 per step, the static energy grows by 0.8712 per step, and Vplain(2a) <= 2E(a) fails from a=3 on
+  control, SU(2) chain of Proposition 2, b=1.5: the plain loop of spin 3/2 has 1.5172 per step, the static energy grows by 0.3257 per step, and Vplain(2a) <= 2E(a) fails from a=4 on
+CLAIM 2: PASS  words fill the whole sector in exact finite models, and E(2a) <= Vplain(2a) <= 2E(a) in finite-group slices (floating point), with failing controls (all groups and infinite volume: written proof)
+  derivative identity of Lemma 15 for SU(2), b=0.6, q=2: relative error 2.2e-14, with the factor 1/q instead of 1/(q+1) (control) 1.3e-01
+  derivative identity of Lemma 15 for SU(2), b=1.3, q=2: relative error 3.6e-15, with the factor 1/q instead of 1/(q+1) (control) 1.3e-01
+  derivative identity of Lemma 15 for SU(2), b=0.6, q=4: relative error 1.1e-14, with the factor 1/q instead of 1/(q+1) (control) 3.8e-02
+  S3 slice {-2..2}, b=0.8: -log W is concave in the time extent and satisfies the site reflection inequality, 72 tests, 0 failures
+  S3 slice {-2..2}, b=1.5: -log W is concave in the time extent and satisfies the site reflection inequality, 72 tests, 0 failures
+  D4 slice {-1..1}, b=0.8: -log W is concave in the time extent and satisfies the site reflection inequality, 36 tests, 0 failures
+CLAIM 3: PASS  the derivative identity and the two concavity inequalities behind Theorem 3 hold in the tested cases (Theorem 3 itself: written proof)
+  Z2, slices Z/N x {0,1}, b=0.3: flux energies for N=3..6: 3.63974 4.88532 6.11906 7.34809, static energy minus flux energy at R=3,4,5: 0.03699 0.01666 0.00817
+  Z2, slices Z/N x {0,1}, b=0.6: flux energies for N=3..6: 1.37583 1.86933 2.35084 2.82729, static energy minus flux energy at R=3,4,5: 0.16262 0.15329 0.14206
+  Z2, slices Z/N x {0,1}, b=1.0: flux energies for N=3..6: 0.19757 0.26480 0.33124 0.39753, static energy minus flux energy at R=3,4,5: 0.02231 0.02105 0.01825
+  W(R,T) <= exp(-R T e_N/N) at all R <= N, T <= 6, and concavity in R for even N. Control: with 1.3 e_N the bound fails in 299 cases
+CLAIM 4: PASS  the flux bound of Theorem 4 (constant 0 for Z2) and the bounded difference of flux and static energies in an exactly solvable small model (floating point, all groups: written proof)
+  invariants kept in 3026 tuples and 14042 moves (failures 0), control (raise the largest link) fails in 280 cases
+  clusters of 3000 random labellings (2923 nonempty): fixed by the labels on B
+  SU(2), d=3, b=1: |E(1/2)-E(3/2)| per charge <= 218.3 (computed upper end 218.2839)
+  SU(2), d=3, b=5: |E(1/2)-E(3/2)| per charge <= 922.3 (computed upper end 922.282)
+  attached clusters of 0..4 links: [1, 20, 222, 1856, 13251], plaquettes touched at most [14, 16, 18, 20, 22]
+CLAIM 5: PASS  the printed SU(2) constants in interval arithmetic, and all steps of their derivation on finite ranges (all labels: written proof)
+  SU(2), b=1/2: V(3/2)-V(1/2) = R*3.90389 on a long ring
+  SU(2), b=1: V(3/2)-V(1/2) = R*2.60868 on a long ring
+  SU(2), b=3: V(3/2)-V(1/2) = R*1.03401 on a long ring
+  SU(3), b=1: the charge of dimension 8 has class zero and V = R*3.21674 on a long ring
+  G2, b=1: the charge of dimension 7 has class zero and V = R*1.47671 on a long ring
+  part 6: ok  in d=2 the comparison fails linearly in the distance at the tested couplings and labels (every group and b: written proof)
+CLAIM 6: PASS  in d=2 the comparison fails linearly in the distance at the tested couplings and labels (every semisimple group and b: written proof)
+ALL PASS

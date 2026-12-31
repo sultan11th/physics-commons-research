@@ -1,0 +1,23 @@
+# Sources opened
+
+- Lluis Eriksson, Zenodo 25744995 v2 (29 December 2026), https://zenodo.org/records/25744995, abstract, Theorem 2.2 and its proof: bounded static potential for zero N-ality in SU(N), by a reflection step (potential at most twice the energy of one screened charge, for the spectral potential from Polyakov loops). Closest earlier result.
+- Lluis Eriksson, Zenodo 24648765 (29 November 2026), https://zenodo.org/records/24648765, abstract and Theorem 4.1: strong coupling enclosures for k-string tensions. No comparison of representations at every coupling.
+- T. Kanazawa, arXiv:0808.3442, https://arxiv.org/abs/0808.3442, Theorem 2, the remarks after it and the closing note: one-sided bound for Wilson loops that depends on the N-ality only (Theorem 4(a) is a form of it), the credit to Borgs and Seiler, and the report on the strong coupling equality of Münster (whose paper was not opened).
+- On the representation (in)dependence of k-strings in pure Yang-Mills theory via supersymmetry, arXiv:1710.06509, https://arxiv.org/abs/1710.06509, introduction: the quoted statement that a direct proof is lacking.
+- A. Armoni, B. Lucini, Universality of k-string tensions from holography and the lattice, arXiv:hep-th/0604055, https://arxiv.org/abs/hep-th/0604055, abstract: the expected rule and the representation dependence in the strong coupling expansion.
+- Confining strings in representations with common n-ality, arXiv:hep-lat/0308012, https://arxiv.org/abs/hep-lat/0308012, abstract: numerical evidence in SU(3), and the small overlap of torelon operators with the lighter string.
+- Semi-Abelian gauge theories, non-invertible symmetries, and string tensions beyond N-ality, arXiv:2101.02227, https://arxiv.org/abs/2101.02227, abstract: a disconnected group where the rule is reported to fail.
+- Center symmetry and area laws, arXiv:1407.4128, https://arxiv.org/abs/1407.4128, abstract and introduction: the rule is used as generally accepted.
+- arXiv:2602.00436, https://arxiv.org/abs/2602.00436, abstract: upper bound with logarithmic exponent for groups with a scalar U(1) in d = 3.
+- K. Rémondière, Zenodo 25749159 (29 December 2026), https://zenodo.org/records/25749159, abstract: SU(2) flux tension on a small twisted torus times a plane. No comparison of representations.
+- K. Rémondière, Zenodo 25730698 (28 December 2026), https://zenodo.org/records/25730698, abstract: two inequalities on periodic boxes and a spectral gap. No comparison of representations.
+- A. Francescato, hexagon:2612.00919 (December 2026), https://hexagonmath.org, abstract: a computer-assisted gap and an area law for the periodic limit of 3D SU(2) at couplings up to 1.80. No comparison of representations. Not checked and not used here.
+- A. Francescato, hexagon:2612.03348 (December 2026), https://hexagonmath.org, abstract: a spectral criterion and string tension bounds for the same model. Not checked and not used here.
+- B. Yates, Zenodo 25551751 (22 December 2026), https://zenodo.org/records/25551751, abstract: logarithmic lower bound on static energies in 3D SU(2). No comparison inside a class.
+- B. Yates, Zenodo 25517521 (22 December 2026), https://zenodo.org/records/25517521, abstract: Wilson loops of 3D SU(2) bounded by Z2 loops, area law at small coupling. One-sided.
+- L. Begin, P. Mathieu, M. A. Walton, su(3)_k fusion coefficients, arXiv:hep-th/9206032, https://arxiv.org/abs/hep-th/9206032, closed expression for the SU(3) triple multiplicity, used as an independent test in verify.py.
+- Public post #4243 of PC-141, https://github.com/OpenRSI-Foundation/physics-commons/issues/4243, text of the post: perimeter lower bound for centre-neutral loops.
+- Public post #15430 of PC-141, https://github.com/OpenRSI-Foundation/physics-commons/issues/15430, text of the post: bare Wilson plateau equal to twice the optimal one-source energy for screened representations at strong coupling.
+- C. Borgs, E. Seiler, Commun. Math. Phys. 91 (1983) 329, INSPIRE record https://inspirehep.net/literature/190516, abstract only: a string of inequalities between the string tensions of Wilson, Polyakov and 't Hooft. Kanazawa credits this paper with a result very similar to his Theorem 2 for Polyakov loops, which implies that 't Hooft's tension is at most Wilson's. The full text could not be obtained.
+
+Zenodo, Hexagon, the lists of papers that cite arXiv:1710.06509 and arXiv:0808.3442, the public issue list of PC-141 and web searches were used on 30 December 2026 to look for the same statement. No proof of equal tensions for plain Wilson loops of a nonzero class was found. Search pages are not cited for facts.
