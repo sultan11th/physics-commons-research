@@ -1,0 +1,60 @@
+Part A. Exact and symbolic checks
+   [ok] phi_1: -Laplace f1 = 5 f1 
+   [ok] phi_2: -Laplace f2 = 10 f2 
+   [ok] both vanish on p=0, q=0, p+q=pi 
+   [ok] f1 = 2 sin p sin q (cos p + cos q) 
+   [ok] int_T f1^2 = pi^2/4 
+   [ok] symmetric class starts 5, 13, antisymmetric class starts 10, 20 
+   [ok] lambda_1 <= 5.04, lambda_2 <= 10.07 < 13 for e <= 1/100 (5.031984, 10.063967)
+   [ok] int_{p+q<e} (p^2+q^2) = e^4/6 
+   [ok] int_0^e p^2 (e-p)^2 dp = e^5/30 
+   [ok] barrier: -Laplace w = lambda r^3 cos(3(theta-pi/8)) 
+   [ok] cos(3 pi/8)^2 = (2 - sqrt 2)/4 
+   [ok] barrier radius: sqrt(9.6/lambda) < 1, sqrt(2)*1 < pi and 3e/2 < sqrt(9.6/lambda) 
+   [ok] A <= 7.32 (A^2 <= 53.5203)
+   [ok] S_1 >= 1.42 e^3 (certified 1.42879)
+   [ok] S_2 <= 6900 e^5 (certified 6897.46)
+   [ok] 6900 e^2 <= 1.42/2 for e = 1/100, so S_2 <= S_1/2 for all 0 < e <= 1/100 
+   [ok] negative control: the same test at e = 1/50 must fail 
+   [ok] cut side is farther from the incenter than r (h > r) for e = 1/100 
+   [ok] negative control: h > r must fail for the deeper cut e = 0.54 
+   [ok] 3 pi^2/(2r)^2 = 3/(6-4 sqrt2) > 8.74 > 10.07 - 5 
+   [ok] limit of alpha^2 R' (l1+mu)^2 equals eta (S1 (l2+mu) - S2 (l1+mu)) 
+Part B. Floating point tests (not certified, not used in the proof)
+   [ok] e=0.5: Rellich identity to 2e-4 (quotients 0.99999, 1.00000)
+   [ok] e=0.5: order sym < antisym < second sym, antisym (5.082811, 10.001421, 13.5279, 20.0179)
+   [ok] e=0.5: Lemma 5 bounds (lambda_1-5 = 8.2811e-02 >= 6.856e-03, S_1 = 0.8477 >= 0.7104)
+   [ok] e=0.5: Lemma 6, 0 <= u_2 <= A r^3 at 16725 random points (max quotient 0.052)
+   [ok] e=0.5: Lemma 7, S_2 = 3.028e-02 <= 2.336e+02 
+   [ok] e=0.5: S_2 < S_1 also here 
+   [ok] e=0.3: Rellich identity to 2e-4 (quotients 1.00000, 1.00000)
+   [ok] e=0.3: order sym < antisym < second sym, antisym (5.012263, 10.000028, 13.0960, 20.0004)
+   [ok] e=0.3: Lemma 5 bounds (lambda_1-5 = 1.2263e-02 >= 3.765e-03, S_1 = 0.2218 >= 0.2021)
+   [ok] e=0.3: Lemma 6, 0 <= u_2 <= A r^3 at 18822 random points (max quotient 0.052)
+   [ok] e=0.3: Lemma 7, S_2 = 1.021e-03 <= 1.696e+01 
+   [ok] e=0.3: S_2 < S_1 also here 
+   [ok] d=2, e=pi/10: ratio increases along alpha = 40, 80, 160, 320, infinity (1.99386, 1.99397, 1.99407, 1.99412, 1.99417)
+   [ok] d=3, e=pi/10: ratio increases along alpha = 40, 80, 160, 320, infinity (1.62862, 1.62867, 1.62871, 1.62874, 1.62877)
+   [ok] d=4, e=pi/10: ratio increases along alpha = 40, 80, 160, 320, infinity (1.45969, 1.45971, 1.45974, 1.45976, 1.45978)
+   [ok] negative control: a deep cut e=1.5 (h < r) must not show an increase (1.410272, 1.402731, 1.398902, 1.396973)
+   [ok] negative control: a rectangle must not show an increase (1.813125, 1.803730, 1.798953, 1.796543)
+Part C. Smooth convex bodies inside the polygon (floating point sample of the exact inequality)
+   [ok] (1-eps)P inside K_n (26424 points)
+   [ok] K_n inside P (27540 points)
+   [ok] negative control: K_n is not inside (1-eps)P 
+Part D. Certified pair of parameters on the trapezoid (+-25,0), (+-10,36)
+   [ok] lambda_1(Dirichlet) <= 0.016479 (exact quotient of a polynomial, about 0.01647856)
+   [ok] lambda_2(1) <= 0.035302 (exact quotient of an odd polynomial, about 0.03529816)
+   [ok] lambda_1(1) >= 0.014695 (nonconforming elements, verified Cholesky)
+   [ok] lambda_1 of the antisymmetric class at b=1000 >= 0.039599 
+   [ok] lambda_2 of the symmetric class at b=1000 >= 0.039599 
+   [ok] U2_A/L1_A < 2.4024 < 2.4029 < L2_B/U1_DIR (2.402314, 2.402998)
+   [ok] negative control: a lower bound above the true value (0.0148 for lambda_1(1)) must fail 
+   [ok] negative control: 0.0405 for the second symmetric eigenvalue at b=1000 must fail 
+
+CLAIM 1: PASS  spectrum of the uncut triangle, order and upper bounds of the two lowest eigenvalues (exact)
+CLAIM 2: PASS  S_2 <= S_1/2 for 0 < e <= 1/100: all constants (exact), lemmas sampled at e=0.3, 0.5 (floating point)
+CLAIM 3: PASS  plane: Rellich identity and increase of the ratio, floating point test only, the claim is proved in proof.md
+CLAIM 4: PASS  d >= 3: gap condition and limit formula (exact), d=3,4 sampled (floating point), the claim is proved in proof.md
+CLAIM 5: PASS  smooth domains: only the inclusions of K_n are sampled, the claim is proved in proof.md
+CLAIM 6: PASS  R(1) < 2.4024 < 2.4029 < R(b) for all b >= 1000 on the trapezoid (+-25,0), (+-10,36): all numbers certified
