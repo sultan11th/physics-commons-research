@@ -1,0 +1,4 @@
+psi (-0.000676423945268 + 4.21798556849e-5j)
+4000 relative error 0.062534 orbit residual 9.64e-40 Pi_n/a^n 0.999985848693
+12000 relative error 0.00021728 orbit residual 9.64e-40 Pi_n/a^n 0.999985848693
+30000 relative error 7.2927e-10 orbit residual 1.24e-39 Pi_n/a^n 0.999985848693

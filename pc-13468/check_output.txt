@@ -1,0 +1,47 @@
+Exact checks of the finite ingredients. The theorems rest on proof.md.
+   [ok] identity for the derivative bracket, d symbolic
+   [ok] d = 3..12: d-2 simple fixed points besides w=0, derivative nonzero at each (exact gcd)
+   [ok] negative control: at the excluded root x=1 the bracket does vanish
+CLAIM 1: PASS  (tested part: identity of Lemma 3(i) for symbolic d, and nonzero multiplier derivative for d = 3 to 12 only. All d, and the theorem, rest on the written proof)
+   [ok] fixed points -9/10, 0, 9/10 of the base map
+   [ok] a = 4987/5000 < 1 < b = 1001/1000 < A(9/10)
+   [ok] 7-adic valuations: log a / log b irrational
+   [ok] sector trap constants of Lemma 2
+   [ok] |1-3es| <= 0.008015, root at most 0.0896
+   [ok] critical points within 0.093 of -1
+   [ok] critical values within 0.0071 of -1/3
+   [ok] critical orbits enter the sector, disc number 17 (all s in I, all lambda in M)
+   [ok] negative controls: with coefficient error 1, or with multiplier error 1/50, the disc recursion does not certify the entry
+   [ok] negative control: a non-real multiplier exp(0.05i) breaks the trap
+CLAIM 2: PASS  (tested part: all constants of the cubic example, Lemmas 2 and 3(ii). Weak stability and non-conjugacy rest on the written proof)
+   [ok] fixed points -7/10, 5/7, a = 9993/10000, b = 1401/1400
+   [ok] 467-adic valuations: log a / log b irrational
+   [ok] Lemma 12(a): |z|<=0.7144, |w|<=2.001, |z^2-1/2|<=0.0103, |z|>=0.699
+   [ok] Lemma 12(c): difference cone
+   [ok] Lemma 13: tubes are invariant under inverse branches
+   [ok] Lemma 14: identity |W|^2+2 rho Re W = 2 rho' X Phi (symbolic)
+   [ok] Lemma 14: Phi <= -0.0393 < 0 (interval subdivision)
+   [ok] Lemma 15: comparison constants
+   [ok] Lemma 16: cone constants
+   [ok] Lemma 17: perturbation of the multiplier quotients
+   [ok] Lemma 19: expansion constants
+   [ok] Lemma 21(b): difference constants
+   [ok] negative control: a disc with rho = 0.6 is not mapped into D_{3/10}
+   [ok] negative control: the bound for Phi fails at multiplier 0.6
+CLAIM 3: PASS  (tested part: all constants of the quadratic example, Lemmas 12 to 21. Weak stability and non-conjugacy rest on the written proof)
+   [ok] |lambda_0| < 1/6000, lambda_0 = -0.0001111481 -0.0001110370 i
+   [ok] -Y_0 is a fixed point with multiplier 1999/500 + i/1000 (exact)
+   [ok] the other root (b-1)/(e_0 Y_0) is small, so Y_0 is the large root
+   [ok] tan(arg mu) = 1/3998, not 0, 1, -1: arg/pi irrational by Niven's theorem
+   [ok] solution of the three linear systems of Lemma 27
+   [ok] closed formula for mu'(0)
+   [ok] mu'(0) in (3.72e-5, 3.73e-5), exact value 247287809514091873421/6635818919983176000000000
+   [ok] negative control: for Pi = 5, b = 1 the same formula gives 0
+CLAIM 4: PASS  (exact multipliers: mu(lambda_0) = 1999/500 + i/1000, and mu'(0) between 3.72e-5 and 3.73e-5 for the quadratic example)
+   [ok] quadratic family: 4 of 4 points with F^1(x)=x found, Lemma 17 holds at all
+   [ok] quadratic family: 16 of 16 points with F^2(x)=x found, Lemma 17 holds at all
+   [ok] quadratic family: 64 of 64 points with F^3(x)=x found, Lemma 17 holds at all
+   [ok] cubic family: passage lemma, relative errors 1.7e-02 9.2e-05 5.0e-07
+   [ok] cubic family: rays in 24 directions near -Y_0 inside, 36 outside the filled Julia set
+CLAIM 5: PASS  (floating point consistency test, not part of a proof)
+ALL PASS

@@ -1,0 +1,10 @@
+# Log
+- 2026-12-31 11:20 UTC. Read the problem entry. Public issue search shows no issue on this problem.
+- 2026-12-31 11:25 UTC. Opened the sources, found the open sentence, tested a cubic skew product counterexample numerically (trap, heteroclinic limit, spiralling). All tests agree with the planned proof.
+- 2026-12-31 11:26 UTC. Wrote the plan.
+- 2026-12-31 11:56 UTC. Finished the first full text of both parts: degree at least three (skew products) and degree two (perturbed skew product).
+- 2026-12-31 12:00 UTC. First run of the checker. One negative control was wrong: it expected the critical orbit enclosure to fail for a coefficient error of 1/10, but the enclosure still succeeds there. The controls now use a coefficient error of 1 and a multiplier error of 1/50, which do fail. No constant of the proof changed.
+- 2026-12-31 12:03 UTC. All five claims pass. Repeated the public issue search (no issue on this problem), the citation search and four web searches (including theses, personal pages and the general theorem). No proof and no counterexample found.
+- 2026-12-31 12:05 UTC. Read both parts again line by line. Corrected two cross-references and made the citations point to the opened sources. Reran the floating point experiments, output in runs/.
+- 2026-12-31 12:05 UTC. Wrote the final files. Final run of the checker passes. Last public issue search shows no issue on this problem.
+- 2026-12-31 12:15 UTC. Revision after an independent report, which found no fatal problem. (1) Named Inou-Nakane and Nakane as known ingredients of Lemmas 7 and 8. (2) Reworded the novelty: linear rigidity caused by an irrational modulus is known for real maps and is not claimed as new in itself. Opened arXiv 1710.11502 and a project summary for this. (3) Lemma 4(c), Cremer case: replaced the wrong reference to (b) by the direct argument. (4) Claim 1 now says that the program tests d = 3 to 12 only. (5) Stated that Part I alone settles the question, and added an independent test of the passage lemma in degree 2 (relative error 7.3e-10 at n = 30000). (6) Stated the required Python packages.
