@@ -1,0 +1,53 @@
+v(0): heat kernel bounds 0.252731003 .. 0.252731028, closed form 0.2527310098587, worst relative error of i0e 3.8e-16
+   [ok] v(0) <= 0.252732
+   [ok] enclosure of S(b)-b tested against mpmath with 50 digits
+   [ok] S(b) - b <= 1/8 on [0.0099,4] x [-1,1], 40000 rectangles (the cases b < 0.01 and b > 4 are in proof.md, Lemma 5)
+   [ok] negative control: the same program does not certify the false bound S(b) - b <= 0.11
+   [ok] 2+pi^2 v(0) <= 4.49436486 < 4.4944 and exp(-pi^2 v(0)/8) >= 0.732131 >= 0.73
+   [ok] constants of the cases b < 0.01 and b > 4
+   [ok] test of Lemma 3: norm of the parity matrix 1.236 at b=0.1, 2.883 at b=0.5, 8.249 at b=1.0, 65.822 at b=2.0 between exp(2b) and (1+b)exp(2b)
+   [ok] lambda <= 2.67189783 < 2.6720
+   [ok] sinh(theta) <= 0.97967 < 1
+   [ok] delta <= 0.317656 <= 0.32
+   [ok] prefactor >= 0.00322787 >= 0.003
+   [ok] constants of the sum of the E_k
+   [ok] test of Lemma 6: finite sections of the operator, largest ratio to C_beta 0.920
+   [ok] negative control: at beta=pi/2, b=3 the norm is above exp(2b), so the factor beyond exp(2b sin beta) cannot be dropped
+   [ok] test of step (iv): formula (5.3) with the stated parameters is above the closed form at 518 values of b
+   [ok] heights against a direct integral over the angles, box 1x1x2, b = 0.3 to 8: largest relative difference 6.7e-16
+   [ok] test of Lemma 2 (a), (c), (b) with 1500 random real charges and random couplings: least margins -3.3e-16, -2.2e-16, -2.2e-16
+small boxes (floating point tests of all inequalities, not part of the proof)
+   box 1x1x5 b=0.5 sheet at 2: -log W = 1.410449, at -K0 1.150711, least margin of Lemma 2(c) -4.4e-16, ok
+   box 1x1x5 b=2.0 sheet at 0: -log W = 0.294193, at -K0 0.289392, least margin of Lemma 2(c) -2.2e-16, ok
+   box 1x1x8 b=4.0 sheet at 4: -log W = 0.098406, at -K0 0.098402, least margin of Lemma 2(c) -4.2e-17, ok
+   box 2x1x3 b=1.0 sheet at 1: -log W = 1.494786, at -K0 1.335605, least margin of Lemma 2(c) 0.0e+00, ok
+   box 2x1x2 b=2.0 sheet at 2: -log W = 0.566966, at -K0 0.557442, least margin of Lemma 2(c) -2.2e-16, ok
+   box 2x2x1 b=0.7 sheet at 0: -log W = 4.388003, at -K0 3.772651, least margin of Lemma 2(c) 1.1e-16, ok
+   [ok] negative control: at parity coupling -0.3 and b=2, outside the range of Lemma 3, the inequalities fail (margin -0.30)
+CLAIM 1: PASS  constants and Lemma 5 for b in [0.01,4] certified, box tests hold. The theorem W <= exp(-sigma_1 RT) itself is proved in proof.md
+   box 1x1x5 b=0.5 sheet at 2 M=2: theta=0.394, -log W = 1.410449, bound per plaquette 8.691e-03, ok
+   box 1x1x5 b=2.0 sheet at 1 M=7: theta=0.237, -log W = 0.250493, bound per plaquette 2.012e-05, ok
+   box 1x1x8 b=4.0 sheet at 4 M=13: theta=0.202, -log W = 0.098406, bound per plaquette 3.238e-08, ok
+   box 2x1x3 b=1.0 sheet at 1 M=4: theta=0.283, -log W = 1.494786, bound per plaquette 8.192e-04, ok
+   box 2x1x2 b=2.0 sheet at 2 M=7: theta=0.237, -log W = 0.566966, bound per plaquette 2.012e-05, ok
+   box 2x2x1 b=0.7 sheet at 0 M=3: theta=0.319, -log W = 4.388003, bound per plaquette 3.012e-03, ok
+CLAIM 2: PASS  constants of Theorem 2 certified with intervals, Lemma 6 and all steps tested. The theorem itself is proved in proof.md
+   [ok] 40 random couplings J_p <= b with random phases on two cubes: largest ratio to the reference 0.9616 <= 1
+   [ok] negative control: with J_p > b the inequality fails
+CLAIM 3: PASS  Lemma 8 (Ginibre with phases) holds in the tests. Corollary 3 is proved in proof.md from Lemma 8 and Theorems 1 and 2
+   [ok] J >= 0.6436664, J/2 and pi^2 kappa/12 >= 0.3215846 >= 0.3215
+   [ok] alternating theta sum at tau=1 is >= 0.0360547 >= 0.036
+   [ok] test of step 4: Villain loop above its lower bound in 12 slabs with r=1
+   [ok] test of step 3: the tail bound is consistent with I_1/I_0 at b = 4 to 64
+CLAIM 4: PASS  constants of Theorem 4 certified with intervals. The bracket 0.3215 <= -log(sigma)/b <= 2.6720 as b tends to infinity is proved in proof.md
+table: b, sigma_1 with S(b)=b+1/8, best of a few parameters in (5.3), closed form of Theorem 2
+     0.5  5.266e-02  1.408e-02  4.293e-04
+     1.0  4.096e-03  1.359e-03  7.331e-05
+     2.0  3.046e-05  3.095e-05  2.758e-06
+     3.0  2.552e-07  1.098e-06  1.238e-07
+     4.0  2.281e-09  4.740e-08  6.122e-09
+     8.0  1.974e-17  3.617e-13  5.785e-14
+    16.0  2.536e-33  6.790e-23  1.160e-23
+    32.0  7.691e-65  6.779e-42  1.163e-42
+time 12 s
+ALL CLAIMS PASS
