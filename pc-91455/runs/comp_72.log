@@ -1,0 +1,3 @@
+grid too coarse, rejected by the solver check: N = 48 mu = 9.59
+seed 72 largest true error / bound: {'cell weight': 1.0, 'solver': 0.006, 'T_z': 0.951, "F' x": 0.129, 'Q x': 0.016, "F'' x": 0.05, 'Box x': 0.953, "F' theta": 0.09, 'Q theta': 0.031, "F'' theta": 0.052, 'Box theta': 0.438, "F' used": 0.099, 'Q used': 0.018, "F'' used": 0.062, 'Box used': 0.896}
+violations []

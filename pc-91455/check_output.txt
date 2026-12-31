@@ -1,0 +1,12 @@
+CLAIM 1: PASS  e=3/4, b=0: peak in (26.5,26.6) deg, trough in 180+(49.6,49.7) deg, so Delta(3/4,0)>23.0 deg  [1 s]
+comparison table for the latitudes: ok, check at -20 deg: True [6 s]
+CLAIM 2: PASS  Delta(e,b)<=23.0 deg for 0<e<=0.03 and every b>=0 (10 boxes)  [6 s]
+  60 of 288 boxes [26 s]
+  120 of 288 boxes [104 s]
+  180 of 288 boxes [171 s]
+  240 of 288 boxes [190 s]
+CLAIM 3: PASS  Delta(e,b)<=23.0 deg for 0.03<=e<=150, b>=0, except on e in (0.44,1.5), 0<=b<1.4 (288 boxes)  [278 s]
+CLAIM 4: PASS  for e in [0.44,1.5] peak and trough are unique for 0<=b<=1.4 and Delta(e,b) decreases strictly in b there (71 boxes). Delta(e,0)<=24.50 deg there  [278 s]
+CLAIM 5: PASS  Delta(e,b)<=23.0 deg for e>=150 and every b>=0 (largest width 23.00 deg)  [284 s]
+negative controls rejected: Delta<=23.0 near e=3/4, b=0: True, a too wide small-e box: True, reversed strip comparison: True
+CLAIM 6: PASS  the hypotheses 1 to 5 of the theorem in proof.md hold and the controls fail, so sup over (e,b) equals sup over (e,0)  [286 s]

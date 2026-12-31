@@ -1,0 +1,32 @@
+# Log
+
+- 2026-12-29 22:00 UTC. Read the problem entry and the review thread. No earlier result was listed.
+- 2026-12-29 22:01 UTC. Floating scan of the spacing error for e from 0.1 to 20 and b from 0 to 80. The largest value was 23.0892 degrees at b = 0 and e = 0.75. The FFT values at large b were unreliable because of round-off.
+- 2026-12-29 22:02 UTC. Repeated the scan with a stable logarithmic quadrature for e from 0.02 to 200 and b up to 320. No value exceeded the long-wave maximum.
+- 2026-12-29 22:03 UTC. Estimated the size of parameter boxes for a rigorous cover.
+- 2026-12-29 22:04 UTC. Tested a single-crossing argument for large b. The first derivative test had a sign error for b > 0. The corrected formula agreed with finite differences.
+- 2026-12-29 22:04 UTC. Triage finished. Nothing is proved yet.
+- 2026-12-31 09:14 UTC. Prior-work search over papers, citing papers, theses, public issues, GitHub, Zenodo and personal pages. No public proof or disproof of the global comparison was found. The closest result is public issue 15371, which covers sufficiently small e without an explicit cutoff. Three McGill thesis files could not be opened.
+- 2026-12-31 09:15 UTC. Session started. First route: certified values of F' on a grid in (e,b), interpolation in b, and tail estimates for large b.
+- 2026-12-31 09:43 UTC. The grid route worked for most e, but it needed separate tail estimates and a fine grid. Kept only as a cross check. Dead end as a final proof.
+- 2026-12-31 09:50 UTC. New route: write F' as an integral over temperature levels with a measure that does not depend on b, and carry signs from one b to all larger b.
+- 2026-12-31 10:07 UTC. Strip e in [0.44,1.5], b up to 1.4: strict decrease in b closes after replacing Q by Q - l F' at the critical point. Earlier attempts without this step did not close.
+- 2026-12-31 10:12 UTC. Search for boxes closes for e from 0.03 up. The large-e estimate failed from e = 100 and closes from e = 150 with four slices of the transport parameter.
+- 2026-12-31 10:16 UTC. Independent tests of the enclosures: no violation. An error bound for the latitude quadrature had carried a wrong factor and was corrected before this.
+- 2026-12-31 10:22 UTC. Gap found in the write-up: signs of F' alone did not exclude a global maximum in the trough window. A numerical check of opposite points was too weak. Closed by two lemmas for all parameters (reflection and afternoon).
+- 2026-12-31 10:28 UTC. Self check found a wrong weight in the angle quadrature error (the term with cos v had the weight |sin v|). Corrected in both places. All 288 boxes still pass.
+- 2026-12-31 10:32 UTC. Final run of verify.py: all six claims pass, 213 s on one core. Tests repeated against the corrected program: no violation.
+- 2026-12-31 10:33 UTC. Public issue search and three web searches repeated (physics wording, theses, personal pages and Zenodo). Nothing gives the global comparison. Issue 15371 is still the only submission.
+- 2026-12-31 10:57 UTC. Revision after an independent review of the first complete version. The review found no error in the lemmas and asked for corrections in one error term and in some wording.
+- 2026-12-31 10:59 UTC. Angle quadrature: the bound (h^2/12 times a weighted integral) was too small by a relative amount h^2/60. Replaced by the exact Peano kernel weight, bounded by h^2/12 (1 + h^2/50). The test for an accepted interval of b now also asks for A_l >= A_f.
+- 2026-12-31 11:00 UTC. Line by line pass over all error terms. Found and corrected: (a) the bound of |D| in the angle quadrature used the kernel at the largest T of the block, not at the larger of T and the reference temperature, for F', Q and F''. (b) The bound of T_z did not count the excess of the maximum of Phi between nodes. (c) Some rounding allowances were implicit and are now explicit.
+- 2026-12-31 11:00 UTC. The fast Fourier transform was replaced by direct sums and z coth(z/2) - 2 by a form without cancellation, so the rounding allowances follow from the standard floating point model. The certificate did not change. All 288 boxes, small e and large e pass with the corrected program.
+- 2026-12-31 11:01 UTC. New tests of single error terms on coarse grids, and all earlier tests repeated with new seeds: no violation.
+- 2026-12-31 11:05 UTC. Public issue search repeated: issue 15371 is still the only submission.
+- 2026-12-31 11:06 UTC. Final run of the corrected verify.py: all six claims pass, exit code 0, 291 s on one core while the tests ran beside it. All deliverables updated.
+- 2026-12-31 11:23 UTC. Second independent review: no claim affected, four small repairs.
+- 2026-12-31 11:24 UTC. The table of the latitude parameter started 4e-18 above the end of the preceding slices, because of rounding of the end points. The slices now end at 0.0101 and overlap the table. The table values did not change. Positivity of the interpolant and of the denominators is now asserted in the program.
+- 2026-12-31 11:24 UTC. Robustness run: with every allowance 1e-11 and 1e-12 multiplied by 100, all checks of claims 1 to 5 pass.
+- 2026-12-31 11:25 UTC. Tests repeated with new seeds: no violation. The new assertion rejects some test grids with 48 points as too coarse. Such grids do not occur in the checker, and the test now reports them as rejected.
+- 2026-12-31 11:26 UTC. Rounding of the solver, including the cancellation in the cubic coefficient, derived in Section 10 of the proof. The standard total positivity argument is credited as standard.
+- 2026-12-31 11:29 UTC. Final run of the repaired verify.py: all six claims pass, exit code 0. Public issue search repeated: issue 15371 is still the only submission. All deliverables updated.

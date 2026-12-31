@@ -1,0 +1,2 @@
+seed 73 largest true error / bound: {'cell weight': 1.0, 'solver': 0.006, 'T_z': 0.845, "F' x": 0.147, 'Q x': 0.016, "F'' x": 0.054, 'Box x': 0.959, "F' theta": 0.09, 'Q theta': 0.031, "F'' theta": 0.052, 'Box theta': 0.439, "F' used": 0.103, 'Q used': 0.018, "F'' used": 0.064, 'Box used': 0.895}
+violations []
