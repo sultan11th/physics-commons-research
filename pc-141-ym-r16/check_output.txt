@@ -1,0 +1,44 @@
+   3000 parameter sets: every run ends with a ring without bad blocks, at most 5 passes, factor 864/9216 = 0.0938 <= 1/8. Control with 500 beta l rings contracts: False
+   room for the passes, width over ell/4 (must be <= 1): K_1=1e7 0.948, K_1=1e8 with the cruder bound 0.350. Control K_1=3e6: 2.93 (must be > 1)
+   300 chains: smallest share of chosen cells 0.171 >= 0.04, boxes disjoint. Without the choice some boxes meet (control): True
+   24 random environments: smallest margin 2.31e-01, ring separation margin 2.81e+00, largest left side 0.322, control count 11
+   exploration: factorisation error 2.0e-15, domination by the + magnetisation holds with margin 3.9e-07. Control: clusters that reach D break it (deviation 5.02)
+CLAIM 1: PASS  Theorem 1: recursion of the passes, room for them at K_1 = 1e7 on a grid, chain of cells, ring influence and exploration lemmas are as stated. The theorem rests on proof.md.  [2s]
+   ladder 2 x (2n-1), O(3), beta=1.0: distance to the free state on the central pair at n=1, 5, 20, 40: constant 5.8e-01/1.8e-02/2.2e-08/3.1e-16, opposite 5.0e-01/1.0e-03/8.3e-14/2.3e-17, random 4.8e-01/1.1e-02/1.3e-08/2.2e-16
+   ladder 2 x (2n-1), O(3), beta=2.0: distance to the free state on the central pair at n=1, 5, 20, 40: constant 7.7e-01/2.5e-01/1.2e-03/9.8e-07, opposite 7.5e-01/4.4e-03/1.2e-09/1.2e-16, random 5.8e-01/1.2e-01/5.5e-04/4.4e-07
+CLAIM 2: PASS  Theorem 2: on O(3) ladders the central law forgets free, constant, opposite and random ends. This is an illustration on ladders. The theorem rests on proof.md.  [2s]
+   octant outsides: smallest step of the log ratio -4.26e-14 (must be >= 0). Control with frustrated signs: -8.21e-01 (must be < 0)
+CLAIM 3: PASS  Theorem 3: the density ratio of Lemma 19 is monotone for octant outsides on two-site systems. The theorem rests on proof.md.  [2s]
+   rings 2 x n, beta=0.5: Ward comparison 0.0721 <= 0.0745, G(1,0)=0.1684, G(1,1)=0.0551, spectrum of the transfer operator >= -1.0e-16
+   rings 2 x n, beta=1.0: Ward comparison 0.2978 <= 0.3678, G(1,0)=0.3430, G(1,1)=0.2086, spectrum of the transfer operator >= 9.0e-16
+   rings 2 x n, beta=2.0: Ward comparison 0.6539 <= 1.6056, G(1,0)=0.6411, G(1,1)=0.5631, spectrum of the transfer operator >= 1.7e-12
+   energy bound at beta >= 1: smallest value 0.08072 >= 0.0807. Infrared constant 3/(2b) holds: True, 3/(4b) fails (control): True. Momentum sums <= 1 + log M: True
+   Ward identity: largest error 5.0e-09 in 5 systems. Transverse correlation below the free one, smallest margin 2.8e-06 where the free one is not zero. In the 3 other pairs both are zero. All transverse correlations and all margins are at least -1e-7: True
+   control: the longitudinal correlation violates the same bound in 5 of 5 systems
+CLAIM 4: PASS  Theorem 4 with Lemma 17 and Proposition 18: Ward comparison, spectral bound, energy bound and infrared sums hold in the tested cases. The implication rests on proof.md.  [11s]
+   smallest margins: aligned_gap 1.79e-01, low 8.97e-02, three_copy_up 2.24e-01, three_copy_low 6.85e-03, conn 4.43e-04. 96 site laws with random outside moduli. Free symmetry error 5.6e-16
+   control: with 1/3 in place of 2/3 the aligned bound fails for 2 of 4 temperatures
+   smallest margins: gap4 2.16e-01, order_up 1.40e-02, order_low 1.05e-02, sum_rule 1.00e-06, ring_quenched 4.00e-04
+   control: for the star with perpendicular outside axes log(Z_free/Z_out) increases from 0.0e+00 to 0.0335, so the naive high side is rejected
+   smallest margins: phase 4.64e-04, phase0 8.23e-05, gap 5.66e-04, b2 4.26e-05, mono 3.09e-06, ising -1.11e-16, conn_b 1.40e-02, ratio_3b 6.65e-04, aligned_gap 1.79e-01, low 8.97e-02, gap4 2.16e-01. Control with a negative coupling fails in 28 of 150 cases
+   tilting lemma: largest ratio of distance to delta 0.50 (9 allowed). Control with one law only fails as it must: True
+   ring covers exact, at most 49 boxes in conflict (200 allowed), constants checked for 9 pairs (K, c0)
+   control: a single annulus (no pigeonhole) never closes the estimate: True
+   spheres: at most 8 sites for each height up to m on admissible spheres, at most 8m radii excluded, 14214 cases. Control: 1222 excluded spheres break the count
+   block count, l = 1, 2, 5, 8, 12: each site of V lies in l^2 squares, touches at most 4l squares (2920 sites, largest ratio 1.00), each outside neighbour touches exactly l^2 (1180 sites): True. Constant l/4 exact
+   control: the bound 4l is false for 708 outside neighbours
+   boundary spin reversed, frozen strip 2 x 9, beta=0.5: distance of the column laws 0.243 6.9e-03 3.9e-05 2.4e-07
+   boundary spin reversed, frozen strip 2 x 9, beta=1.0: distance of the column laws 0.456 4.8e-02 1.9e-03 8.2e-05
+   boundary spin reversed, frozen strip 2 x 9, beta=2.0: distance of the column laws 0.701 1.6e-01 1.6e-02 1.9e-03
+   control: Ising spins at beta=2 with free sides keep the information, distance 0.96 and 0.96
+   block dynamics on 2 x 3: second eigenvalue below the contraction factor, margin 0.109, smallest 1-rho 0.038. Single-site gap above exp(-2a-8b), margin 0.183
+   range count 8 l (2q+1)^2 <= l^2/4 with q = ceil(l^(2/5)): false for l = 2^4..2^35, true for l = 2^36..2^199. Control: with q = l^(1/2) it is false for l = 2^50, 2^100: True
+   Monte Carlo O(3), beta=1, boundary on B_1: largest deviation from the free state in standard errors: aligned 61.1, wall 0.9, winding 26.7, random 10.1
+   Monte Carlo O(3), beta=1, boundary on B_8: largest deviation from the free state in standard errors: aligned 1.6, wall 1.1, winding 1.4, random 1.8
+CLAIM 5: PASS  Theorems A, B, C: comparison, gap, tilting, two-scale and block lemmas hold on the tested systems. The theorems rest on proof.md.  [27s]
+   support reduction: a good square exists for 24 sets in 3 rectangles, largest best ratio |N|/|A cap Q| = 0.04 (1/2 allowed)
+   both conditions of (13.1) hold together from l = 2^36, 2^64, 2^101 for c = 1, 1e-2, 1e-4, and for every larger power up to 2^399: True
+   control: with q = l^(3/10), eta = l^(-3/5) the remainder term never closes: True
+   zeros of Z of the O(3) strip 2 x L, L = (4, 8, 16), in the discs |z| < 0.25 around beta = 0, 1, 2: counts [0, 0, 0, 0, 0, 0, 0, 0, 0]. Control: the disc of radius 3 around 1 contains 16 zeros in total
+CLAIM 6: PASS  Theorems D, E, F: support reduction and constants close, no zeros in the tested discs, and the Ward comparison of claim 4 holds. The theorems rest on proof.md.  [31s]
+ALL CLAIMS PASS
