@@ -1,0 +1,39 @@
+  map A: y^2 - 1/10 x: R = 95/28, exact filtration violations 0
+  map B: y^2 - 1.17 - 0.3 x: R = 29/7, exact filtration violations 0
+  map C: y^2 - 3 - (0.4+0.5i) x: R = 79/14, exact filtration violations 0
+  map D: y^3 + (1-i) y + 2 - 0.7 x: R = 81/28, exact filtration violations 0
+  map E: (y^2 - 2 - 0.5 x) then (y^3 + i - 0.9 x): R = 65/14, exact filtration violations 0
+  map F: y^2 + 2i - x (volume preserving): R = 79/14, exact filtration violations 0
+  negative control, R = 1 for map C: 35 violations (must be > 0)
+  map A, n=1: curves 1, windings [2], sum 2, components by critical points 1, ok=True
+  map A, n=2: curves 1, windings [4], sum 4, components by critical points 1, ok=True
+  map A, n=3: curves 1, windings [8], sum 8, components by critical points 1, ok=True
+  map A, n=4: curves 1, windings [16], sum 16, components by critical points 1, ok=True
+  map B, n=1: curves 1, windings [2], sum 2, components by critical points 1, ok=True
+  map B, n=2: curves 1, windings [4], sum 4, components by critical points 1, ok=True
+  map B, n=3: curves 1, windings [8], sum 8, components by critical points 1, ok=True
+  map B, n=4: curves 1, windings [16], sum 16, components by critical points 1, ok=True
+  map C, n=1: curves 1, windings [2], sum 2, components by critical points 1, ok=True
+  map C, n=2: curves 2, windings [2, 2], sum 4, components by critical points 2, ok=True
+  map C, n=3: curves 3, windings [2, 2, 4], sum 8, components by critical points 3, ok=True
+  map C, n=4: curves 6, windings [2, 2, 2, 2, 4, 4], sum 16, components by critical points 6, ok=True
+  map D, n=1: curves 1, windings [3], sum 3, components by critical points 1, ok=True
+  map D, n=2: curves 4, windings [1, 2, 3, 3], sum 9, components by critical points 4, ok=True
+  map D, n=3: curves 13, windings [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3], sum 27, components by critical points 13, ok=True
+  map E, n=1: curves 2, windings [3, 3], sum 6, components by critical points 2, ok=True
+  map E, n=2: curves 11, windings [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6], sum 36, components by critical points 11, ok=True
+  map F, n=1: curves 1, windings [2], sum 2, components by critical points 1, ok=True
+  map F, n=2: curves 1, windings [4], sum 4, components by critical points 1, ok=True
+  map F, n=3: curves 3, windings [2, 2, 4], sum 8, components by critical points 3, ok=True
+  map F, n=4: curves 6, windings [2, 2, 2, 2, 4, 4], sum 16, components by critical points 6, ok=True
+  negative control, winding list [3], d=2: possible k = [3] (must be non-empty)
+  c=0, a=0.1: |chi^(2^n)p - p| for n=0..8: 2.6e+00 9.1e-02 3.6e-03 1.6e-04 7.0e-06 1.3e-06 8.8e-06 1.9e-05 1.4e-06 ok=True
+  c=-1, a=0.1: |chi^(2^n)p - p| for n=0..8: 3.5e+00 9.7e-02 2.8e-03 8.3e-05 3.6e-06 7.4e-06 5.7e-06 6.4e-05 1.1e-04 ok=True
+  c=-1.17, a=0.3: |chi^(2^n)p - p| for n=0..8: 3.8e+00 3.0e-01 2.4e-02 1.9e-03 1.5e-04 2.1e-05 5.6e-05 5.2e-05 2.9e-04 ok=True
+  c=(-0.12+0.74j), a=0.05: |chi^(2^n)p - p| for n=0..8: 3.0e+00 4.7e-02 8.2e-04 1.5e-05 4.4e-07 7.5e-07 2.7e-05 3.2e-05 2.0e-04 ok=True
+  c=0.1, a=-0.3: |chi^(2^n)p - p| for n=0..8: 2.4e+00 2.4e-01 3.5e-02 5.8e-03 1.1e-03 2.1e-04 4.5e-05 9.5e-06 2.5e-06 ok=True
+CLAIM 1: PASS - tested: no k > 1 prime to d divides a power of d (d <= 60, k < 400), and dropping coprimality breaks this. The theorem k = 1 rests on proof.md
+CLAIM 2: PASS - tested: finite models of the return map (159 connected, 241 disconnected). The root lemma rests on proof.md
+CLAIM 3: PASS - tested in exact arithmetic: explicit R and the filtration at random points of six maps. The general statement rests on proof.md
+CLAIM 4: PASS - tested in floating point: total winding d^n of y and of phi on {|P_n| = R}, orbits inside V, curve count by critical points. The general statement rests on proof.md
+CLAIM 5: PASS - numerical illustration only: chi^(2^n)(p) returns to p on five quadratic maps, as degree one requires
