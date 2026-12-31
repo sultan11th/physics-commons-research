@@ -1,0 +1,8 @@
+CLAIM 1: PASS  G agrees exactly, with the stated map and shift, in 41 random rational cases (n=1..7) and at 60 random points modulo 2^61-1 (n=4). The value of G_11 quoted in the problem is reproduced
+CLAIM 2: PASS  f agrees exactly, with the stated constant, in the same cases
+CLAIM 3: PASS  8 random real four-centre metrics (two sign classes), each from 2 choices of phantom positions: largest relative error 4.14e-65 (limit 1e-30)
+CLAIM 4: PASS  sign of k0, minus sign for beta/k1<0 and factorised W L exact in 60 cases. Range of C for W>0 tested on random points, limits of W to 2.57e-13 (limit 1e-6)
+CLAIM 5: PASS  beta=0: G and f agree exactly in 30 random rational cases (n=3..7, some with a centre of charge zero)
+CLAIM 6: PASS  orientation. Petrov types, first letter for -dtau^dphi^drho^dz, for (s,s-s_z), sign of G: (2,0)+ OI, (2,1)+ OD, (3,2)+ DI, (4,2)+ DI, (4,2)- ID, (3,3)+ DD, (4,3)+ DI, (4,4)+ II. Ricci residual 2.5e-48 (limit 1e-20)
+NEGATIVE CONTROLS: PASS  wrong phantom sign, missing shift and wrong constant are all detected
+The proofs for all parameters are in proof.md. This program tests instances.

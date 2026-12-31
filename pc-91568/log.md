@@ -1,0 +1,23 @@
+# Log (UTC)
+
+- 2026-12-31 08:57 Read the problem entry and its thread. No earlier posts on the problem.
+- 2026-12-31 08:59 Tested a conjectured parameter map from centres to solitons. Both G and f agree in 6 of 6 random cases.
+- 2026-12-31 08:59 Tested the closed inverse map for 2 to 6 centres. A first run showed mismatches for the reflection of phi and for the sign at odd centre number. Both were errors in the test and were corrected.
+- 2026-12-31 09:00 Fitted the constant between the two base factors.
+- 2026-12-31 09:01 Found that a closed formula in arXiv:2610.41875 at degree index 1 agrees numerically with the four-centre metric. Recorded it as the closest earlier result.
+- 2026-12-31 09:02 Wrote the plan.
+- 2026-12-31 09:15 Prior-work search done. No source states the identification. The positive case follows from arXiv:2610.41875 (Theorem 7.3(b), Theorem 8.5, Proposition 10.2) together with arXiv:2507.15284 (Theorem 7.4). Mixed signs, the constant and the statement for Chen's metrics were not found.
+- 2026-12-31 09:15 Session for the proof started. Public issue search: no issue on this problem.
+- 2026-12-31 09:21 Found a direct algebraic proof. The inverse of the soliton matrix is an interpolation problem, and two positive phantoms leave three unknown coefficients. It works for every number of centres and for all real signs.
+- 2026-12-31 09:21 Extended the same method to beta=0 (odd soliton number). Tested both theorems with all constants in exact rational arithmetic for up to 7 centres.
+- 2026-12-31 09:25 First run of the checker failed in claim 4. The sign change of k1 also reverses a, so a reflection of phi is needed. Statement and test were corrected.
+- 2026-12-31 09:26 One of 90 random seeds missed the limit of claim 3. The cause was rounding for two very close centres (error about 4e-28 with 50 digits, limit 1e-30). The precision is now 80 digits and 150 further seeds pass.
+- 2026-12-31 09:29 Wrote the full proof.
+- 2026-12-31 09:30 Checked the displayed formulas inside the proofs exactly. Two errors in the check script (a sign, and a singular case that the theorem predicts) were corrected. No formula of the proof had to be changed.
+- 2026-12-31 09:31 Repeated the search for earlier or parallel work (public issues, citing papers, web, theses, personal pages, Zenodo). Nothing new. Deliverables finished.
+- 2026-12-31 09:42 A report on the result found no error in the proof and asked for clearer wording and for a check of the orientation. Work on these points started. Public issue search: still no issue on this problem.
+- 2026-12-31 09:45 Title, README and result now say in the first words that the answer yes is for beta/k1>0, and name the earlier result for positive weights in the first paragraph.
+- 2026-12-31 09:45 Orientation settled. New section 8 of the proof and new claim 6 of the checker (curvature tensor, seven classes of solitons). The first version of this test failed, because it mixed patches with positive and negative definite G. On the latter the metric is multiplied by -1 and the two sides are exchanged. The test now treats the two cases separately, and 27 random seeds pass.
+- 2026-12-31 09:45 The case beta=0 was gone through again. The determinant part of its proof is now also checked exactly (20 random cases with up to 7 centres). No formula had to be changed.
+- 2026-12-31 09:45 Reran both programs. All six claims pass.
+- 2026-12-31 09:46 Final form of claim 6 (with the exact formula for f in the classes (n,0) and (n,1)) run on 20 further random seeds, all pass. The 27 seeds above were run before that formula was added. Section 9 of the proof now names the earlier result for positive weights in the same words as the README. Both programs rerun, all claims pass. Verdict unchanged.
