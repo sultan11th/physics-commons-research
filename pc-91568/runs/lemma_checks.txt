@@ -1,0 +1,3 @@
+lemma failures 0
+displayed formulas: failures 0 of 44 (singular matrices with W L = 0: 1 )
+determinant part of Theorem 3: failures 0 of 20

@@ -1,0 +1,22 @@
+# Sources opened
+
+- https://arxiv.org/abs/2608.14410 (sections 3.2 to 3.4, 5 and 6): the n-centre metrics, their parameter ranges, the conjecture and the sentence that leaves n=4 open.
+- https://arxiv.org/abs/1512.00032 (sections 3.1, 4.2, 4.4): the even-soliton formula, rod directions, phantom solitons.
+- https://arxiv.org/abs/2107.02540 (abstract): uniqueness of asymptotically flat toric instantons with given rod structure.
+- https://arxiv.org/abs/2610.41875 (introduction, section 2.2, Lemma 3.11, Lemma 8.2, Theorem 8.5, Proposition 8.7, Theorem 10.1): closed soliton formula and removal of phantom solitons. Closest earlier result.
+- https://arxiv.org/abs/2610.41867 (abstract, word search): twistor construction of toric instantons.
+- https://arxiv.org/abs/2611.03750 (abstract, word search): Pfaffian form of the solitons.
+- https://arxiv.org/abs/2611.05333 (abstract, word search): instantons with four fixed points.
+- https://arxiv.org/abs/2611.03221 (abstract, word search): a new ALF instanton from four solitons.
+- https://arxiv.org/abs/2507.15284 (section 7, Theorems 7.4 and 7.9, formulas (7.16) to (7.21)): degree 1 rod structures are exactly the Hermitian non-Kähler ones, with an explicit form for any number of turning points.
+- https://arxiv.org/abs/2610.41875 (also Definition 2.11, Remark 2.13, Lemma 3.11, Theorem 7.3, formula (8.1), Proposition 10.2): soliton form with conical singularities allowed, number of phantom solitons, explicit parameter map for positive weights.
+- https://arxiv.org/abs/2112.12711 (abstract, introduction, word search): classification of toric Hermitian ALF metrics by convex piecewise linear functions, conical singularities included.
+- https://arxiv.org/abs/2612.39283 (section 6.1): multi-centre form of an Einstein-Maxwell metric. No statement on solitons of this problem found.
+- https://arxiv.org/abs/2611.21430, https://arxiv.org/abs/2604.15159, https://arxiv.org/abs/2407.16843 (abstract, headings or word search): no statement of the identification found.
+- https://arxiv.org/abs/2608.14410 (also sections 3.5.1 and 5.1): the case beta=0 and the notation for soliton classes, formula (3.139) for adjacent rod directions.
+- https://arxiv.org/abs/1512.00032 (also section 3.2): the odd-soliton formula used for beta=0.
+- https://arxiv.org/abs/2610.41875 (Definition 7.1, Theorem 7.3, formula (8.1), Theorem 8.5, Proposition 8.7, Proposition 10.2 read again): the assumption of positive weights and the dictionary of parameters.
+- https://arxiv.org/abs/2507.15284 (formulas (7.16) to (7.21) read again): the assumption of a positive convex function.
+- https://arxiv.org/abs/2612.00228 (abstract, word search): minitwistor theory of type D metrics. No statement on solitons.
+- https://arxiv.org/abs/2608.14410 (section 2.3, formulas (2.72) to (2.76), and section 5.1 read again): the two-form that fixes the orientation, the type D side, the types listed for the columns of Table 1.
+- https://arxiv.org/abs/2610.41875 (Proposition 11.3): multi-centre Gibbons-Hawking and Taub-NUT metrics as solitons, for positive weights.
