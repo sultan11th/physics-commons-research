@@ -1,0 +1,10 @@
+64 tol=0.03 L=1.584 Delta=2.7606 ratio=10.829
+64 tol=0.06 L=1.584 Delta=2.7205 ratio=10.672
+256 tol=0.03 L=2.085 Delta=1.6041 ratio=10.899
+256 tol=0.06 L=2.085 Delta=1.6041 ratio=10.899
+1024 tol=0.03 L=2.789 Delta=0.8742 ratio=10.626
+1024 tol=0.06 L=2.789 Delta=0.8742 ratio=10.626
+4096 tol=0.03 L=3.769 Delta=0.4637 ratio=10.290
+4096 tol=0.06 L=3.769 Delta=0.4637 ratio=10.290
+16384 tol=0.03 L=5.128 Delta=0.2838 ratio=11.662
+16384 tol=0.06 L=5.128 Delta=0.2838 ratio=11.662
