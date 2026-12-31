@@ -1,0 +1,10 @@
+middle: masks 854 failures 0 smallest slack 6.22e-03 near 296 far 440
+small: masks 183 failures 0 smallest slack 2.18e-02
+small: l=0.002 loss of comparison temperature 2.538e-05, bound 3.420e-05, b1-1/2=0.9999 l, |b1-b2|/l^2=0.1
+small: l=0.001 loss of comparison temperature 6.353e-06, bound 3.420e-05, b1-1/2=0.9999 l, |b1-b2|/l^2=0.1
+small: l=0.0003 loss of comparison temperature 5.714e-07, bound 3.420e-05, b1-1/2=1.0024 l, |b1-b2|/l^2=8.0
+large: box [0.10639583333333334, 0.11616145833333334] masks 60
+large: box [0.532828125, 0.54503515625] masks 60
+large: box [0.08733333333333333, 0.09233333333333334] masks 60
+large: box [0.9960340983072916, 1.0] masks 60
+AUDIT 2 PASS comparisons 5284

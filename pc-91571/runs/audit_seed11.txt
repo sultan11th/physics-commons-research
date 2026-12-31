@@ -1,0 +1,6 @@
+middle regime: comparisons 984 failures 0 largest used fraction of a radius of g 0.978
+large regime: comparisons 780 failures 0 largest rho/bound 0.999
+model check l=0.05: finite differences 2.370848e-03, modal 2.370850e-03, balance -7.5e-08
+model check l=0.13: finite differences 4.752780e-04, modal 4.752781e-04, balance -4.0e-08
+model check l=0.3: finite differences 6.311811e-06, modal 6.311808e-06, balance -1.0e-08
+AUDIT PASS comparisons 1764

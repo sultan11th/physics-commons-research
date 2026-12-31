@@ -1,0 +1,19 @@
+sin and cos: largest absolute error 1.36, exp: largest relative error 1.27 (unit 2^-53, proved bounds 12 and 5)
+enclosure tests against 50-digit values: 37259 comparisons, 0 failures (1 s)
+CLAIM 1: PASS  small lengths: one test covers every l in (0,0.002], at most two intervals, int |T-T_ref| <= 0.037
+CLAIM 2: PASS  middle lengths: 305 boxes without gap cover [0.002,1], failures 0, loss ratio of every maximiser below 0.0154, exactly two intervals in 305 boxes
+CLAIM 3: PASS  large lengths: 118 boxes without gap cover 0<l^-2<=1, failures 0, loss ratio of every maximiser below 0.0010, exactly two intervals in 118 boxes
+CLAIM 4: PASS  the three ranges (0,0.002], [0.002,1], [1,infinity) cover every l>0. With the lemmas of proof.md every optimal mask has at most two intervals
+second interval: away from the clamp for 0.002<=l<=0.120211, touching the clamp for l>=0.137210 (computed box ends)
+CLAIM 5: PASS  exactly two intervals for every l>0. One starts at a clamp. The other one ends before the other clamp for 0.002<=l<=0.120 and touches it for l>=0.138
+control: correct box accepted: ok
+control: candidate with a wrong first cut rejected: ok
+control: wrong multiplier rejected: ok
+control: wrong length for the same cuts rejected: ok
+control: large l: exchanged widths with wrong scale rejected: ok
+control: large l: too wide box rejected: ok
+control: small l: wrong multiplier rejected: ok
+control: small l: exchanged modes in the reference rejected: ok
+control: sign pattern + - + - + counted as three: ok
+control: unknown cell between two signs gives no verdict: ok
+controls PASS, total time 44 s, overall PASS

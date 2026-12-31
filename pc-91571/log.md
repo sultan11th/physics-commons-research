@@ -1,0 +1,28 @@
+# Log (UTC)
+
+- 2026-12-31 09:04. Read the problem, the proposal and its thread. No earlier posts on the problem.
+- 2026-12-31 09:07. Read the four pinned notes of the proposers.
+- 2026-12-31 09:09. Scan of 20 thermal lengths from 0.003 to 10. The best mask found always had at most two intervals.
+- 2026-12-31 09:09. First margin test. Values for lengths of 1.5 and above were wrong because the balance was not exact on the grid (dead end).
+- 2026-12-31 09:11. Margin test repeated with exact balance. Three-interval directions reach at most 0.62 of the best objective in the random search.
+- 2026-12-31 09:13. Test through sign changes of the smoother function H. It works with the dual multiplier and is tight with a free multiplier.
+- 2026-12-31 09:14. Triage finished. Numerical evidence only, no proof yet.
+- 2026-12-31 09:23. Prior-work search finished. Two identical public issues (#15857, #15860) prove the two extreme regimes without explicit cutoffs and five narrow bands. No source settles all thermal lengths. The citation service did not answer for arXiv:2601.06598, a web search was used instead.
+- 2026-12-31 09:23. Start of the proof work. Main idea: compare an arbitrary optimal mask with an approximate two-interval mask, then count sign changes of its switching function.
+- 2026-12-31 09:26. Margin of the comparison measured for many lengths in floating point. It is positive from small to large lengths.
+- 2026-12-31 09:31. First box test for middle lengths. It failed near the length 0.13, where the second interval reaches the clamp. A curvature test next to the clamp was added.
+- 2026-12-31 09:40. Large lengths. A plain norm bound for the high modes decays too slowly (dead end). Grouping the high modes into blocks with one coordinate each works.
+- 2026-12-31 09:43. Small lengths. One comparison at the level of the temperature covers all lengths up to 0.002.
+- 2026-12-31 09:47. Cover of all lengths complete: 1 + 305 + 118 boxes.
+- 2026-12-31 09:53. Audits with random masks and 40-digit formulas pass. Two bugs were found in the audit program, none in the bounds. Public issue search: no new post.
+- 2026-12-31 09:54. A first version of claim 5 stated contact limits that the boxes do not certify (0.124 and 0.137). It failed and was corrected to 0.120 and 0.138.
+- 2026-12-31 09:59. Audits repeated with new seeds, all pass. Public issue search: no new post.
+- 2026-12-31 10:01. Comparison of program and proof line by line. Two missing tests were added: sign marks at the end cells for large lengths, and the case of large multipliers in the bound for small lengths. All claims still pass.
+- 2026-12-31 10:04. The generator of the box list was rebuilt as one file. It reproduces the list up to 1e-12. The model agrees with two published numbers.
+- 2026-12-31 10:07. Final checks: `verify.py` exits 0 with all claims and controls passed. Six seeds of each audit pass. The problem statement and its thread are unchanged and no other full answer is public.
+- 2026-12-31 10:26. An independent report on the files was read. It found no error in the proof and listed seven minor points. Work on them started.
+- 2026-12-31 10:28. The checker no longer uses library functions for sine, cosine and exponential in bounds. It has its own routines with error bounds proved in Section 7 of `proof.md`. Rounded series coefficients are treated as balls.
+- 2026-12-31 10:28. Two sign conditions that were true but not tested are now tested: the balance weight is positive in the outer zone for large lengths, and the comparison function has the needed sign on the cells of the multiplier bound for small lengths.
+- 2026-12-31 10:28. `proof.md` now proves the two logarithmic derivative bounds, the cell widths of the outer zone and the tail constants of Section 5.2.
+- 2026-12-31 10:28. The cross-check printed the width ratio of the stored reference cuts, which are not optimal. It now optimises the cuts and agrees with three published numbers, including the width ratio.
+- 2026-12-31 10:29. `verify.py` exits 0 with all claims and controls passed. Six seeds of each audit pass again. Public issue search: no new post. No claim changed.
