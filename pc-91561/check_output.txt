@@ -1,0 +1,10 @@
+CLAIM 1: PASS  Psi_p has the stated marginals, rho_B=I/2, adjoint maps N_A*, N_E* as in Lemma 1
+CLAIM 2: PASS  the identities behind the simulator hold for all p and F (symbolic: True), and it is exact on 33 rational POVMs with p>=3/4 (all POVMs: proof.md, Theorem 1)
+CLAIM 3: PASS  the entries of M1, M2, M3 forced by the four-outcome POVM give kappa<=1/2, that is p>=3/4 (deduction: proof.md, Theorem 2)
+CLAIM 4: PASS  exact identity 3/4 tr(omega P)-<Phi|omega|Phi> = average of six terms tr[n Q(s_n)] for every linear Q, and rho_EB gives -(1-p)/4 (so no PTP map, distance >= (1-p)/4: proof.md, Theorem 3)
+CLAIM 5: PASS  the explicit map Q0 is unital in the adjoint and misses rho_EB by trace distance exactly (1-p)/4 (positivity for p>=2/3: proof.md, Theorem 4)
+CONTROL: PASS  simulator at p=7/10 loses positivity
+CONTROL: PASS  wrong kappa breaks the matching
+CONTROL: PASS  swapped outcomes break the matching
+CONTROL: PASS  psd test rejects an indefinite matrix
+ALL PASS
