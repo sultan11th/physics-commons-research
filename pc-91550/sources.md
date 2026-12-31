@@ -1,0 +1,11 @@
+# Sources opened
+- https://github.com/DelicateNorman/impulse-trapping-mass-budget/blob/332d2554842cfd1adfaf49a32f4ffa2df0a0f985/proof.md : continuum reduction, C_1 < C_2 <= C <= 257/(258e), necessary conditions for finite maximizers, and the statement that finite attainment is open.
+- https://arxiv.org/abs/math-ph/9806012 : Theorem 5, sharp bound on the sum of square roots of binding energies for measure potentials.
+- https://arxiv.org/abs/2310.06812 : abstract only, impulse and scattering at one isotopic defect.
+- https://arxiv.org/abs/2511.03580 : abstract only, localized modes from arbitrary weak defects in 1d and 2d.
+- https://arxiv.org/abs/1308.1943 : Theorem 5.2 and its proof outline (sections 5 to 5.3). Optimal measures of bounded total mass for resonances of minimal decay of a Krein string are finite sums of point masses. Nearest precedent, different functional.
+- https://arxiv.org/abs/2310.06812 : now also section 5.2 up to equation (5.40), localized mode of a single lighter mass.
+- https://arxiv.org/abs/1908.10354 : abstract and parts of the introduction, discreteness of minimizing measures for energies on the sphere.
+- https://arxiv.org/abs/1203.4730, https://arxiv.org/abs/1010.5746, https://arxiv.org/abs/1708.01334, https://arxiv.org/abs/2408.05980 : abstracts only, related optimization and eigenvalue estimates in one dimension.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/15916 and https://github.com/gawakkyu0603-bit/physics/tree/831d8a31fd6963c839d781750dc0f62fffd068b6/OpenRSI-Physics/physics-commons-pc91550 : issue text and proof.md, all sections. Finite support when the dilation derivative is positive, local Lipschitz bound, comparison V(T) >= T e^(1-T) V(1), value of a two-atom design. Used in Corollary B, in part (ii) of Corollary C and in section 7. Section 4 there is the source of the case S > 0 of Theorem C, which section 6 proves again.
+- https://arxiv.org/abs/1308.1943 : Theorem 5.2 read again to state the closest published result.
