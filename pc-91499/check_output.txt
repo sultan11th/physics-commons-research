@@ -1,0 +1,24 @@
+L in [0.4586751453870806, 0.45867514538708326], 2L/log 2 = 1.32345671526
+    printed digits 1.32345, 0.458675 and 1.1136 are the true values rounded down: True
+    field formula error 3.7e-13, reflection identity error 1.8e-14
+    regular design, n*D*log(2)/2 for n=8,...,65536: 0.416017 0.446614 0.455528 0.457880 0.458575 0.458669
+    best ratio to the regular design in a small search, n=6,10,16: 1.000000 1.000000 1.000000
+CLAIM 1: PASS  Theorem 1 rests on proof.md. Tested here: field formulas, the regular limit, small designs.
+    residue bound ratio 0.168 (at most 1), defects for jumps n^(-1/2)/log n, n=10^3..10^6: 0.242 0.150 0.018 0.009, control defect with thin sectors 0.92
+CLAIM 2: PASS  Theorem 2 rests on proof.md. Tested here: the residue bound and estimate (7.1).
+    enclosures against 50 digit mpmath: 22513 tests, 0 failures
+    mu = c + sum d_i = 0.79550908 < 0.796, mu*6/5 < 1: True
+    small A: G upper bound at s=-2.75 is -0.1869 < 0. Large A: value at least 0.4867 > L, monotone margin at least 0.9573
+    contact box Hessian minors lower bounds 0.1105 0.6872 0.8726, Re z > 0.458
+    boxes checked 34609, all verified: True
+    negative controls: a larger d_5 is rejected: True. The Hessian test with the wrong angle is rejected: True
+CLAIM 3: PASS  Lemma 5.1 is proved here in interval arithmetic (with the reductions stated in proof.md).
+    Lemma 2.1 least ratio 1.000000000, Lemma 2.3 least ratio 1.2162, identity error 1.5e-05, least sign integral 0.0e+00, transform error 4.8e-16
+    Lemma 2.2: 0 of 40 cases failed, largest excess over V 2.2e-16
+    base point of Lemma 2.2, N=1 to 8: linearisation error 1.3e-06, least value of 1-b_p^2/(a_p e_p) 6.2e-01
+    (E1) and (V): largest ratio of the measured length to the bound 0.236 and 0.419 (at most 1)
+CLAIM 4: PASS  Lemmas 2.1, 2.2 and 2.3 rest on proof.md. Tested here on random and extreme instances.
+    local inequality on periodic limit objects: least ratio 1.000009, control with a 2 percent stronger inequality 0.980401
+    Lemma 3.1 item 4 on designs with n=30000: largest deviation 0.0222, both signs of A occur: True
+CLAIM 5: PASS  Proposition 4.1 rests on proof.md. Tested here in the periodic case, where it holds without error terms.
+time 38 s

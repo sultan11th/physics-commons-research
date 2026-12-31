@@ -1,0 +1,23 @@
+# Log
+
+- 2026-12-30 03:40 UTC. Read the problem and the thread. No earlier solution is posted.
+- 2026-12-30 03:44 UTC. Tested designs with smoothly varying cuts and a Blaschke phase. No gain over the regular design. The first search over irregular nodes was too coarse to decide anything.
+- 2026-12-30 03:47 UTC. Repeated the irregular node search with bracketed values. No gain beyond grid error.
+- 2026-12-30 03:49 UTC. Optimised the finite magnet directly. Dead end: a monotonicity inequality in the radius fails.
+- 2026-12-30 03:50 UTC. Fine grid check for n=8 and n=16. The best design found ties the regular one. Opened the sources.
+- 2026-12-30 03:51 UTC. Dead end: the one-sided bound with complex weights is false for n=3, 4 and 6 (0.99943 of the regular value at n=3).
+- 2026-12-30 03:52 UTC. The one-sided bound with real weights held in all tests for n=2 to 6. Sketched a proof for distinct nodes.
+- 2026-12-30 03:54 UTC. Wrote up the triage.
+- 2026-12-31 09:25 UTC. Prior-work search done. Two partial results for this problem are public (issues 15300 and 15496). No source for the unrestricted limit was found. A 2026 paper (arXiv:2609.03134) gives the sharp bound for the derivative of the error with complex weights. A numerical test showed that its extremal weights are not extremal for the error itself, so the bound does not carry over directly.
+- 2026-12-31 09:25 to 10:05 UTC. Read the proposal and both public partial results. Tested complex jump weights, thin sector pairs and mixed tests numerically. No design beat the regular one.
+- 2026-12-31 10:05 to 10:20 UTC. Dead ends for all designs: one-sided tests with complex weights (false at small density, ratio 0.9885), a differential inequality in the depth (false away from regular cuts), combinations of real tests (0.394 instead of 0.4587), a superharmonic comparison (wrong sign).
+- 2026-12-31 10:20 to 10:43 UTC. Found the local inequality for windows without thin sectors with large jumps. The first certificate used directions that the lemma does not cover. Refitted it with a separate bound for direction pi. The interval check passed.
+- 2026-12-31 10:47 UTC. Wrote Sections 0 to 2 of the proof.
+- 2026-12-31 10:50 to 10:58 UTC. Wrote Sections 3 to 7 and the checker. All claims passed. Public issue search: two partial results, no full solution.
+- 2026-12-31 11:00 UTC. Repeated the literature search (web, theses, personal pages, citing papers). Nothing found that gives this result.
+- 2026-12-31 11:02 UTC. Checked the proof line by line. Added exceptional sectors and the total jump condition. Evenly spaced thin sector pairs lose about 9 percent at the regular density (numerical). Mixed configurations stay without proof.
+- 2026-12-31 11:06 UTC. Two more attempts at all designs failed. The first rewrites complex weights through starlike functions with equal ratios at the cuts, but the needed bound is false at small density. The second tests thin pairs with split atoms, which covers only small pair strength. Added a check of the local limit on designs with 30000 sectors.
+- 2026-12-31 11:06 UTC. Last public issue search: the same two partial results, no full solution. Final checker run passed. Finished as a partial result.
+- 2026-12-31 11:25 UTC. An independent review of the files found no fatal error and eight minor points. Public issue search repeated: the same two partial results.
+- 2026-12-31 11:28 UTC. Revision after the review. The coefficient is printed as 1.32345 (rounded down) everywhere. The homotopy and the linearisation in Lemma 2.2 are written out in full. The choice of typical points in Proposition 4.1 now has explicit constants and uses only a covering bound proved in the text. The nested subsequence argument and the definition of the classes with fixed rates were added to Section 0. The total jump condition is now called (c) and the local condition is called (P). Duplicate sources were merged. The README names the interpreter.
+- 2026-12-31 11:28 UTC. New tests in the checker: printed digits, the linearisation at the base point, the size bound (E1) and the covering bound (V). All five claims pass. The result is unchanged and stays a partial result.

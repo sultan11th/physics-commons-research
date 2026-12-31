@@ -1,0 +1,9 @@
+rho 0.1  T 23.5217  dbl/T 1.3654  p/b 4.187  argmax x 1.916 (cell half 62.832) phase -0.433, ratio at0 0.662  one node/T 2.5684
+rho 0.3  T 4.5008  dbl/T 1.2383  p/b 2.796  argmax x 1.602 (cell half 20.944) phase -0.434, ratio at0 0.742  one node/T 2.9198
+rho 0.6  T 1.3265  dbl/T 1.1520  p/b 2.005  argmax x 1.390 (cell half 10.472) phase -0.404, ratio at0 0.804  one node/T 3.3931
+rho 1.0  T 0.4587  dbl/T 1.0926  p/b 1.490  argmax x 1.224 (cell half 6.283) phase -0.354, ratio at0 0.860  one node/T 4.0672
+rho 1.5  T 0.1683  dbl/T 1.0530  p/b 1.132  argmax x 1.082 (cell half 4.189) phase -0.290, ratio at0 0.907  one node/T 5.0645
+rho 2.0  T 0.0727  dbl/T 1.0312  p/b 0.909  argmax x 0.972 (cell half 3.142) phase -0.234, ratio at0 0.940  one node/T 6.3086
+rho 3.0  T 0.0170  dbl/T 1.0112  p/b 0.645  argmax x 0.802 (cell half 2.094) phase -0.146, ratio at0 0.976  one node/T 9.8879
+rho 4.0  T 0.0046  dbl/T 1.0041  p/b 0.494  argmax x 0.673 (cell half 1.571) phase -0.088, ratio at0 0.990  one node/T 15.7328
+rho 6.0  T 0.0004  dbl/T 1.0006  p/b 0.333  argmax x 0.511 (cell half 1.047) phase 0.056, ratio at0 0.999  one node/T 41.1545
