@@ -1,0 +1,7 @@
+loops 1 cases, excess blocks, violations: 4 4 0
+loops 2 cases, excess blocks, violations: 432 496 0
+loops 3 cases, excess blocks, violations: 276480 315776 0
+
+real	0m1.661s
+user	0m8.042s
+sys	0m0.108s

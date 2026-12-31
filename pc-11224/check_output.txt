@@ -1,0 +1,11 @@
+CLAIM 1: PASS  all [4, 120, 8160] diagrams with 1, 2, 3 loops at random orthogonal momenta modulo 2^61-1: pressure terms cancel diagram by diagram, the sum equals the closed equation, significant diagrams [1, 6, 83]
+CONTROL: PASS (wrong input rejected)  closure without the W(max(a,b)) term does not match the two-loop diagrams
+CLAIM 2: PASS  omega from the exact beta function equals the root of 3w^2-2(3+e)w+4e(3-e)=0 through order e^9: 2 2/3 10/9 56/27 340/81 2186/243 14650/729 101270/2187 716950/6561
+CLAIM 3: PASS  orders 1 to 5 agree with the published series and with the conjecture, order 6 is 2186/243 against 2168/243. Integers 1 5 28 170 1093 7325 50635 358475 against 1 5 28 170 1084 7100 47152 315320
+CONTROL: PASS (wrong input rejected)  the conjectured fraction fails the same test at order 6
+CLAIM 4: PASS  high precision, not interval arithmetic: the closed equation gives the published gamma_nu in its scheme. One to three loops including order e: largest difference 3.1e-32. Four loops: 0.025810082353, published 0.02581007
+CONTROL: PASS (wrong input rejected)  a shift of the published three-loop constant by 0.001 is detected
+CLAIM 5: PASS  exact: combinatorial part of Lemma 1 (identity (3) and the degree bound) holds in all 276916 cases (diagram, time order, size order) with 1, 2, 3 loops. Floating point: for all 216 two-loop cases (diagram, time order), d = 14 and 200, three momentum pairs, |A_d| r1^2 r2^2 < 0.126 and d |A_d-A_inf| r1^2 r2^2 < 0.51
+CLAIM 6: PASS  floating point illustration: slopes at increasing scale, and their Aitken limit, against the exponent of the formula. e=0.30 slopes 0.7392 0.7394 0.7394, extrapolated 0.7394, formula 0.7394, conjecture 0.7364, noise estimate 2e-06. e=0.34 slopes 0.9268 0.9284 0.9292, extrapolated 0.9299, formula 0.9299, conjecture 0.9038, noise estimate 3e-05
+time 37 s
+ALL PASS

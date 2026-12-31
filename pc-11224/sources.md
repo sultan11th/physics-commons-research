@@ -1,0 +1,6 @@
+# Sources opened
+- https://arxiv.org/abs/2610.01507 : Evidence for an Obstruction to Perturbative Renormalization Group in Stochastic Turbulence. Five-loop series (eq. 2), conjectured closed form (eq. 8 to 13), model and scheme (End Matter). Poses the question.
+- https://arxiv.org/abs/2406.14575 : Theory of Turbulence for d to infinity, four-loop approximation. Model and scheme (eq. 9 to 23), large-d rule (Section 4), gamma_nu (eq. 42 to 44), the value 56/27 (eq. 47), diagram counts (Section 6). Eq. 46 and 48 as rendered in the HTML version do not match eq. 42 to 44, so no number is taken from them.
+- https://arxiv.org/abs/0809.1289 : Renormalization group in the infinite-dimensional turbulence, third-order results. Remarks on pressure at large d (Introduction), the earlier guess for omega (eq. 3.25), statement that the exact solution was not found (Conclusion).
+- https://iopscience.iop.org/article/10.1088/0305-4470/11/1/020 : Fournier, Frisch, Rose, Infinite-dimensional turbulence, J. Phys. A 11, 187 (1978). Abstract only.
+- https://ideas.repec.org/a/eee/phsmap/v249y1998i1p36-46.html : Falkovich, Kazakov, Lebedev, Particle dispersion in a multidimensional random flow with arbitrary temporal correlations, Physica A 249, 36 (1998). Abstract only.
