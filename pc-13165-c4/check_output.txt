@@ -1,0 +1,115 @@
+   [ok] sites above a level: distance of the laws at most half the sum of mean differences, exact: values 0.049 0.001 0.000
+   [ok] negative control: one hundredth of the sum is not enough
+   [ok] union bound: (2l+1)^2 l l^(-12) <= 7 l^(-9)
+   [ok] Lemma 12.3 (a): Y_i is 3-connected: 900 sets, 2905 components
+   [ok] Lemma 12.3 (b): |Y_i| >= min^(2/3)/5: smallest ratio 1.00
+   [ok] Lemma 12.3 (c), (d), (e) and |T| <= l + 972 h: 613 sets with a large complement
+   [ok] Y_* determines O_*: 613 of 613
+   [ok] negative control: for a set that is not *-connected Y is not 3-connected
+   [ok] negative control: constant 2 in place of 1/5 fails for a plane
+   [ok] nested cubes of 12.1 and their outer layers: 63 intervals, 54 outer layers connected
+   [ok] negative control: two opposite faces alone are not connected
+   [ok] Lemma 12.3 (a) to (e), exhaustive for side 2, exact: 1255 sets, 33885 pairs (set, walls), a cell in up to 9 of the Y_i
+   [ok] negative control: a cell can belong to more than one Y_i
+   [ok] cut 12.4 (i): after the cut C_- avoids the cells of W: 63 components
+   [ok] cut 12.4 (ii): cells away from L have no site of C_- in their neighbourhood: 116 cells
+   [ok] negative control: before the cut C_- meets W
+   [ok] Lemma 11.4: a good visited cell has only visited *-neighbours: 185 visited cells, 56 good, 51 with an unvisited neighbour
+   [ok] negative control: for bad cells this fails: 51 cells
+   [ok] constants of 12.6: 135^(3/2) <= 1569, 1569 * 8/7 <= 1794, 1/1794 - 2/10^4 >= 1/4000
+   [ok] constants of 12.7: 125/252 <= 1/2, (3/100)^3 < (1/30)^3, (4t+1)^3 <= 125 t^3, 4t+1 < 2(2t+1)
+   [ok] constants of 10.1: 45 * 600 = 27000, 1/27000 - 1/54000 = 1/54000, 1/256 > 1/300, (90 r + 1)^3 <= (91 r)^3
+   [ok] radii of 10.1: 2 r_2 >= r_1, r_2 + r_3 <= r_1, r_3 + 2 r_2 <= 4 r_1 - 1
+   [ok] (1 - 2^(-1/3)) >= 1/5 and 342 cells at sup-distance at most 3
+   [ok] exponents of 12.5: total at most (g/56) log(rho) when l <= delta_1 g: 4000 parameter sets
+   [ok] negative control: with l = 3 delta_1 g this fails
+   [ok] a value of epsilon_5 as required in 12.6 exists: 4 parameter pairs
+   [ok] f(g) <= g for both choices of f
+   [ok] growth of the component in 12.7 exceeds the allowed number of cells: 18 parameter sets
+   [ok] negative control: with a factor 10^6 in the allowed number it does not
+   [ok] number of 3-connected sets through a cell <= 342^(2(n-1)): n = 2: 342
+   [ok] Lemma 12.7: every slice with cells of W and of O_* contains a cell of Y_*, and |Y_*| >= n_0/9: 1047 sets, least ratio |Y_*|/n_0 = 1.00
+   [ok] negative control: |Y_*| >= 2 n_0 is false
+   [ok] numbers in Lemma 12.7: max(n_0 - j, j/8) >= n_0/9, (1/5) 2^(-2/3) >= 1/8, 500/e > 1
+   [ok] sizes of the cubes in Section 14: 8 parameter pairs
+CLAIM 1: PASS (finite checks)  Theorem A, whole interface within C log l (geometry, cutting, counting and constants of Sections 10 to 15 checked, the theorem rests on proof.md and on two cited theorems)
+   [ok] order lemma 9.3: moved flat box against bent boundary, given minus spins on Y, exact: 240 cases, least margin 0.0e+00
+   [ok] negative control: with b < a the order fails: 78 cases
+   [ok] pair inequality of Lemma 9.4, exact: 80 changes of a field
+   [ok] negative control: fields with h1 < |h2| violate it: 40 of 40
+   [ok] removal of the near part of a plus wall, inequality before (10.2), exact: 27 cases, 9 strict
+   [ok] negative control: the reversed inequality fails
+   [ok] (E1): edge marginal below the wired measure, exact: 292 increasing events
+   [ok] (E2): law of the edges outside C_-, exact: 71 values of C_-
+   [ok] connection bounds behind Lemma 10.2 (a) for every wiring tried, exact: 9 wirings outside the inner region
+   [ok] negative control: a wiring that involves inner sites can violate them: 4 of 4
+   [ok] Section 15: min(h^2/log l, h) >= u^2/(9 K_1) for 3h = u (log l)^(1/2) <= 3 K_1 log l, and c K_1 >= 12: 540 values
+   [ok] local antiperiodic shift identities, all columns, n = 2..5: 7728 cases
+   [ok] choices of H, R and the final inequality, exact: 300 parameter pairs
+   [ok] spoiled intervals <= 2 x maximal disjoint family: 3000 random families
+   [ok] a good cell is noisy with probability at most 2 exp(-g^2 m^2 q/32) per noise, against exact sums: 36 cases
+   [ok] negative control: the bound with 8 in place of 32 is too small
+   [ok] constants of Section 5, (7.2), (8.3), (8.4) and of Proposition 8.1, exact: 200 parameter pairs
+   [ok] choice of lambda in 8.8: exponent at most -(e c_2/2) min(M^2/log l, M): 80 parameter sets
+   [ok] negative control: with a larger lambda the exponent is positive
+   [ok] K <= 40 log l and log L <= 20 log l for L <= 2 l^19
+   [ok] 8.7: window field lowered by at most half, E t_u at least its half-field value and E s_u = 0, exact: 9 fields
+   [ok] negative control: a reversed field goes below it
+CLAIM 2: PASS (finite checks)  Theorems B and 1, Gaussian tail at one place (comparison, pair inequality, wall step, slab steps and constants checked on small systems, the theorems rest on proof.md)
+   [ok] Lemma 14.1: mean spin = P(B) - 2 P(B, minus) in the joint law of spins and edges, exact: 5 sites
+   [ok] negative control: the second term is needed
+   [ok] 16.5: conditional probability of the forced segment at least (min(p,1-p)^6/2^7)^2, exact: least value 1.4e-03
+   [ok] heights and radii of 16.1 to 16.4: 24 parameter sets
+   [ok] 16.5 and 16.6: C_5 |S_x| <= log l + 3 C_5 with the choices of c_2 = c_4
+   [ok] l^2/(log l)^4 columns with success probability c/l each: the mean number exceeds l^(1/2) for large l
+CLAIM 3: PASS (finite checks)  Theorem C, lower bound c log l (finite energy, mean spin identity and scales checked, the theorem rests on proof.md)
+   [ok] Lemma 2.3, sum of weighted derivatives after the noise equals the variance (50 digits): 192 cases
+   [ok] negative control: with noise mean 0.95 it exceeds the variance: 192 cases
+   [ok] Lemma 2.4, entries of b^t k^(-1) b, exact rationals: 960 entries
+   [ok] negative control: without the factor Q the bound on the entries fails: 960 entries
+   [ok] chessboard estimate and triangle inequality of Lemma 2.1 on the 4 x 4 torus: 42 random families
+   [ok] Lemma 2.5, alternating pattern on the 4 x 4 torus: largest log ratio 0.00e+00, without the cases 0 = 0 -5.42e-02
+   [ok] negative control: with noise mean 0.95 Lemma 2.5 fails: largest log ratio 3.77e+01
+   [ok] Theorem 2 on the 4 x 4 torus, nonlinear observables, random and alternating coefficients: 42 cases, largest log ratio -2.66e-15, without the cases 0 = 0 -5.22e-01
+   [ok] negative control: the exponential moment itself is above 1: 41 cases
+   [ok] cosh y <= 1 + y^2 for |y| <= 1, and it fails at y = 4
+   [ok] coefficients of Lemma 2.7: sums, support, sizes, exact: 38 cases
+   [ok] negative control: the sum of squares is not below K/100
+CLAIM 4: PASS (finite checks)  Theorem 2, exponential bound for any one-column observable (all lemmas checked on small systems and the bound itself on a torus, the theorem rests on proof.md)
+   [ok] boundary connectivity lemma: 6855 *-connected sets, all of the 2x2x3 box included
+   [ok] negative control: a set that is not *-connected violates it
+   [ok] nested fills lemma, and a line meets a fill in at most |G| cells: 1321 pairs, 305 with touching fills (all nested), 412 at distance 2 without contact
+   [ok] negative control: two adjacent single cells have touching fills that are not nested
+   [ok] witness sets of 6.5, two levels: 2080 points, 4 witnesses each
+   [ok] negative control: twice as many witnesses per level are not always available: 3 separated points in a run of 288
+   [ok] filter lemma, relevant heights (Lemmas 5.1, 5.2) and the counting in Lemma 6.1: 350 random cell configurations, 144 with relevant heights, largest increment 11.51
+   [ok] negative controls: no slack in the filter, incoherent signs: 15 and 25 of 25 fail as they must
+   [ok] inequalities between the scales k_i, s_i, m_i: 17 levels, log|W| from 1 to 1e400
+   [ok] steps in the written proof of (s4) and (s5): 44 values of (i, x)
+   [ok] negative control: these steps fail for x = 4
+   [ok] fills: |fill| <= 45 |G|^(3/2), the rest is one good component: 1756 cubes
+   [ok] negative control: constant 0.3 in place of 45 fails for a plane
+   [ok] isoperimetric constants 10.8 and 42.8 are below 45
+   [ok] number of *-connected sets with n cells through a cell <= 676^(n-1): n = 1..4: [1, 26, 711, 19980]
+   [ok] series bound x(1+x)/(1-x)^3 <= 2x at x = 1/10 (increasing ratio)
+   [ok] connection probability between its free and wired values for every boundary partition tried, exact: 16 random partitions, 0.9086 <= 0.9334 .. 0.9500 <= 0.9501
+   [ok] wired connection probability equals the mean spin with plus boundary, exact
+   [ok] negative control: cluster weight 1/4 reverses the order
+   [ok] crossing clusters of neighbouring boxes meet: 571 pairs in random bond configurations
+   [ok] Section 7, 1 - clip((1+a)h) <= (1+a)(1-h), exact: 324 cases
+   [ok] Section 7 Step 1, iterated filter bound with e replaced by 2.7182, exact: 180 columns
+   [ok] negative control: without the boundary term 4 k_I it fails
+   [ok] Section 7, constants of Steps 1 to 3 and f(Gamma) <= |Gamma|
+   [ok] negative control: sum k^2 x^k <= 2x is false at x = 1/5
+CLAIM 5: PASS (finite checks)  Theorems 3 and 4, filtered observable and rare bad cells (deterministic lemmas, geometry and constants checked, the estimates rest on proof.md and on two cited theorems)
+   [ok] E t_u decreases and the agreement set grows with the domain, exact
+   [ok] E t_u increases with the odd field, exact
+   [ok] Dobrushin box against the slab, exact
+   [ok] reflection positivity, bond line: least eigenvalue 3.2e-01
+   [ok] negative control: reversed field lowers E t_u
+   [ok] Dobrushin profile odd and increasing above the midplane, exact: centre values 0.9899 0.9995 0.9995 0.9995
+   [ok] bent boundary between moved flat boxes, exact: 312 means, least margin 7.05e-06
+   [ok] total variation at most half the sum of the differences of means, exact
+   [ok] negative control: without the move by a the bound fails: 214 cases
+CLAIM 6: PASS (finite checks)  Theorems 5 and D, auxiliary state, comparison, local states (small systems checked exactly, the infinite-volume statements rest on proof.md)
+ALL CLAIMS PASS their finite checks. The infinite-volume statements are not verified by this program.

@@ -1,0 +1,18 @@
+# Sources opened
+
+- Y. Shmalo, "A logarithmic bound on the Dobrushin magnetization profile in three dimensions", Zenodo 25686904, https://zenodo.org/records/25686904. Read in full. Closest earlier result for one place (height C log l), the overall scheme of 8.2 to 8.6, the open question quoted from its Section 7 (compared with the text of the PDF).
+- H. Duminil-Copin, S. Goswami and A. Raoufi, "Exponential decay of truncated correlations for the Ising model in any dimension for all but the critical temperature", arXiv:1808.00439, https://arxiv.org/abs/1808.00439. Sections 1.2 and 3.1. The two inputs of the proof: equation (3.1), local uniqueness for every boundary condition, attributed there to Pisztora 1996 and Bodineau 2005 together, and Corollary 1.4, ratio weak mixing.
+- J. Jiang and S. Lang, "No roughening transition for the Ising model on Z^d with d >= 4", arXiv:2611.27805, https://arxiv.org/abs/2611.27805. Sections 2 and 3. Antiperiodic slab, even and odd variables, folding comparison.
+- R. Gheissari and E. Lubetzky, "Maximum and shape of interfaces in 3D Ising crystals", arXiv:1901.04980, https://arxiv.org/abs/1901.04980. Abstract and passages on roughening in the introduction. Law of large numbers for the maximum at low temperature, the roughening prediction.
+- R. Gheissari and E. Lubetzky, "Tightness and tails of the maximum in 3D Ising interfaces", arXiv:1907.07173, https://arxiv.org/abs/1907.07173. Abstract and introduction. Tightness of the maximal height at low temperature, compared with Theorems A and C.
+- arXiv:2611.16943, "GFF for 3D Ising interfaces in three moves of Tetris", https://arxiv.org/abs/2611.16943. Abstract and introduction. Statement that the roughening predictions remain unproved.
+- S. Miracle-Solé, "Interfaces", arXiv:1206.4041, https://arxiv.org/abs/1206.4041. Section 4. Status of the roughening transition.
+- L. D'Alimonte and L. Gassmann, "Uniform analyticity of local observables in FK-percolation and analyticity of the Ising spontaneous magnetisation", arXiv:2604.18558, https://arxiv.org/abs/2604.18558. Definition 1.1 and Remark 1.3. Stronger forms of the two inputs, not needed.
+- A. Timar, "Boundary-connectivity via graph theory", arXiv:0711.1713, https://arxiv.org/abs/0711.1713. Abstract and list of theorems. Background for Lemma 3.1, which is proved in full here.
+- arXiv:2409.06079, "Logarithmic delocalization of low temperature 3D Ising and Potts interfaces above a hard floor", https://arxiv.org/abs/2409.06079. Abstract. Low temperature, compared with Theorem A.
+- arXiv:2112.05133, "Entropic repulsion of 3D Ising interfaces conditioned to stay above a floor", https://arxiv.org/abs/2112.05133. Abstract. Low temperature, compared with Theorem A.
+- arXiv:2505.16804, "Quantitative delocalization for solid-on-solid models at high temperature and arbitrary tilt", https://arxiv.org/abs/2505.16804. Abstract. A different model, lower bounds.
+- Zenodo 25645706 and 25645788, https://zenodo.org/records/25645706 and https://zenodo.org/records/25645788. Descriptions only. Near-critical surface tension and nucleation, no bound on the interface height.
+- Public issues #4726, #5658 and #8671 of the Physics Commons on block C4 of PC-13165. Titles and result summaries. Compared, not used, proofs not checked. Also #14655 on block C3 (PC-13161), text of the result only.
+
+Not opened, known through the papers above or from general knowledge: Dobrushin 1972, Pisztora 1996, Bodineau 2005 and 2006, the papers of Fröhlich, Simon and Spencer 1976 and of Fröhlich, Israel, Lieb and Simon on reflection positivity, and the paper of Raoufi on translation invariant Gibbs states.
