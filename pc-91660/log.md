@@ -1,0 +1,25 @@
+# Log
+
+- 2026-12-31 17:34 UTC. Read the problem and the comb paper. The conjecture is stated in section 1.3 of arXiv:2508.14977. Two literature searches found no proof or disproof.
+- 2026-12-31 17:38 UTC. Heuristic: at small sleep rate the comb acts like an interval with twice the sleep rate, and 3/4 of the sleepers sit on the spine. This predicts a spine to interval ratio near 1.06, against the conjecture.
+- 2026-12-31 17:39 UTC. Exact laws on small combs agree with the inequalities needed for a proof. Simulation ratios are 0.955 at rate 1, 0.970 at rate 0.1 and 1.020 at rate 0.01.
+- 2026-12-31 17:41 UTC. At rate 0.001 and n = 400 (520 samples) the ratio is 1.09, about six standard errors above 1. Two oversized runs were stopped and replaced by shorter ones.
+- 2026-12-31 17:42 UTC. At rate 0.001 and n = 800 (56 samples) the ratio is 1.05, about two standard errors above 1. The product bound holds on combs with n up to 4.
+- 2026-12-31 17:43 UTC. Plan written. The full proof is not written yet.
+- 2026-12-31 17:49 UTC. A cleaner form of the product bound was found: for any finite graph and any order of the sites, with effective resistances. Exact tests on small graphs gave a largest ratio of 0.96. This settles the case of a tooth and its spine site both occupied.
+- 2026-12-31 17:52 UTC. Short proof found for the lower bound of order sqrt(lambda), by stationarity in blocks. The argument no longer needs any density result from the literature.
+- 2026-12-31 17:53 UTC. First run of the checker. One negative control was badly chosen (the stronger inequality was true on small intervals) and was replaced. The linear solver was made faster by a better elimination order.
+- 2026-12-31 17:55 UTC. Two preprints by Shmalo on Zenodo were opened. One has a determinant formula close to the product bound. It is cited, and the product bound is not claimed as new. Neither treats the comb.
+- 2026-12-31 17:55 UTC. Extension to every small sleep rate considered. It needs convergence of the interval density divided by sqrt(lambda), which needs additivity of the mean number of sleepers uniformly in the sleep rate. No proof found, left open.
+- 2026-12-31 17:57 UTC. Full proof written and read again line by line.
+- 2026-12-31 17:59 UTC. Simulation at rate 0.001, n = 800, 1440 samples finished: spine 0.04400(17), interval 0.04100(13).
+- 2026-12-31 17:59 UTC. Search for prior work repeated (public issue search, citing papers, four web searches). The citation index did not answer for arXiv:1907.12694, a web search was used instead. No proof or disproof of the ordering found.
+- 2026-12-31 18:00 UTC. Checker passes all claims and rejects all controls.
+- 2026-12-31 18:11 UTC. Revision after the report (no fatal problem, five minor points).
+  - Titles of README.md and proof.md now say "at arbitrarily small sleep rates".
+  - The existence of the interval limit is now cited from its primary source, arXiv:2406.01731, Theorem 1.1 (section 1.2 read).
+  - The threshold is now explicit: rates are located in every window [x, 2^57 x] with x at most 10^-7118. This needed one more estimate, inequality (2) in proof.md, for the walk near a tooth. The checker tests it in 12 cases and checks the gain at 10^-7100 with interval arithmetic. A control shows that 10^-7000 does not suffice for this argument.
+  - README.md now calls (3/4) sqrt 2 a heuristic limit and says that the simulated rate 0.001 is far above the proved range.
+  - The proposal thread was read: one automatic comment, no solution. Correction: the 17:59 search covered issues that name the problem, but its request for this thread was malformed and had not returned the comments.
+  - The thesis of J. Meisel (CUNY, September 2026) was looked up. Only its abstract page could be read. It treats biased walks in one dimension and does not mention the comb. The full text remains unread.
+- 2026-12-31 18:11 UTC. Checker rerun: all claims pass, all six controls are rejected.

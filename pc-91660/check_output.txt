@@ -1,0 +1,25 @@
+CLAIM 1: PASS closing arithmetic: 1.05^58 > 6e, gain > 1.05001 at lam_0 = 10^-7100, formula of phi, constant 1/6. The theorem itself rests on proof.md, not on this line.  [0 s]
+  control rejected as it must be: 57 steps of gain 1.05 with one step of slack do not reach 6e
+  control rejected as it must be: the larger threshold 10^-7000 does not give the gain 1.05
+  n=1 lam=1/1000: E(T+B)=0.002995 E I(phi)=0.001996
+  n=1 lam=1/100: E(T+B)=0.029462 E I(phi)=0.019560
+  n=1 lam=1/10: E(T+B)=0.255019 E I(phi)=0.163498
+  n=1 lam=1: E(T+B)=1.171717 E I(phi)=0.636364
+  n=1 lam=3: E(T+B)=1.625324 E I(phi)=0.829787
+  n=2 lam=1/1000: E(T+B)=0.007315 E I(phi)=0.005316
+  n=2 lam=1/100: E(T+B)=0.071519 E I(phi)=0.051664
+  n=2 lam=1/10: E(T+B)=0.593396 E I(phi)=0.406746
+  n=2 lam=1: E(T+B)=2.498848 E I(phi)=1.389428
+  n=2 lam=3: E(T+B)=3.352525 E I(phi)=1.730246
+  n=3 lam=1/1000: E(T+B)=0.012953 E I(phi)=0.009954
+  n=3 lam=1/100: E(T+B)=0.125540 E I(phi)=0.095621
+  n=3 lam=1/2: E(T+B)=2.885291 E I(phi)=1.757703
+CLAIM 2: PASS E(T_n+B_n)(lam) >= E I_n(phi(lam)) exactly in 13 cases with n <= 3.  [11 s]
+  control rejected as it must be: the same with 4 lam in place of phi(lam) fails in 8 cases
+CLAIM 3: PASS P(final=w) <= prod lam deg(y_j) R_eff(y_j <-> y_(j-1), sinks): 1300 pairs (w, order) on 20 graphs, largest ratio 0.9960, and the comb form on 13 combs.  [11 s]
+  control rejected as it must be: the bound multiplied by 0.9 fails
+CLAIM 4: PASS P(w'+tooth) <= ((1+lam)/G+(1-s)/3) P(w'+spine) <= (1+lam) P(w'+spine) in 189 cases, deg R = 3K/2 for K = 2, 5, 20, and estimate (2) in 12 cases.  [11 s]
+  control rejected as it must be: the bound P(w'+tooth) <= P(w'+spine) fails
+CLAIM 5: PASS P(block not empty) >= q/(1+q) for 110 blocks in intervals n <= 5, and the exponential moment bounds of the number of sleepers and of small gaps.  [11 s]
+  control rejected as it must be: the bound P(block not empty) >= 2q fails
+ALL PASS
