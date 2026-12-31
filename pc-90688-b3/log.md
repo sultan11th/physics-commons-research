@@ -1,0 +1,21 @@
+# Log (UTC)
+
+- 2026-12-31 08:45 Start. Read the plan and the prior-work search. Public issue search: nobody had posted a rate R^-2 for this block.
+- 2026-12-31 08:54 First probe: 15 planar kernels with both families of mirrors. The oscillation of log S over ρ² stayed below 0.041. The bound with power 2 looked right.
+- 2026-12-31 08:55 Second probe: derivatives of the anisotropic part in three dimensions, scaled by |k|^(2-j), stay bounded.
+- 2026-12-31 08:58 Third probe: energy of the free field. The bound with a constant K added to S stays bounded.
+- 2026-12-31 09:05 Checker written. The first light cone test failed with ratio 5.82. The cause was a truncated transverse sum in the test. With full periods and exact torus momenta it passed.
+- 2026-12-31 09:06 Proof written in full. Random test of the slice lemma and of the chart of the complex circle: the constant is finite (3.19 in the test) and the margin is positive.
+- 2026-12-31 09:07 First pass against our own proof. Corrected: a box replaced by a ball in (7.2), a formula in Lemma 5, the wording of Theorem A(iii) and (iv).
+- 2026-12-31 09:09 Monte Carlo runs on the 3D Ising model at the critical point finished (L = 48, 16 runs). The scaled errors for spin and energy stay bounded for R = 3, 5, 6, 9. For the energy at R = 9 the statistical error is as large as the value.
+- 2026-12-31 09:09 Dead end as a new result: the lattice light cone is already public (Yates, Zenodo 25552313). It is now a remark with credit and no claim.
+- 2026-12-31 09:12 The constant of the circle bound is at least 1/12 for d = 2 (diagonal-bond free field). A first version stated this for all d. That was wrong, because the example is not symmetric in all coordinates for d >= 3. For general d the lower bound stays 1/24.
+- 2026-12-31 09:13 Checker rebuilt with separate claims for the Ising spin and the Ising energy. A negative control with couplings 0.26 and 0.14 did not violate the bound (0.31 to 0.35 against 0.384), so it was too weak. With 0.32 and 0.08 it does (0.59 to 0.65). All five claims pass.
+- 2026-12-31 09:14 Search repeated: public issues, papers and issues that cite the two papers of Qiu, Zenodo, web, theses and personal pages. No rate R^-2 found. Added Wang (unrefereed, no rate) to the comparison.
+- 2026-12-31 09:15 Reread the closest earlier text (Xu). The Fourier circle bound there is linear. Its quadratic bound concerns the inverse correlation length. Added to the comparison. Added a negative control to claim 2 and reran the checker. All five claims pass.
+- 2026-12-31 09:25 Revision after the report. It found no error in the theorems. Corrected: the checker called the height condition Lemma 5(a), it is Lemma 4.
+- 2026-12-31 09:26 Proof of Lemma 3: added that the slice extension is jointly continuous, which justifies the contour shift. Section 6, Step 1: added why the extensions to different balls fit together. Section 6, Step 5: added why the function of Lemma 5 and the extension of Step 2 agree.
+- 2026-12-31 09:26 New tests for the proof of Theorem B: angle bound of Lemma 5 at 10^6 points, decay of the harmonics of degree 4, 6, 8, norm equivalence for degrees up to 20, and the bound at complex radii and angles. All pass.
+- 2026-12-31 09:27 New simulation of the 3D Ising model at β = 0.2 (L = 40, 16 runs, about 5.1 10^8 clusters, of which a share of 0.0002 reaches half the box). The anisotropy of log S and its first two radial derivatives stay below the test value 0.2. This is a kernel that is not built from a free field.
+- 2026-12-31 09:27 Public issue search and Zenodo search repeated. Nothing newer on this question. Theorem 6.2 of Huang reopened: the exponent may depend on the number of spins and on the compact set. Added to the comparison.
+- 2026-12-31 09:28 Added which statements use Theorem B and which only Theorem A. Checker rerun, all five claims pass, output stored.

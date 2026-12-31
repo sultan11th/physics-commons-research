@@ -1,0 +1,2 @@
+largest K/A needed 3.1870545530574774
+min margin * e^{2y}/sin2t 0.23603024734399425 max Re 0.9670205660485348
