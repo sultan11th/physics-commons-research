@@ -1,0 +1,30 @@
+Part 1: interval certificate
+    cells 6000, residual bound 2.34e-11, max |g|^2 over cells <= 2.2500005 time 21 s
+    enclosure of ell, rounded outward: [2.32481022216, 2.32481022646]
+    enclosure functions contain 50 digit values, with second derivatives: True
+    negative controls: swapped lumping gives an ordered interval: False , shifted digits accepted: False
+CLAIM 4: PASS certified 2.32481022 < ell < 2.32481023 for the ell of claim 3 (interval arithmetic plus Section 9)
+Part 2: one coherent interval at the detector
+    A(k) against the resolvent on the half line, extrapolated to |z|=1, max deviation 1.3e-06
+    chains done, time 70 s, total probability defect 6.4e-11
+    1/p=8: absorption error 0.0263, scaled drift error 0.0153, L1 error of the one-interval kernel 0.1401
+    1/p=16: absorption error 0.0106, scaled drift error 0.0076, L1 error of the one-interval kernel 0.0757
+    1/p=32: absorption error 0.0046, scaled drift error 0.0038, L1 error of the one-interval kernel 0.0404
+CLAIM 2: PASS numerical test only (the law A(k) and the one-interval limit are proved in Sections 4 and 5)
+Part 3: formula for ell
+    formula 2.3248102237, discrete ordinates 2.3248102237, (1/2)mean H = 1.0000000000, (1/2)mean vH = 1.4142135624
+    partial sums n=0,1,2,5,10: [2.18738953 2.29625017 2.31885402 2.32475614 2.3248102 ] below ell and within the proved error bound: True
+    exactly solvable walls A=2v/(l+v), l=Gamma+1/Gamma: max error 1.6e-14
+    fully absorbing wall: 1+2/pi=1.6366197724, discrete ordinates 1.6366197724
+    negative control, wrong reflection law accepted: False
+CLAIM 3: PASS numerical test only (the formula and its error bound are proved in Sections 7 and 8)
+CLAIM 5: PASS certified ell - (1+2/pi) > 0.68. The value 1+2/pi for a wall that absorbs everything is known, is proved again in Section 8 and is tested here
+Part 4: exact chains against the theorem
+    1/p=8 N=480: bulk F/(1-2j/N) in [1.925551, 1.925553], flux constant B 1.925551, sup |F|=1.8775, p*a=2.057621, sup bulk |F-ell(1-2j/N)|=0.1996
+    1/p=16 N=640: bulk F/(1-2j/N) in [1.974747, 1.974799], flux constant B 1.974481, sup |F|=1.9250, p*a=2.191138, sup bulk |F-ell(1-2j/N)|=0.1750
+    1/p=32 N=1120: bulk F/(1-2j/N) in [1.999792, 1.999912], flux constant B 1.998673, sup |F|=1.9522, p*a=2.257914, sup bulk |F-ell(1-2j/N)|=0.1625
+    ell - p*a: [0.26719 0.13367 0.0669 ] ratios [0.5 0.5] first order extrapolation 2.32469
+    negative control, the value 1+2/pi without reflection accepted: False
+CLAIM 1: PASS consistency test only (the limit theorem is proved in Sections 2 to 6)
+    total time 71 s
+ALL CLAIMS PASS
