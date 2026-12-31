@@ -1,0 +1,6 @@
+# Sources opened
+
+- Zhang and Cui, note and README at the pinned version, https://github.com/DelicateNorman/thermal-extrema-spacing/tree/59c2bf36f8d8acb90d54e0eb460d63d71db0d51d (files proof.md and README.md). Taken: the model, the inequality T(v) > T(-v) (reproved here), the limit results and the enclosures at e = 3/4 for comparison, and the statement that the global comparison is open.
+- Proposal issue 14237 with its comments, https://github.com/OpenRSI-Foundation/physics-commons/issues/14237. Taken: the exact question.
+- Cowan and Agol, arXiv:1011.0428, https://arxiv.org/abs/1011.0428 (abstract and Section V). Taken: the preprint says "The minimum in the light curve occurs half an orbit from the maximum" for a circular orbit.
+- Zequn Xie (zqxie77), "Two matched comparisons for thermal phase curves", https://github.com/zqxie77/physics-commons/blob/9e74f9cb451c251d2895cc50944304d6cf7751cb/solutions/zqxie77/PC-91455/submission/proof.md, with public issue https://github.com/OpenRSI-Foundation/physics-commons/issues/15371. Taken: long waves win at all sufficiently small e (Theorem 1), the comparison at fixed e reverses at large e (Theorem 2), and the statement that the global question stays open. Not used in the proof.
