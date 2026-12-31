@@ -1,0 +1,22 @@
+# Log
+
+- 2026-12-31 17:04 UTC. Read the problem statement. Public issue search shows no earlier answer.
+- 2026-12-31 17:06 UTC. Rebuilt the weighted (4,10) Alm matrix. Its roots agree with the stated brackets at all four ratios. The (4,16) matrix gives smaller roots at all four.
+- 2026-12-31 17:06 UTC. Checked in exact integers that G(4,16) is at most G(4,10)^2 coefficient by coefficient, with strict inequality in 65600 coefficients, and that G(4,10)^2 has no zero entry.
+- 2026-12-31 17:06 UTC. Floating-point strip transfer matrix for bridges, checked against direct enumeration up to length 16. Irreducible bridges up to span 11 pass all four lower targets. Span 10 is not enough at r = 3/4. These values are not yet certified.
+- 2026-12-31 17:12 UTC. Bridges in the vertical direction give much better lower bounds than horizontal ones (floating point, span 10: 1.23463 against 1.22318 at r = 1/10). Changed the lower route to vertical bridges.
+- 2026-12-31 17:12 UTC. Finite-memory automata beat the (4,16) matrix already at memory 12. Changed the upper route to them. The comparison with the (4,10) matrix for every r still works by Perron-Frobenius.
+- 2026-12-31 17:12 UTC. Closed form for span 2 agrees with the strip matrix. Dead end: an automaton that also drops sites blocked by obstacles is not better and has more states from memory 12 on.
+- 2026-12-31 17:18 UTC. Dead end: plain rounding of the upper vector fails at nearly trapped states. Repaired by raising entries to ceil(T V / U) and testing again.
+- 2026-12-31 17:21 UTC. Span 12 and memory 20 certified at all four ratios.
+- 2026-12-31 17:22 UTC. A rough ratio estimate from short walks at r = 1/10 was below the certified lower bound. Direct enumeration to 21 steps shows that the estimate still increases and passes the bound, so there is no conflict.
+- 2026-12-31 17:24 UTC. Repeated the search for earlier work (web, Zenodo, public issues, the proposer's repository). No weighted two-sided bound found. The search for citing papers timed out at first. Repeated at 17:29 UTC: one paper cites He, and it does not concern weighted lower bounds.
+- 2026-12-31 17:25 UTC. First full run: the upper claims failed because the printed upper digits had not been entered. Entered them. The next full run passed.
+- 2026-12-31 17:28 UTC. Wrote the proof. Tested the order of all bounds at 21 ratios between 0.001 and 1000 without a failure. Added a test of the printed table of bridge sums.
+- 2026-12-31 17:29 UTC. Final full run of the checker: all five claims pass. Deliverables complete.
+- 2026-12-31 17:40 UTC. Revision after the report, which found no fatal problem and seven minor ones. Enumerated all vertical bridges up to 23 steps with a new independent program. Public issue search: nothing new on this problem.
+- 2026-12-31 17:41 UTC. Checker: the strip matrix is now compared with that enumeration for all spans 1 to 12, the rounding test includes the weight 1 (and its description is corrected), an unused parameter is removed.
+- 2026-12-31 17:42 UTC. Checker: the memory-12 test now goes to 14 steps, since the old one to 10 steps could not tell memory-12 walks from self-avoiding walks. The memory-20 automaton is compared with the exact counts up to 21 steps, with memory 18 as a negative control.
+- 2026-12-31 17:43 UTC. Texts: cited Borgs, Chayes, King and Madras for the comparison with the unweighted constant, stated that U_10(r) is not a closed form and which comparison is made for all r, and put two log entries in time order.
+- 2026-12-31 17:45 UTC. Full run of the revised checker: all five claims pass in 139 s. No bound and no claim has changed.
+- 2026-12-31 18:32 UTC. The question was edited: it now asks for certified widths. Texts and the comparison part of the checker adapted. The targets at r = 1/10 and 1/4 are met, those at r = 1/2 and 3/4 are not, so the claim is now a partial result. No bound has changed.

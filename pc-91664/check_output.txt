@@ -1,0 +1,43 @@
+  strip matrix = direct enumeration of bridges, spans 1-6, length <= 13: True
+  strip matrix = independent enumeration, spans 1-12, length <= 23 (count and weighted sum): True
+  renewal subtraction = direct count of irreducible bridges: True
+  rounded products agree with exact integer arithmetic on 60010 cases, weight 1 included: True
+  closed form of A_1 matches the enumeration up to length 13: True
+  closed form of A_2 matches the enumeration up to length 13: True
+  A_1 = 1 is m^2 - (1+r) m - r = 0 with root P(r): True
+  negative control, one wrong coefficient is detected: True
+CLAIM 1: PASS  finite facts behind the lower bound for all r (the theorem itself is proved in proof.md)  [40 s]
+  4-step walks 100, 10-step walks 44100, square of the zero pattern of G has no zero: True
+  witness for the strict inequality: EEEEEENNWWWSSEEN
+  automaton counts = direct counts of memory-k walks, (k, steps) = (4,10), (6,10), (8,12), (12,14): True
+  negative control, memory 6 and memory 8 counts differ: True
+  sixth roots of the Perron roots of G lie in the four stated brackets: True
+CLAIM 2: PASS  finite facts behind U_k(r) < (4,10) bound for all r (the theorem itself is proved in proof.md)  [42 s]
+  r=1/10  L=1.235314  renewal mass up to span 12 in [1.000006469, 1.000024642]
+  inside the printed bounds 1.000006 and 1.000025: True
+  r=1/4  L=1.521979  renewal mass up to span 12 in [1.000002072, 1.000013539]
+  inside the printed bounds 1.000001 and 1.000014: True
+  r=1/2  L=1.926339  renewal mass up to span 12 in [1.000003862, 1.000013290]
+  inside the printed bounds 1.000003 and 1.000014: True
+  r=3/4  L=2.286368  renewal mass up to span 12 in [1.000000585, 1.000009504]
+  inside the printed bounds 1.0000001 and 1.00001: True
+  negative control, L + 0.0002 has mass below 1 and is not accepted: True
+CLAIM 3: PASS  certified lower bounds at r = 1/10, 1/4, 1/2, 3/4  [80 s]
+  memory 20 automaton accepts exactly the SAWs up to 21 steps (independent enumeration): True
+  negative control, memory 18 accepts 900970204 walks of 20 steps against 897697164 SAWs: True
+  r=1/10  U=1.258417  states 3947021  T V <= U V: True
+  r=1/4  U=1.553221  states 3947021  T V <= U V: True
+  r=1/2  U=1.968626  states 3947021  T V <= U V: True
+  r=3/4  U=2.338521  states 3947021  T V <= U V: True
+  negative control, U - 0.0001 is rejected: True
+CLAIM 4: PASS  certified upper bounds at r = 1/10, 1/4, 1/2, 3/4  [136 s]
+  r=1/10  L > span-1: True  L > sqrt(r) mu_K: True  L < U < (4,10): True
+  r=1/4  L > span-1: True  L > sqrt(r) mu_K: True  L < U < (4,10): True
+  r=1/2  L > span-1: True  L > sqrt(r) mu_K: True  L < U < (4,10): True
+  r=3/4  L > span-1: True  L > sqrt(r) mu_K: True  L < U < (4,10): True
+  r=1/10  width U - L = 0.023103  target 1/40  met: True
+  r=1/4  width U - L = 0.031242  target 1/30  met: True
+  r=1/2  width U - L = 0.042287  target 1/30  met: False
+  r=3/4  width U - L = 0.052153  target 1/30  met: False
+CLAIM 5: PASS  the comparisons hold with strict inequality, and the width targets are met at r = 1/10 and 1/4 (not at 1/2 and 3/4)  [136 s]
+ALL PASS

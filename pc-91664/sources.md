@@ -1,0 +1,11 @@
+# Sources opened
+
+- He, "Upper bounds for the connective constant of weighted self-avoiding walks", https://arxiv.org/abs/2508.01993 . Theorem 2.2 with (2.9), Remark 2.5, Table 1, the caption of Figure 1, and the open direction in Section 5. Definition of the (m,n) matrix bound.
+- Grimmett and Li, "Weighted self-avoiding walks", https://arxiv.org/abs/1804.05380 . Weighted bridges, (2.10), Theorem 2.5 (bridge constant equals the connective constant), Theorem 2.7 with (2.14).
+- Borgs, Chayes, King and Madras, "Anisotropic self-avoiding walks", Technical Report MSR-TR-99-62, https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-99-62.pdf . Proposition 2.2(ii): the growth rate is log-convex in the logarithms of the weights. This is behind the comparison with sqrt(r) times the unweighted constant. No proof uses it.
+- Jensen, "Improved lower bounds on the connective constants for two-dimensional self-avoiding walks", https://arxiv.org/abs/cond-mat/0409381 . Irreducible bridges and their generating functions by span, unweighted. Known method.
+- Couronne, "New upper bound for the connective constant for square-lattice self-avoiding walks", https://arxiv.org/abs/2211.16146 . Abstract and the description of the Ponitz-Tittmann automaton in Section 2. Known method.
+- Ponitz and Tittmann, "Improved Upper Bounds for Self-Avoiding Walks in Z^d", Electronic Journal of Combinatorics 7 (2000) R21, https://www.combinatorics.org/ojs/index.php/eljc/article/view/v7i1r21 . Abstract page only. Finite-memory automata.
+- Hernandez, "Irreducible bridges evaluated at a point: certified lower bounds for self-avoiding-walk connective constants on the square, triangular, kagome and five other Archimedean lattices", https://zenodo.org/records/24625408 . Record page and abstract in this session, Sections 2 and 3 in the prior-work search. Unrefereed. Closest earlier method for the lower bound.
+- Kamieth, README of saw-c38a-lean, https://raw.githubusercontent.com/brainsandmolecules/saw-c38a-lean/main/README.md . The unrefereed unweighted lower bound 2^64/7005116370000000000, used only as a comparison number.
+- Table of constants, entry 38a, https://raw.githubusercontent.com/teorth/optimizationproblems/main/constants/38a.md . List of unweighted bounds. It has no weighted entry.
