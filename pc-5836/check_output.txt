@@ -1,0 +1,24 @@
+   [ok] d=4: residuals max 2.47e-47, |Dw|^2=0.000124, |khat|^2=0.00294 (both nonzero)
+   [ok] d=5: residuals max 5.38e-47, |Dw|^2=9.42e-05, |khat|^2=0.00281 (both nonzero)
+   [ok] negative control: a metric with another cosmological constant fails (residual 0.625)
+CLAIM 1: PASS  reduced equations (Lemma 5) on inhomogeneous exact solutions, 50 digits
+   [ok] m=2: |G' - formula|, |Q' - formula| <= 8.4e-15, smallest |G'| 0.59
+   [ok] m=3: |G' - formula|, |Q' - formula| <= 8.2e-14, smallest |G'| 11
+   [ok] negative control: wrong coefficient of |Dw|^2 fails (error 0.17)
+CLAIM 2: PASS  identities for G' and Q' of Lemma 8 for random data on tori, m = 2, 3
+   [ok] mu_1=m/(m-1), mu_2-2=4/(m-1), (m-1)mu_2-m=m+2, m=2..40, exact fractions
+   [ok] S^3 TT direction (1, -1, 0): functional/(|h|^2 vol) = 2.0, predicted (1/4)(6+2)=2
+   [ok] S^3 TT direction (1, 1, -2): functional/(|h|^2 vol) = 2.0, predicted (1/4)(6+2)=2
+   [ok] S^3 TT direction (3, -1, -2): functional/(|h|^2 vol) = 2.0, predicted (1/4)(6+2)=2
+   [ok] functional > 0 on 500 random left-invariant metrics (smallest 0.0133)
+   [ok] d=4 exact nonlinear constraint data: l=1 part of (eta,varpi) over N = 4.2e-02, 4.0e-03, 4.1e-04 for amplitudes 1e-2, 1e-3, 1e-4
+   [ok] same data: Q/E_s >= 0.606, (Q'-Q/2)/E_s <= -0.317 (E_s the scalar energy)
+CLAIM 3: PASS  Lemma 10: constants (exact), second variation on S^3, and the estimates on nonlinear constraint data
+   [ok] direction (1, -1, 0): constraint 7.7e-12, G identity rel. error 5.4e-9, G(t=0)=0.000124, G(t=-5)=0.0169
+   [ok] direction (1, 1, -2): constraint 1.3e-11, G identity rel. error 5.3e-9, G(t=0)=0.000372, G(t=-5)=0.0498
+   [ok] direction (2, -3, 1): constraint 1.6e-11, G identity rel. error 5.7e-9, G(t=0)=0.000217, G(t=-5)=0.0299
+CLAIM 4: PASS  nonlinear homogeneous vacuum solutions, d=5: G identity holds and e^{-t/2}G grows towards the horizon
+   [ok] d=4..12: P'=(2r/(m+1))(1-(r0/r)^(m+1)), P(r0)=P'(r0)=0, P''(r0)=2, Ric=g, and int dr/P finite away from r0
+   [ok] negative control: a non-extremal mass has no double zero at r0
+CLAIM 5: PASS  the exact outer and inner regions (Lemma 12 and Theorem B)
+ALL CLAIM CHECKS PASS

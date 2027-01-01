@@ -1,0 +1,16 @@
+# Log
+
+- 2026-12-31 12:18 UTC. Read the problem entry and the public issues. No earlier answer found. Opened the four papers in the source list.
+- 2026-12-31 12:18 UTC. Searched for a C^2 rigidity result for static extremal horizons with positive cosmological constant. None found.
+- 2026-12-31 12:18 UTC. Derived the reduced static equations with the norm of the Killing field as time. They vanish on extremal Schwarzschild-de Sitter and Kasner-de Sitter.
+- 2026-12-31 12:18 UTC. Linear scalar modes with l >= 2 all grow towards the horizon. This speaks for exclusion at C^2. The nonlinear estimate is not yet proved.
+- 2027-01-01 07:08 UTC. Prior-work search. No public result at C^2 found. Closest are arXiv:2611.11495v1 Corollary 4.14 (high finite regularity) and a public repository that states C^10 uniqueness for rotating horizons in d = 4 without a proof in its main text.
+- 2027-01-01 07:08 UTC. Dead ends: Zenodo, Hexagon, personal pages and talk slides hold nothing on the C^2 question. A doctoral thesis (Katona, Edinburgh 2024) poses it and leaves it open.
+- 2027-01-01 07:08 to 07:24 UTC. Route found for all d at once: energy at the level of first derivatives of the slice metric, with the normalised total scalar curvature as the potential energy. Both identities confirmed on random data.
+- 2027-01-01 07:08 to 07:24 UTC. First run of the checker failed in Claim 1 because the nontriviality threshold (size of the lapse gradient) was larger than its value at the test point. The residuals were below 1e-46. Point and threshold changed at 07:24 and shortly after.
+- 2027-01-01 07:24 to 07:30 UTC. Global step: a closed acausal slice need not be a Cauchy surface. Solved with curvature defect tensors and the bounded range of x along causal curves.
+- 2027-01-01 07:30 to 07:31 UTC. Own line-by-line check of the proof. Repaired: critical points for d = 4, convergence of the sphere coordinate at the horizon, openness of the domain of dependence near the slice. Added a test with inhomogeneous nonlinear constraint data.
+- 2027-01-01 07:24 and 07:32 UTC. Repeated the public issue search, the citation search and the web search. No other answer and no C^2 result found.
+- 2027-01-01 07:32 UTC. One more web search on the general theorem (convergence to the Nariai cylinder at low regularity) found nothing closer. Final run of the checker.
+- 2027-01-01 07:48 UTC. Revision after an independent report (no fatal problem found). Added the comparison with Khuri and Woolgar, arXiv:1710.09669, after opening it. Corrected the remark on regions that cross horizons: the theorem covers only parts that are themselves globally hyperbolic. Stated that the cut-and-paste example shows only that connectedness is not enough. Replaced the common time of the entries of 2027-01-01 by the time ranges known from file times and command output.
+- 2027-01-01 07:48 UTC. Wrote out the steps that the report had not derived again: the uniform commutator estimate (Lemma 6), the linearisation in the gauge lemma (Lemma 9), the fit across the horizon (Theorem A), and the system for the curvature defect (Theorem B, Step 3). The regularity of isometries was only asserted before. It is now Lemma 0 with a proof. No statement of a theorem changed. Checker rerun without changes to the program, all checks pass.
