@@ -1,0 +1,21 @@
+# Log
+
+- 2027-01-01 09:47 UTC. Read the problem entry. No earlier issue names the problem.
+- 2027-01-01 09:48 UTC. Read the posing paper. Simulated the gap process with a soft wall, one iteration from the dilute kernels. The second moment levels off near 0.005 at scaled density 1. Without force noise it falls as 1/lambda.
+- 2027-01-01 09:49 UTC. Independent hard-wall check through free flights between collisions. Same value within errors. Three literature searches found no newer result.
+- 2027-01-01 09:51 UTC. Wrote the plan. Decision: attempt a proof that higher moments survive.
+- 2027-01-01 10:05 UTC. Proof closed on paper. Main simplifications: a stationary frame for the pair measure, a stability lemma for the reflected path, and convexity bounds that reduce the response to differences of paths.
+- 2027-01-01 10:08 UTC. Wrote a self-consistent stationary solver. It confirms kappa = chi_0 and the velocity variance identity.
+- 2027-01-01 10:10 UTC. First run of the checker failed two claims. The energy test compared a continuous identity with a coarse time step. It was replaced by the exact balance of the discrete scheme. The sample for the lag tail was too small. It was enlarged.
+- 2027-01-01 10:12 UTC. Ten further seeds of the discrete balance: mean 0.0003, standard error 0.0011.
+- 2027-01-01 10:15 UTC. Wrote the proof. Self-review: uniform far-past bound added, interval ends rounded outward, constants rechecked at 50 digits.
+- 2027-01-01 10:16 UTC. Repeated the literature search. Nothing answers the question.
+- 2027-01-01 10:18 UTC. The log of the run at density 0.5 and lambda 800 was deleted by mistake. Two runs at density 2 and lambda 50 shared temporary files and were discarded. All were rerun.
+- 2027-01-01 10:24 UTC. Runs finished, table filled, final checker run and final public issue search (no issue on this problem).
+- 2027-01-01 10:27 UTC. The identity was off by up to 0.012 at density 2. Longer windows and more sweeps bring it back to 1 within about 0.002, so the time window caused it. Noted in the README.
+- 2027-01-01 10:41 UTC. Revision after an independent review. The title, the answer line and the theorem now carry both conditions: the stationary regime is the premise of the question and is not proved, and bounded chi_1 is an assumption of ours. Lemmas renumbered in order. Three short proof steps written out in full. The known derivative of the Skorokhod map is cited (arXiv:1602.01860, Section 6).
+- 2027-01-01 10:41 UTC. Checker rerun after the text changes: exit 0, five PASS, output identical to the stored file.
+- 2027-01-01 10:47 UTC. Time-step study at density 0.5 finished. A coarse step makes chi_2 too large by more than the printed errors. chi_1 and the response mass at long lags hardly move.
+- 2027-01-01 10:49 UTC. Same test started at density 1. The first start of the run at lambda 800 used too many processes. It was stopped and restarted with 12.
+- 2027-01-01 11:02 UTC. Test at density 1 finished. Two README sentences were too strong and were corrected: chi_2 falls by about a factor 2 from lambda 100 to 800 (not by less), and the long-lag mass shows no significant decrease. The step table and a note on the row at density 0.5 and lambda 800 were added.
+- 2027-01-01 11:03 UTC. Step table compared with the output of `src/table.py`, three last digits corrected. Final checker rerun: exit 0, five PASS, output identical to the stored file. Public issue search: no issue on this problem.
