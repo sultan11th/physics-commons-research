@@ -1,0 +1,24 @@
+Checks of the explicit steps. The theorem itself is proved in proof.md.
+   two strands: errors 6.4e-12 (A'->W'), 2.2e-14 (W2' kept), initial gap 2.1e-02, |dw|^2-1 at most 2.2e-16
+   conformal metric: first strand 6.5e-12. Negative control: it moves the second strand by 2.1e-02
+   size of the metric change for kappa=0.05, 0.005, 0.0005: two strands 0.173, 0.171, 0.171, conformal 3.1e-02, 3.0e-03, 3.0e-04
+   powers of rho in (28), rho=1/2,1/4,1/8 and B=14,18: smallest and largest ratio for derivatives of order 0,1,2: 1.341 1.341, 4.501 4.509, 42.013 42.281
+   same for the Hamiltonian of the box map, bound t^2 rho^(-4): 2.709 2.709
+CLAIM 1: PASS exact two-strand correction (Lemma 3) by integrating the corrected geodesic flow, and the powers of rho in (28), both tested on the flat strip
+   error of the limit map divided by N*lambda^N for N=20,30,40,60: 0.8065, 0.7804, 0.7673, 0.7542
+   Henon form in a window: error divided by delta for three values of delta: 15.117, 15.115, 15.115
+   negative control: with the wrong sign in the second component the error is 0.0455
+CLAIM 2: PASS limit of long returns (Lemma 9) and Henon form in windows (Lemma 10), tested on a model saddle with 60 digits
+   identities checked: 15, negative control (a repeated direction does not span): True
+CLAIM 3: PASS trace formulas of Lemma 2 and (21), algebra of Lemma 11, exact symbolic identities
+   t=0.20: distance of the unstable branch from the loop 2.76e-02, splitting of the branches 5.16e-15
+   t=0.10: distance of the unstable branch from the loop 1.37e-02, splitting of the branches 6.11e-16
+   t=0.05: distance of the unstable branch from the loop 6.82e-03, splitting of the branches 1.11e-15
+   join with splitting 1.3e-02: correction potential 4.8e-05, outside [c1,F(c2)] it is 3.5e-14, invariance defect 7.7e-08, without correction 5.3e-03
+CLAIM 4: PASS branches O(t) close to the loop and the join formula (12), tested on a kicked twist map in floating point
+   p/q=2/3: 8 periodic points found, trace minus 2 is -0.00106 at the elliptic one and 0.00106 at the hyperbolic one
+   p/q=3/5: 8 periodic points found, trace minus 2 is -2.43e-8 at the elliptic one and 2.43e-8 at the hyperbolic one
+   p/q=5/8: 8 periodic points found, trace minus 2 is -1.31e-16 at the elliptic one and 1.31e-16 at the hyperbolic one
+   p/q=8/13: 8 periodic points found, trace minus 2 is -1.77e-32 at the elliptic one and 1.77e-32 at the hyperbolic one
+CLAIM 5: PASS non-hyperbolic periodic points of Section 2.3, tested on a model map with 50 digits
+ALL PASS
