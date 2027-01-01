@@ -1,0 +1,9 @@
+CLAIM 1: PASS  exponent conditions hold exactly for 1/6 < alpha <= 1/4 (controls alpha=1/10, 1/6 and 1/4+1e-6 fail). The theorem rests on the written proof
+CLAIM 2: PASS  area integrals, contour formulas and h_t = -dF/dx agree, all differences below 1e-7, fluid on the interface lags the contact point (control with reversed sign disagrees)
+  Lemma 5 in the leading regime: (c h^s/(L d), gap/lower bound) = (74.2, 2.903), (119.8, 2.888), (78.3, 3.054), (79.3, 3.164)
+CLAIM 3: PASS  flux inequality u1(q,0)-u1(x,y) >= c h^s - L|x-q| held in 1480 random tests, smallest relative margin 0.559 (reversed strength failed in 17 of 17 controls)
+  Lemma 3: |u2|/(sum of the terms in the proof) <= 0.764, (sum of terms)/(C1 (|p| h^s + h)) <= 0.545
+CLAIM 4: PASS  normal velocity bound |u2| <= C1(|h_x| h^s + h) held in 418 random tests (control: |u2|/h exceeds 1000, so a bound by C h alone would be wrong)
+CLAIM 5: PASS  closed form of the minimum confirmed at 50 digits, contradiction reached at r0 = 10^-k with k = [656, 66, 27] for alpha = 0.17, 0.2, 0.25 and c=1, L=1000, t=0.001 (controls b > 1/s and alpha = 1/6 give none)
+CLAIM 6: PASS  exponent conditions of Theorem 2 hold exactly at 3980 rational pairs with 2alpha <= gamma < min(1, 2alpha/(1-2alpha)) (controls at gamma = 2alpha/(1-2alpha) and gamma < 2alpha fail). Theorem 2 and Corollary 3 rest on the written proof
+ALL CLAIMS PASS
