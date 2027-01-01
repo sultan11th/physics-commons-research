@@ -1,0 +1,10 @@
+CLAIM 1: PASS  TEST ONLY (theorem: proof.md): over 41 parameter points no period with N=2..5 beats the best pair found. Largest excess -1.1e-13 < 1e-8. Published optimal times at (0.4,1.5,0.63,0.93) reproduced to 1e-6
+CLAIM 2: PASS  PROVED SYMBOLICALLY: A^2, AA*, A*A, W^2-k0^2 n_y^2=(c^2-z^2)(c'^2-zbar^2), tr QQ^T=1-n_y^2
+CLAIM 3: PASS  sign lemma: algebraic certificate proved symbolically, 20000 exact rational cases. TEST: 197376 eligible random cases, 0 with the wrong sign
+CLAIM 4: PASS  TEST at 60 best pairs: mirror bounds of Lemma 6(a) (excess 4.4e-16), pulse bound of Lemma 6(b) (log excess -4.5e-04), signs True, n_y=0 at half dwell (|n_y|<=4.0e-14)
+CLAIM 5: PASS  TEST: three repetitions attain the bound (error 2.3e-15). Lengthening one dwell by 5% loses value (smallest relative loss 1.9e-04). The equality statement is proved in proof.md
+seconds: 6
+CONTROL A (wrong sign of sigma_y in AA*): rejected
+CONTROL B (bound by the best EQUAL-time pair at p!=q): rejected, excess 7.36e-03
+CONTROL C (sign lemma with prices allowed above 1): rejected, 371 counterexamples in 5832
+ALL PASS

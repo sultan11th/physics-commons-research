@@ -1,0 +1,25 @@
+# Log
+
+- 2026-12-30 03:43 UTC. Started. Read the problem entry. No earlier answers are recorded.
+- 2026-12-30 03:46 UTC. Scanned random parameters. The known two-norm test fails at about 18 percent of them.
+- 2026-12-30 03:48 UTC. Searched for ties between two different best pairs. None found.
+- 2026-12-30 03:49 UTC. Direct search with two and three pairs. No improvement over one repeated pair.
+- 2026-12-30 03:53 UTC. Dead ends: concavity in the dwell times for two or more pairs, and two pairing inequalities.
+- 2026-12-30 03:54 UTC. Dead end: two extra parameters in the norms repair none of the failures.
+- 2026-12-30 03:55 UTC. Found that the value of a critical period splits into a sum over switching points. Checked numerically, with some branch mismatches still open.
+- 2026-12-30 03:57 UTC. The edge function is unbounded on the full plane, so a domain restriction is needed.
+- 2026-12-30 04:02 UTC. The edge function is concave at more than 99 percent of tested edges. A few exceptional edges of non-optimal periods exceed the bound.
+- 2026-12-30 04:03 UTC. Closed the first assessment. The full question looks worth a long attempt by proof.
+- 2027-01-01 05:20 UTC. Prior-work search done. No public source gives the full comparison. Public partial results cover weak coupling, strong coupling and small reference losses. Intermediate coupling is open.
+- 2027-01-01 05:23 UTC. Tested a two-sided bound per switching point on boxes of states. It fails at skew states for large v with p near 1. Dead end.
+- 2027-01-01 05:28 UTC. Tested monotonicity and a maximum principle for the same bound. The boundary statement has counterexamples. Dead end.
+- 2027-01-01 05:36 UTC. New route: compare an optimal chain with its mirror image, using that all factors are symmetric matrices.
+- 2027-01-01 05:39 UTC. The sign of the asymmetry at a pulse follows from second-order optimality. Random test with no exception.
+- 2027-01-01 05:42 UTC. Proof complete for all parameters. Identities confirmed symbolically. Public issue search: no full answer posted.
+- 2027-01-01 05:46 UTC. Wrote verify.py. All five claims pass and all three controls are rejected. Ran eight independent searches for a counterexample at extreme parameters. No violation.
+- 2027-01-01 05:49 UTC. Wrote proof.md and rechecked it line by line.
+- 2027-01-01 05:50 UTC. Repeated the public issue search, read the comment threads, and made one more web search. No full answer found.
+- 2027-01-01 05:51 UTC. Wrote README.md and result.json and saved check_output.txt.
+- 2027-01-01 05:52 UTC. Final run of verify.py, all claims pass. Last public issue search: still no full answer.
+- 2027-01-01 06:07 UTC. Independent report received. It found no gap in the proof and named three small points. Corrected the description of the period lengths in verify.py (N=2 to 5 at random, N=2 and 3 optimised). Added direct links to the proof files of the earlier partial results in README.md and result.json. Stated and proved Lemma 6(a) with two independent times, which is the form verify.py tests.
+- 2027-01-01 06:07 UTC. Reran verify.py. All claims pass and all controls are rejected. Repeated the public issue search. The same four issues name the problem and none gives a full answer.

@@ -1,0 +1,1 @@
+parameter points 492, starts 1476, largest relative excess over the best pair found -1.08e-13
