@@ -1,0 +1,18 @@
+  l=0: N2=N4=0 in exact arithmetic: True [0 s]
+  dominance: minima 0.4478 0.4412, largest derivative near x0 -43.85: True [1 s]
+  edge boxes 5062, failed 0, det R<0 boxes failed 0, sides True, coverage True, coverage with one box removed False [82 s]
+  copy 1 alone covers x<=1/sqrt3, copy 0 alone covers x>=1/sqrt3: True, both cover the slab [0.5773502691896256,0.5773502691896258] around 1/sqrt3: True, copy 1 alone up to x=0.6: False [82 s]
+CLAIM 1: PASS  edge theorem: tr M>8 or det R<0 for 0<1-t<=ledge(x), all e in (7/8,1) (complete, interval arithmetic)
+  ring 0.0000<=u<=0.0100: 160 phase cells, tables True, 312 of 312 boxes tested, 85010 leaves, failed boxes 0 [119 s]
+  ring 0.0100<=u<=0.0250: 150 phase cells, tables True, 224 of 224 boxes tested, 75976 leaves, failed boxes 0 [175 s]
+  ring 0.0250<=u<=0.0600: 136 phase cells, tables True, 307 of 307 boxes tested, 84091 leaves, failed boxes 0 [242 s]
+  ring 0.0600<=u<=0.1400: 120 phase cells, tables True, 299 of 299 boxes tested, 77364 leaves, failed boxes 0 [305 s]
+  ring 0.1400<=u<=0.2800: 106 phase cells, tables True, 301 of 301 boxes tested, 70368 leaves, failed boxes 0 [363 s]
+  ring 0.2800<=u<=0.4300: 98 phase cells, tables True, 304 of 304 boxes tested, 73571 leaves, failed boxes 0 [425 s]
+  ring 0.4300<=u<=0.6167: 92 phase cells, tables True, 388 of 388 boxes tested, 120433 leaves, failed boxes 0 [512 s]
+  rings cover 0<1-e^2<=15/64: True total leaves 586813 [512 s]
+  rounding allowance: 447289 of 586813 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 139524 leaves: 10.0. boxes bisected again: 0 [512 s]
+CLAIM 2: PASS  cone inequality for all levels 0<1-e^2<=15/64 on every leaf of all boxes
+  det R<0 boxes 332, failed 0, rectangles covered in every ring: True , covered with one box removed: False [514 s]
+CLAIM 3: PASS  boxes and det R<0 boxes cover the main rectangles (complete, exact)
+ALL CLAIMS PASS [514 s]

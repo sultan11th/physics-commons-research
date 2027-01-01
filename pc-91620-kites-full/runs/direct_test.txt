@@ -1,0 +1,4 @@
+seed 0: 60 points, smallest leading modulus 622.4 at x,t,e=(0.69804, 0.90381, 0.90267), points without instability 0, points where no invariant leaves its interval 0
+seed 1: 60 points, smallest leading modulus 1222 at x,t,e=(0.69024, 0.9168, 0.91568), points without instability 0, points where no invariant leaves its interval 0
+seed 2: 60 points, smallest leading modulus 2107 at x,t,e=(0.69192, 0.9073, 0.92322), points without instability 0, points where no invariant leaves its interval 0
+seed 3: 60 points, smallest leading modulus 860 at x,t,e=(0.67451, 0.92732, 0.87588), points without instability 0, points where no invariant leaves its interval 0

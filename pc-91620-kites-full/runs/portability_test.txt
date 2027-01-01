@@ -1,0 +1,22 @@
+Claim 2 of verify.py, one ring per process, OpenBLAS kernel Haswell (the main run uses the default kernel of the machine, Cooperlake)
+  ring 0.0000<=u<=0.0100: 160 phase cells, tables True, 312 boxes, 85010 leaves, failed boxes 0 [39 s]
+  rounding allowance: 68555 of 85010 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 16455 leaves: 10.0. boxes bisected again: 0 [39 s]
+  ring 0.0100<=u<=0.0250: 150 phase cells, tables True, 224 boxes, 75976 leaves, failed boxes 0 [58 s]
+  rounding allowance: 57423 of 75976 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 18553 leaves: 10.0. boxes bisected again: 0 [58 s]
+  ring 0.0250<=u<=0.0600: 136 phase cells, tables True, 307 boxes, 84091 leaves, failed boxes 0 [71 s]
+  rounding allowance: 66624 of 84091 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 17467 leaves: 10.0. boxes bisected again: 0 [71 s]
+  ring 0.0600<=u<=0.1400: 120 phase cells, tables True, 299 boxes, 77364 leaves, failed boxes 0 [67 s]
+  rounding allowance: 62199 of 77364 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 15165 leaves: 10.0. boxes bisected again: 0 [67 s]
+  ring 0.1400<=u<=0.2800: 106 phase cells, tables True, 301 boxes, 70368 leaves, failed boxes 0 [63 s]
+  rounding allowance: 55366 of 70368 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 15002 leaves: 10.0. boxes bisected again: 0 [63 s]
+  ring 0.2800<=u<=0.4300: 98 phase cells, tables True, 304 boxes, 73571 leaves, failed boxes 0 [70 s]
+  rounding allowance: 54774 of 73571 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 18797 leaves: 10.0. boxes bisected again: 0 [70 s]
+  ring 0.4300<=u<=0.6167: 92 phase cells, tables True, 388 boxes, 120433 leaves, failed boxes 0 [96 s]
+  rounding allowance: 82348 of 120433 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 38085 leaves: 10.0. boxes bisected again: 0 [96 s]
+
+Fallback test: two of three stored trees of one ring replaced by trees without any bisection (one ring only, so the chain test is False on purpose)
+ruined trees repaired (ring chain is False here on purpose):
+  ring 0.0600<=u<=0.1400: 120 phase cells, tables True, 3 boxes, 367 leaves, failed boxes 0 [9 s]
+  rings cover 0<1-e^2<=15/64: False total leaves 367 [9 s]
+  rounding allowance: 653 of 661 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 8 leaves: 10.5. boxes bisected again: 2 [9 s]
+wrong k by retry must be False: False
