@@ -1,0 +1,9 @@
+CLAIM 1: PASS  exponent ledger of section 5 exact for 399 values of gamma and 1995 parameter pairs (the limit theorem itself is proved in proof.md, not by this program)
+CLAIM 2: PASS  hull comparison (Lemma 1.2) exact by tree enumeration, 125 strict cases, reversed inequality fails as it should
+CLAIM 3: PASS  merge bound (Lemma 4.5) exact, 2930 outer components have one sink in W, bumping (Lemma 4.1) exact in 48 cases, halved bound fails as it should
+  SIMULATION N=16000: largest H_i cluster 130, largest H_* cluster 237, giant fraction 0.4672 (formula 0.4880), wide-window control 15826
+  SIMULATION N=64000: largest H_i cluster 264, largest H_* cluster 259, giant fraction 0.4685 (formula 0.4880), wide-window control 63285
+  SIMULATION N=256000: largest H_i cluster 483, largest H_* cluster 499, giant fraction 0.4951 (formula 0.4880), wide-window control 252404
+CLAIM 4: PASS  kernel formulas exact (matching bound, multigraph law, marks, giant fraction, drift, minimum law), cluster sizes of (P4) only simulated here (delta = g/5, not all conditions of the proof) and proved in proof.md
+CLAIM 5: PASS  square-root theorem ingredients: hitting bound exact in 648 cases, loop-erasure claim on 1498 good walk paths, loop-erased path law exact
+ALL PASS

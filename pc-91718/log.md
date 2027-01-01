@@ -1,0 +1,24 @@
+# Log
+
+- 2027-01-01 11:52 UTC. Start. Read the problem statement and its thread. No earlier answer is listed.
+- 2027-01-01 11:57 UTC. Opened the two source papers. Two literature searches found no proof of the middle regime.
+- 2027-01-01 11:57 UTC. Started exact tree sampling on random cubic graphs and on the complete graph. The sizes are too small to separate the exponents 1/2 and 1/3.
+- 2027-01-01 12:00 UTC. Tested the trace network on representatives of strong clusters. Small relaxation time, diameter close to a constant times the square root of its size.
+- 2027-01-01 12:02 UTC. Compared distances in the full tree and in the trace tree. The median ratio is about 3 to 4 without drift. No proof of this comparison.
+- 2027-01-01 12:02 UTC. Read the thesis. Its bumping lemma handles strong edges without conditioning. The open step is the comparison with the tree on the near-critical giant.
+- 2027-01-01 12:04 UTC. Measured merges and hanging branches outside that giant. At most 4 merged vertices and depth up to 3.7 log N, for N up to 1600. Larger runs hit the time limit.
+- 2027-01-01 12:06 UTC. Stopped a slow batch of 60 samples at n = 4000 and ran 6 samples instead. Four of five jobs finished.
+- 2027-01-01 12:07 UTC. Triage finished. One lemma of the proposed proof is still open (few merges through the outside).
+- 2027-01-01 21:45 UTC. Prior-work search finished. No proof of the middle regime found. One public partial result (issue #18150) reduces the diameter to a kernel forest and leaves the square-root exponent open.
+- 2027-01-01 21:46 UTC. Main session started. Public issue search: one partial result (#18150), no full answer.
+- 2027-01-01 21:57 UTC. Found the missing step. Near-critical edges outside the giant are bumped too, and merges are counted through oriented out-edges. A first attempt through the trace network failed, because a star-mesh step does not keep the partition into merged classes.
+- 2027-01-01 22:04 UTC. The full proof is written. Replaced the known kernel reduction by a short total variation comparison, and the sketched robust diameter theorem by an elementary one.
+- 2027-01-01 22:04 UTC. Reread the proof line by line. Made the definition of a failing step precise and required the level spacing to be at most one.
+- 2027-01-01 22:07 UTC. Result of the first run of the checker, a few minutes earlier: claim 5 failed, because only 99 usable walk paths were found and the program asked for 100. The inequality itself was not violated. A separate count with six other seeds gave 13062 usable paths and no violation. The program now draws 20000 paths and asks for at least 1000 usable ones.
+- 2027-01-01 22:10 UTC. Sampled the kernel tree exactly for 92 random graphs with at most 3000 vertices. At most 4 merged giant vertices, diameter about 3.3 to 4.2 times the square root of the size.
+- 2027-01-01 22:11 UTC. Repeated the searches. Nothing public gives the exponent. The list of papers citing 2410.16830 could not be loaded in this session (two tries), and a web search for the title replaced it. An earlier search the same day had loaded that list and found no proof.
+- 2027-01-01 22:11 UTC. Second critical reading of the proof. One sentence added on random degree sequences. Final run of the checker passed.
+- 2027-01-01 22:30 UTC. Revision after a report on the first version. The report found no error in the result and asked for clearer steps. Changes in the proof: new Lemma 1.0. Part (a) passes from the kernel that is uniform among multigraphs to the uniform matching of half-edges. Parts (b) and (c) prove the size of the giant and its uniqueness directly, so Theorems 2.9 and 2.11 of arXiv:2410.16830v4 are no longer used (Theorem 2.9 is printed with an "and" between two events). The outside theorems are now (T1) to (T4). The stopped explorations in Lemma 3.3 and in (P4) are now continued artificially before Azuma's inequality is applied.
+- 2027-01-01 22:30 UTC. Checker: added an exact count of matchings per multigraph with a control. Simulations moved from delta = 0.5 to delta = 0.2 (g = 1), because the proof needs delta < g/4. Sizes of the cluster simulation raised to 16000, 64000 and 256000. Full run: exit 0, all five claims pass.
+- 2027-01-01 22:30 UTC. Repeated the 92 kernel tree samples with delta = 0.2 and eta = 0.1. These replace the samples with delta = 0.5. At most 5 merged giant vertices (4 before), outer paths of at most 95 steps, mean diameter between 3.3 and 3.9 times the square root of the size. Added 32 cluster simulations with other seeds.
+- 2027-01-01 22:30 UTC. README: limits of the simulations and the very large sizes at which the constants of the proof start to work. Reworded one field of result.json. Public issue search repeated: still only #18150, a partial result.

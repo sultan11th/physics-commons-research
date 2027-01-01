@@ -1,0 +1,11 @@
+delta=0.2 eta=0.1 g=1
+bumped N=250 samples=12 mean diam/sqrt(N)=3.442 max merged=4 max outer path=42
+bumped N=500 samples=12 mean diam/sqrt(N)=3.682 max merged=3 max outer path=32
+bumped N=1000 samples=12 mean diam/sqrt(N)=3.320 max merged=4 max outer path=77
+bumped N=2000 samples=6 mean diam/sqrt(N)=3.358 max merged=4 max outer path=33
+bumped N=3000 samples=4 mean diam/sqrt(N)=3.496 max merged=4 max outer path=39
+raw N=250 samples=12 mean diam/sqrt(N)=3.484 max merged=3 max outer path=43
+raw N=500 samples=12 mean diam/sqrt(N)=3.444 max merged=4 max outer path=43
+raw N=1000 samples=12 mean diam/sqrt(N)=3.869 max merged=5 max outer path=95
+raw N=2000 samples=6 mean diam/sqrt(N)=3.563 max merged=3 max outer path=41
+raw N=3000 samples=4 mean diam/sqrt(N)=3.400 max merged=5 max outer path=69

@@ -1,0 +1,22 @@
+# Sources opened
+
+- https://arxiv.org/abs/2410.16830v4 (Makowiec, Salvi, Sun). Theorem 1.1, Conjecture 1.3, Proposition 4.2, Lemma 4.3, Remark 4.11, section 5. Gives the two outer regimes and the conjecture.
+- https://arxiv.org/abs/2410.18269v2 (Kusz). Abstract and open problems. Problem 1 states the middle regime as open.
+- https://arxiv.org/abs/2507.07702 (Makowiec, thesis). Sections 20, 25, 26, 28 and 29. Gives the reduction to the weighted kernel, the bumping lemma and the heuristic with its doubtful step (29.4).
+- https://arxiv.org/abs/2311.01808 (Makowiec, Salvi, Sun). Theorem 1.1, Theorem 2.3, section 3.3, section 4, Appendix A. Gives the robust diameter theorem for weighted graphs.
+- https://arxiv.org/abs/0906.1839 (Ding, Kim, Lubetzky, Peres). Theorems 1 and 2, section 2.2 and Definition 3.1. Gives the structure of the slightly supercritical giant component, with the kernel uniform among all multigraphs with given degrees. Theorem 2 is used in the proof.
+- https://arxiv.org/abs/2512.21977 (two-weight model). Abstract and headings only. A different weight law.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/18150 and its manuscript https://github.com/fykuang02/open-problem/blob/a06fe56141d9405c15c25766a509cb4d8caca450/problems/PC-91718/README.md (Kuang). Equations (1) and (2). Two-sided reduction of the diameter to the forest of retained kernel edges. It leaves the exponent open.
+- https://arxiv.org/abs/2410.18269v2 (Kusz), Remark 3.19. Expects an intermediate diameter and suggests a lower bound for small gamma.
+- https://arxiv.org/abs/2507.07702 (Makowiec, thesis), Proposition 26.2 and Theorem 29.2. Upper bound n^{1-2 gamma} log n, and the unweighted tree on the slightly supercritical giant.
+- https://arxiv.org/abs/2512.25001 (Kusz). Abstract and introduction. Repeats that the intermediate diameter phase is conjectured.
+- https://arxiv.org/abs/2608.10654 (Makowiec). Abstract only. Minimum spanning tree, no result on the middle regime.
+- https://hexagonmath.org/2612.08676 (requirebuzz). Abstract page and TeX source (theorem statement). Transition to the minimum spanning tree at beta of order n^2, a different question.
+- https://sites.google.com/view/luca-makowiec/publications. Publication list and work in progress.
+- https://sites.google.com/view/kmt-2025/titles-and-abstracts. Talk abstract of Salvi, states the middle regime as a conjecture.
+- https://arxiv.org/abs/2410.16830v4, Proposition 4.2. Bound of the full diameter by the part spanning the giant. Used in the proof. Theorems 2.9 and 2.11 (sizes of the two largest components) were read and are not used. Lemma 1.0 of the proof replaces them.
+- https://arxiv.org/abs/0707.1786 (Janson, Luczak). Condition 2.1 and Theorem 2.3. Giant component for given degrees. Used in the proof.
+- https://arxiv.org/abs/0804.1656 (Janson). Theorem 3.9. Bond percolation on graphs with given degrees. Read for comparison.
+- https://arxiv.org/abs/1911.12319 (Michaeli, Nachmias, Shalev). Abstract only. Sharper square-root theorem for unweighted graphs.
+- https://arxiv.org/abs/2311.01808, Theorem 2.2. Cheeger bound for the mixing time. Used in the proof.
+- Three web searches on 2027-01-01 (the exact claim, theses with personal pages and Zenodo, the general theorem behind it). No proof of the middle regime in the results.
