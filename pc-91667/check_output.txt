@@ -1,0 +1,53 @@
+   [ok] formula (2.3): F Phi^5 R = N for all axisymmetric F, Phi (S=-Laplacian of Phi)
+   [ok] F_r, F_rho/rho and |grad F|^2 in the variables r and u=sin^2(theta)
+   [ok] Phi_0 is C^1, has source S_0, Phi_0(1)=1, Phi_0'(1)=-1/5
+   [ok] interval proof: N_0 > 0.02 on [1/4,1/2] and on [1/2,1], 0<=u<=1, one-sided slopes at 1/2 (409+387 boxes)
+   [ok] Schwarzschild annulus: 0.2047 < 2 sqrt2 a_0 b_0 < 0.2048, b_0/a_0<1/10, area radius at 6/25 > 1/2
+   [ok] -r^2 Phi_0' <= 0.0921 up to r=1/2, so -r Phi'<0.39 and <=2/5, below 1/2: the spheres have H>0
+   [ok] N is concave in eta' (used for the smoothing)
+   [ok] on the unit sphere F=Sigma, and H sqrt(Sigma)=2-4/5=6/5
+   [ok] negative control: without the source S on [1/4,1/2] the curvature becomes negative
+CLAIM 1: PASS  filling of the extremal Kerr horizon sphere with R>=0 around a Schwarzschild annulus of mass > M_2/5 (exact algebra and interval proof for the piecewise functions, the smoothing is in proof.md, Lemma 2)
+   [ok] inverse of the ingoing extremal Kerr metric
+   [ok] 1/N^2=(4B-sin^2)/Sigma at r=1
+   [ok] L=K/N, nu=L-T is a unit vector tangent to the slice
+   [ok] H_K=h=2/sqrt(Sigma(4B-sin^2)), tr_S k=-h
+   [ok] zeta_theta=-sin cos/(4B-sin^2), |zeta_phi|=2 sin^2/Sigma^2
+   [ok] |zeta_phi part|^2=sin^2/Sigma^3
+   [ok] (1/8 pi) int |zeta_phi| dA = 1 = J
+   [ok] outgoing null normal: L^r=beta Delta sqrt(A)/(Sigma(r^2+1+sqrt A)) >=0 on both sides of r=1
+   [ok] slice condition is sin^2 < (r^2+1)^2(Delta+2c)/(Delta+c)^2
+   [ok] sqrt(Sigma)(H_F-h)>1.0998, |w|<0.914, |w|/(1-sigma)<0.963<1
+   [ok] inward shell speed v_s<0.096
+   [ok] negative control: the slice with B=1 violates the corner inequality at the equator
+CLAIM 2: PASS  corner inequality at r=1 with exactly extremal Kerr outside (exact algebra and intervals, complete check of Lemma 3 (iii) and (iv))
+   [ok] chi=0 gives vacuum: max(|mu|,|j|)=2.2e-06
+   [ok] eps=0.001, 0.1<=X<=1.49, grid with the equator: mu>0 and max |j|/mu=0.9632 < 0.97
+   [ok] the momentum density points inward
+   [ok] the spheres r=const<1 have theta_+>0 in the collar
+   [ok] |angular momentum| of the shell = 1.0001 (limit 1=M^2)
+   [ok] negative control: sigma=1/2 breaks the dominant energy condition
+CLAIM 3: PASS  one explicit collar tested in floating point (the collar for all small eps is proved in proof.md, Lemma 5)
+   [ok] the metric with R''=-m/R^2 solves the Einstein-dust equations, density m'/(4 pi R^2 R')
+   [ok] start: 2m/y <= 1/(1+delta-2delta^2) < 1 for 0<delta<1/2, so no sphere is trapped
+   [ok] end: after T1=16 M1 delta the core edge has R <= 2M1(1-2delta) < 2M1
+   [ok] example M1=0.2: no trapped sphere at the start, no shell crossing, at the end trapped vacuum spheres inside R=2M1 and theta_+>0 outside
+   [ok] example M1=0.1: no trapped sphere at the start, no shell crossing, at the end trapped vacuum spheres inside R=2M1 and theta_+>0 outside
+   [ok] example M1=0.01: no trapped sphere at the start, no shell crossing, at the end trapped vacuum spheres inside R=2M1 and theta_+>0 outside
+   [ok] negative control: a core edge below 2M1 is trapped already at the start
+CLAIM 4: PASS  first Schwarzschild hole of mass M1 from a dust core (exact equation and identities, three numerical examples, all M1 up to M_2/5 in proof.md, Lemma 9)
+   [ok] at r=1: grad r=(2 d_v+d_phi)/Sigma, null and future, so r decreases along future timelike curves there
+   [ok] area density of the r-spheres increases in r near and outside r=1
+   [ok] <E,C(xi)B>=-<B,C(xi)E>: the (E,B) equations are symmetric
+   [ok] |xi|^2|B|^2=|C(xi)B|^2+two squares, so |C(xi)B|<=|xi||B|: g-spacelike surfaces are spacelike for the system
+   [ok] S has area 8 pi. With J=1 (claim 2): A=8 pi|J| and A/(16 pi)+4 pi J^2/A=1=M_2^2
+CLAIM 5: PASS  Theorem 1: only these algebraic ingredients are tested here, the theorem is proved in proof.md, Sections 4 to 8
+   [ok] log chi_1' is strictly concave, so chi_1'/chi' does not increase and v_s'<=0
+   [ok] backward flow over time 3: no crossing, dust stays at X<2 (grid test)
+   [ok] Jacobian of the extended backward flow outside the support is >0.98 for times down to -5
+   [ok] |v|<=0.98 gives w<=5.1 and n_0-|n|>=1/(2w)>1/11 (Lemma 12, Step 2)
+   [ok] shell energy (1/8 pi) int (H_F-h) dA > 0.96 (bound 0.96940)
+   [ok] a signal of speed 0.9 from X=2 leaves the shell region before time 0 (control: from X=4 it does not)
+CLAIM 6: PASS  Theorem 2: only the limit flow and the constants are tested here, the theorem is proved in proof.md, Section 9
+time 5 s
+all claims pass

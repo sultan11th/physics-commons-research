@@ -1,0 +1,20 @@
+# Sources opened
+- https://arxiv.org/abs/2511.20567 (East). Took the sentence in the discussion that leaves rotating matter and the third law to future work.
+- https://arxiv.org/abs/2609.26875 (Turiaci, Wu). Took the abstract and Section 5, where the matching to the flat region is said to remain open.
+- https://arxiv.org/abs/2610.35836 (Czimek). Took the abstract and the statement of Theorem B (vacuum). The proof was not checked.
+- https://arxiv.org/abs/2304.08455 (Kehle, Unger). Took Corollary 1, the place of Conjectures 1 and 2, and the remark on Komar angular momentum.
+- https://arxiv.org/abs/gr-qc/0605096 (Choquet-Bruhat, Friedrich). Took Theorem 2.1, Corollary 2.2 and Theorem 2.3 on Einstein-dust data.
+- https://arxiv.org/abs/gr-qc/0605096, second reading. Took Corollary 2.5 (geometric uniqueness) and Sections 2.1 to 2.3.
+- https://arxiv.org/abs/gr-qc/0002074 (Friedrich, Rendall). Took Sections 3.1, 3.3, 4.2.2 to 4.2.4, 5.3 and 5.4: symmetric hyperbolic systems, Cauchy stability, and the reduced dust system (4.48).
+- https://arxiv.org/abs/2607.19320. Took Definition 1.1, condition (7) and Theorem 1.2 on corners in initial data.
+- https://arxiv.org/abs/2211.15742 (Kehle, Unger). Took Theorem 1 and Remarks 1.5 and 1.6.
+- https://arxiv.org/abs/2402.10190 (Kehle, Unger). Took Remarks 1.7 and 1.8 on vacuum and Kerr.
+- https://arxiv.org/abs/2612.47328. Took Theorem 1.4 (charged dust, spherical symmetry).
+- https://arxiv.org/abs/2410.11956. Took the abstract.
+- https://arxiv.org/abs/2611.34542 (Tapia del Moral). Took the abstract (no charge, positive cosmological constant).
+- https://arxiv.org/abs/2601.20955 (Crump, Gadioux, Reall, Santos). Took the abstract (five-dimensional vacuum, numerical).
+- https://arxiv.org/abs/gr-qc/0002074, second reading. Took from Section 3.1 uniqueness in lens-shaped regions and Remarks 2 to 5 (energy estimates, continuation criterion, smooth solutions), and the unknowns and equations of (4.48) in Section 4.2.3.
+- https://arxiv.org/abs/2109.11070. Took Theorem 1.1, the definition omega=pi(.,nu) and the formula for its norm, which contains the trace of k on the surface.
+- https://arxiv.org/abs/1102.5215 (Dain, Reiris). Took the abstract.
+- Public issue #17722 (S. Drazsky), https://github.com/OpenRSI-Foundation/physics-commons/issues/17722 : the statement of the problem, and the announcement of an own manuscript on the same question, which was not public. The wording after the edit of 2027-01-01 04:49 UTC is used.
+- S. Drazsky, Bodies of dust that touch (preprint cited in the problem), https://github.com/sebastiandrazsky/einstein-fluids/blob/b0746613ad6f8b845fbd2b91878848c9f5ae0c34/papers/5-bodies-that-touch/5-bodies-that-touch.pdf : read the abstract and the first half of the section on several dusts in the source files. Used only for the remark that data of dust need not determine the solution in the class of C^(1,1) metrics. Its proof was not checked.

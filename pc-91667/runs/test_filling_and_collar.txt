@@ -1,0 +1,6 @@
+mollified: M_F= 0.19882911024654581  b/a= 0.07183824649638718  S,eta below 6/25: 0.0 0.0
+mollified filling: min R at 280 random points in 0.249<r<1: 0.028843556598135384 at r,cos= (np.float64(0.5245238604848905), np.float64(0.9898327067494292))
+annulus r=.1,.2: R= 4.51642845344935e-09 3.969141293413969e-09
+collar eps=0.003: min mu=0.00803 max|j|/mu=0.9660 min theta+=1.47e-05
+collar eps=0.001: min mu=0.0108 max|j|/mu=0.9632 min theta+=1.47e-05
+collar eps=0.0003: min mu=0.0205 max|j|/mu=0.9622 min theta+=1.47e-05

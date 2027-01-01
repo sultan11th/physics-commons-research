@@ -1,0 +1,5 @@
+inverse ok True
+nu.nu 1 nu.T 0 nu^r 2/(sqrt(4*B - sin(theta)**2)*sqrt(cos(theta)**2 + 1))
+tr_S k -2/(sqrt(2 - sin(theta)**2)*sqrt(4*B - sin(theta)**2))  h= 2/(sqrt(4*B - sin(theta)**2)*sqrt(cos(theta)**2 + 1))
+zeta_th -sin(2*theta)/(8*B + cos(2*theta) - 1) | diff to d ln 0 -2*sin(2*theta)/(8*B + cos(2*theta) - 1)
+zeta_ph 4*(-8*B*(sin(theta)**2 - 2)**4*sin(theta)**4 + 4*(sin(theta)**2 - 2)**5*(2*B + sin(theta)**2 - 2)*sin(theta)**2 + (cos(theta)**2 + 1)**4*(cos(4*theta) - 1)*(2*B + cos(theta)**2 + 1))/(sqrt(4*B - sin(theta)**2)*(cos(theta)**2 + 1)**(9/2)*(cos(2*theta) + 3)**(5/2)*sqrt(8*B + cos(2*theta) - 1)) |.|^2 4*(8*B*(sin(theta)**2 - 2)**4*sin(theta)**4 - 4*(sin(theta)**2 - 2)**5*(2*B + sin(theta)**2 - 2)*sin(theta)**2 - (cos(theta)**2 + 1)**4*(cos(4*theta) - 1)*(2*B + cos(theta)**2 + 1))**2/((4*B - sin(theta)**2)*(cos(theta)**2 + 1)**8*(cos(2*theta) + 3)**5*(8*B + cos(2*theta) - 1)*sin(theta)**2)

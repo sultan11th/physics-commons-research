@@ -1,0 +1,18 @@
+# Log
+- 2027-01-01 03:17 UTC. Read the problem. Public issue search shows no earlier answer.
+- 2027-01-01 03:21 UTC. Tested fillings of the extremal Kerr horizon sphere numerically, then found a closed form with positive scalar curvature.
+- 2027-01-01 03:21 UTC. Corrected an error in the script: the normal to the unit sphere was not normalised away from the sphere, so H came out too large. The
+  corrected mean curvature still satisfies the corner inequality.
+- 2027-01-01 03:22 UTC. Wrote the plan. Collar smoothing, uniform existence time and the first black hole still need written proofs.
+- 2027-01-01 03:23 UTC. New session. Public issue search: no answer to this question. Found that the angular part of the torsion is 2 sin^2/Sigma^2 (an earlier note had sin^4). This gives J=1 as it must.
+- 2027-01-01 03:43 UTC. Before this time: wrote the full proof with a first hole of small mass, and a checker with six claims. All passed. Collar tested for eps from 0.003 to 0.0001.
+- 2027-01-01 03:52 UTC. Explored larger first holes. Non-radial fillings reach about 0.35 M_2 in numerical tests, which is not proved. Found a closed-form filling with a Schwarzschild annulus of mass about 0.2047 M_2. Rewrote Sections 2, 5, 7 and 8 and the checker for every M_1 up to M_2/5.
+- 2027-01-01 03:54 UTC. Independent test of the smoothed filling. The first run gave negative curvature near the kink. The cause was a coarse quadrature in the test. With an accurate quadrature the full curvature agrees with formula (2.3) to about 1e-5 and is positive.
+- 2027-01-01 03:57 UTC. Repeated the public issue search, the lists of citing papers and two web searches. No result with matter and an exactly extremal Kerr horizon. Wrote the README and the result file.
+- 2027-01-01 03:58 UTC. Final public issue search: no answer posted. Final run of the checker: all six claims pass.
+- 2027-01-01 04:17 UTC. Revision after an independent review, which found no fatal problem. Changes: Lemma 10 (Kerr horizon in the development) and Lemma 12 (existence on the scale of the collar) are now written out in full. Lemma 12 works on whole slices, so no cut-off is needed. Added the comoving form, the proof that the data on the initial slice are smooth, and the barrier estimate (8.1). Cleaned the smoothing paragraph of Lemma 2. Corrected the source of the corner condition: arXiv 2109.11070 already allows a jump of the trace of k. The position of the event horizon is now part of the stated result. Part (c) is limited in words to pointwise conditions that dust satisfies.
+- While rewriting Lemma 10 a first draft used that v is monotone along causal curves. This is false in Kerr. It was replaced by the bound on the speed dr/dt.
+- Checker: added the symmetry and the cone bound of the principal part, the constants of Lemma 12 and the area of S.
+- 2027-01-01 04:18 UTC. Final public issue search: no answer posted. Checked in the sources that the initial surfaces of arXiv 2211.15742 and 2610.35836 lie in the past of null infinity. Final run of the checker: all six claims pass.
+- 2027-01-01 04:20 UTC: looked again for the manuscript announced in the problem statement (issue, public repositories of the proposer, web, Zenodo). Not public. The announcement is now mentioned in README.md, proof.md, sources.md and result.json. No other change.
+- 2027-01-01 05:05 UTC: the problem statement was edited at 04:49 UTC. It now asks for dust and lists four properties. Theorems 1 and 2 and their proofs are unchanged. Section 10 was rewritten: each property is matched with the proved items, with an explicit v_2 for property 3 and a remark on larger C^(1,1) solutions. README.md, sources.md and result.json follow.
