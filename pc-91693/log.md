@@ -1,0 +1,14 @@
+# Log (UTC)
+
+- 2027-01-01 16:28. Read the problem entry, the proposal and its review thread. No earlier solution is listed.
+- 2027-01-01 16:33. Exhaustive check for odd m up to 9 that the crossing depends on the matched steps and is monotone in the signs of the unmatched steps. No mismatch. Opened both papers. Public web search found no lower bound on the correlation.
+- 2027-01-01 16:35. Sampled corner to corner crossings. They are rare. Attempt to exclude them by a multi-scale argument was not completed and was dropped.
+- 2027-01-01 16:36. Checked exactly that the crossing has probability 1/2 given the numbers of unmatched steps, for odd m up to 9.
+- 2027-01-01 16:38. Found a cut at the minimum of the upper walk that gives two independent opposite crossings. Checked its two inequalities at every minimum for odd m up to 9 and by sampling up to m = 262143. No violation. The full proof is still to be written.
+- 2027-01-01 16:44. Simplified the plan. The cut is made at the first minimum of the upper walk and only at even times. Both blocks then have odd length, there are no ties, and crossing probabilities are exactly 1/2. Found exact moment identities that replace all tail estimates and give an explicit constant.
+- 2027-01-01 16:47. Wrote the checker. First run: all claims passed but two negative controls did not fire. One was badly chosen (weak records mark the same regions as strict records), the other tested only the trivial cut at time 1. Both were replaced by meaningful controls.
+- 2027-01-01 16:50. Wrote the full proof, with a corollary for the dynamics that also covers odd times.
+- 2027-01-01 16:52. Independent check of the constants at 50 digits, of the moment bound for n up to 10000, and sampling of the correlation with separate code. Repeated the literature and public issue searches. No earlier answer found.
+- 2027-01-01 16:53. Final run of the checker: five claims pass, five negative controls behave as expected, 22 seconds. Public issue search repeated: no answer to this problem posted. Deliverables final.
+- 2027-01-01 17:02. Read a referee report. It found no error in the theorem and listed six minor points.
+- 2027-01-01 17:04. Revision. (1) The difference between the chain of the problem and the chain printed in Wei's paper is now stated, and the corollary is proved for the printed chain too (Section 6.1 of the proof). The checker tests its inequalities exactly for boxes with 3 and 5 steps. (2) Expectations on an event are written with an indicator. (3) The parity remark in Lemma 1 is worded clearly. (4) Two log entries that had no exact time now carry the times found in the session record. (5) The distance of the constant from the simulated values is stated. (6) The source list says that Wei's code was not opened. Checker rerun: five claims pass, five negative controls behave as expected, 22 seconds.

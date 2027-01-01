@@ -1,0 +1,8 @@
+eta exact 0.0379580061032394 bound at 3/16 0.037957445503623
+eta by quadrature 0.0379580061032394
+Phi(1/2) 12.6049022466428 constant 9.49253238171e-6
+max of D_k g_k / sqrt(2n) over tested k, n: 12.603889702910411 (must be below 12.61)
+m=3 a_n estimate 0.4373 +- 0.0040
+m=9 a_n estimate 0.4137 +- 0.0041
+m=101 a_n estimate 0.4149 +- 0.0064
+m=1001 a_n estimate 0.4330 +- 0.0144
