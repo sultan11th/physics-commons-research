@@ -1,0 +1,25 @@
+all shapes 25 cases, smallest leading modulus 1.135e+04 at x=1.5333 t=0.8648 e=0.887639
+all shapes 25 cases, smallest leading modulus 1.386e+04 at x=1.0715 t=0.9792 e=0.963806
+all shapes 25 cases, smallest leading modulus 2.619e+04 at x=0.8850 t=0.9415 e=0.945486
+all shapes 25 cases, smallest leading modulus 2.808e+06 at x=0.5577 t=0.9157 e=0.991689
+all shapes 25 cases, smallest leading modulus 2.901e+05 at x=0.6082 t=0.9630 e=0.989450
+all shapes 25 cases, smallest leading modulus 3.268e+04 at x=0.5726 t=0.9775 e=0.980041
+all shapes 25 cases, smallest leading modulus 3.789e+06 at x=0.6529 t=0.9777 e=0.996726
+all shapes 25 cases, smallest leading modulus 6.711e+04 at x=1.3022 t=0.8709 e=0.930640
+box around the exceptional set 25 cases, smallest leading modulus 1526 at x=0.7058 t=0.9231 e=0.880773
+box around the exceptional set 25 cases, smallest leading modulus 1559 at x=0.6887 t=0.8994 e=0.888337
+box around the exceptional set 25 cases, smallest leading modulus 2306 at x=0.5582 t=0.9523 e=0.915837
+box around the exceptional set 25 cases, smallest leading modulus 2747 at x=0.6580 t=0.9155 e=0.901852
+box around the exceptional set 25 cases, smallest leading modulus 4096 at x=0.7436 t=0.8788 e=0.884035
+box around the exceptional set 25 cases, smallest leading modulus 4941 at x=0.7678 t=0.9435 e=0.911131
+box around the exceptional set 25 cases, smallest leading modulus 5282 at x=0.6583 t=0.9100 e=0.919795
+box around the exceptional set 25 cases, smallest leading modulus 9014 at x=0.4869 t=0.8803 e=0.905703
+inside the exceptional set 25 cases, smallest leading modulus 1090 at x=0.5356 t=0.9464 e=0.878871
+inside the exceptional set 25 cases, smallest leading modulus 1390 at x=0.4760 t=0.9341 e=0.911083
+inside the exceptional set 25 cases, smallest leading modulus 690 at x=0.4699 t=0.9306 e=0.901562
+inside the exceptional set 25 cases, smallest leading modulus 693.5 at x=0.4689 t=0.9303 e=0.893779
+inside the exceptional set 25 cases, smallest leading modulus 701.6 at x=0.6808 t=0.9361 e=0.884351
+inside the exceptional set 25 cases, smallest leading modulus 860 at x=0.4656 t=0.9121 e=0.885886
+inside the exceptional set 25 cases, smallest leading modulus 881.2 at x=0.5984 t=0.9534 e=0.878594
+inside the exceptional set 25 cases, smallest leading modulus 920.2 at x=0.6031 t=0.9556 e=0.884539
+single point inside the exceptional set, leading modulus 540.74 at x=0.6806 t=0.9419 e=0.8751, det R 0.0721

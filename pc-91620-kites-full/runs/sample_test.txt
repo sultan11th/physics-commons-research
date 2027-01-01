@@ -1,0 +1,1 @@
+points 3600, smallest ratio of extreme eigenvalues of W 7.25e-07 (must be >0), smallest ratio of extreme eigenvalues of P^T Q P - Q on 48 segments 9.64e-07 (must be >0), inertia equals the number of expanding directions

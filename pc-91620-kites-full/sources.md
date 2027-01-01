@@ -1,0 +1,22 @@
+# Sources opened
+
+- X. Hu and L. Wu, arXiv:2612.05960, https://arxiv.org/abs/2612.05960. Took the kite chart, the reduced equation, Theorems B and C, the statement of the open interval, Proposition 7.1, Proposition 8.3 and the trace argument of Appendix C.
+- X. Hu and L. Wu, arXiv:2612.03814, https://arxiv.org/abs/2612.03814. Took Theorem 9.1 on the limit of scaled exterior traces near collision.
+- J. Wang and Q. Zhou, arXiv:2611.21172, https://arxiv.org/abs/2611.21172. Took Theorem 1.3, a condition for positivity at every eccentricity.
+- X. Hu and L. Wu, arXiv:2611.40162, https://arxiv.org/abs/2611.40162. Took the parity statement for an odd shape Morse index from the abstract.
+- arXiv:2510.26211, https://arxiv.org/abs/2510.26211. Read the introduction on the regular n-gon and the finite-point hyperbolicity method.
+- arXiv:1908.01345, https://arxiv.org/abs/1908.01345. Took Theorem 1.3 on the non-convex case with two infinitesimal masses.
+- arXiv:1806.01641, https://arxiv.org/abs/1806.01641. Took the rhombus result from the abstract.
+- arXiv:2612.34775, https://arxiv.org/abs/2612.34775. Read the abstract and Theorem 1.3 on Morse indices.
+- A. Alnaqeeb, https://zenodo.org/records/25694168. Took the scope of the result, which is circular orbits of concave shapes.
+- X. Hu and L. Wu, arXiv:2611.40162 (second reading), https://arxiv.org/abs/2611.40162. Read Theorem A in the text. It is used for part P1 of the proof.
+- X. Hu and L. Wu, arXiv:2612.05960 (second reading), https://arxiv.org/abs/2612.05960. Read Section 7.3 and the proof of Theorem C(1), to compare the regions covered at all eccentricities.
+- gitchw, public issue #16105, https://github.com/OpenRSI-Foundation/physics-commons/issues/16105, with README and proof at https://github.com/gitchw/physics-commons-contributions/tree/085f4f8e325d8533032b6bdca7f69d9683aa5ab7/pc91620. Read the issue, the README and Section 1 of the proof for the comparison. Nothing from it is used.
+- S. Stasevicius, Stability of four-body kite central configurations, Master thesis, TU Delft 2022, https://repository.tudelft.nl/record/uuid:d99451c0-fcd3-4a9a-abe4-dd870a6323cf. Read the extracted text of the chapters on the two concave cases and the conclusions. Numerical Floquet multipliers. The conclusions state that no stable cases were found in the sampling of the first and second concave cases for any eccentricity.
+- X. Hu and L. Wu, arXiv:2612.05960 (third reading), https://arxiv.org/abs/2612.05960. Read Theorem C and the text after it for the exact statement of the open interval. The current version is v2.
+- Public issue #16159, https://github.com/OpenRSI-Foundation/physics-commons/issues/16159, by the same author. Its proof, programs and certificate are reused for parts 1 to 3.
+- Public issue #16422 (xiaohuang-6), https://github.com/OpenRSI-Foundation/physics-commons/issues/16422, a review of #16159. Read for new results. It confirms #16159 and adds none.
+- X. Hu and L. Wu, arXiv:2612.05960 (fourth reading), https://arxiv.org/abs/2612.05960. Read Appendix B.1. It contains the reversible half-period test, which is the criterion of Lemma 11.
+- X. Hu and L. Wu, arXiv:2611.40162 (third reading), https://arxiv.org/abs/2611.40162. Read Section 3.3 with Proposition 3.5, the general half-period reduction to which Appendix B.1 refers. It calls the half-period factorization standard.
+- Repeated search on 2026-12-31 after 16:20 UTC: public issues on the problem, papers and issues that cite arXiv:2612.05960 and arXiv:2611.40162, the exact claim, doctoral theses, personal pages and Zenodo records, and a general theorem. No source closes the interval (7/8, e_H].
+- Public issue #17211 (DTitovAI) on this problem ("Half-orbit certificates for the residual concave kites through eccentricity 2047/2049"), https://github.com/OpenRSI-Foundation/physics-commons/issues/17211, and its proof.md at https://github.com/DTitovAI/physics-commons-research/blob/c941d6519c9badc9f9b7c2ad52b17f611931e774/pc-91620/proof.md. Issue text and proof Sections 1 to 3 were read, for the comparison only. Its program was not run.

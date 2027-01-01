@@ -1,0 +1,32 @@
+  l=0: N2=N4=0 in exact arithmetic: True [0 s]
+  dominance: minima 0.4478 0.4412, largest derivative near x0 -43.85: True [1 s]
+  edge boxes 5062, failed 0, det R<0 boxes failed 0, sides True, coverage True, coverage with one box removed False [78 s]
+  copy 1 alone covers x<=1/sqrt3, copy 0 alone covers x>=1/sqrt3: True, both cover the slab [0.5773502691896256,0.5773502691896258] around 1/sqrt3: True, copy 1 alone up to x=0.6: False [78 s]
+CLAIM 1: PASS  edge theorem: tr M>8 or det R<0 for 0<1-t<=ledge(x), all e in (7/8,1) (complete, interval arithmetic)
+  ring 0.0000<=u<=0.0100: 160 phase cells, tables True, 66 of 312 boxes tested, 21461 leaves, failed boxes 0 [88 s]
+  ring 0.0100<=u<=0.0250: 150 phase cells, tables True, 66 of 224 boxes tested, 24337 leaves, failed boxes 0 [108 s]
+  ring 0.0250<=u<=0.0600: 136 phase cells, tables True, 67 of 307 boxes tested, 22329 leaves, failed boxes 0 [128 s]
+  ring 0.0600<=u<=0.1400: 120 phase cells, tables True, 66 of 299 boxes tested, 18902 leaves, failed boxes 0 [149 s]
+  ring 0.1400<=u<=0.2800: 106 phase cells, tables True, 66 of 301 boxes tested, 17433 leaves, failed boxes 0 [169 s]
+  ring 0.2800<=u<=0.4300: 98 phase cells, tables True, 67 of 304 boxes tested, 16793 leaves, failed boxes 0 [192 s]
+  ring 0.4300<=u<=0.6167: 92 phase cells, tables True, 67 of 388 boxes tested, 23946 leaves, failed boxes 0 [221 s]
+  rings cover 0<1-e^2<=15/64: True total leaves 145201 [221 s]
+  rounding allowance: 106884 of 145201 leaves pass even with the allowance times 1000. smallest factor tolerated by the other 38317 leaves: 10.0. boxes bisected again: 0 [221 s]
+CLAIM 2: PASS  cone inequality for all levels 0<1-e^2<=15/64 on every leaf of the sampled boxes (complete run: argument full, log runs/verify_full.txt)
+  det R<0 boxes 332, failed 0, rectangles covered in every ring: True , covered with one box removed: False [222 s]
+CLAIM 3: PASS  boxes and det R<0 boxes cover the main rectangles (complete, exact)
+  66194 exceptional cells, 5610 boxes, bands in which every cell is covered: 32 of 32, bands cover beta<15^(-1/2): True [225 s]
+  log of the complete C++ run agrees with the certificate line by line and has no failure: True [225 s]
+  numpy test of 42 of 5610 boxes: failed 0, smallest margin 1.097, largest relative difference of S1,S2,S3,S4 to the C++ run 3.4e-10 1.5e-09 1.4e-10 0.0e+00 [451 s]
+CLAIM 4: PASS  exceptional set: exact cover in all 32 bands and complete C++ log agree, numpy test passes on the sampled boxes
+  full 16 dimensional monodromy against the reduced system: largest mismatch 2.1e-09, smallest leading modulus 8.48e+03, largest mismatch of the invariants of G 2.1e-09 [452 s]
+  invariants at 56 complex points: largest log(value/bound) -17.30, model of band 31 at 4 points: largest relative error 6.7e-11 [474 s]
+  Lemma 12 at 8 off-centre shapes: defect of K=W^-1 N^T W in the frame 2.0e-16 (with the weights left out of W: at least 6.1e-04), cond(W)/kappa_W at 640 points at most 0.9653 [475 s]
+  R enclosures: largest error/bound 0.005 True [475 s]
+  orbit table enclosures, all seven rings: largest error/bound 0.217 True [476 s]
+  edge series at y0 against 50 digit Frobenius series: largest error/bound 0.498, largest (lower bound of tr M-8)/(integrated value) 0.455 True [494 s]
+CLAIM 5: PASS  model and bounds against independent computations (numerical tests, not part of the proof)
+  exceptional set: correct box True, Kepler block False, cover with one box removed False [501 s]
+  correct box True, form of another kite False, Kepler block False, edge box True, edge box with the wrong dominant copy False [501 s]
+CLAIM 6: PASS  negative controls are rejected
+ALL CLAIMS PASS [501 s]
