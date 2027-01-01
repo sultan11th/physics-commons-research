@@ -1,0 +1,12 @@
+# Log (UTC)
+- 2027-01-01 08:27 Read the problem entry. Public issue search shows no earlier work on it.
+- 2027-01-01 08:33 Localization probe of the isotropy correction terms. The product identity fails at t = theta = 0 in many toric examples.
+- 2027-01-01 08:33 Independent degree 2 localization. Corrected counts are integers in all tested cases.
+- 2027-01-01 08:34 Family for p = 2, 3, 5 gives correction 1, so the count is -1 against 0 on the product side.
+- 2027-01-01 08:35 Wrote the plan. Open step: compare the global chart with the algebraic obstruction bundle.
+- 2027-01-01 08:44 Read the definitions of the operation, the chart and FOP transversality. Replaced the comparison of charts by three topological statements that follow from the vertical linearisation.
+- 2027-01-01 08:47 New localization program and exact test of the count formula. First run stopped at a wrong solution count (shared coordinates) and at a coincidence of torus weights. Both fixed.
+- 2027-01-01 08:52 Full proof written for all p. Added the test with c1(B) = 0, where the fixed part must vanish.
+- 2027-01-01 08:55 All claims pass. Public issue search and three web searches repeated, nothing on this question found. Deliverables finished.
+- 2027-01-01 09:11 Revision after an independent report (no fatal problem found). Lemma 2: even terms in the E_+ component treated. Lemma 6: explicit equivariant product chart, which replaces the invariance of domain step, and the exact source of the normal complex structure (Proposition 16.6 of arXiv:2606.15847). Lemma 7: the perturbation of Lemma 2 extended to a full equivariant system.
+- 2027-01-01 09:11 README and result file: reliance on the 2026 preprint stated plainly, trivial checks labelled as such. Checker rerun, all claims pass, output unchanged. Public issue search repeated, no issue on this problem.

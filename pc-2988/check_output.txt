@@ -1,0 +1,14 @@
+CLAIM 1: PASS  degree and rank arithmetic for 2 <= p < 200. It gives the vanishing of the product side. The general case is in proof.md.
+   40 pairs tested, 0 mismatches. Negative control without the factor 1/2: 33 mismatches
+CLAIM 2: PASS  count formula for Z/2 isotropy, tested exactly on P^2/(z->-z). The formula itself is proved in proof.md.
+   p=2 fixed locus terms: {'no mark, L near': '0', 'no mark, L far': '0', 'input far, L near': '0', 'input far, L far': '0', 'output far, L near': '1/2', 'output far, L far': '1/2'}  sum=1
+   p=3 fixed locus terms: {'no mark, L near': '0', 'no mark, L far': '0', 'input far, L near': '0', 'input far, L far': '0', 'output far, L near': '1/2', 'output far, L far': '1/2'}  sum=1
+   p=5 fixed locus terms: {'no mark, L near': '0', 'no mark, L far': '0', 'input far, L near': '0', 'input far, L far': '0', 'output far, L near': '1/2', 'output far, L far': '1/2'}  sum=1
+   p=2 rational Gromov-Witten number of X in class 2B+L by direct localization: 0, so the count is -1
+CLAIM 3: PASS  fixed locus terms are 1/2 + 1/2 for p = 2, 3, 5 and the rational number is 0 for p = 2. All p: proof.md.
+   104 cases, fixed part not integral in 2, difference not integral in 0, nonzero in 67
+   negative control, node smoothing line left out of N_-: difference not integral in 42
+   c1(B) = 0 (no holomorphic curve has negative Chern number): fixed part zero in 5 of 5 cases
+CLAIM 4: PASS  rational number minus fixed locus terms is an integer in every tested case. This is a test, not a proof.
+CLAIM 5: PASS  the value -1 against 0 violates the identity mod p for every prime p < 1000. Trivial for all p.
+ALL CLAIMS PASS
