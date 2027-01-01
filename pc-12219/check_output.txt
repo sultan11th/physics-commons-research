@@ -1,0 +1,22 @@
+    eps=0.0125, Newton residuals: 1.0e-03 1.1e-06 2.0e-10 1.3e-10 9.3e-11
+       independent harmonic series on the surface: kinematic at most 4.9e-13, Bernoulli at most 1.3e-13, c-c0=1.6755e-04, mu-mu0=-6.3253e-04
+    eps=0.0500, Newton residuals: 2.0e-02 3.7e-04 1.1e-06 9.6e-10 4.2e-10
+       independent harmonic series on the surface: kinematic at most 1.3e-08, Bernoulli at most 1.1e-08, c-c0=2.7103e-03, mu-mu0=-1.0204e-02
+    with a given rotational part, residuals: 2.7e-02 1.4e-03 9.3e-06 1.9e-09 3.9e-10
+CLAIM 1: PASS  the inverse of section 9 drives a Newton iteration to a nonflat pure gravity wave (numerical illustration, the theorem rests on the written proof)
+    largest deviation of (qc/Lx-1)/eps^2 from formula (11.2), divided by eps: at most 12.74 (eps=.0125), 15.13 (eps=.05), largest level at most 2.89
+    streamlines close up to 5.6e-13
+    levels: bed at most 0.00302, surface at least 0.751
+CLAIM 5: PASS  orbital time formula (11.2) with error proportional to eps, closed streamlines, bed and surface levels disjoint (test of a proved statement)
+    tanh 2 > 0.9640: True, (k1/mu0)^2 <= 3.3043: True, theta/mu0 at m=2 < 3.4e-6: True
+    smallest |D(m,n)| over six values of mu0, m<=400, near n=2m^2 (rounded down): 0.146
+    control, irrational nu0=sqrt(4.1): smallest |D| for 2<=m<=20000 is at most 2.5e-05
+CLAIM 2: PASS  hypotheses H1-H5 hold for nu0=2 and every mu0 with mu0 d >= tanh 2 (interval arithmetic, argument in section 12)
+    largest error of the six formulas at most 3.5e-08, control without the residual term at least 0.011
+CLAIM 3: PASS  derivative formulas of section 6 agree with central differences to 1e-6 (test of a proved statement)
+    error/(eps Lambda_k) near n=2m^2, m=1..24: 2.95 2.88 2.74 2.78 2.81 2.81 2.81 2.81 (rounded up)
+    other directions: 0.237 0.230 2.52 3.11 5.01 5.25 2.81 2.81  half eps, (12,288): 2.79 (rounded up)
+    control, wrong sign in beta: 3.67 5.34 6.64 10.0 15.0 21.6 28.1 41.3 (rounded down)
+CLAIM 4: PASS  column estimate (7.1): the error is O(eps Lambda_k), up to mode (24,1152) (test of a proved statement)
+time 14 s
+ALL PASS
