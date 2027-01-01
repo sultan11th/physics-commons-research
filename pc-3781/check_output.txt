@@ -1,0 +1,13 @@
+CLAIM 1: PASS multiplicity lemma: eliminant has degree 6 and leading coefficient -7 (exact). Largest multiplicity in full lists (L: packings, max) {6: (6016, 1), 7: (147519, 1), 10: (3310, 10)}
+CLAIM 2: PASS rigidity: a covered 5x5 box has exactly 10 tilings, the ten phases. They differ on 5x4 and 4x5 boxes. Control: covering one cross allows 13 tile sets
+CLAIM 3: PASS swap identity exact in 182 cases (104 nonzero) on L=6,7. Two patches on L=10: 12/12 random operators missing a patch cancel. Controls: vacant centre violates the identity, 12/12 operators meeting both patches do not cancel
+CLAIM 4: PASS clusters: 701 random packings, {'big': 475, 'small': 218, 'nested': 1, 'own5': 67, 'own10+': 151}. Boundary of each filled small cluster has one phase, refilling removes exactly its vacancies, all counts are multiples of 5. Explicit packings for L=23..74 have V - v_L L = {0: 0, 1: 0, 2: 0, 3: 103, 4: 108}. Control: a wrong phase overlaps
+CLAIM 5: PASS local count of Lemma 18: for 2 regions Y and 5 random exteriors each, (number of tilings with a 5-site hole in Y)/w is an integer that does not depend on the exterior (L=22, R=7)
+   L  p_max  V_min  max_q log(A_q/A_(q+1))/L   (last column: information only, rounded to nearest, not part of a claim)
+   6     6     6   0.4702
+   7     8     9   0.4002
+   8    10    14   0.3310
+   9    13    16   0.3407
+  10    20     0   0.3584
+CLAIM 6: PASS constants: log(120e) < 5.79, 13(1+sqrt5)^2 < 137, mu/2 - v_L*5.79/2 > 0.017 mu at mu = 12 (v_L=2) and mu = 6 (v_L=1) and the exponents of section 6 (exact rationals). Exact counts for L=6..10 satisfy V_min <= 4L-4 and the counting inequalities
+ALL PASS
