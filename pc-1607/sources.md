@@ -1,0 +1,11 @@
+# Sources opened
+- https://arxiv.org/abs/2603.12656 (L. Liu, Y. Ou). Poses Assumption A in Remark 1.4. Iteration formula (2.3), Theorems 2.1, 2.2, 2.4, 3.6, 1.5.
+- https://arxiv.org/abs/math/0109116 (Y. Long, C. Zhu). Dual functional, Lemmas 1.1 to 1.3, Corollary 1.2, Theorem 1.5, Definition 0.4, Lemma 3.1, Definition 6.2, Theorems 6.5 and 6.7.
+- https://arxiv.org/abs/2410.13093 (E. Cineli, V. Ginzburg, B. Gurel). Remark 1.1, Theorem A, Theorem C, Corollary D, Theorem E, Theorem 3.3, Proposition 4.8, Lemma 4.4. Smooth case of the sphere statement and the bijection.
+- https://arxiv.org/abs/2410.13673 (Positive (S^1-equivariant) symplectic homology of convex domains, higher capacities, and Clarke's duality). Abstract, introduction, Theorems A, C.1 and C.2. Sublevels of the dual functional and positive symplectic homology, smooth nondegenerate case.
+- https://arxiv.org/abs/2611.17542 (E. Cineli, V. Ginzburg, B. Gurel). Theorem D and its proof in Section 2.2.
+- https://arxiv.org/abs/2510.06597 (X. Li, H. Liu, W. Wang). Theorem 1.8 and Section 5.2.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/16056 (gitchw). Issue text. Closest public submission, on problem PC-11361.
+- https://arxiv.org/abs/2612.21436. Abstract and introduction. A C^2 convex hypersurface in R^4 without elliptic orbits, so finiteness matters.
+- https://arxiv.org/abs/2607.15546. Abstract and introduction. Related stability results for star-shaped hypersurfaces.
+- https://arxiv.org/abs/math/0701608 (W. Wang, X. Hu, Y. Long). Abstract and section headings only. Not used in the proof.

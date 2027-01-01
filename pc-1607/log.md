@@ -1,0 +1,11 @@
+# Log
+- 2027-01-01 08:11 UTC: Read the problem entry and the sources. Found no earlier answer in the public issue search. Found a proof route by counting ranks on both sides of a recurrence event. Tested its index identities numerically without a failure. The topological step for C^2 surfaces still has to be written.
+- 2027-01-01 08:16 UTC: Wrote down a complete proof route. The dual action with quadratic growth has a finite-dimensional reduction on a sphere. Concatenation of loops gives the null-homotopy, the Smith inequality for Z_2 and one recurrence event give the sphere statement in class C^2.
+- 2027-01-01 08:19 UTC: First run of the checking program. All identities hold.
+- 2027-01-01 08:20 UTC: Second search for earlier work (citing papers, theses, personal pages, public issues). Closest: public issue #16056 and arXiv:2611.17542, Theorem D, both by symplectic homology. Nothing found for class C^2 or for every direction a.
+- 2027-01-01 08:22 UTC: Noticed that the normal form used in the literature is a homotopy normal form, not a conjugation. Added Step 4 of Section 6, which proves the conjugation.
+- 2027-01-01 08:22 UTC: Tried to exclude extra orbits with zero critical module on the same level. No argument found. Stated openly in Remark 6.3.
+- 2027-01-01 08:25 UTC: Went through the proof line by line, final run of the program, public issue search again (no issue on this problem).
+- 2027-01-01 08:42 UTC: Revision after an independent report. Title, README and result now say that the orbit is the one that carries the level c_N. Added explicit thresholds for epsilon, delta and N. Added arXiv:2410.13673 and the smooth case of the bound n (arXiv:2410.13093, Theorem A) to the comparison, and named issue #16056 as the closest earlier issue.
+- 2027-01-01 08:42 UTC: Proof: added the independence of the local modules of the Fourier cut-off (used in Lemma 8), and wrote out the C^1 dependence of the minimiser, the continuity of the constant-speed reparametrisation and the gradient deformations.
+- 2027-01-01 08:42 UTC: Checker: claim 1 now computes the values of c from the iterated index, and its PASS text says that equation (5.1) and Theorem A rest on the written proof. Rerun: five claims pass, four controls rejected. Public issue search again: no issue on this problem.

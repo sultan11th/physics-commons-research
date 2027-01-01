@@ -1,0 +1,16 @@
+  normal form types tested 3132, types with 2N-2+n in the interval 379, violations 0
+  solving (5.1) for c with computed indices: 800 leading forms (c<=n, equality only without degenerate blocks), 800 minimal forms (c>=n), total violations 0
+CLAIM 1: PASS (exact index arithmetic only: enumeration n<=6 that the index position forces form (3.15), and the values of c that equation (5.1) gives. Equation (5.1) itself and Theorem A rest on the written proof)
+  3300 random normal forms, mirror identity tested 21732 times (18120 with degenerate part), failures 0
+CLAIM 2: PASS (exact index identities of Lemmas 4 and 5 on random normal forms (proved in proof.md))
+  identity True, same identity with the wrong split point False (must be False), polygon failures 0 of 200
+CLAIM 3: PASS (concatenation identity behind the null-homotopy of Lemma 2 (sphere statement, Proposition 9, proved in proof.md))
+  actions sqrt(2, 3, 7): 33248 iterates, rank/degree and mirror counts ok True, events 4, last orbit of the cluster [1, 2]
+  actions sqrt(3, 5, 11): 26521 iterates, rank/degree and mirror counts ok True, events 4, last orbit of the cluster [1, 2]
+  actions sqrt(2, 5, 7, 13): 54287 iterates, rank/degree and mirror counts ok True, events 1, last orbit of the cluster [2]
+  actions sqrt(2, 3, 5, 7, 11): 96444 iterates, rank/degree and mirror counts ok True, events 1, last orbit of the cluster [4]
+CLAIM 4: PASS (ellipsoids n=3,4,5: rank = degree order, exactly n orbits per recurrence event (general case proved in proof.md))
+  (index, nullity) of f_alpha'' by winding numbers: (1, 0):(2, 1), (2, 0):(8, 1), (3, 0):(12, 1), (4, 0):(18, 1), (5, 0):(22, 1), (6, 0):(28, 1), (1, 1):(0, 2), (2, 2):(4, 2), (3, 3):(8, 2), (2, 3):(6, 2), (4, 6):(16, 2), (3, 2):(6, 2)
+CLAIM 5: PASS (second variation Lemma 1, floating point test on a non-ellipsoidal toric body in R^4 (proved in proof.md))
+  controls rejected: True True True True
+NEGATIVE CONTROLS: PASS
