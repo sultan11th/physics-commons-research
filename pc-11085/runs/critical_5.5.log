@@ -1,0 +1,7 @@
+CRIT pg 5.5 k 1 gamma_c 0.404384 Dr_c 1.73306 phi_c 7.400191 res -1.1e-10 -2.4e-11 s2 5.302e-02 t0
+CRIT pg 5.5 k 2 gamma_c 0.421001 Dr_c 1.68363 phi_c 7.363391 res -2.2e-10 -5.7e-11 s2 6.255e-02 t4
+CRIT pg 5.5 k 3 gamma_c 0.422063 Dr_c 1.67006 phi_c 7.359536 res 1.7e-10 -1.1e-10 s2 6.360e-02 t9
+CRIT pg 5.5 k 4 gamma_c 0.422163 Dr_c 1.66578 phi_c 7.358741 res 1.9e-10 -7.8e-12 s2 6.379e-02 t22
+CRIT pg 5.5 k 5 gamma_c 0.422157 Dr_c 1.66413 phi_c 7.358509 res 1.5e-10 -2.2e-10 s2 6.381e-02 t30
+CRIT pg 5.5 k 6 gamma_c 0.422143 Dr_c 1.66341 phi_c 7.358426 res 1.4e-10 8.9e-11 s2 6.381e-02 t44
+CRIT pg 5.5 k 7 gamma_c 0.422131 Dr_c 1.66306 phi_c 7.358391 res 9.8e-11 -9.2e-11 s2 6.380e-02 t81

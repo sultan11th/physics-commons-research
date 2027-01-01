@@ -1,0 +1,12 @@
+# Sources opened
+- A. Altieri, F. Zamponi, Mean-field stability map of hard-sphere glasses, https://arxiv.org/abs/1907.05513 . Equations (10) and (11), Sections III.1, IV.1 and V: loss of the jamming line in the replica symmetric solution for poorly annealed glasses, and the open question on symmetry breaking.
+- P. Urbani, F. Zamponi, Shear yielding and shear jamming of dense hard sphere glasses, https://arxiv.org/abs/1610.06804 . Replica symmetric map, trend for poorly annealed glasses, and the section "Marginal stability" with the condition for the merger of the two lines.
+- C. Rainone, P. Urbani, Following the evolution of glassy states under external perturbations: the full replica symmetry breaking solution, https://arxiv.org/abs/1512.00341 . Section III.5: the functional used here, pressure, and Eq. (139), where the isotropic jamming density for preparation at the dynamical density is estimated as 7.30 ("We estimate the jamming density").
+- G. Biroli, P. Urbani, Liu-Nagel phase diagrams in infinite dimension, https://arxiv.org/abs/1704.04649 . Section VII: one-step stress-strain curves at preparation density 6, which end in yielding. The fully broken solution is left for future work there.
+- C. Rainone, doctoral thesis, https://arxiv.org/abs/1601.01713 . Text search only: no treatment of shear jamming found.
+- D. Pan, Y. Wang, H. Yoshino, J. Zhang, Y. Jin, A review on shear jamming, https://arxiv.org/abs/2306.13416 . Text search for replica results: it cites the two papers above and no later solution.
+- A. Auffinger, W.-K. Chen, The Parisi formula has a unique minimizer, https://arxiv.org/abs/1402.5132 . Control form of the Parisi functional and convexity.
+- A. Jagannath, I. Tobasco, A dynamic programming approach to the Parisi functional, https://arxiv.org/abs/1502.04398 . Abstract.
+- J.-C. Mourrat, Un-inverting the Parisi formula, https://arxiv.org/abs/2308.10715 . Abstract.
+- A. Montanari, K. Zhou, Which exceptional low-dimensional projections of a Gaussian point cloud can be found in polynomial time?, https://arxiv.org/abs/2406.02970 . Abstract and introduction: duality between a control problem and a Parisi-type formula.
+- Lists of papers that cite arXiv:1907.05513 (16) and arXiv:1610.06804 (65), read on 2027-01-01. Abstracts of arXiv:2602.07650 and arXiv:2609.11036 checked. None treats symmetry breaking in the shear jamming of poorly annealed glasses.
