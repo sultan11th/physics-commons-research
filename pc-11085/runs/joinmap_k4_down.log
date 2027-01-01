@@ -1,0 +1,13 @@
+JOIN k 4 phi_g 5.5000 gamma_c 0.42216 phi_c 7.35874 Dr_c 1.6658 res -1.7e-10 1.4e-13 it0 t42
+JOIN k 4 phi_g 5.4000 gamma_c 0.38888 phi_c 7.34764 Dr_c 1.6024 res -4.0e-11 1.1e-11 it2 t61
+JOIN k 4 phi_g 5.3000 gamma_c 0.35297 phi_c 7.33575 Dr_c 1.5372 res -2.7e-10 -7.4e-14 it2 t80
+JOIN k 4 phi_g 5.2000 gamma_c 0.31356 phi_c 7.32298 Dr_c 1.4702 res 5.6e-12 2.9e-12 it2 t99
+JOIN k 4 phi_g 5.1000 gamma_c 0.26923 phi_c 7.30922 Dr_c 1.4013 res 3.7e-10 1.6e-12 it2 t116
+JOIN k 4 phi_g 5.0000 gamma_c 0.21708 phi_c 7.29435 Dr_c 1.3303 res -3.8e-10 8.8e-13 it2 t134
+JOIN k 4 phi_g 4.9500 gamma_c 0.18612 phi_c 7.28645 Dr_c 1.2939 res 4.9e-10 -8.3e-13 it2 t150
+JOIN k 4 phi_g 4.9000 gamma_c 0.14933 phi_c 7.27821 Dr_c 1.2569 res 4.0e-11 -2.0e-13 it2 t167
+JOIN k 4 phi_g 4.8700 gamma_c 0.12233 phi_c 7.27310 Dr_c 1.2344 res -1.1e-10 5.4e-11 it1 t178
+JOIN k 4 phi_g 4.8500 gamma_c 0.10053 phi_c 7.26961 Dr_c 1.2193 res -2.4e-12 1.9e-11 it1 t190
+JOIN k 4 phi_g 4.8300 gamma_c 0.07263 phi_c 7.26607 Dr_c 1.2040 res -3.6e-12 1.6e-11 it1 t201
+JOIN k 4 phi_g 4.8200 gamma_c 0.05356 phi_c 7.26427 Dr_c 1.1964 res -5.6e-13 5.5e-12 it1 t213
+JOIN k 4 phi_g 4.8150 gamma_c 0.04085 phi_c 7.26337 Dr_c 1.1925 res 1.5e-13 1.3e-12 it1 t224

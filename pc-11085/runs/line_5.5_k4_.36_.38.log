@@ -1,0 +1,2 @@
+LINE pg 5.5 k 4 gamma 0.36  MAX Dr 0.9541 phi 7.421135 MIN Dr 2.4720 phi 7.388750 | minslope -0.006782 at 1.442 phi 7.4082 worst 3e-10
+LINE pg 5.5 k 4 gamma 0.38  MAX Dr 1.0660 phi 7.398987 MIN Dr 2.3332 phi 7.380682 | minslope -0.004498 at 1.442 phi 7.3929 worst 1e-10

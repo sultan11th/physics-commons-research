@@ -1,0 +1,43 @@
+   wall pg=5.5 Dr=3 gamma=0 phi=7.4540: upper bound of H / entropic term = -1.96e-04 -> S=-infinity
+   policy pg=5.5 Dr=0.35 gamma=0 phi=7.73000 layers 9: smallest margin 4.20e-05, error bound 3.1e-06 -> finite S
+CLAIM 1: PASS  phi_g=5.5, zero strain: for 7.454 <= phi <= 7.730 S is finite at Dr=0.35 and -infinity at Dr=3
+   policy pg=5.5 Dr=0.65 gamma=0.25 phi=7.49500 layers 8: smallest margin 4.13e-05, error bound 3.4e-06 -> finite S
+   policy pg=5.5 Dr=0.6 gamma=0.2 phi=7.56500 layers 8: smallest margin 4.05e-05, error bound 3.8e-06 -> finite S
+   phi=7.49 gamma=0.34: H<0 for every Dr in (0,3]: True, 294 intervals, largest bound -5.3e-06, constant trial below Dr=0.044
+   phi=7.56 gamma=0.28: H<0 for every Dr in (0,3]: True, 274 intervals, largest bound -5.6e-05, constant trial below Dr=0.032
+   phi=7.68 gamma=0.17: H<0 for every Dr in (0,3]: True, 332 intervals, largest bound -1.2e-05, constant trial below Dr=0.015
+CLAIM 2: PASS  jamming strain: phi=7.49 in [0.25,0.34], phi=7.56 in [0.20,0.28], phi=7.68 in [0,0.17]
+   rate constant: 0.1625 < 0.17
+   phi in [5.5000,5.6675]: S(Dr=0.394) > -1.3119, S(Dr=3) < -1.3306, quadrature error 3e-07
+   phi in [5.6675,5.8401]: S(Dr=0.373) > -1.4066, S(Dr=3) < -1.4293, quadrature error 1e-07
+   phi in [5.8401,6.0180]: S(Dr=0.356) > -1.5118, S(Dr=3) < -1.5386, quadrature error 1e-07
+   phi in [6.0180,6.2012]: S(Dr=0.342) > -1.6302, S(Dr=3) < -1.6613, quadrature error 1e-07
+   phi in [6.2012,6.3901]: S(Dr=0.334) > -1.7656, S(Dr=3) < -1.8015, quadrature error 1e-07
+   phi in [6.3901,6.5847]: S(Dr=0.313) > -1.9288, S(Dr=3) < -1.9652, quadrature error 5e-07
+   phi in [6.5847,6.7852]: S(Dr=0.289) > -2.1160, S(Dr=3) < -2.1627, quadrature error 2e-07
+   phi in [6.7852,6.9919]: S(Dr=0.334) > -2.3574, S(Dr=3) < -2.4120, quadrature error 4e-07
+   phi in [6.9919,7.1689]: S(Dr=0.295) > -2.6375, S(Dr=3) < -2.7506, quadrature error 6e-07
+   phi in [7.1689,7.3504]: S(Dr=0.319) > -3.0457, S(Dr=3) < -3.1681, quadrature error 1e-06
+   phi in [7.3504,7.4550]: S(Dr=0.258) > -3.3677, S(Dr=3) < -3.9074, quadrature error 9e-07
+   prepared glass, Dr=0.419: -1.2256 < S < -1.2171
+CLAIM 3: PASS  phi_g=5.5, zero strain: for every phi in [5.5,7.4549] the maximum of S over Dr<3 exceeds S(Dr=3) by more than 0.018
+   wall pg=5.5 Dr=2.6 gamma=0.3 phi=7.4160: upper bound of H / entropic term = -7.17e-05 -> S=-infinity
+   policy pg=5.5 Dr=0.72 gamma=0.3 phi=7.44200 layers 8: smallest margin 4.02e-05, error bound 4.3e-06 -> finite S
+   wall pg=5 Dr=2.1 gamma=0 phi=7.3390: upper bound of H / entropic term = -2.80e-05 -> S=-infinity
+   policy pg=5 Dr=0.5 gamma=0 phi=7.34600 layers 8: smallest margin 3.05e-05, error bound 2.2e-06 -> finite S
+CLAIM 4: PASS  S finite behind an infinite wall: phi_g=5.5, strain 0.30, 7.416 <= phi <= 7.442 (Dr=0.72 and 2.6), phi_g=5.0, zero strain, 7.339 <= phi <= 7.346 (Dr=0.5 and 2.1)
+   gamma=0.4195: signs of d eta*/d Dr on 11 values of Dr in [1.01,2.75]: ++++--+++++, largest difference to the stored eta 8.7e-09
+   gamma=0.4245: signs of d eta*/d Dr on 11 values of Dr in [1.01,2.75]: +++++++++++, largest difference to the stored eta 8.7e-09
+   gamma=0.4221, Dr=1.666: phi=7.35879, largest derivative of eta* in the 8 plateau parameters 1.8e-07
+CLAIM 5: PASS  numerical, four-step solution: local maximum of eta* present at strain 0.4195 and absent at 0.4245, inflection at Dr=1.666, phi=7.3588
+   one-step, phi=7.30, strain 0.41277: dS/dlnDr=1.0e-05, its slope -1.0e-03, its curvature 4.52, pressure 80.34
+   one-step, phi=7.35, strain 0.40983: dS/dlnDr=5.7e-05, its slope -8.2e-04, its curvature 9.30, pressure 168.82
+   pressure times (7.40019-phi): ['8.05', '8.47']
+CLAIM 6: PASS  numerical, one-step solution: yielding points at phi=7.30 and 7.35, reduced pressure grows like 1/(phi_c-phi)
+NEGATIVE CONTROLS (each must fail)
+   policy pg=5.5 Dr=0.35 gamma=0 phi=7.80000 layers 9: smallest margin -1.42e-02, error bound 3.2e-06 -> no certificate
+   wall pg=5.5 Dr=3 gamma=0 phi=7.4400: upper bound of H / entropic term = 2.00e-03 -> no certificate
+   cover of (0,3] at phi=7.49, strain 0.24: not found
+   compression step from phi=5.667 to 6.201 in one piece: not certified
+NEGATIVE CONTROLS: all fail as they must
+ALL CLAIMS PASS (137 s)

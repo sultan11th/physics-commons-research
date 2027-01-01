@@ -1,0 +1,23 @@
+# Log
+- 2027-01-01 11:39 UTC. Read the problem entry. No earlier public issue names it. Opened three papers and searched for newer work.
+- 2027-01-01 11:41 UTC. First code for the jamming curve with one to three steps of symmetry breaking. The values for two and three steps were too high.
+- 2027-01-01 11:43 UTC. Cause found: the right edge of the grid. Fixed. At preparation density 5.5 a local maximum of the curve exists at zero strain and falls with strain.
+- 2027-01-01 11:44 UTC. Located the merger of the jamming line with the yielding boundary for one step.
+- 2027-01-01 11:45 UTC. Merger for two and three steps near strain 0.402 and density 7.38. Small-strain law checked. One-step following at finite pressure jams at 7.60 and 7.45 and yields at 7.30.
+- 2027-01-01 11:46 UTC. Closed this step and decided to attempt the full question.
+- 2027-01-01 11:50 to 12:15 UTC. Found the dual form of the entropy (supremum over policies) and its convexity in 1/G. First discrete policies certify finite entropy.
+- 2027-01-01 12:50 UTC. Dead end repaired: a 40-node Gauss-Hermite rule was wrong at high pressure. Replaced by a trapezoid rule. Older finite-pressure runs were discarded.
+- 2027-01-01 12:55 UTC. Trial functions exclude every state at three pairs of density and strain. This gives two-sided bounds on the jamming strain.
+- 2027-01-01 13:22 UTC. Dead end repaired: the grid cut the starting density for displacements above 2.3. Walls and minima were recomputed. Maxima and the end point did not change.
+- 2027-01-01 13:25 UTC. End point for one to seven steps, jamming line for four steps, yielding line for one and two steps finished. Proof written.
+- 2027-01-01 13:36 UTC. Error count of the policy quadrature was too small by a factor of the number of layers. Bound corrected, finer nodes used, all claims still pass.
+- 2027-01-01 13:39 UTC. Checks against 50-digit arithmetic and Monte Carlo. A first test of the one-step function had bad break points and was replaced. All values agree.
+- 2027-01-01 13:40 UTC. Repeated the literature search: citing papers, thesis, personal pages and repositories, general theorem. Nothing newer covers the question.
+- 2027-01-01 13:42 to 13:57 UTC. Certified the compression: eleven policies at finite pressure against a barrier trial. A first policy used a quadrature error at its top level and was rejected.
+- 2027-01-01 14:01 UTC. Final clean run of the checker from a fresh copy. Last public issue search and last check of the texts.
+- 2027-01-01 14:26 UTC. An independent report listed six points: rounding for very negative arguments, rounding in the cell sums, thin margins, the meaning of "before it yields", the value 7.30 in the literature, and wording. Public issue search repeated, nothing new.
+- 2027-01-01 14:26 to 14:38 UTC. Points 1 and 2. Stable formulas for the conditioned Gaussian functions, cell sums with terms of one sign, and a rounding allowance of 1e-7 in every one-sided bound. Accuracy tested with 50 to 160 digits. The one-step function has relative error up to 5.7e-9, so a first allowance of 1e-9 was too small and was raised.
+- 2027-01-01 14:26 to 14:38 UTC. Point 3. Dead end: lower densities did not widen the margins. The five policies were optimised again instead. The smallest margin is now 3.0e-5 after an allowance of 2e-5 (before: 7e-6 after 1e-5). The strip lemma was rechecked line by line and tested at complex arguments, largest ratio to the bound 0.546.
+- 2027-01-01 14:26 to 14:38 UTC. Point 4. One-step scans at five pairs of density and strain show a single maximum behind the wall.
+- 2027-01-01 14:39 UTC. Full run of the checker with the final code: six claims pass, four negative controls fail as they must, exit code 0, 137 s.
+- 2027-01-01 14:41 UTC. Point 4: new Corollary A1, every state followed under shear behind the infinite wall jams, without uniqueness. Point 5: the value 7.30 is an estimate in its source, two-step upper bounds lie below it for displacements up to 2. Point 6: wording of claim 1 and of the result changed. All texts updated.
