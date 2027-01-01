@@ -1,0 +1,24 @@
+   n=4 C=0: ln ln ln N <= 6.496e+32, allowed 2.812e+38, ln Y_0 <= 3.248e+32
+   n=6 C=1: ln ln ln N <= 3.16e+53, allowed 2.701e+69, ln Y_0 <= 1.58e+53
+   8 n W <= Q for all even n >= 4 and C >= 0: base value 108018, step factor above 1 (exact)
+   3952 interval inequalities on 152 pairs (n, C)
+CLAIM 1: PASS  explicit constants: ln ln ln of the count is at most (100 n^2 (C+1))^(3n) on the grid (interval arithmetic), and 8nW <= Q for all n, C (exact)
+   Lemma 5, 12 complex samples: max |R|/(6n(1+log|s|)) = 0.024
+   Lemma 6: max |dA/da_j / s^(n+j-2) - kappa_j| / bound = 0.01047, with a wrong kappa_j: 261.0
+   real flow at s = 6: largest relative distance of Psi/(a_j s^(n+j-2)) to 2 kappa_j = 0.0015
+CLAIM 2: PASS  large cycles: kappa_j identity (exact), Lemmas 4 to 6 on samples (numerical test)
+   node samples with a_1 >= 1: 12, min h_-(Y*)/r_1 = 15.652 (proof.md: at least 1.6)
+   derivative identity dH/dV = exp(-I): largest relative error 2.7e-07
+CLAIM 3: PASS  node case: threshold lemma and derivative identity on samples (numerical test)
+   min of -G_j(0) over the samples = 1.4174
+   Lemma 8, 30 samples: min r / min(Y, r_1) = 0.1628 (proof.md: at least exp(-4 pi) = 3.4e-6)
+   sup |Delta|/eps on (0, 0.4] for 6 directions and eps = 0.1, 0.01, 0.001: min 0.2678
+CLAIM 4: PASS  |a_1| <= 1: Lemma 8 and the lower bound for the displacement on samples (numerical test)
+   division-derivation samples: largest (zeros - (l-1)) = 0
+CLAIM 5: PASS  zero-counting lemmas on samples (numerical test)
+negative controls rejected: 4 of 4
+ALL PASS
+
+real	0m10.984s
+user	0m10.901s
+sys	0m0.075s

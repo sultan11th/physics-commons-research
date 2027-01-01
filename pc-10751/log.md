@@ -1,0 +1,22 @@
+# Log (UTC)
+- 2026-12-31 11:45. Read the problem entry. No public issue names the problem.
+- 2026-12-31 11:49. Read the focus-case paper. Searched for newer bounds. Found one unverified degree-only claim with restricted files.
+- 2026-12-31 11:52. Tested the large-cycle asymptotics and the lower bound near the centre numerically. Both agree with the prediction. The first node test was empty because all orbits fell into the node.
+- 2026-12-31 11:53. Repeated the node test with other polynomials and tested complex heights. Both agree with the prediction.
+- 2026-12-31 11:54. Wrote the plan.
+- 2027-01-01 06:16. Prior-work search. No explicit whole-plane bound for even degree found. A degree-only bound is known to exist, but without a formula. Explicit degree-only claims found conflict with published lower bounds or are conjectural.
+- 2027-01-01 06:17. Public issue search. None. Read the focus-case paper again.
+- 2027-01-01 06:20. Found a proof scheme that closes: complex heights and complex coefficients above a level M, Gronwall estimate below it, Cauchy estimates in the coefficients.
+- 2027-01-01 06:22. Tested the remainder bound of Lemma 5 with complex data. First runs failed for n = 6 and 8 because of the solver tolerance on a tiny variable. After rescaling, the remainder is below 3 percent of the bound.
+- 2027-01-01 06:26. First version of the checker. Three tests failed. The reasons were too few digits in two tests and a coarse finite difference in the third. Fixed by more digits and a smaller step. The tested bounds were not changed.
+- 2027-01-01 06:28. New web searches. No explicit bound that covers the node case.
+- 2027-01-01 06:31. Added a test on the real flow. A time cap stopped it at s = 8, so it uses s = 3 and s = 6.
+- 2027-01-01 06:33. Wrote the full proof.
+- 2027-01-01 06:35. Line by line check of the proof. Corrected the strip condition in Lemma 2, the error at the level M in Lemma 4 and the strip in Lemma 12. All have room to spare. Added these constants to the checker.
+- 2027-01-01 06:36. Final run of the checker passes. Public issue search repeated. None.
+- Note on times: the entries of 2027-01-01 from 06:17 to 06:35 were written together at 06:36. Their order is right, and their times are approximate.
+- 2027-01-01 06:49. Started to work through the points of an independent review. It found no error in the proof.
+- 2027-01-01 06:50. Tried to open the primary sources. The journal page of Ilyashenko 2008 shows only the abstract. Caubergh-Dumortier 2008 (error 503) and Li-Llibre 2012 (no answer) could not be opened. Opened arXiv:math/0110132. Confirmed the sentence on the missing effective formula in the OpenAI paper and the count l + 1 in the survey of Caubergh. One more web search found no explicit bound for the node case.
+- 2027-01-01 06:57. Changes: quoted the sentence that poses the question, added the hypothesis C >= 4 of the earlier bound, the remark on l and l + 1, a guide to the proof, and explicit estimates in Section 9 (i) and (ii). The constant 0.7 now agrees in proof and checker, and the small term in Lemma 5 is written out.
+- 2027-01-01 06:57. Checker: added an exact check of the last comparison of constants for all n and C, and a test of Lemma 8. The first run of that test failed. One sample had a deep well of F, and its arc had not ended at the time cap of 1000. Without the cap it exits, and 400 further samples also agree with the lemma. No bound was changed. The final run passes.
+- 2027-01-01 06:57. Public issue search repeated. None.
