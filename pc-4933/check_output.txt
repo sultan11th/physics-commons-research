@@ -1,0 +1,18 @@
+Part A. C, W_1 and the explicit pairing computed from stabilizer matrices only
+   X-cube           p=2 planons per orientation [2, 2, 2]  dim C=3  dim W_1=3  pairing(kills pi(S), rank)=(True, 3)  [0s]
+   X-cube           p=3 planons per orientation [2, 2, 2]  dim C=3  dim W_1=3  pairing(kills pi(S), rank)=(True, 3)  [1s]
+   X-cube           p=5 planons per orientation [2, 2, 2]  dim C=3  dim W_1=3  pairing(kills pi(S), rank)=(True, 3)  [2s]
+   checkerboard     p=2 planons per orientation [2, 2, 2]  dim C=6  dim W_1=6  pairing(kills pi(S), rank)=(True, 6)  [3s]
+   Chamon           p=2 planons per orientation [1, 1, 1, 1]  dim C=4  dim W_1=4  pairing(kills pi(S), rank)=(True, 4)  [9s]
+   X-cube           n=4  type of C [4, 4, 4]  type of W_1 [4, 4, 4]  [9s]
+   X-cube           n=8  type of C [8, 8, 8]  type of W_1 [8, 8, 8]  [10s]
+   X-cube           n=9  type of C [9, 9, 9]  type of W_1 [9, 9, 9]  [10s]
+Part B. glued layers, all groups enumerated
+   condition (D) true: 49 theories, C and W_1 differ in 0.  (D) false: 40 theories, C and W_1 differ in 34
+   negative control (constraint violated), n=2..6: groups differ and (D) is false: [True, True, True, True, True]
+
+CLAIM 1: PASS  Theorem 1 (written proof). Tested: C and W_1 have the same type in all 49 enumerated theories with condition (D)
+CLAIM 2: PASS  Tested only: the explicit pairing of Theorem 1 kills pi(S) and has full rank on 5 codes. Theorem 2, (EDP) => (D), and Lemmas 5, 6 are NOT tested, they rest on the written proof
+CLAIM 3: PASS  Theorem 3 (written proof). Tested: C = W_1 from stabilizers of X-cube (n=2,3,4,5,8,9), checkerboard (n=2), Chamon (n=2)
+CLAIM 4: PASS  Abstract theory with C=Z_n^2 and W_1=Z_n violates condition (D) (tested n=2..6, proof in the text). Negative control rejected
+time 11 s
