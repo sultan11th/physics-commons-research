@@ -1,0 +1,23 @@
+numpy 2.3.4  sympy 1.14.0  mpmath 1.4.1
+   explicit equilibrium: largest residual of div B, force balance, B.grad s: 5.6e-17
+   div and curl system for v = B(eta_tau): largest residual 2.4e-15, control without the cutoff term: at least 3.7e-03
+   identity grad div - curl curl = Laplacian (exact symbol): True
+CLAIM 1: PASS - tested the div-curl identities behind Theorem 1 on an explicit 3D equilibrium. The theorem itself is proved in proof.md, Section 2.
+   kernel identity minus pi c: 0. Primitive of the weight: 0. Control kernel (h-b): pi*(-b - c)/2
+   recovered total mass of random point measures, largest error 5.82e-22
+CLAIM 2: PASS - exact symbolic check of the inversion kernel (integral = pi c) and of the primitive of the drift weight.
+   distances to the level on both sides of a maximum (orders 2, 4, 6): error 3.04e-61, control with the wrong sign rule 9.52e-5
+   linear test, one nondegenerate maximum: smallest relative singular value on non-quasisymmetric classes 3.8e-04
+   linear test, one maximum of order 4: smallest relative singular value on non-quasisymmetric classes 5.9e-05
+   linear test, two equal maxima of orders 4 and 2: smallest relative singular value on non-quasisymmetric classes 4.9e-03
+   control with closed field lines (iota = 1/2), where rigidity must fail: 1.9e-14
+CLAIM 3: PASS - tested the branch series at maxima of orders 2, 4, 6 and the linearised rigidity for three profiles and five helicities. The equivalence is proved in proof.md, Section 4.
+   drift formula v_d.grad s = (2h-B)/B^3 (B x grad B).grad s: largest residual 1.1e-16
+   axisymmetric member (eps = 0): 18 trapped orbits, largest |mean drift| / mean |drift| = 5.8e-13
+   non-axisymmetric member (eps = 0.5): 18 trapped orbits, largest ratio = 0.995
+CLAIM 4: PASS - tested the drift formula and the mean drift on explicit equilibria (zero for the axisymmetric member, not zero for the other). Quasisymmetry on every surface is proved in proof.md, Section 5. Axisymmetry is given arXiv:2612.38852, Theorem 1.
+   largest |d/dX w(B0(X))| on a grid = 0.385 (the bound below 1 is proved in proof.md)
+   mean drift / mean |drift| = 3.8e-11, control (ends moved in opposite directions) at least 1.00
+   largest Fourier amplitude with nonzero theta number = 0.012451
+CLAIM 5: PASS - tested numerically that the smooth example on one surface has zero mean drift and is not quasisymmetric. The exact statement is proved in proof.md, Section 6.
+ALL PASS

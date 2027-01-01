@@ -1,0 +1,12 @@
+eps=0.0000 S=0.758 k=0.333 orbits=8 max ratio=2.71e-12
+eps=0.0000 S=0.766 k=0.234 orbits=9 max ratio=5.76e-12
+eps=0.0000 S=1.065 k=0.251 orbits=8 max ratio=3.33e-13
+eps=0.0100 S=0.791 k=0.135 orbits=8 max ratio=2.53e-02
+eps=0.0137 S=0.929 k=0.112 orbits=8 max ratio=3.71e-02
+eps=0.0148 S=1.271 k=0.261 orbits=8 max ratio=1.52e-02
+eps=0.0252 S=1.269 k=0.154 orbits=9 max ratio=7.27e-02
+eps=0.0282 S=0.880 k=0.224 orbits=8 max ratio=4.66e-02
+eps=0.0481 S=1.094 k=0.153 orbits=8 max ratio=9.85e-02
+eps=0.0644 S=1.121 k=0.174 orbits=8 max ratio=1.60e-01
+eps=0.0820 S=0.950 k=0.287 orbits=8 max ratio=8.17e-02
+eps=0.2953 S=0.711 k=0.147 orbits=8 max ratio=1.00e+00
