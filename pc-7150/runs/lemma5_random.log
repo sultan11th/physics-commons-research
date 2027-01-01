@@ -1,0 +1,12 @@
+seed 0: trials 146 violations 0 min ell rate/eps 0.97355 max angle 3.1417 min saddle/eps 0.99064 max|D-1| 0.0098811
+seed 1: trials 137 violations 0 min ell rate/eps 0.97372 max angle 3.1418 min saddle/eps 0.97197 max|D-1| 0.0098911
+seed 2: trials 144 violations 0 min ell rate/eps 0.97531 max angle 3.1417 min saddle/eps 0.97954 max|D-1| 0.0098926
+seed 3: trials 109 violations 0 min ell rate/eps 0.97133 max angle 3.1418 min saddle/eps 0.9699 max|D-1| 0.0098446
+seed 4: trials 127 violations 0 min ell rate/eps 0.97042 max angle 3.1418 min saddle/eps 0.96122 max|D-1| 0.0098752
+seed 5: trials 133 violations 0 min ell rate/eps 0.97309 max angle 3.1418 min saddle/eps 0.97051 max|D-1| 0.0098905
+seed 6: trials 148 violations 0 min ell rate/eps 0.96669 max angle 3.1417 min saddle/eps 0.96967 max|D-1| 0.009849
+seed 7: trials 100 violations 0 min ell rate/eps 0.97771 max angle 3.1417 min saddle/eps 0.98619 max|D-1| 0.0098781
+seed 8: trials 111 violations 0 min ell rate/eps 0.97839 max angle 3.1418 min saddle/eps 0.97629 max|D-1| 0.0098806
+seed 9: trials 143 violations 0 min ell rate/eps 0.974 max angle 3.1418 min saddle/eps 0.98056 max|D-1| 0.009816
+seed 10: trials 116 violations 0 min ell rate/eps 0.97295 max angle 3.1418 min saddle/eps 0.98813 max|D-1| 0.0098743
+seed 11: trials 134 violations 0 min ell rate/eps 0.95967 max angle 3.1418 min saddle/eps 0.96839 max|D-1| 0.009874

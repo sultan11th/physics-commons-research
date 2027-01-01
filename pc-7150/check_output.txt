@@ -1,0 +1,13 @@
+CLAIM 1: PASS  exact identities: Reeb field of beta/K for an arbitrary function K, n=1,2,3 (6+10+14 expressions vanish), angular speed and saddle identities, doubled return map has trace -2cosh(c)
+    rational bounds, n=1..8: angle per fibre turn in [0.357 eps, 3.149], |theta'-1| <= 0.0007, saddle rate >= 0.378 eps (tested: [eps/5, 3.4], 1/50, eps/4)
+    numerical orbits over one fibre turn: 1760 starts, 11 sign patterns, observed angle in [0.980 eps, 3.142]
+    negative control (centre turned by 2.4 pi): extra closed orbits found = True
+CLAIM 2: PASS  tube lemma: all inequalities hold in rational arithmetic for n=1..8 with explicit parameters, numerical orbits agree, the control with too much rotation fails as it must
+    19 sign patterns: index = sum of signs, characteristic polynomial error <= 1.3e-09
+    n=1 centre is hyperbolic: True | controls: without resonant term elliptic: True | with a Z_2-invariant term elliptic: True
+CLAIM 3: PASS  return map at each centre has multipliers -exp(+-2 eta/kappa) in elliptic planes and exp(+-eps/kappa) in saddle planes, index in [-n,n] by a spectral count, both controls (eta=0, symmetric term) come out elliptic
+CLAIM 4: PASS  finite checks only, not a machine proof of Theorem 1 (bounded primitive, all orbits hyperbolic, proved in proof.md): normal forms of all Morse indices for n<=12 (index of the fibre orbit = n-k), bounded primitive of the hyperbolic area form, the constant in T<=2
+    M over T^2, 4600 starts: displacement over one turn / distance to the critical points >= 0.41 eps
+    level curves: 74 of 74 closed, areas in [0.003, 0.455], least period 6.28/eps, least action 1255 (must exceed 1)
+CLAIM 5: PASS  numerical checks only, not a machine proof of Theorem 2 (linear tori, no elliptic orbit, proved in proof.md): a global simulation over T^2 finds no further orbit in the fibre class, long level orbits have action far above 1
+ALL CLAIMS PASS

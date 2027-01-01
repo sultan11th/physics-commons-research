@@ -1,0 +1,13 @@
+# Log
+- 2027-01-01 11:19 UTC. Read the problem entry. No earlier public issue names it.
+- 2027-01-01 11:22 UTC. Numerical probe of a period-doubled tube (n = 1) and of the rotation ranges for n = 2. The first run stopped because the root finder left the tube. After a clamp the run finished. All orbits found in the fibre class are hyperbolic for n = 1.
+- 2027-01-01 11:23 UTC. Decision to attempt a smooth counterexample under (H2).
+- 2027-01-01 11:27 UTC. Found exact identities for the angular speed and for the saddle planes. They replace the planned compactness argument by explicit inequalities.
+- 2027-01-01 11:27 UTC. Result sharpened: with a bounded primitive of the symplectic form all orbits in the fibre class can be made hyperbolic in every dimension. Linear tori are treated separately.
+- 2027-01-01 11:29 UTC. First complete run of the checker, all claims pass.
+- 2027-01-01 11:30 UTC. Proof written. The prior-work search reports that the local doubling step is published (arXiv:1208.1074, 1412.0276, 2612.21436, 2612.27827). Read these passages and credited them.
+- Dead end: an arbitrary base under (H2). The area of a long contractible Hamiltonian orbit need not be bounded by a multiple of its period. No way around this was found.
+- Dead end: case (H1). Every iterate of a contractible orbit is again in the class, so the doubling can create new elliptic orbits in the same class.
+- 2027-01-01 11:38 UTC. Random test of the tube lemma at the limits of the parameters. Two trials failed at 40 digits with amplitudes near 1e-23. At 90 digits they pass, so the failures were rounding errors of the finite differences. The test now uses 90 digits for tiny amplitudes.
+- 2027-01-01 11:41 UTC. Random test repeated with 12 seeds without a violation. Deliverables written. Public issue search repeated, no issue on this problem.
+- 2027-01-01 11:55 UTC. Revision after an independent reading, which found no fatal problem. Lemma 4 now requires that the neighbourhood contains no other critical point, and its proof says why the critical set is unchanged. The index paragraph now gives the definition with a reference loop and its source. The README limits the statement on Theorem A to case (H2). The checker lines of claims 4 and 5 say that they are not machine proofs. Noted that torsion-freeness is not used for Theorem 1, and that the open-status passage of the problem entry concerns case (H1). Title search for the companion manuscript of arXiv:2612.27827 and public issue search repeated, nothing found. Checker rerun, all claims pass.
