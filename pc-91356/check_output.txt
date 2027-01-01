@@ -1,0 +1,21 @@
+  Box u^3=0: True, Box u^2=2u^2: True, Box(eta phi)-2 eta phi=-eta^3(phi_tt-Lap phi): True, wrong identity Box u^2=3u^2 rejected: True
+CLAIM 1: PASS  exact kernel identities behind Box V=0, Box P=2P and the flat wave equation  [0 s]
+  boost direction is in the kernel (identity): True
+  constants block: 2, and det = 4 w0 w1 w3/(W^3 x0^2 x1^2 x3^2): True
+  entries: 1104 integer terms (70 s)
+  determinants: 1698, 69538, 587790 terms (80 s)
+  P0: 772840 coefficients, 0 negative (85 s)
+  P1: 220989 coefficients, 0 negative.  P2: 78879 coefficients, 3539 negative (85 s)
+  combination at mu=D_1 (middle index): 349068 coefficients, 0 negative.  Formula for D_k: True
+  negative control, same combination at mu=D_0: 5552 negative coefficients (must be >0)
+  identity test of the polynomials against elimination at 3 random points of the field with 2^61-1 elements: True
+CLAIM 2: PASS  exact: ring determinant >0 for all rings and 0<=mu<=min D_k (coefficients of one sign)  [90 s]
+  inertia (pos,neg,zero) at one rational ring: mu=0 (6, 2, 1), mu=min D/2 (6, 2, 1), thin ring mu=min D/2 (6, 2, 1), negative control thin ring mu=10^6 (7, 1, 1)
+  cross-check with a second construction of the form: inertia (6,2,1) in 360 of 360 exact cases (mu=0, min D/2, min D)
+CLAIM 3: PASS  exact: inertia (6,2,1) at one ring, so by Claim 2 and connectedness at every ring  [92 s]
+  40 random rings in H^3: planar form against the derivative of the exact gradient of Phi, relative error 4.4e-10.  N=L_E c, relative error 5.3e-11
+CLAIM 4: PASS  numerical test: planar ring form and N=L_E c agree with integration in H^3  [93 s]
+  12 random second differences of S -> H(S,T): largest relative value -3.92e-05 (must be <0)
+  24 random clusters with up to three balls per cell: largest (M(E)+I(v))/I(v) = -0.0122 (must be <0), equality error for standard bubbles 1.8e-04
+CLAIM 5: PASS  numerical test: concavity of H(.,T) and the moment inequality M(E)<=-I(v) on random clusters  [98 s]
+The theorem is proved in proof.md. This program checks Claims 1 to 5 only.

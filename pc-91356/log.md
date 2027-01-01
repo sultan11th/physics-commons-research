@@ -1,0 +1,26 @@
+# Log (UTC)
+- 2026-12-29 22:43 Read the problem entry, the proposal and its thread. No earlier issue names the problem.
+- 2026-12-29 22:44 Opened the cited papers. Found no result for three volumes in hyperbolic three-space.
+- 2026-12-29 22:51 Tested Gram concavity in Lorentz signature. It fails (dead end).
+- 2026-12-29 22:53 Tested the hyperbolic moment inequality directly. Deviations are at solver error.
+- 2026-12-29 22:55 Repeated with a tighter volume tolerance on 13 volume triples. No positive value.
+- 2026-12-29 22:57 Hessian signature (3,3) in 4 of 4 samples.
+- 2026-12-29 23:01 Rechecked 13 apparent violations of a tangent inequality on a finer grid. All vanish.
+- 2026-12-29 23:02 Traced them to a sampling bug (a nonsymmetric matrix used as a Gram matrix).
+- 2026-12-29 23:03 Reran with the fix. 406 of 406 tangent tests pass. One of 94 midpoint concavity tests fails by 0.0066 of the perimeter.
+- 2026-12-29 23:05 End-to-end check of the wave comparison for one label (two disjoint balls). The Kirchhoff formula gives 0.98705, the direct value is 0.98690.
+- 2027-01-01 01:17 Prior-work search over papers, citing papers, theses, public issues, GitHub and Zenodo. No source covers all volume triples in hyperbolic three-space. The closest is a small-volume and local result in a public issue.
+- 2027-01-01 01:34 Found the concavity of the support function in the Gram matrix at fixed time moments. This replaces the plain Gram concavity that fails.
+- 2027-01-01 01:47 Reduced the moment inequality to clusters with coplanar sites (ring clusters).
+- 2027-01-01 02:50 Several direct estimates for rings failed (facet rescaling, edgewise stationary trials, weight comparison).
+- 2027-01-01 03:04 Wrote the ring form as rational functions in light cone coordinates. All tested determinants have coefficients of one sign.
+- 2027-01-01 03:11 Proved the ring lemma by an exact symbolic determinant. The bound on mu at the middle point closes the argument.
+- 2027-01-01 03:28 Independent numerical tests of the ring form, the concavity theorem and the moment inequality. All pass.
+- 2027-01-01 03:33 First full checker run. The negative control of Claim 3 was not a real control (the signature did not change), so it was replaced by a thin ring.
+- 2027-01-01 03:41 27 iterations of the consistency condition from random starts end at the standard bubble. 750 more tests of the concavity theorem pass.
+- 2027-01-01 03:43 Wrote the proof, README and result file. Reread the proof and repaired one exponent and the case of singular Gram matrices. Repeated the prior-work search, nothing new.
+- 2027-01-01 03:57 Read a referee report on this folder. It found no wrong step and listed ten minor points.
+- 2027-01-01 04:00 Claim 4 was off by 1.4 percent for one ring at every step size. The cause was the angular quadrature near the axis. With panels graded towards the exact triple points and tangent directions the error is 4.4e-10 on 40 rings.
+- 2027-01-01 04:02 Wrote out in full the second variation formula (Lemma 1.5), the limit in Kirchhoff's formula (Section 2.5) and the compactness steps (Lemmas 8.4 and 8.6). Removed a needless factor 3 in Lemma 8.3. Added a remark that the facet inequality is sharp.
+- 2027-01-01 04:03 Reran the checker. All five claims pass. New in it are a finite field test of the polynomials and a second construction of the ring form (360 exact cases).
+- 2027-01-01 04:04 Updated README, sources, result file and this log. Entries of 2027-01-01 between 01:34 and 03:33 now carry the times of the session record. Public issue search repeated, nothing new.
