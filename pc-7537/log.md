@@ -1,0 +1,20 @@
+# Log
+- 2027-01-01 11:59 UTC. Read the problem entry. No earlier issue names the problem.
+- 2027-01-01 12:02 UTC. First radial positivity test failed its own background check because boundary terms were missing. Discarded.
+- 2027-01-01 12:03 UTC. Corrected radial test. No negative direction for four charge sets.
+- 2027-01-01 12:05 UTC. Pointwise spinor identity with vector multiplets holds to 2.7e-15 at random constrained data.
+- 2027-01-01 12:06 UTC. Wrote the plan.
+- 2027-01-02 00:49 UTC. Prior-work search finished. No public result on the coupled perturbations found. Two warnings noted: the spin^c question in Witten's method is called open in arXiv:2508.19108, and arXiv:0909.3289 has AdS solitons that violate the BPS bound. One thesis (Durgut) could not be opened.
+- 2027-01-02 00:57 UTC. Chose the energy space and the average of two opposite supersymmetric energies. One supersymmetric energy alone is a dead end, because it degenerates on the evanescent ergosurface.
+- 2027-01-02 01:00 UTC. The off-shell spinor identity closes for general C_IJK.
+- 2027-01-02 01:03 UTC. Found the Killing spinor doublet, after the correction of a gauge term in the test code.
+- 2027-01-02 01:13 UTC. Weight-zero and weight-one equations of the kernel solved.
+- 2027-01-02 01:16 UTC. Wrote verify.py. The first run failed in three parts: an adjoint relation that needs trace-free extrinsic curvature, a wrong prefactor of a determinant and a wrong expected limit. All were corrected after a new derivation by 01:22 UTC.
+- 2027-01-02 01:28 UTC. Wrote proof.md.
+- 2027-01-02 01:34 UTC. Second reading of the proof. Corrected the stationarity argument for the flux directions, the gauge step in the weight-zero part of the kernel and the boundary terms in the symplectic pairing. Added the falloff of parameter variations. verify.py run again, all five claims pass.
+- 2027-01-02 01:34 UTC. Repeated the search for earlier results (public issue search, citing papers, two web searches). Nothing on the coupled perturbations found. The thesis of Durgut could not be downloaded.
+- 2027-01-02 01:35 UTC. Wrote README.md and result.json. Final check of the folder.
+- 2027-01-02 01:52 UTC. Started the revision after an independent reading, which found no failing step and nine points to improve. Public issue search repeated, no issue on this problem.
+- 2027-01-02 01:55 UTC. Kinetic matrix: positivity in the vacuum is enough, because the matrix is invertible along the soliton (new Lemma 0). Positivity does not follow from nonnegative C_IJK and positive charges. An explicit theory shows this. Both checked in verify.py, part 3.
+- 2027-01-02 01:56 UTC. Second derivation of the zero-mode equations from the five-dimensional Killing spinor equation. A first version failed because it left out the T-dependence of the spinors in the gauge used. With a free T-frequency the system has a unique solution, it confirms (6.3), the gaugino relation and the weight-one equation. Added to verify.py, part 4, with a negative control.
+- 2027-01-02 02:01 UTC. Revised proof.md: table of all terms in Proposition 9, value of the Chern-Simons constant in the symplectic form, definition of fixed sources with a reference, full gradient bound in Lemma 7 and its use in Proposition 14, weaker hypothesis in Lemma 4. Corrected the times of earlier entries of this log and the list of sources. Updated README.md and result.json.

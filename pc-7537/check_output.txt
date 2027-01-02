@@ -1,0 +1,51 @@
+   ok   off-shell identity: all coefficients vanish exactly
+   ok   same at 40 random full jets, residual 0.0e+00
+   ok   NEGATIVE CONTROL: with the wrong Chern-Simons sign the residual is 1188
+   ok   flux adjoint relation, and Dslash^* = g0 Dslash g0^-1 when tr K=0
+   ok   bilinear identity d(f X^I) = -i_V F^I
+   ok   Fierz identity N^2-|beta|^2=f^2
+CLAIM 1: PASS  off-shell Witten-Nester identity with vector multiplets, for all C_IJK (exact)  [1s]
+   ok   D_i eps_a=0 along the three sphere directions, every cubic P with alpha1=alpha0
+   ok   the products of p,s,u,v are consistent
+   ok   D_rho eps_a=0
+   ok   Lambda^I eps_a=0 for every vector multiplet
+   ok   Hamiltonian constraint of the background
+   ok   N^2-|beta|^2 = f0^2+4b^2 > 0, so d_T is timelike
+   ok   (3/2)*Xbar.A at the bolt is (1/4) sigma_3 for all charges: holonomy -1 cancels the spin sign
+   ok   NEGATIVE CONTROL: reversed extrinsic curvature is not supersymmetric
+CLAIM 2: PASS  two Killing spinors, d_T timelike, for every soliton of the family (exact)  [11s]
+   ok   N decays like N^(1)
+   ok   |beta| decays like N^(-3)
+   ok   K_34 decays like N^(-4)
+   ok   B_12 decays like N^(-4)
+   ok   B_43 decays like N^(-3)
+   ok   E_4 decays like N^(-3)
+   ok   Xbar_I X^I-1 = O(N^-4)
+   ok   potential = (6y+2 alpha2)/P^(1/3) > 0, limit 6
+   ok   TT second variation at AdS matches the formula (4.1) of proof.md (test tensor 1)
+   ok   TT second variation at AdS matches the formula (4.1) of proof.md (test tensor 2)
+   ok   Hardy constant 4 for int N|df|^2 beats the curvature constant 2
+   ok   scalar metric: C_IJK condition and Q^IJ=2X^I X^J-6C^IJK X_K inverts Q for three theories
+   ok   C_IJK>=0 and q_I>0 do not imply Q>0: example with a smooth soliton and a ghost already in the vacuum
+CLAIM 3: PASS  decay rates and constants used in the coercivity proof (exact, the estimate itself is proved in proof.md)  [12s]
+   ok   determinant of the first 4x4 block = -8 * b^6 * a * N, nonzero
+      3x3 minors: [-8*s*(p*u + s*v)/(p*s + u*v), -8*v*(p*u + s*v)/(p*s + u*v), 8*p*(p*u + s*v)/(p*s + u*v), 8*u*(p*u + s*v)/(p*s + u*v)]
+   ok   solution of the sphere equations: W=b'/(pu+sv), m=-U/2b^2, n=-U b'/(ab), A=WU/2a
+   ok   (b^2 U)'=0
+   ok   W U^2 y' = -U', y=f0/U
+   ok   the normalisations are propagated
+   ok   4a^2=4b^2-U^2
+   ok   gaugino equation gives dX^I/dy=-(3/2) U Xbar_perp^I, so X_I/U=Xbar_I y+q_I
+   ok   weight one: one equation reads (1/4) s U S/(a b^2)=0 with s,U>0, so S=0
+   ok   a^2 b^2 a Om'/N at infinity = 1/(4*alpha0), nonzero, so Omega is nondegenerate on the kernel
+   ok   second derivation in five dimensions at 4 random points: p',s',u',v' unique, (6.3), gaugino relation, and S=0 in weight one
+   ok   NEGATIVE CONTROL: with reversed rotation the five-dimensional system has no solution
+CLAIM 4: PASS  algebra of the zero modes and the nonzero symplectic pairing (exact, the reduction to it is proved in proof.md)  [60s]
+   ok   squashing sector, exact: bosonic energy = 2 sum_a |delta D eps_a|^2 + divergence, Witten spinor 0
+   ok   squashing sector: energy/norm >= 0.88 for 12 random backgrounds (numerical)
+   ok   integrated identity, nonlinear radial data, charges (3.0, 3.0, 3.0): -0.563479663 against -0.563479663
+   ok   integrated identity, nonlinear radial data, charges (2.5, 2.0, 10.0): -1.767811726 against -1.767811726
+   ok   integrated identity, nonlinear radial data, charges (1.3, 9.0, 8.357): -3.864276834 against -3.864276834
+   ok   NEGATIVE CONTROL: wrong Chern-Simons sign gives -0.569068 against -0.563480
+CLAIM 5: PASS  consistency tests of the energy formula behind the theorem (the uniform bound itself is proved in proof.md)  [61s]
+ALL CLAIMS PASS
