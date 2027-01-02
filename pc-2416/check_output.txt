@@ -1,0 +1,5 @@
+CLAIM 1: PASS  explicit one-step inequalities of the proof hold for eps=1/1000, N=5..199 and N=2^8..2^39. Controls fail as they must
+CLAIM 2: PASS  window lemma on 6 random perturbed families (test, eps=1e-3, outside condition (3.2)), log10(length/lower bound) from 2.4 to 2.8
+CLAIM 3: PASS  (test, eps=1e-3, outside condition (3.2)) normalised slope differences in [1.00, 3.14], inside [1/2, 2N] with N=5. Control without the term i*q: max 3.8e-06
+CLAIM 4: PASS  (test, eps=0 and 1e-3, outside condition (3.2) for eps=1e-3) covered share of a test interval: 0.73, 0.85, 0.80, 0.92. Control without the term i*q: 0.080, 0.016
+CLAIM 5: PASS  N=2^10, r=1/100, eps=2^-7000 meets the explicit conditions, including (3.2) and the one on omega, and gives s_*>0.57. Limit value of s_* for N=2^j is (2j+2)/(3j+8) -> 2/3
