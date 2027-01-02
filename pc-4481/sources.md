@@ -1,0 +1,20 @@
+# Sources opened
+- https://arxiv.org/abs/2502.21089 : zero-temperature fixed point, scaling laws (Eqs. 6 to 23), exponents, Conclusions on T>0.
+- https://arxiv.org/abs/2602.03488 : Sec. V, restates as open whether the fixed point attracts the finite-temperature line.
+- https://arxiv.org/abs/2103.17080 : asks whether temperature is irrelevant, notes eigenvalue degeneracy at T=0, Ginzburg criterion D=8.
+- https://arxiv.org/abs/2510.14446 : 5D simulations in a field at T>0, passages comparing with the 8-D expansion.
+- https://arxiv.org/abs/1409.1011 : Migdal-Kadanoff zero-temperature fixed point with growing couplings (selected passages).
+- https://arxiv.org/abs/2207.06142 : zero-temperature Bethe-lattice spin glass (selected passages), no scaling of T found.
+- https://arxiv.org/abs/2103.17080 , Supplementary Sec. VI : low-temperature moments (Eqs. 38 to 42), replicon is the only critical eigenvalue for T>0, the limits do not commute.
+- https://arxiv.org/abs/1708.09581 : one-loop expansion around the Bethe solution at T>0 and large connectivity (selected passages).
+- https://arxiv.org/abs/1102.1675 : stability and finite basin of the Gaussian fixed point for D>6 (selected passages).
+- https://arxiv.org/abs/0707.0480 : zero-temperature fixed points of diluted spin glasses that are unstable to temperature (abstract, introduction, selected passages).
+- https://arxiv.org/abs/2610.38724 : large-connectivity expansion of the de Almeida-Thouless line, including T=0 (selected passages), no scaling of T at the fixed point found.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/18661 and https://github.com/fykuang02/open-problem (problems/PC-4481/README.md) : four-replica estimator for the disconnected sector.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/6108 : earlier claim y_T = -theta and its review.
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/7540 and https://github.com/Schuture/physics-commons-solutions (swarm/PC-004480/solution.md, Secs. 4.3 and 5) : conditional basin boundary, heuristic length T^(-1/theta).
+- https://iris.uniroma1.it/handle/11573/1756842 : S. Palazzi, doctoral thesis, 2025. Abstract only (read through OpenAlex), full text not accessible.
+- 2027-01-02, read again for the proof: https://arxiv.org/abs/2502.21089 (Eqs. 5 to 23 and 28 to 43, Conclusions), https://arxiv.org/abs/2602.03488 (Sec. V), https://arxiv.org/abs/2103.17080 (main text on T>0, supplement Eqs. 37 to 42), and the texts of issues 18661, 7540 and 6108 with its review.
+- 2027-01-02, second prior-work search: citing papers of the three arXiv entries above and four web searches (fixed point and temperature, low-temperature moments of connected correlations, doctoral theses, personal pages and Zenodo). Nothing found that gives the eigenvalue of T, the identity or the estimator W.
+- 2027-01-02, https://arxiv.org/abs/1308.2037 : F. Morone, G. Parisi, F. Ricci-Tersenghi, Large Deviations of Correlation Functions in Random Magnets. Read: abstract, introduction, Sec. V (Eqs. 60 to 92), Sec. VI. Used: T=0 law of the effective coupling on a chain, linear number of pairs with nonzero coupling, gauge map to the spin glass in a field.
+- Issues 18661, 7540 and 6108 were read from the public issue pages and the linked repositories. From 18661: the estimator with the factor 144/T^2, and the note that it "does not establish temperature irrelevance, the positive-temperature basin". From 7540 (solution, Sec. 5): the estimate xi_T ~ T^(-1/theta) as a heuristic, and y_T < 0 as an assumption.

@@ -1,0 +1,57 @@
+Claim 1. Exact identity for probe-field integrated connected moments.
+   [ok] int int c^q = a_q T^2 sgn(J)^q F_q(2|J|/T), q=1..4, T=0.3, 0.8, 2.0 worst error/T^2 4.4e-13
+   [ok] closed forms from the recursion agree with quadrature 1.5e-11
+   [ok] F_q(a) - a -> -H_{q-1} 0.0e+00
+   [ok] negative control: -H_q instead of -H_{q-1} fails 
+CLAIM 1: PASS  exact finite-temperature identity (tested by enumeration, proved in Lemmas 1 to 3)
+
+Claim 2. First order in T on a finite graph with loops (8 sites, 6000 disorder samples).
+   [ok] pair (0, 2): slopes/(-M0/2) -> H_1, H_2, H_3 = 1, 1.5, 1.8333 got [1.0007 1.4993 1.8315] at T=0.005, errors by T [0.0181 0.0081 0.0041 0.0018]
+   [ok] pair (0, 2): E|J(T)| has no linear term (E|J(T)|-E|J0|)/T = [-0.00546 -0.00295 -0.00167 -0.00096]
+   [ok] pair (0, 2): negative control, H_q in place of H_(q-1) fails 
+   [ok] pair (0, 3): slopes/(-M0/2) -> H_1, H_2, H_3 = 1, 1.5, 1.8333 got [1.0011 1.5001 1.8325] at T=0.005, errors by T [0.021  0.0089 0.003  0.0011]
+   [ok] pair (0, 3): E|J(T)| has no linear term (E|J(T)|-E|J0|)/T = [-0.00601 -0.00324 -0.00184 -0.001  ]
+   [ok] pair (0, 3): negative control, H_q in place of H_(q-1) fails 
+   [ok] same law for: random-field Ising model [1.0024 1.5023 1.8356]
+   [ok] same law for: Gaussian couplings, uniform field [0.9979 1.4953 1.8266]
+   note: the law holds for the random-field Ising model too, so it does not decide relevance by itself
+CLAIM 2: PASS  first-order law K_q/(2 a_q T) = M1 - (T/2) H_(q-1) M0 + o(T) (tested, proved in Theorem 1)
+
+Claim 3. Critical (q=2) sector: two independent parallel connections A and B.
+   [ok] 0 <= -S <= (6/5) F2(a) F2(b) on a 1200 x 1200 grid largest ratio 1.20000
+   [ok] -S <= min(a,b) 
+   [ok] negative control: the constant 1.15 instead of 6/5 fails 
+   [ok] series composition factorizes for q=1..4 (used for the legs in the one-loop formula) 8.5e-14
+   [ok] 0 <= V_T <= min(12 X_A X_B/(5T), E min(|J_A|,|J_B|)) for glued graphs largest ratio 0.9891
+   [ok] V_T -> E min(|J_A0|,|J_B0|) as T -> 0 0.43211 against 0.43687
+   [ok] J of the glued graph equals J_A + J_B 
+   [ok] random-field Ising control: in its critical sector (q=1) the same quantity is zero at every T 0.0e+00
+CLAIM 3: PASS  sharp bound on the interaction of parallel connections (tested, proved in Theorem 2)
+
+Claim 4. Temperature is relevant: y_T = theta, leading order 2 computed in the critical sector, T=0 exponents give 2 - eps/4.
+   [ok] published I2, I3, I4 = 1/12, 1/8, 1/30 (times Gamma(eps/2)) 
+   [ok] formula (4) integrated at D=7, T=0: k^2 term equals the published I4 ratio 1.00000
+   [ok] formula (4) integrated at D=7, T=0.01 and 0.02: linear term equals 2 I2 for q=2 and q=4 ratios [0.99999 0.99998]
+   [ok] negative control: 2 I4 in place of 2 I2 fails 
+   [ok] arithmetic on the published coefficients: lambda_c=15/8, eta=-1/16, etabar=3/16, splitting exponent 2 - eps/4 theta-2 = -1/4 eps, splitting -1/4 eps
+   [ok] T=0: core/(X_A X_B) grows linearly in L = r^2 divided by L: [0.3292 0.3135 0.3066]
+   [ok] its slope is a/2 with a from the transfer operator slope 0.2997, a/2 = 0.2976
+   [ok] T=0: M0/M1 also grows linearly in L [ 6.36 12.39 24.64 50.8 ]
+   [ok] T core/(X_A X_B) is a function of TL (TL=4): differences shrink with T [1.751 1.426 1.263 1.185 1.147]
+   [ok] T core/(X_A X_B) is a function of TL (TL=8): differences shrink with T [2.27  2.084 1.959 1.892]
+   [ok] the same for unequal arms L/4 and L (TL=8) [1.155 1.016 0.95 ]
+   [ok] it saturates at the bound 12/5 for large TL T=0.2: [0.8372 1.4257 2.0837 2.3744 2.3999]
+   [ok] negative control: the T=0 growth continued to L=160 at T=0.4 violates the bound 19.6 > 2.4
+   [ok] coefficients Gamma(5-D/2)/60 and Gamma(4-D/2)/5 of the effective exponents at D=7 
+CLAIM 4: PASS  formula (4) integrated numerically, crossover of the loop core seen on chains (perturbative derivation in Sections 4 and 5, not a proof)
+
+Claim 5. Finite-temperature functions that recover the connected and the disconnected sector.
+   [ok] (12/5) W/T^2 -> N0, the disconnected mass N0=0.09737, relative errors at T=0.08, 0.04, 0.02: [-0.0263 -0.0125 -0.0045]
+   [ok] E c^2/(a_2 T) -> P2(0), the connected function P2=0.08468, relative errors [-0.0514 -0.0275 -0.0156]
+   [ok] negative control: W/T (wrong power) does not converge to N0 
+   [ok] E[c_ij c_jk c_ki]/(a_3 T) -> P3(0) P3=0.04499, relative errors [-0.0171 -0.0012 -0.0001]
+   [ok] estimator ratio M0hat/M1hat <= 12/(5T) (all T) largest ratio/bound 0.902
+   [ok] uniform field, Gaussian couplings, probe fields: both limits relative errors -0.0048, -0.0042
+CLAIM 5: PASS  low-temperature limits of the replica observables (tested, proved in Theorems 1, 3 and 4)
+
+ALL PASS
