@@ -1,0 +1,12 @@
+   k=3: a_k in [2.57470,2.57471], p_k in [0.65709,0.65710], Phi_k in [0.06750,0.06751]  ok
+   k=4: a_k in [3.39963,3.39964], p_k in [0.71791,0.71792], Phi_k in [0.10039,0.10040]  ok
+   k=5: a_k in [4.18267,4.18268], p_k in [0.75579,0.75580], Phi_k in [0.12678,0.12679]  ok
+CLAIM 1: PASS  interval arithmetic proves the printed enclosures of a_k, p_k, Phi_k (k=3,4,5). Negative control refused.
+CLAIM 2: PASS  exact: 2a_k*theta/(pi-theta)<1 and 4a_k*(theta/(pi-theta))^2<1 at pi/10, a_3<2.5748, a_4>3.398, a_5<9/2 (flat weight bound), printed theta bounds. k=6 is refused.
+CLAIM 3: PASS  floating point: 60 random small-group cases obey the two inequalities of Lemma 6 (terms with at most 3 good children, largest ratio 0.956), and the recursion contracts to 0.
+   k=3: Q=200003, |S|=280: max noise^2*|S|/log Q = 1.55 (<20), max r(h)/(|S|^2/Q+log Q) = 0.64 (<4)
+   k=4: Q=100003, |S|=488: max noise^2*|S|/log Q = 1.54 (<20), max r(h)/(|S|^2/Q+log Q) = 1.30 (<4)
+   k=5: Q=50021, |S|=530: max noise^2*|S|/log Q = 1.91 (<20), max r(h)/(|S|^2/Q+log Q) = 1.58 (<4)
+CLAIM 4: PASS  explicit random sets have small noise (floating point) and few repeated differences (exact integers). An interval is refused.
+CLAIM 5: PASS  simulation: k=3 decoder answers with rate 0.880 (right 1.000) at alpha=3.0, dies at alpha=2.2 (a_3=2.5747). The k=2 version dies, as it must.
+ALL CLAIM CHECKS PASS

@@ -1,0 +1,12 @@
+k=3 Q=1000003 |S|=800 alpha=2.5 it=5 q=0.689 right=1.0000 var=0.044
+k=3 Q=1000003 |S|=800 alpha=2.5 it=10 q=0.551 right=1.0000 var=0.045
+k=3 Q=1000003 |S|=800 alpha=2.5 it=15 q=0.098 right=1.0000 var=0.044
+k=3 Q=1000003 |S|=800 alpha=2.5 it=20 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=25 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=30 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=35 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=40 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=45 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=50 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=55 q=0.000 right=0.0000 var=0.000
+k=3 Q=1000003 |S|=800 alpha=2.5 it=60 q=0.000 right=0.0000 var=0.000

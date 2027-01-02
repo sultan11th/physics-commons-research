@@ -1,0 +1,12 @@
+Q=100003 |S|=186 lambda_*=0.277..0.327 (limit at most 0.111)  4*a_3*lambda_*^2=0.79..1.10
+Q=400009 |S|=420 lambda_*=0.205..0.214 (limit at most 0.111)  4*a_3*lambda_*^2=0.43..0.47
+Q=1000003 |S|=722 lambda_*=0.162..0.169 (limit at most 0.111)  4*a_3*lambda_*^2=0.27..0.30
+Q=4000037 |S|=1656 lambda_*=0.115..0.124 (limit at most 0.111)  4*a_3*lambda_*^2=0.14..0.16
+Q=16000057 |S|=3826 lambda_*=0.113..0.134 (limit at most 0.111)  4*a_3*lambda_*^2=0.13..0.18
+alpha=2.5748: p=0.6620, large-Q value of Sigma/log Q = 0.0675
+alpha=2.6: p=0.7328, large-Q value of Sigma/log Q = 0.0633
+alpha=2.7: p=0.8149, large-Q value of Sigma/log Q = 0.0430
+alpha=2.75: p=0.8388, large-Q value of Sigma/log Q = 0.0315
+alpha=2.8: p=0.8578, large-Q value of Sigma/log Q = 0.0195
+alpha=2.9: p=0.8870, large-Q value of Sigma/log Q = -0.0059
+alpha=3.0: p=0.9086, large-Q value of Sigma/log Q = -0.0328
