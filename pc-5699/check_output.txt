@@ -1,0 +1,58 @@
+  rooted planar maps with 1..6 edges: [2, 9, 54, 378, 2916, 24057] (Tutte: 2, 9, 54, 378, 2916, 24057)
+  brute force, edges 3..6: ['25/49', '61293/23716', '-1868417/498036', '120244621787/4930556400']
+  formula    , edges 3..6: ['25/49', '61293/23716', '-1868417/498036', '120244621787/4930556400']
+  negative control, residue term without the contour term: ['1301/245', '-26177/71148', '8749883/498036', '230660219387/4930556400']
+CLAIM 1: PASS  map identity equals brute-force enumeration exactly for all maps with at most 6 edges, control fails  [2 s]
+  exact map solution:  g, T, h/h_c, loop equation residual, x, W(x) closed form, W(x) recursion
+   0.6667 1.9 0.352167 4.2e-25 19.8426 0.0507146843183 0.0507146843183
+   0.56 1.7 0.235647 2.1e-25 24.4773 0.0409569604547 0.0409569604547
+   0.85 2.0 0.43981 2.1e-25 18.3702 0.0550465135671 0.0550465135671
+   near critical, g = 0.55  ratios to the stated constants: 1.0 1.0
+   near critical, g = 0.6667  ratios to the stated constants: 0.99999977 1.0000002
+   near critical, g = 0.8  ratios to the stated constants: 0.99986455 1.0000837
+  backbone dimension at Q=1: 0.356666836713
+CLAIM 2: PASS  the closed form of the decorated map matches its recursion and the scaling form, the leg solves the response equation on both lips of the cut and its exponent solves the published backbone equation  [3 s]
+  largest translation-identity residual 3.37e-23  controls with contour weight 0, 0.5, 1.01: ['0.675', '0.338', '0.00675']
+  largest mixed two-point term (translation leg with omega leg) 6.83e-23   control, omega shifted by 0.01: 0.035
+CLAIM 3: PASS  contour integrals match the closed forms, every vertex with a translation leg and the mixed two-point term vanish  [5 s]
+  Q=1: FK constant from the gravity calculation 1.02201315 (published 1.02201...)
+  Q=2: FK constant from the gravity calculation 1.05244747 (published 1.05245...)
+  Q=3: FK constant from the gravity calculation 1.09235524 (published 1.09236...)
+CLAIM 4: PASS  the calculation for whole clusters matches the published FK digits at Q=1, 2, 3, and DOZZ times imaginary DOZZ factorizes at the backbone leg  [8 s]
+   Q      g         omega_B      R_BB        2nd evaluator   published Monte Carlo
+     1  0.6666667  0.765941834  1.277147505  1.277147505  1.2771(0.0004)
+   1.5  0.7097847  0.72053892  1.240902374  1.240902374  1.2401(0.0001)
+     2  0.75  0.681396892  1.219379284  1.219379284  1.2188(0.0006)
+   2.5  0.7902153  0.645060736  1.205180493  1.205180493  1.2063(0.0002)
+     3  0.8333333  0.609083951  1.195451582  1.195451582  1.199(0.002)
+   3.5  0.8849733  0.570049496  1.189093054  1.189093054  1.194(0.002)
+  g=1-1e-6: 1.18920704  2^(1/4) = 1.18920712
+  removable points: g = 0.715148327 ['1.23754439', '1.23742047']   g = 0.831545237 ['1.19576698', '1.19576344']
+  control, contour term dropped at Q=1: 17.642
+  small Q, consistency only: Q=0.00395 R*Q^(1/4)=0.72528, Q=3.95e-5 R*Q^(1/4)=0.66823, Q=3.95e-7 R*Q^(1/4)=0.66206
+CLAIM 5: PASS  printed values reproduced by two evaluators, limit 2^(1/4) at g=1 (automatic, no test of the bridge term), finite at both removable points  [11 s]
+  decorated map at finite coupling, singular amplitudes b2 (pairs) and b3 (triples) by a fit, ratio b3/|b2|^(3/2) over the closed form
+   Q=0.382  b2 = 0.21017  b3 = -0.14889  ratio/closed form = -0.9609 (expected sign -1)   control without contour term -3.2669
+         (reported only, not part of the claim: this point misses the 2 percent limit with the same fit)
+         free mixed amplitude over b2: -0.0019
+   Q=1  b2 = 0.41632  b3 = -0.07559  ratio/closed form = -0.9884 (expected sign -1)   control without contour term -0.0716
+         free mixed amplitude over b2: -0.0237
+   Q=2  b2 = -0.39271  b3 = -0.04831  ratio/closed form = 1.0014 (expected sign +1)   control without contour term -0.0193
+CLAIM 6: PASS  numerical evidence only: amplitude ratio of pairs and triples on the exact map within 2 percent of the closed form at Q=1, 2 for the fit used, free mixed amplitude below 5 percent at Q=0.382, 1  [36 s]
+REPORT: stored quadruple precision data (src/response_quad.cpp), fits with 100 digits, all points with M < 0.6, exponents as predicted under H1
+   Q1    ratio/closed form with 21, 26, 31, 36 terms: -0.9934, -0.9970, -0.9980, -0.9985   stored rows against double precision, largest relative difference 1.5e-10
+   Q2    ratio/closed form with 21, 26, 31, 36 terms: 0.9981, 1.0000, 1.0001, 1.0001   stored rows against double precision, largest relative difference 5.9e-11
+   g0.6  ratio/closed form with 21, 26, 31, 36 terms: -0.9906, -0.9962, -0.9954, -0.9964   stored rows against double precision, largest relative difference 1.4e-10
+   These numbers rest on the assumed exponents. With the legs of the next, complex roots added the amplitudes are not determined by the data (runs/response_quad_fits_*.txt, family B).
+   own simulation, square lattice torus, fit R + a r^-om + b (r/L)^(3/(2g)-1), r from 6 to L/32
+   Q=1   FK  R = 1.02200 +- 0.00002  formula 1.02201  om = 1.47 (free)  chi2/dof = 28.4/20
+   Q=1   BB  R = 1.27653 +- 0.00033  formula 1.27715  om = 0.89 (free)  chi2/dof = 40.2/20
+   Q=1   BB  R = 1.27710 +- 0.00007  formula 1.27715  om = 0.92 (fixed)  chi2/dof = 43.5/21
+   Q=1.5 FK  R = 1.03651 +- 0.00005  formula 1.03638  om = 1.24 (free)  chi2/dof = 18.8/10
+   Q=1.5 BB  R = 1.23824 +- 0.00071  formula 1.24090  om = 0.67 (free)  chi2/dof = 10.1/10
+   Q=1.5 BB  R = 1.24194 +- 0.00011  formula 1.24090  om = 0.76 (fixed)  chi2/dof = 45.4/11
+   Q=2.5 FK  R = 1.07152 +- 0.00030  formula 1.07071  om = 0.93 (free)  chi2/dof = 24.6/10
+   Q=2.5 BB  R = 1.19317 +- 0.00377  formula 1.20518  om = 0.40 (free)  chi2/dof = 18.4/10
+   Q=2.5 BB  R = 1.20890 +- 0.00039  formula 1.20518  om = 0.50 (fixed)  chi2/dof = 44.8/11
+REPORT: simulation rule fixed in advance (3 standard errors) is NOT MET. Largest deviation 3.75 standard errors, Q=1.5 BB
+all claims pass in 51 s

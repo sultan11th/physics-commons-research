@@ -1,0 +1,27 @@
+g 0.666667 omega 0.765941834211 complex root (1.7263194 + 0.23224983j) closed form 0.2847118478 points 51
+A M<0.1 points 28 terms 3+8+8 b2 0.4164982 b3 -0.07551261 ratio/closed -0.9867207 residuals 5.6e-12 5.3e-11
+A M<0.1 points 28 terms 4+12+12 b2 0.4146046 b3 -0.07564922 ratio/closed -0.9952856 residuals 8.2e-17 2.1e-15
+A M<0.1 points 28 terms 5+16+16 b2 0.4140869 b3 -0.07566587 ratio/closed -0.9973721 residuals 7.2e-21 4.2e-20
+A M<0.25 points 35 terms 3+8+8 b2 0.418708 b3 -0.07593372 ratio/closed -0.9843789 residuals 3.4e-10 7.3e-8
+A M<0.25 points 35 terms 4+12+12 b2 0.4158096 b3 -0.07562987 ratio/closed -0.9907088 residuals 1.3e-13 3.2e-13
+A M<0.25 points 35 terms 5+16+16 b2 0.4143309 b3 -0.07566071 ratio/closed -0.9964234 residuals 1.1e-17 7.1e-17
+A M<0.25 points 35 terms 6+20+20 b2 0.4139818 b3 -0.0756668 ratio/closed -0.9977643 residuals 1.2e-21 1.3e-20
+A M<0.25 points 35 terms 7+24+24 b2 0.4138119 b3 -0.07567154 ratio/closed -0.9984413 residuals 9.0e-26 5.6e-26
+A M<0.6 points 42 terms 3+8+8 b2 0.424183 b3 -0.07686931 ratio/closed -0.9772768 residuals 6.4e-8 4.3e-7
+A M<0.6 points 42 terms 4+12+12 b2 0.4166643 b3 -0.07567538 ratio/closed -0.9882562 residuals 7.0e-12 1.3e-10
+A M<0.6 points 42 terms 5+16+16 b2 0.4151525 b3 -0.07565329 ratio/closed -0.9933693 residuals 7.5e-15 7.1e-15
+A M<0.6 points 42 terms 6+20+20 b2 0.4142009 b3 -0.0756655 ratio/closed -0.9969556 residuals 2.0e-18 3.0e-18
+A M<0.6 points 42 terms 7+24+24 b2 0.4139292 b3 -0.0756683 ratio/closed -0.9979744 residuals 5.6e-22 3.2e-21
+A M<0.6 points 42 terms 8+28+28 b2 0.4137954 b3 -0.07567168 ratio/closed -0.998503 residuals 1.6e-25 6.3e-26
+A+free g+w (1.4326, 0.43261) points 42 terms 5+17+17 b2 0.4235898 b3 -0.07551442 ratio/closed -0.9620686 residuals 1.9e-16 2.6e-15 free/lead pairs -0.012 triples 0.00018
+A+free g+w (1.4326, 0.43261) points 42 terms 6+21+21 b2 0.4185474 b3 -0.07563276 ratio/closed -0.9810418 residuals 7.7e-20 1.1e-18 free/lead pairs -0.00545 triples 3.63e-5
+A+free g+w (1.4326, 0.43261) points 42 terms 7+25+25 b2 0.4163786 b3 -0.07565073 ratio/closed -0.9889517 residuals 5.2e-24 3.3e-23 free/lead pairs -0.00285 triples 1.79e-5
+A+free corr (1.6667, 0.66667) points 42 terms 5+17+17 b2 0.4089673 b3 -0.07646225 ratio/closed -1.026854 residuals 1.1e-16 3.0e-15 free/lead pairs 0.0594 triples -0.0172
+A+free corr (1.6667, 0.66667) points 42 terms 6+21+21 b2 0.4111085 b3 -0.07585352 ratio/closed -1.010731 residuals 4.9e-20 9.4e-19 free/lead pairs 0.036 triples -0.00414
+A+free corr (1.6667, 0.66667) points 42 terms 7+25+25 b2 0.4120965 b3 -0.07577173 ratio/closed -1.006012 residuals 2.7e-24 2.5e-23 free/lead pairs 0.0238 triples -0.00231
+B cut 3.0 points 39 terms 3+9+9 b2 0.3913642 b3 -0.07542532 ratio/closed -1.082032 residuals 1.4e-9 3.1e-9
+B cut 3.5 points 39 terms 3+14+14 b2 0.2931063 b3 -0.07559976 ratio/closed -1.673313 residuals 5.9e-13 1.5e-13
+B cut 4.0 points 39 terms 4+18+18 b2 0.3980468 b3 -0.07536734 ratio/closed -1.054087 residuals 5.7e-18 3.1e-17
+B cut 4.5 points 39 terms 4+23+23 b2 0.3063946 b3 -0.07362921 ratio/closed -1.524835 residuals 3.0e-22 2.7e-21
+B cut 5.0 points 39 terms 4+27+27 b2 0.7232456 b3 -0.08132755 ratio/closed -0.4644121 residuals 4.8e-26 5.2e-25
+B cut 5.5 points 39 terms 5+32+32 b2 0.8094975 b3 0.8135344 ratio/closed 3.92326 residuals 3.4e-32 1.2e-28
