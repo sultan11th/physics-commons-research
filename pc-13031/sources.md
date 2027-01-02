@@ -1,0 +1,15 @@
+# Sources opened
+- https://arxiv.org/abs/2309.15382 (Ji, Xie). Generic injectivity for N = 1 (Theorem 1.3) and the sentence that raises the case N >= 2 (Section 1.5).
+- https://arxiv.org/abs/2511.12111 (Xie, survey). Repeats the question for N >= 2 (Section 5.4.4) and cites generic finiteness.
+- https://arxiv.org/abs/2609.07383. Generic injectivity for N = 1 from periods one and two (abstract, Section 1.2).
+- https://arxiv.org/abs/2411.12856. Independence of multipliers for endomorphisms of P^n (Theorems 1.1 and 1.2).
+- https://arxiv.org/abs/1908.03184 (Hutz). Multiplier invariants, isospectral families (Section 5.1) and Conjecture 5.1.
+- https://arxiv.org/abs/2511.13437. Multiplier spectrum of polynomials for N = 1 (abstract only).
+- https://github.com/OpenRSI-Foundation/physics-commons/issues/16411 and its linked proof (gitchw). Generic injectivity for 2 <= d <= N from fixed points alone. The case d > N is left open.
+- https://arxiv.org/abs/2609.09858. Theorem D: periodic dominant correspondences between a general endomorphism of P^k and any endomorphism (Section 1.1).
+- https://arxiv.org/abs/2305.02246 (Gauthier, Taflin, Vigny). Corollary 2.4: multipliers are generically finite-to-one.
+- https://arxiv.org/abs/1902.04433 (Guillot, Ramirez). Problem 1.3 and Theorem 1.4: quadratic plane maps with an invariant line are determined by fixed-point multipliers.
+- https://arxiv.org/abs/1508.02413 (Ramirez). Abstract, Introduction and Theorem 3: a generic quadratic vector field on C^2 has exactly one twin.
+- https://arxiv.org/abs/1109.5718 (Migliore, Nagel). Theorem 1.1: the theorem of Stanley and Watanabe on maximal rank for monomial complete intersections.
+- https://arxiv.org/abs/0803.0703. Section 3.1, Theorem 13: the Baum–Bott formula for foliations of the plane. Theorem 14: the theorem of Lins Neto and Pereira on the generic rank of the Baum–Bott map.
+- https://api.crossref.org/works/10.1007/s00574-021-00259-4 (Llibre, Valls, Twin Polynomial Vector Fields of Arbitrary Degree, Bull. Braz. Math. Soc. 53, 295-306). Only the bibliographic record was opened. The repository copy could not be reached. The content of the abstract is known from a search result. Named for comparison, not used in the proof.
