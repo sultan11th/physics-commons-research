@@ -1,0 +1,6 @@
+n=6 p=0.01 steps=20000 seed=1 mean=0.0203 worst vertex=0.0249 degree-4 vertices=0.0201
+n=12 p=0.01 steps=20000 seed=1 mean=0.0204 worst vertex=0.0250 degree-4 vertices=0.0210
+n=12 p=0.02 steps=20000 seed=1 mean=0.0412 worst vertex=0.0469 degree-4 vertices=0.0442
+n=12 p=0.05 steps=20000 seed=1 mean=0.1114 worst vertex=0.1368 degree-4 vertices=0.1304
+n=24 p=0.02 steps=20000 seed=1 mean=0.0409 worst vertex=0.0481 degree-4 vertices=0.0439
+n=24 p=0.03 steps=20000 seed=1 mean=0.0624 worst vertex=0.0706 degree-4 vertices=0.0688

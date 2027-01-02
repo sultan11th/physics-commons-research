@@ -1,0 +1,6 @@
+CLAIM 1: PASS  cover: degrees 6 and 12, voters lift with the labels the proof needs, L_i closed with sum 0  [n = 1..12, every vertex of the cover]
+CLAIM 2: PASS  explanation graphs on random histories: forks = noise-1, arrows <= 3 forks, connected, telescoping exact  [n=1: 502 graphs, 502 through a lifted apex, up to 39 noise events and 57 arrows. n=2: 423 graphs, 358 through a lifted apex, up to 39 noise events and 72 arrows. n=3: 217 graphs, 159 through a lifted apex, up to 41 noise events and 79 arrows. n=4: 142 graphs, 66 through a lifted apex, up to 20 noise events and 40 arrows. n=6: 102 graphs, 76 through a lifted apex, up to 67 noise events and 148 arrows. n=12: 117 graphs, 67 through a lifted apex, up to 76 noise events and 173 arrows]
+CLAIM 3: PASS  fibres of size <= 3 over a star, at most 12 steps, cutting of trees  [lifted star is a disc with fibres <= 3 for n = 2..15, step count for n = 2..9, 4000 random trees]
+CLAIM 4: PASS  constants p0 = 1e-30 and c = 1/50 (the reduction to these inequalities is in proof.md)  [total error probability <= 1e-9 <= 1/4]
+CONTROL: PASS  negative controls are rejected  [labels on the sphere itself, 20 impossible histories, p0 = 1e-23]
+time 16 s
