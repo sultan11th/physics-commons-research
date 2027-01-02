@@ -1,0 +1,22 @@
+   n=1000 rounds=588 u_n(0)=574 R=11 largest S_t/(K sqrt(m_t))=0.0012
+   n=1999 rounds=1387 u_n(0)=1264 R=16 largest S_t/(K sqrt(m_t))=0.0031
+   n=3000 rounds=2133 u_n(0)=1992 R=19 largest S_t/(K sqrt(m_t))=0.0035
+   n=5000 rounds=3757 u_n(0)=3520 R=25 largest S_t/(K sqrt(m_t))=0.0027
+   n=10000 rounds=8002 u_n(0)=7585 R=36 largest S_t/(K sqrt(m_t))=0.0025
+   n=20000 rounds=17021 u_n(0)=16258 R=51 largest S_t/(K sqrt(m_t))=0.0021
+   n=30000 rounds=26450 u_n(0)=25353 R=63 largest S_t/(K sqrt(m_t))=0.0017
+   n=60000 rounds=57253 u_n(0)=54005 R=89 largest S_t/(K sqrt(m_t))=0.0017
+CLAIM 1: PASS  n>=4(R+1)^2, the l1 ball of radius R topples, reflections, u_n(0)<=ceil(n/2)(R+1)<=(n+1)sqrt(n)/4: all n<=400 and 9 larger n up to 60000  [16 s]
+CLAIM 2: PASS  the first pause of the origin comes after at most u_n(0) rounds, from then on every site has at most 7 grains: same n  [16 s]
+CLAIM 3: PASS  interpolation lemma and odometer bound 16(R+1)sqrt(m): 66 point sets in boxes R=0..14  [16 s]
+CLAIM 4: PASS  S_t<=K sqrt(m_t) in every round (single source: from the first pause on), duration<=2K in 42 boxes and 84 subsets, and T(n)<=u_n(0)+16 n^(3/2) for all n tested  [16 s]
+   R=3: one site with 4 grains, others at most 3, duration 25 >= 16 b^3 = 16. All threes instead: 9
+   R=6: one site with 4 grains, others at most 3, duration 145 >= 16 b^3 = 128. All threes instead: 19
+   R=9: one site with 4 grains, others at most 3, duration 457 >= 16 b^3 = 432. All threes instead: 29
+   R=12: one site with 4 grains, others at most 3, duration 1057 >= 16 b^3 = 1024. All threes instead: 39
+   R=15: one site with 4 grains, others at most 3, duration 2041 >= 16 b^3 = 2000. All threes instead: 49
+CLAIM 5: PASS  slow configurations for R=3,6,9,12,15: at most one block site per round, duration >= (16/27) R^3 and >= (8/9) R^2 times the topplings of the source  [16 s]
+NEGATIVE CONTROL rejected as expected: normalising on the box only breaks nonnegativity at outer neighbours
+NEGATIVE CONTROL rejected as expected: S_t<=K sqrt(m_t) fails at n=60000 if the rounds before u_n(0) are included
+NEGATIVE CONTROL rejected as expected: replacing the ordered block by threes destroys the slow duration (R>=6)
+ALL CLAIMS PASS (16 s)

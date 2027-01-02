@@ -1,0 +1,15 @@
+- Sat Jan  2 07:58:16 UTC 2027 triage started, inputs read, probe of the unstable-site bound begins
+- Sat Jan  2 08:01:07 UTC 2027 Comparison with tents over the unstable sites gives a duration bound of order n^(3/2) ln n. Exact check for n up to 3000 passed.
+- Sat Jan  2 08:01:07 UTC 2027 A tropical polynomial of degree at most sqrt(m) through the m unstable sites removes the logarithm. First test failed because the function was normalised on the box only. With the outer neighbours included, all 84 test sets passed.
+- Sat Jan  2 08:01:07 UTC 2027 Parts (a) and (b) remain open. The decay of the missing topplings for n up to 200000 is consistent with a difference of order n.
+- Sat Jan  2 08:13:45 UTC 2027 Proof rechecked line by line. The radius bound 4(R+1)^2 <= n was added with a short proof by reflections and edge counting, so the result is explicit for every n.
+- Sat Jan  2 08:13:45 UTC 2027 First checker run failed in two places. The reflection test had an index error. The statement that the origin never topples after its first pause was false (n = 16), and the proof does not need it. Both corrected.
+- Sat Jan  2 08:13:45 UTC 2027 Sharpness: a block with heights given by a Hamiltonian cycle inside a field of threes needs at least (16/27) R^3 rounds. So the box bound has the right order.
+- Sat Jan  2 08:13:45 UTC 2027 Routes to (a) and (b) that stopped. A bound of the unstable sites from below by S_t/n is false for general backgrounds (the sharpness example). Compactness and the scaling limit give only o(n^2) and no control of long single waves. Comparing wave numbers needs a speed of order 1/ln n in the real pattern, and nothing proved excludes slow patterns. Reflection monotonicity is too weak because the slopes are of order sqrt(n).
+- Sat Jan  2 08:13:45 UTC 2027 Searches for earlier work repeated (public issues, citing papers, theses, personal pages, Zenodo). No bound with exponent below 2 found. The round bound of Bu, Choi and Xu could not be read.
+- Sat Jan  2 08:13:45 UTC 2027 All checks pass. Output saved.
+- Sat Jan  2 08:25:53 UTC 2027 Revision after an independent report, which found no gap in the proof. Claim type changed to partial result, because (a) and (b) are not decided.
+- Sat Jan  2 08:25:53 UTC 2027 Theorem 1 now also covers the case that only a subset of the box topples, for example a disc, with proof. The comparison with the patch lemma of the earlier draft uses this. Checked on 42 discs and 42 random subsets.
+- Sat Jan  2 08:25:53 UTC 2027 Checker tightened. The test of the missing topplings starts at the first pause of the origin, as in the proof. The bound on u_n(0) is tested in the form ceil(n/2)(R+1).
+- Sat Jan  2 08:25:53 UTC 2027 New search for the round bound of Bu, Choi and Xu, also in papers that cite it. The formula was not found. The gap is stated in the README and in the result file, with the order n^(5/2) that a bound of the form |V| d c would give.
+- Sat Jan  2 08:25:53 UTC 2027 Checker rerun, all claims pass and all negative controls are rejected.
