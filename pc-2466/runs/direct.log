@@ -1,0 +1,3 @@
+Independent integration (T_direct in verify.py) against the envelope method (T in verify.py), l = 2, w = 2 Omega r34
+w = 6, h = 0.01: T = 0.98749155, T_direct/T = 1.0000015 (81 s, not repeated in verify.py)
+w = 2, h = 0.1: T_direct/T = 1.0000002 (6 s)

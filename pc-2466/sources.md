@@ -1,0 +1,25 @@
+# Sources opened
+- https://arxiv.org/abs/2402.05898 : model, simulation parameters, measured exponent -2.07 (eq. 22), statement that the scaling has no semi-analytic explanation.
+- https://arxiv.org/abs/1212.5212 : action and its normalisation (eq. 4), static equation and radii (eq. 13 to 18), stability (eq. 22 to 31), linear theory of the quadrupole with coefficients (eq. 50 to 60, 82 to 84), validity bound (eq. 80, 81), two-scale case (eq. 93 to 104).
+- https://arxiv.org/abs/2402.05897 : companion simulation with a UV completion (sections III.2 and IV).
+- https://arxiv.org/abs/2405.15035 : link between the static quartic Galileon and the Monge-Ampere equation (abstract and headings, keyword search).
+- https://arxiv.org/abs/2311.01300 : section 6.2.1, remark on Vainshtein screening and perturbation theory.
+- https://arxiv.org/abs/1102.1594 : Fairlie, implicit solution (eq. 7 to 20). All 3x3 minors of the Hessian vanish when the gradient depends on two parameters.
+- https://arxiv.org/abs/1212.6972 : A Galileon Primer, section 4, null-gradient solutions.
+- https://arxiv.org/abs/1206.3217 : symmetric reductions of the maximal Galileon, travelling waves (keyword search).
+- https://arxiv.org/abs/2404.07697 : Laguerre cells for Monge-Ampere gravity with point masses (keyword search).
+- https://par.nsf.gov/servlets/purl/10420209 : Mooney and Rakshit, Monge-Ampere with point masses, statement of theorem 1.1 and nearby text.
+- https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=case1464275510&disposition=inline : Matas thesis 2016, sections 5.5.3, 5.5.4, 5.6.2, 5.7.
+- https://arxiv.org/abs/2010.05931 : Kuntz thesis, part III opening, two-body problem in a P(X) theory.
+- https://arxiv.org/abs/2605.00580 : binary emission with kinetic screening, section II.1, no near-zone solution for two comparable bodies.
+- https://arxiv.org/abs/1905.07340 : two-body potential in a P(X) theory (abstract).
+- https://arxiv.org/abs/1209.3364 : numerical static two-body field (abstract).
+- https://arxiv.org/abs/1808.02165 : cubic Galileon binary simulation (abstract).
+- https://arxiv.org/abs/2607.09098 : unscreened multipoles in dark energy EFT (abstract and keyword search).
+- https://arxiv.org/abs/1808.02165 : opened in more detail. Eq. 4 to 7, 21 to 23, table 1 and the scan values of Section 3.4 (used for the cubic test).
+- https://arxiv.org/abs/0811.2197 : Nicolis, Rattazzi, Trincherini, eq. 69 and 70, stability condition of the spherical background.
+- https://arxiv.org/abs/1204.1352 : Padilla, Saffin, Legendre duals of Galileons (abstract, Section 4).
+- https://arxiv.org/abs/1308.2702 : Galileon duality (abstract, Section VII.3 on point sources).
+- https://arxiv.org/abs/1611.05038 : de Rham, Motohashi, caustics for spherical waves (Sections 1, 2.3, 3.3).
+- https://arxiv.org/abs/1210.6651 : retarded Green's function of the cubic Galileon (abstract). Cubic case only.
+- https://arxiv.org/abs/1305.2194 : Andrews, Chu, Trodden, exact static Green's function of the maximally quartic Galileon (Section II.2.2), perturbation theory for a generic quartic term (heading of II.2.3), breakdown for close pairs (Section III.3).

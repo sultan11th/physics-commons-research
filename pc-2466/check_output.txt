@@ -1,0 +1,7 @@
+CLAIM 1: PASS (8 tests) largest |e3|/|H|^3 of the retarded segment field 2.2e-19, superposition control 0.184, moving charge error (c0, v, error/v^2) [(0.0, 0.1, 0.31), (0.0, 0.2, 0.25), (0.35, 0.1, 0.63), (0.35, 0.2, 0.63), (0.7, 0.1, 1.87), (0.7, 0.2, 1.8)]
+CLAIM 2: PASS (11 tests) (c2/c2_0-1) r34/a = [0.122, 0.122, 0.12], constant of the written bound 459.4 < 460 (arithmetic only, the bound itself is proved in proof.md)
+CLAIM 3: PASS (6 tests) T(3,10,30,100)=[0.98749, 0.99889, 0.99988, 0.99999], T/(C2 x^1.5)=[0.99967, 1.0, 0.99988], direct/envelope=0.9999991
+CLAIM 4: PASS (17 tests) P2 of the retarded field / formula at v=0.01, 0.1 [(0.0, 0.99966, 0.9992), (0.35, 0.99996, 1.0005), (0.7, 1.00017, 0.9987)], small mass ratio against 1212.5212: 0.3969/0.1248 (eq. 102) and 0.0932/0.7958 (eq. 57), int<phi_u^2>/(E0 a Om)^2 = 0.736311 = 15 pi/64, share of l=2 = 0.703125 = 45/64, partial sum to l=40 0.9770
+CLAIM 5: PASS (14 tests) second harmonic exact/transport [1.0010849, 1.0000024, 0.9999968, 1.0], N coefficient 0.1824, R1(0.1,0.5)=(1.1022,1.3627)
+CLAIM 6: PASS (13 tests) r34=1.072a r3=13.12a, fitted exponents (v window, outgoing, box boundary) [(0.1, 0.2, -1.99, -2.18), (0.1, 0.3, -2.22, -2.3), (0.143, 0.286, -2.45, -2.39)] measured -2.07, piecewise slopes [(0.1, 0.14, -1.6, -2.38), (0.14, 0.15, -2.12, -1.8), (0.15, 0.2, -2.37, -2.08), (0.2, 0.3, -2.54, -2.58)], with the crossover at 1.67a [-2.01, -2.36, -2.67], N=0.179; cubic -2.44 (measured -2.49), -1.445 (measured -1.44)
+ALL PASS

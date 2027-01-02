@@ -1,0 +1,8 @@
+c7 11.28932563384806
+outgoing      P2/PKG  Om rt=pi/n: [(22, np.float64(2.041), np.float64(0.985)), (25, np.float64(2.798), np.float64(0.981)), (30, np.float64(4.378), np.float64(0.973)), (33, np.float64(5.525), np.float64(0.968)), (38, np.float64(7.782), np.float64(0.958)), (44, np.float64(11.058), np.float64(0.944))]
+with boundary 30a: [(22, np.float64(2.059)), (25, np.float64(2.638)), (30, np.float64(4.939)), (33, np.float64(5.208)), (38, np.float64(7.595)), (44, np.float64(12.32))]
+table: 22:.6 25:.8 30:1.3 33:1.6
+slope -2.4394531900804015
+slope -2.5432326270101777
+rv scan [(27, np.float64(4.97)), (31, np.float64(4.087)), (34, np.float64(3.58)), (39, np.float64(2.936)), (44, np.float64(2.462)), (50, np.float64(2.041))] table 1.4 1.2 1.0 .9 .7 .6
+-1.445229146572957
