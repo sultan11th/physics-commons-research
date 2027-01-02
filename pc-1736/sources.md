@@ -1,0 +1,36 @@
+# Sources opened
+
+- arXiv:2503.22108: https://arxiv.org/abs/2503.22108. Noise model (Sec. II), open sentence on noise-structure-preserving gates (Sec. VI), quoted pseudothreshold 1.5e-4 (Sec. V).
+- D. Gottesman, arXiv:2210.15844: https://arxiv.org/abs/2210.15844. Sec. 4, hardware-specific fault tolerance in general, named by the problem entry as its origin, amplitude damping occurs only in the title of a reference.
+- arXiv:2107.05485: https://arxiv.org/abs/2107.05485. 4-qubit damping code, which gates preserve the noise structure.
+- R. Duan, M. Grassl, Z. Ji, B. Zeng, arXiv:1001.2356: https://arxiv.org/abs/1001.2356. Abstract and Sec. III, two uses of the amplitude damping channel simulate an erasure channel, erasure codes as outer codes.
+- A. Kubica et al., arXiv:2208.05461: https://arxiv.org/abs/2208.05461. Eq. (3), dual-rail damping is a heralded erasure, Sec. III, damping during their gates is detectable and the noise structure is preserved, remark on unequal rates.
+- S. D. Barrett, T. M. Stace, arXiv:1005.2456: https://arxiv.org/abs/1005.2456. 24.9 percent loss threshold, losses during construction, discarding of injected states with acceptance (1-p_loss)^(d^3).
+- arXiv:quant-ph/0703143: https://arxiv.org/abs/quant-ph/0703143. Abstract, three-dimensional topological cluster state.
+- arXiv:quant-ph/0206025: https://arxiv.org/abs/quant-ph/0206025. Detected-jump codes and number-conserving universal gates.
+- arXiv:quant-ph/0312190: https://arxiv.org/abs/quant-ph/0312190. Abstract and the passages on the error model, erasure threshold 0.292, operations are error-free if no error is detected, faulty prepared states are discarded before use.
+- arXiv:1409.4880: https://arxiv.org/abs/1409.4880. Sec. VII, loss in gates with errors on partners, simulation.
+- arXiv:2609.02428: https://arxiv.org/abs/2609.02428. Abstract and loss model, circuit-level loss with late heralding, simulation.
+- arXiv:2502.20558: https://arxiv.org/abs/2502.20558. Abstract and a search for theorems, delayed-erasure decoder, simulation.
+- arXiv:2406.17653: https://arxiv.org/abs/2406.17653. Abstract and theorem statements, transversal gates with few rounds, reliable magic states assumed.
+- arXiv:2504.02935: https://arxiv.org/abs/2504.02935. Sec. II and III, injection with erasure qubits, numerical acceptance and exponents.
+- arXiv:2212.00813: https://arxiv.org/abs/2212.00813. Abstract, post-selected magic state preparation with erasure information.
+- arXiv:2412.07841: https://arxiv.org/abs/2412.07841. Sec. 5, fitted exponents d for loss and (d+1)/2 for depolarizing noise.
+- arXiv:2408.00829: https://arxiv.org/abs/2408.00829. Abstract and passages comparing dual-rail qubits with transmons numerically.
+- arXiv:1607.02579: https://arxiv.org/abs/1607.02579. Abstract, foliated codes.
+- arXiv:1410.7808: https://arxiv.org/abs/1410.7808. Abstract, post-selected injection.
+- arXiv:2611.05502: https://arxiv.org/abs/2611.05502. Abstract, decoding of transversal circuits with magic states.
+- arXiv:2609.10079: https://arxiv.org/abs/2609.10079. Abstract, loss-tolerant architecture, no threshold proof.
+- P. Aliferis, A. W. Cross, arXiv:quant-ph/0610063: https://arxiv.org/abs/quant-ph/0610063. Abstract, proved threshold 1.94e-4 for stochastic noise.
+- arXiv:2209.09774: https://arxiv.org/abs/2209.09774. Abstract and the remark on erasures, proved threshold of a cluster-state scheme for local stochastic noise.
+- arXiv:2612.26230: https://arxiv.org/abs/2612.26230. Abstract, measurement-free correction of erasures, numerical.
+- arXiv:2603.04156: https://arxiv.org/abs/2603.04156. Abstract, loss model, Theorems 1 to 3 and the proof of Theorem 3, atom loss seen only at the measurement, fewer than d losses corrected in a memory.
+- M. Varnava, D. E. Browne, T. Rudolph, arXiv:quant-ph/0507036: https://arxiv.org/abs/quant-ph/0507036. Abstract and introduction, computation with tree-encoded cluster states below 50 percent loss, each qubit lost with a fixed independent probability after the cluster is made.
+- arXiv:2607.29443: https://arxiv.org/abs/2607.29443. Abstract, introduction and Sec. V, three-state readout at the end, minimum uncorrectable weight, thresholds by simulation.
+- arXiv:2403.00163: https://arxiv.org/abs/2403.00163. Abstract and passages on dual-rail qubits, general condition for uniformly decaying subspaces.
+- P. Aliferis, B. M. Terhal, arXiv:quant-ph/0511065: https://arxiv.org/abs/quant-ph/0511065. Abstract, threshold analysis for local leakage faults.
+- arXiv:quant-ph/0502101: https://arxiv.org/abs/quant-ph/0502101. Abstract, erasure threshold for photon loss at the detectors only, not used.
+- Public issue #3116 on this problem: https://github.com/QingyunQian/OpenProblemHunter/tree/a45a0038db117dff291c95471a99f128effea773/problems/PC-001736-rail-teleportation. Earlier partial result, dual-rail Steane code with ideal loss flags.
+- LionSR/FTQCLean: https://github.com/LionSR/FTQCLean. Index of results only. It lists a formal threshold for generic amplitude damping, which was not checked.
+- arXiv:quant-ph/0504218 and arXiv:quant-ph/0703264: https://arxiv.org/abs/quant-ph/0504218 and https://arxiv.org/abs/quant-ph/0703264. Abstracts, proved thresholds for generic stochastic noise.
+- arXiv:2607.00786 and arXiv:2501.08904: https://arxiv.org/abs/2607.00786 and https://arxiv.org/abs/2501.08904. Abstracts, dual-rail cat codes and number-conserving dual-rail gates.

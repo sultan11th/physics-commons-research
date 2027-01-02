@@ -1,0 +1,75 @@
+    exact conditional laws compared: 83  all equal to the ideal law: True  ideal law has 3 different probabilities
+    negative control, records of the partners of a lost pair kept: law changes: True
+    master equation, 4 pairs, damping during every gate: loss probability error 1.1e-16, P(v lost, u1 xor u2 wrong) -3.0e-11, P(v lost only) error 2.3e-14, control (partners kept) 0.010
+    preparation pulse of one step with damping, 3 shapes, 4 rates: loss probability below p in all cases: True | constant pulse, rate 0.001: loss / rate = 0.3749
+CLAIM 1: PASS  exact law of the kept records on small graphs (integers) and master-equation tests of gates and of the preparation pulse. General statement: written proof (Lemmas 0, 1, 2).
+    growth [1, 2, 3] : nodes 470 checks 141 structure True | representatives 14 differ by checks True | one column/row per loss True True
+       single losses 284 accepted, all decodable | adjacent pairs tested 5742 (all) ok True | random sets 60000 accepted 11675 undecodable 0 (with a loss at a window with h >= 2: 0 , joined to another loss: 0 ) | rejected and undecodable (control) 11702
+    growth [1, 3] : nodes 437 checks 132 structure True | representatives 10 differ by checks True | one column/row per loss True True
+       single losses 284 accepted, all decodable | adjacent pairs tested 5742 (all) ok True | random sets 50000 accepted 10838 undecodable 0 (with a loss at a window with h >= 2: 0 , joined to another loss: 0 ) | rejected and undecodable (control) 8508
+    growth [1, 2] : nodes 164 checks 43 structure True | representatives 5 differ by checks True | one column/row per loss True True
+       single losses 104 accepted, all decodable | adjacent pairs tested 1458 (all) ok True | random sets 30000 accepted 913 undecodable 0 (with a loss at a window with h >= 2: 0 , joined to another loss: 0 ) | rejected and undecodable (control) 15901
+    growth [1, 2, 4, 5] : nodes 376 checks 119 structure True | representatives 46 differ by checks True | one column/row per loss True True
+       single losses 270 accepted, all decodable | adjacent pairs tested 4969 (all) ok True | random sets 150000 accepted 28423 undecodable 0 (with a loss at a window with h >= 2: 9096 , joined to another loss: 814 ) | rejected and undecodable (control) 10706
+    growth [1, 2, 4, 5] : nodes 437 checks 139 structure True | representatives 46 differ by checks True | one column/row per loss True True
+       single losses 331 accepted, all decodable | adjacent pairs tested 6462 (all) ok True | random sets 150000 accepted 41186 undecodable 0 (with a loss at a window with h >= 2: 10574 , joined to another loss: 839 ) | rejected and undecodable (control) 6274
+    growth [1, 2, 4, 8, 9] : nodes 1442 checks 471 structure True | representatives 166 differ by checks True | one column/row per loss True True
+       single losses 1336 accepted, all decodable | adjacent pairs tested 30607 (all) ok True | random sets 20000 accepted 10248 undecodable 0 (with a loss at a window with h >= 2: 7760 , joined to another loss: 5455 ) | rejected and undecodable (control) 365
+    growth [1, 2, 4] : nodes 1982 checks 633 structure True | representatives 21 differ by checks True | one column/row per loss True True
+       single losses 1664 accepted, all decodable | adjacent pairs tested 3000 (sample) ok True | random sets 30000 accepted 17135 undecodable 0 (with a loss at a window with h >= 2: 0 , joined to another loss: 0 ) | rejected and undecodable (control) 2033
+    growth [1, 2, 4, 5] : nodes 2277 checks 738 structure True | representatives 46 differ by checks True | one column/row per loss True True
+       single losses 2065 accepted, all decodable | adjacent pairs tested 3000 (sample) ok True | random sets 30000 accepted 18897 undecodable 0 (with a loss at a window with h >= 2: 1773 , joined to another loss: 86 ) | rejected and undecodable (control) 823
+    growth [1, 2, 4, 8, 9] : nodes 1659 checks 543 structure True | representatives 166 differ by checks True | one column/row per loss True True
+       single losses 1553 accepted, all decodable | adjacent pairs tested 2000 (sample) ok True | random sets 20000 accepted 11384 undecodable 0 (with a loss at a window with h >= 2: 7271 , joined to another loss: 4682 ) | rejected and undecodable (control) 214
+    rule (G2) is monotone: 20000 random nested pairs of loss sets at distance 9, larger set accepted and smaller set rejected: 0 | smaller accepted, larger rejected: 1208 | same decision (accepted, decodable) on the four and the five losses of the control: True
+    negative control, rule with the shortest path distance: rejects four losses, accepts them with a fifth one: True | violations in the same random pairs: 75
+    growth [1, 2, 4, 8, 16, 17] : nodes 5684 checks 1879 structure True | representatives 54 differ by checks True | one column/row per loss True True
+       single losses 5578 accepted, all decodable | adjacent pairs tested 500 (sample) ok True | random sets 1500 accepted 1212 undecodable 0 (with a loss at a window with h >= 2: 1042 , joined to another loss: 828 ) | rejected and undecodable (control) 6
+    negative control, distance measured from the set of touching losses instead of each loss: accepts an undecodable pattern that rule (G2) rejects: True
+    negative control, d losses on a line destroy the memory and any d-1 of them do not: True
+    all 7 correlators of the decoded outcomes equal those of the logical circuit (12 circuits with phases): True  nonzero correlators in the generic case: 3
+CLAIM 2: PASS  checks, representatives and decodability after rules (G1), (G2), monotonicity of (G2), on explicit growth circuits: three blocks with 4 logical CNOTs to distance 4, two blocks with 2 logical CNOTs at distance 5, one block at distances 5, 9 and 17, logical meaning to distance 4 (exact F2 algebra). All distances: written proof (Lemmas 3 to 7).
+    d = 4 memory {'all': 42, 'd': 28, 'a': 14, 'up': 9, 'upw': 82, 'dn': 9, 'num': 18, 'nd': 12, 'w10': 392, 'w11': 420, 'k10': 168, 'k11': 180, 'mid': 228, 'J': 4} | CNOT on every layer {'all': 82, 'd': 64, 'a': 18, 'J': 6, 'num': 23, 'w11': 848, 'k11': 232}
+    d = 5 memory {'all': 42, 'd': 28, 'a': 14, 'up': 9, 'upw': 82, 'dn': 9, 'num': 18, 'nd': 12, 'w10': 392, 'w11': 420, 'k10': 168, 'k11': 180, 'mid': 228, 'J': 4} | CNOT on every layer {'all': 82, 'd': 64, 'a': 18, 'J': 6, 'num': 23, 'w11': 848, 'k11': 232}
+    p* (universal) >= 1/848 > 0.1179 percent per step, p* (memory) >= 1/392 > 0.2551 percent per step, q* >= 1/82 > 1.219 percent, 1/42 > 2.38 percent
+CLAIM 3: PASS  exit counts 42 and 82 and the threshold values. That the counts bound every distance and that mu < 1 suffices: written proof (Lemma 8, Theorem A).
+    growth [1, 2, 4] stage 0 losses that touch the window: 20 <= 72
+    growth [1, 2, 4] stage 1 losses that touch the window: 105 <= 288
+    growth [1, 2, 4, 8] stage 0 losses that touch the window: 20 <= 72
+    growth [1, 2, 4, 8] stage 1 losses that touch the window: 105 <= 288
+    growth [1, 2, 4, 8] stage 2 losses that touch the window: 482 <= 1152
+    acceptance probability of a birth: p=1e-5: >= 0.958 (value 0.95858), p=1e-4: >= 0.420 (value 0.42024), for every distance
+    universal circuit, p = 0.0001, d = 15: failure bound per pair used <= 1e-16 (value 3.591e-18), bare birth floor p/4 = 2.5e-05
+    universal circuit, p = 1e-05, d = 9: failure bound per pair used <= 1e-19 (value 9.657e-21), bare birth floor p/4 = 2.5e-06
+    gadget identities H ~ S.sqrtX.S, S+ ~ Z.S, T ~ S.T+ : True
+CLAIM 4: PASS  birth acceptance bounds (rational), window counts, gadget identities. Exactness after acceptance: written proof (Lemma 7, Theorem B).
+    readout after the last CZ = Z flip with probability eta, then a readout without this flip, for 1, 2 and 3 damping steps after the Hadamard gate (exact): True
+    random bare graph circuits, exact Bayes error / lower bound, smallest ratio 2.124
+    continuous readout, rate 0.3 constant pulse: determinant formula error 5.9e-09, smallest eigenvalue of an effect 0.01561
+    continuous readout, rate 0.3 sine pulse: determinant formula error 3.5e-09, smallest eigenvalue of an effect 0.01965
+    continuous readout, rate 0.01 constant pulse: determinant formula error 2.9e-10, smallest eigenvalue of an effect 0.00057
+    continuous readout, rate 0.01 sine pulse: determinant formula error 1.6e-10, smallest eigenvalue of an effect 0.00074
+CLAIM 5: PASS  discrete model: bare-qubit readout identity (exact) and lower bound tested on random circuits. Continuous model: determinant formula tested for two pulses. General statement: written proof (Theorem C).
+    p=1e-6 target 1e-15: dual rail distance 5 suffices, bare distance 5 is necessary, qubits bare/dual >= 0.50
+    p=1e-6 target 1e-30: dual rail distance 9 suffices, bare distance 9 is necessary, qubits bare/dual >= 0.50
+    p=1e-6 target 1e-60: dual rail distance 16 suffices, bare distance 19 is necessary, qubits bare/dual >= 0.71
+    p=1e-8 target 1e-15: dual rail distance 4 suffices, bare distance 3 is necessary, qubits bare/dual >= 0.25
+    p=1e-8 target 1e-30: dual rail distance 6 suffices, bare distance 7 is necessary, qubits bare/dual >= 0.69
+    p=1e-8 target 1e-60: dual rail distance 11 suffices, bare distance 15 is necessary, qubits bare/dual >= 0.95
+    p=1e-10 target 1e-15: dual rail distance 3 suffices, bare distance 3 is necessary, qubits bare/dual >= 0.50
+    p=1e-10 target 1e-30: dual rail distance 5 suffices, bare distance 5 is necessary, qubits bare/dual >= 0.50
+    p=1e-10 target 1e-60: dual rail distance 8 suffices, bare distance 11 is necessary, qubits bare/dual >= 0.97
+    p=1e-12 target 1e-15: dual rail distance 2 suffices, bare distance 3 is necessary, qubits bare/dual >= 1.35
+    p=1e-12 target 1e-30: dual rail distance 4 suffices, bare distance 5 is necessary, qubits bare/dual >= 0.82
+    p=1e-12 target 1e-60: dual rail distance 7 suffices, bare distance 9 is necessary, qubits bare/dual >= 0.85
+    p=1e-16 target 1e-15: dual rail distance 2 suffices, bare distance 1 is necessary, qubits bare/dual >= 0.07
+    p=1e-16 target 1e-30: dual rail distance 3 suffices, bare distance 3 is necessary, qubits bare/dual >= 0.50
+    p=1e-16 target 1e-60: dual rail distance 5 suffices, bare distance 7 is necessary, qubits bare/dual >= 1.04
+    limit of the qubit ratio for target -> 0 at p = 1e-06: >= 0.927
+    limit of the qubit ratio for target -> 0 at p = 2e-07: >= 1.020
+    limit of the qubit ratio for target -> 0 at p = 1e-08: >= 1.157
+    limit of the qubit ratio for target -> 0 at p = 1e-10: >= 1.307
+    limit of the qubit ratio for target -> 0 at p = 1e-15: >= 1.522
+    limit of the qubit ratio for target -> 0 at p = 1e-30: >= 1.752
+CLAIM 6: PASS  discrete model: certified distances for a memory of 1001 layers (rational arithmetic) and values of R(p). Limit 2 of the qubit ratio: written proof (Theorem D).
+ALL CLAIMS PASS
