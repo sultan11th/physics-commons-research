@@ -1,0 +1,12 @@
+rows {8: 1, 10: 6, 12: 9, 14: 66} top degrees as predicted, 0s
+M 8 rank 1 of 1 sv ratio 1.0e+00 rel residual before correction 8.85e-15
+M 10 rank 6 of 6 sv ratio 6.7e-02 rel residual before correction 2.03e-15
+M 12 rank 9 of 9 sv ratio 1.7e-02 rel residual before correction 6.19e-06
+M 14 rank 66 of 66 sv ratio 1.3e-04 rel residual before correction 6.19e-06
+last iteration M 8 absolute residual before it 1.66e-224
+last iteration M 10 absolute residual before it 2.37e-169
+last iteration M 12 absolute residual before it 7.44e-100
+last iteration M 14 absolute residual before it 2.37e-01
+parity 0 size 610 asym 0.0e+00 min diag>0 True eig min [1.20098920e-06 1.88035687e-06 2.73007353e-04] max 19.95
+parity 1 size 1106 asym 0.0e+00 min diag>0 True eig min [1.05216678e-06 1.16260060e-06 1.20005072e-06] max 22.49
+L(p_j^2)= [333333.3333333333, 333333.3333333333, 333333.3333333333] L(H)-E= -6.237114471913161e-101 normalised L(1)= 1.0

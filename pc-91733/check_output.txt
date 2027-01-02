@@ -1,0 +1,31 @@
+   Robinson form: Schur identity True, ten zeros True, zeros on no cubic True, no Jacobian syzygy of degree 2 True
+   k=1: D=6, K=3, 10 zeros, rank on forms of degree K: 10 of 10, rank of v -> grad F0.v for deg v=1: 9 of 9
+   k=2: D=12, K=7, 40 zeros, rank on forms of degree K: 36 of 36, rank of v -> grad F0.v for deg v=3: 30 of 30
+   k=3: D=18, K=11, 90 zeros, rank on forms of degree K: 78 of 78, rank of v -> grad F0.v for deg v=5: 63 of 63
+   k=4: D=24, K=15, 160 zeros, rank on forms of degree K: 136 of 136, rank of v -> grad F0.v for deg v=7: 108 of 108
+CLAIM 1: PASS  main theorem: its finite algebraic inputs (Lemma 5 on the Robinson form, and Lemmas 6 and 7 for k=1,2,3,4) hold exactly. The theorem for every k rests on proof.md.
+   k=1, eps=1e-6, E=7/3: 13 pairs (O1,O2) in the budget, leading symbols exact, kernel dimension equals the number 1 of Euler pairs, their symbols have leading part 2k*Ve*dG/dt
+   k=2, eps=1e-6, E=7/3: 116 pairs (O1,O2) in the budget, leading symbols exact, kernel dimension equals the number 10 of Euler pairs, their symbols have leading part 2k*Ve*dG/dt
+   G=x^(0, 0, 0) t^3: corrected pair has leading degree 8 as stated: True
+   G=x^(1, 0, 0) t^3: corrected pair has leading degree 9 as stated: True
+   G=x^(0, 0, 0) t^5: corrected pair has leading degree 12 as stated: True
+CLAIM 2: PASS  leading symbols of the constraint operators (Lemmas 3 and 4) checked exactly for every pair at k=1,2, and for t^3, t^5. All k: proof.md.
+   inequalities for all T >= 20+2|E|: True True  (lower bound 17.1664, upper bound 15.8752, and lower bound 2.3487 against 2.25, rounded outward)
+   E=0 T=20: constraints True, 45x45 moment matrix positive definite True, L(p_j^2)=20/3
+   E=-5 T=30: constraints True, 45x45 moment matrix positive definite True, L(p_j^2)=25/3
+   E=3 T=10000: constraints True, 45x45 moment matrix positive definite True, L(p_j^2)=10003/3
+   E=17/3 T=1000000000: constraints True, 45x45 moment matrix positive definite True, L(p_j^2)=3000000017/9
+CLAIM 3: PASS  explicit quartic in d=4, K=2, k=1: inequalities of the proof for all T >= 20+2|E| and full exact feasibility at 4 sampled (E,T).
+   all T >= 10+2|E|: nine virial rows True, energy row True, position matrices positive definite on the whole range of (1/T, E/T) True
+   E=0 T=10: constraints True, 84x84 moment matrix positive definite True, L(p_j^2)=10
+   E=-3 T=100: constraints True, 84x84 moment matrix positive definite True, L(p_j^2)=100
+   E=5 T=1000000: constraints True, 84x84 moment matrix positive definite True, L(p_j^2)=1000000
+   E=-40 T=5000: constraints True, 84x84 moment matrix positive definite True, L(p_j^2)=5000
+CLAIM 4: PASS  explicit sextic in d=3, K=3, k=1, L(p_j^2)=T: linear rows and positivity of the position matrices for all T >= 10+2|E| (the reduction to them is in proof.md), and full exact feasibility at 4 sampled (E,T).
+   k=1, eps=1/1000: functionals in degrees [6] kill grad F_eps.v and are positive definite on squares True, v -> grad F_eps.v injective True
+   k=2, eps=1/100000: functionals in degrees [12, 14] kill grad F_eps.v and are positive definite on squares True, v -> grad F_eps.v injective True
+   k=3, eps=1/100000000: functionals in degrees [18, 20, 22] kill grad F_eps.v and are positive definite on squares True, v -> grad F_eps.v injective True
+   k=4, eps=1/100000000000: functionals in degrees [24, 26, 28, 30] kill grad F_eps.v and are positive definite on squares True, v -> grad F_eps.v injective True
+CLAIM 5: PASS  explicit potentials: eps = 10^-3, 10^-5, 10^-8, 10^-11 is admissible for k = 1, 2, 3, 4 (Lemma 8(ii)). With Theorem 1, proved in proof.md, the bound fails for these H.
+CONTROLS: PASS  wrong inputs are rejected: quartics through the ten zeros exist (True), a degenerate form has syzygies (True), a smaller mixed moment breaks positivity (True), a wrong momentum variance breaks the constraints (True), the certificate for k=2 fails for eps=1 (True)
+ALL PASS
