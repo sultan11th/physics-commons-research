@@ -1,0 +1,14 @@
+    xi 1.0 zero modes [0.     2.467  4.3001 5.5505 7.2068 9.2786] growth [-0.      2.467   4.3002  5.5506  7.2068  9.2787]
+  [2] ok   N=3, xi=1.0: regular solutions of the smooth theory grow with the zero-mode degrees max error 5.4e-05 over 6 modes
+  [2] ok   negative control: degrees for xi+0.1 are rejected 
+    1/eps 1e+02 error of lim<P_eps>, operators 1..3: 1.1e-02 7.7e-02 2.5e-02
+    1/eps 1e+03 error of lim<P_eps>, operators 1..3: 1.0e-03 7.3e-03 3.3e-03
+    1/eps 1e+04 error of lim<P_eps>, operators 1..3: 1.1e-04 7.4e-04 3.6e-04
+    1/eps 1e+05 error of lim<P_eps>, operators 1..3: 1.1e-05 7.4e-05 3.5e-05
+  [3] ok   N=3: renormalised local polynomials converge to the zero-mode coefficients 
+  [3] ok   mixing constant of the minimal choice scales as eps^(-zeta) 2.4647 against 2.4670
+  [3] ok   for larger s it stays below eps^(-s) 4.5399 < 7.2068
+  [3] ok   negative control: one bare monomial without mixing does not converge 
+    xi 1.0 d from mixing constants [-1.5     0.9668  2.8001  4.0501]  -Delta from zero modes [-1.5     0.967   2.8001  4.0505]
+  [4] ok   N=3, xi=1.0: dimensions of four primaries from their mixing constants equal -Delta_a max error 4.2e-04, smallest jet minor 4.3e-01
+time 8 s

@@ -1,0 +1,48 @@
+  [1] ok   A >= c rho^xi on 3750 random configurations min ratio 0.0769
+  [1] ok   A^1-A stays bounded, A^1 >= lam A + kappa/2 max 8.061, min eig 1.44e-01
+  [1] ok   N=2: M r^zeta Y_l = 0 exactly and M is onto along each tower 
+  [2] ok   N=2: smooth regular solutions grow with the zero-mode degree (18 cases) max error 1.6e-07
+    xi 0.5 zero modes [0.     3.6277 4.5921 7.5106 8.4831 9.666 ] growth [-0.      3.6277  4.5921  7.5106  8.4831  9.666 ]
+  [2] ok   N=3, xi=0.5: regular solutions of the smooth theory grow with the zero-mode degrees max error 3.0e-05 over 6 modes
+  [2] ok   negative control: degrees for xi+0.1 are rejected 
+    xi 1.0 zero modes [0.     2.467  4.3001 5.5505 7.2068 9.2786] growth [-0.      2.467   4.3002  5.5506  7.2068  9.2787]
+  [2] ok   N=3, xi=1.0: regular solutions of the smooth theory grow with the zero-mode degrees max error 5.4e-05 over 6 modes
+  [2] ok   negative control: degrees for xi+0.1 are rejected 
+    xi 1.5 zero modes [0.     1.473  3.5578 4.1404 6.3767 8.755 ] growth [-0.      1.473   3.5578  4.1403  6.3768  8.7563]
+  [2] ok   N=3, xi=1.5: regular solutions of the smooth theory grow with the zero-mode degrees max error 1.3e-03 over 6 modes
+  [2] ok   negative control: degrees for xi+0.1 are rejected 
+    1/eps 1e+02 error of lim<P_eps>, operators 1..3: 6.2e-03 8.6e-02 1.5e-02
+    1/eps 1e+03 error of lim<P_eps>, operators 1..3: 6.0e-04 8.3e-03 1.8e-03
+    1/eps 1e+04 error of lim<P_eps>, operators 1..3: 6.1e-05 8.5e-04 1.9e-04
+    1/eps 1e+05 error of lim<P_eps>, operators 1..3: 6.5e-06 8.6e-05 1.7e-05
+  [3] ok   N=3: renormalised local polynomials converge to the zero-mode coefficients 
+  [3] ok   mixing constant of the minimal choice scales as eps^(-zeta) 2.4647 against 2.4670
+  [3] ok   for larger s it stays below eps^(-s) 4.5399 < 7.2068
+  [3] ok   negative control: one bare monomial without mixing does not converge 
+  [4] ok   xi=0, exact: descendants are the transpose, primaries = zero modes, M onto [2, 9, 9, 25, 36, 50]
+    xi 0.5 d from mixing constants [-2.25    1.3776  2.342   5.2601]  -Delta from zero modes [-2.25    1.3777  2.3421  5.2606]
+  [4] ok   N=3, xi=0.5: dimensions of four primaries from their mixing constants equal -Delta_a max error 5.0e-04, smallest jet minor 9.7e-01
+    xi 1.0 d from mixing constants [-1.5     0.9668  2.8001  4.0501]  -Delta from zero modes [-1.5     0.967   2.8001  4.0505]
+  [4] ok   N=3, xi=1.0: dimensions of four primaries from their mixing constants equal -Delta_a max error 4.2e-04, smallest jet minor 4.3e-01
+    xi 1.5 d from mixing constants [-0.75    0.7228  2.8075  3.3904]  -Delta from zero modes [-0.75    0.723   2.8078  3.3904]
+  [4] ok   N=3, xi=1.5: dimensions of four primaries from their mixing constants equal -Delta_a max error 2.2e-04, smallest jet minor 2.0e-01
+    d=3 zero modes [0.     2.3879 3.4851 5.5983 6.2767] growth [0.     2.3879 3.4851 5.5983 6.2767]
+  [2] ok   N=3, d=3, xi=1: growth equals the zero-mode degrees max error 2.3e-05 over 5 modes
+    N=4 basis 5 zero modes (truncated model) [-0.      1.8194  2.8737  4.1207  6.077 ] growth [0.     1.8194 2.8736 4.1207 6.077 ]
+  [2] ok   N=4, d=2, xi=1: growth equals the zero-mode degrees of the truncated model max error 6.4e-05 over 5 modes
+    xi 1.0 d 2 relative errors (theta^2, dissipation) for eps=1e-2..1e-4: (8.4e-02,1.0e-01) (1.1e-02,1.3e-02) (1.4e-03,3.9e-04)
+  [4] ok   N=2, d=2, xi=1.0: the dissipation operator tends to d/dt of theta^2, the first descendant 
+    xi 1.3 d 3 relative errors (theta^2, dissipation) for eps=1e-2..1e-4: (9.6e-02,1.1e-01) (1.8e-02,9.7e-03) (3.4e-03,-7.6e-03)
+  [4] ok   N=2, d=3, xi=1.3: the dissipation operator tends to d/dt of theta^2, the first descendant 
+    xi 0.7 relative error of the operator average for eps=1e-2..1e-5: 3.1e-01 6.3e-02 1.2e-02 2.2e-03
+  [5] ok   N=2 forced stationary state, xi=0.7: local second-rank operator converges to the zero-mode coefficient 
+    xi 1.0 relative error of the operator average for eps=1e-2..1e-5: 3.2e-01 8.4e-02 2.1e-02 4.9e-03
+  [5] ok   N=2 forced stationary state, xi=1.0: local second-rank operator converges to the zero-mode coefficient 
+    xi 1.3 relative error of the operator average for eps=1e-2..1e-5: 5.8e-02 3.5e-02 2.0e-02 1.1e-02
+  [5] ok   N=2 forced stationary state, xi=1.3: local second-rank operator converges to the zero-mode coefficient 
+time 72 s
+CLAIM 1: PASS (tests: ideal problem: form bounds and towers. The claim rests on proof.md)
+CLAIM 2: PASS (tests: crossover: growth of smooth solutions = zero-mode degrees. The claim rests on proof.md)
+CLAIM 3: PASS (tests: local operators converge and realise the zero-mode functionals. The claim rests on proof.md)
+CLAIM 4: PASS (tests: primaries against zero modes, with multiplicity. The claim rests on proof.md)
+CLAIM 5: PASS (tests: forced states. The claim rests on proof.md)

@@ -1,0 +1,23 @@
+# Log
+- 2027-01-01 11:19 UTC. Read the problem entry. No earlier issue names it. Found the conjecture in the 2001 review.
+- 2027-01-01 11:22 UTC. Computed N=3, d=2 zero-mode exponents and checked the ellipticity bound on samples. Checked N=2 crossover growth.
+- 2027-01-01 11:23 UTC. Wrote the plan. Route: duality plus matching with the regularised theory.
+
+## 2027-01-02 01:07 UTC
+Prior-work search finished. The small-distance expansion for all xi is already public (Titov, issue 796 on PC-3129). No source proves the correspondence between local operators and zero modes. Dead ends: theses, GitHub repository search, a preprints.org review that could not be opened.
+- 2027-01-02 01:08 UTC. Public issue search: nobody has posted on this problem. Started with the crossover step, the one missing in the literature.
+- 2027-01-02, between 01:08 and 01:15 UTC (the exact time was not recorded). Found the route. Projection on local solutions followed by a zoom is a compact operator and converges in norm. No rate and no Mellin analysis is needed. This replaced the planned energy comparison with cut-off tubes.
+- 2027-01-02 01:17 UTC. N=3 test: smooth regular solutions grow with the zero-mode degrees.
+- 2027-01-02 01:20 UTC. One test failed (runs/v1.log). It expected a mixing constant of size eps^(-zeta_a) also when the degree bound s lies above several zero modes. The proof only gives eps^(-s), and the larger size is real (it comes from higher modes with a factor eps^xi). The test now uses the smallest s, where eps^(-zeta_a) is right, and a second test checks the bound eps^(-s).
+- 2027-01-02 01:27 UTC. Proof written for the free and for the forced theory. Self-check changed the forced part: a block triangular projection replaces the orthogonal one, so that lower degrees never depend on higher ones.
+- 2027-01-02 01:28 UTC. Full check passed in 49 s. Special functions compared with 50-digit values, relative error below 1e-9. Searched again (public issues, web, theses, Zenodo, citing papers): no proof of the correspondence found. One citing list (arXiv 1712.04091) could not be loaded.
+- 2027-01-02 01:30 UTC. Read the proof again line by line. Corrected one extension formula in Section 3 (the inverse zoom was written the wrong way round). Final public issue search.
+
+## Revision after an outside reading
+- 2027-01-02 01:44 UTC. Public issue search: no issue names this problem. Sections 3, 5, 6 and 7 of the proof were read a second time. No error was found. The reader was the author of the proof, so this is not an independent check.
+- 2027-01-02 01:55 UTC. New tests in verify.py: N=3 in d=3, N=4 in d=2, dimensions read off the mixing constants, and the first descendant for N=2. The dimension test replaces one that only repeated a test of claim 2.
+- 2027-01-02 01:55 UTC. The first versions of two new tests were faulty. (1) The dimension test failed in all three cases on its separation condition, although the dimensions agreed to 5e-4. The jets had been normalised in ways that depend on the choice of basis or amplify rounding errors. Orthonormal solutions at radius eps give minors between 0.18 and 12 for both steps and both starting radii that were tried (src/jet_minor_diagnosis.py, runs/jet_minors.log). The separation condition is now that each minor exceeds 0.05. It was 1e-6 for the faulty measure. At xi=0.5 the first version also stopped at 120 digits, and the test now uses 280. (2) The dissipation read-out of the descendant test was limited by rounding at xi=1 and changed under grid refinement. It now uses larger radii with extrapolation, and the errors stay below 1 percent on all refined grids (runs/decay_refinement.log).
+- 2027-01-02 01:55 UTC. Full run of verify.py: all claims pass, exit code 0, 72 s.
+- 2027-01-02 01:55 UTC. Proof: added Lemma 15 (equations with a source) with a full proof, used in Section 9 in place of three short references. Theorem 1 now states the regularity of the chain in its converse part. The scale transformation is defined on states. The absence of an infrared cutoff and the comparison with Liouville-type theorems were added. README and result.json were updated to match.
+- 2027-01-02 01:56 UTC. Second full run of verify.py from a separate folder: same output, exit code 0, 73 s. Helper scripts rerun without errors. Final public issue search: no issue names this problem.
+- 2027-01-02 02:00 UTC. Last search before release. A new Zenodo record (25865287, 2027-01-01) on the existence of the scaling exponents was found. Its summary does not treat local operators or the correspondence. It is now named in README.md and sources.md. No mathematics was changed.

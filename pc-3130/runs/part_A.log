@@ -1,0 +1,5 @@
+  [1] ok   A >= c rho^xi on 3750 random configurations min ratio 0.0769
+  [1] ok   A^1-A stays bounded, A^1 >= lam A + kappa/2 max 8.061, min eig 1.44e-01
+  [1] ok   N=2: M r^zeta Y_l = 0 exactly and M is onto along each tower 
+  [2] ok   N=2: smooth regular solutions grow with the zero-mode degree (18 cases) max error 1.6e-07
+time 18 s

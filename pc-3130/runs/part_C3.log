@@ -1,0 +1,6 @@
+    xi 1.5 zero modes [0.     1.473  3.5578 4.1404 6.3767 8.755 ] growth [-0.      1.473   3.5578  4.1403  6.3768  8.7563]
+  [2] ok   N=3, xi=1.5: regular solutions of the smooth theory grow with the zero-mode degrees max error 1.3e-03 over 6 modes
+  [2] ok   negative control: degrees for xi+0.1 are rejected 
+    xi 1.5 d from mixing constants [-0.75    0.7228  2.8075  3.3904]  -Delta from zero modes [-0.75    0.723   2.8078  3.3904]
+  [4] ok   N=3, xi=1.5: dimensions of four primaries from their mixing constants equal -Delta_a max error 2.2e-04, smallest jet minor 2.0e-01
+time 7 s
